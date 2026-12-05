@@ -32,7 +32,7 @@
  <p>Livro de referência: <em>Os Fundamentos da Física</em>, de Ramalho, Nicolau e Toledo (Editora Moderna), volumes 1, 2 e 3.</p>
 </div></footer>
 
-<script src="assets/data/conteudos.js?v=3"></script>
+<script src="assets/data/conteudos.js?v=4"></script>
 <script>
 (function(){
   const SECOES=[
@@ -58,7 +58,7 @@
         <h2>${esc(u.titulo)}</h2>
         <ul>${u.topicos.map(t=>{
           const url=t[S.campo];
-          return `<li class="topic${url?'':' soon'}"><span>${esc(t.titulo)}${t.ref?`<small class="ref">Livro: ${esc(t.ref)}</small>`:''}</span>${
+          return `<li class="topic${url?'':' soon'}"><span>${esc(t.titulo)}</span>${
             url?`<span class="links"><a class="${S.cls}" href="${esc(url)}">${S.rotulo}</a></span>`:'<span class="soon-label">em breve</span>'}</li>`;
         }).join('')}</ul>
       </article>`).join('');
