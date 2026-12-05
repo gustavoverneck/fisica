@@ -8,7 +8,16 @@ header.hero{background:#ffcc00;border-bottom:4px solid #111;padding:clamp(28px,6
 .hero h1{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:clamp(2.4rem,8vw,5.5rem);line-height:.95;margin:.25em 0 .2em}
 .hero p{margin:.2em 0;font-size:1.1em;max-width:40em}
 .hero .who{font-weight:700;margin-top:.8em}
-.tabs{display:flex;gap:.7em;flex-wrap:wrap;margin:2em 0 1.5em}
+.sections-bar{position:sticky;top:0;z-index:5;background:#111}
+.sections{display:flex;overflow-x:auto}
+.sections .section:first-child{border-left:2px solid #333}
+.section{font:inherit;font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:1em;flex:0 0 auto;
+  padding:.75em 1.2em;min-height:52px;cursor:pointer;background:#111;color:#fff4d6;border:0;border-right:2px solid #333}
+.section[aria-selected=true]{background:#ff4f3a;color:#fff}
+.section:hover{background:#2a2a2a}.section[aria-selected=true]:hover{background:#ff4f3a}
+.section:focus-visible{outline:3px solid #ffcc00;outline-offset:-3px}
+.tabs{display:flex;gap:.7em;flex-wrap:wrap;margin:1.6em 0 .6em}
+.intro{margin:0 0 1.4em;color:#3b3b3b}
 .tab{font:inherit;font-weight:800;font-size:1.05em;padding:.5em 1.2em;min-height:48px;cursor:pointer;background:#fff;color:#111;
   border:3px solid #111;border-radius:12px;box-shadow:4px 4px 0 #111}
 .tab[aria-selected=true]{background:#2d5bff;color:#fff}
@@ -34,3 +43,4 @@ header.hero{background:#ffcc00;border-bottom:4px solid #111;padding:clamp(28px,6
 .more h2{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;margin:0 0 .4em;font-size:1.2em}
 .more ul{margin:.2em 0 0;padding-left:1.2em}
 footer{border-top:4px solid #111;padding:1.2em 0 2em;font-size:.85em}
+@media (max-width:600px){.sections{padding:0}.section{flex:1 1 0;padding:.7em .15em;font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:.85em;border-left:0!important}}

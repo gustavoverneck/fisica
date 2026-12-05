@@ -18,18 +18,13 @@
  </div>
 </header>
 
+<nav class="sections-bar"><div class="wrap sections" role="tablist" aria-label="Tipo de material" id="sections"></div></nav>
+
 <main class="wrap">
  <div class="tabs" role="tablist" aria-label="Série" id="tabs"></div>
+ <p class="intro" id="intro"></p>
  <div class="grid" id="grid" role="tabpanel"></div>
 
- <section class="more">
-  <h2>Em breve</h2>
-  <ul>
-   <li>Atividades em PDF para imprimir</li>
-   <li>Banco de questões</li>
-   <li>Vídeos</li>
-  </ul>
- </section>
 </main>
 
 <footer><div class="wrap">Dica: nas aulas, use as setas do teclado ou o passador de slides; no celular, deslize o dedo. A tecla F abre a tela cheia.</div></footer>
@@ -37,29 +32,42 @@
 <script src="assets/data/conteudos.js"></script>
 <script>
 (function(){
-  const tabs=document.getElementById('tabs'), grid=document.getElementById('grid');
-  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  function link(href,cls,txt){return `<a class="${cls}" href="${esc(href)}">${txt}</a>`;}
-  function render(id){
-    const s=CONTEUDOS.find(x=>x.id===id)||CONTEUDOS[0];
-    [...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.id===s.id));
-    grid.innerHTML=s.unidades.map(u=>`
+  const SECOES=[
+    {id:'aulas',     nome:'Aulas',      campo:'aula',      rotulo:'▶ Abrir',  cls:'aula',  intro:'Slides interativos para usar em sala, com simulações e perguntas.'},
+    {id:'atividades',nome:'Atividades', campo:'atividade', rotulo:'PDF',      cls:'ativ',  intro:'Listas e atividades em PDF para imprimir ou entregar.'},
+    {id:'questoes',  nome:'Questões',   campo:'questoes',  rotulo:'Praticar', cls:'quest', intro:'Banco de questões para estudar por conteúdo.'},
+    {id:'videos',    nome:'Vídeos',     campo:'video',     rotulo:'▶ Assistir',cls:'video',intro:'Vídeos para rever o conteúdo em casa.'}
+  ];
+  const sec=document.getElementById('sections'), tabs=document.getElementById('tabs'),
+        grid=document.getElementById('grid'), intro=document.getElementById('intro');
+  const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  let estado={secao:'aulas',serie:'1'};
+  function render(){
+    const S=SECOES.find(x=>x.id===estado.secao)||SECOES[0];
+    const serie=CONTEUDOS.find(x=>x.id===estado.serie)||CONTEUDOS[0];
+    [...sec.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.id===S.id));
+    [...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.id===serie.id));
+    const total=serie.unidades.reduce((n,u)=>n+u.topicos.filter(t=>t[S.campo]).length,0);
+    intro.textContent=S.intro+(total?'':' Ainda não há '+S.nome.toLowerCase()+' para a '+serie.serie+'.');
+    grid.innerHTML=serie.unidades.map(u=>`
       <article class="unit">
         <span class="tri">${esc(u.tri)}</span>
         <h2>${esc(u.titulo)}</h2>
         <ul>${u.topicos.map(t=>{
-          const l=[t.aula&&link(t.aula,'aula','▶ Aula'),t.atividade&&link(t.atividade,'ativ','PDF'),
-                   t.questoes&&link(t.questoes,'quest','Questões'),t.video&&link(t.video,'video','Vídeo')].filter(Boolean);
-          return `<li class="topic${l.length?'':' soon'}"><span>${esc(t.titulo)}</span>${
-            l.length?`<span class="links">${l.join('')}</span>`:'<span class="soon-label">em breve</span>'}</li>`;
+          const url=t[S.campo];
+          return `<li class="topic${url?'':' soon'}"><span>${esc(t.titulo)}</span>${
+            url?`<span class="links"><a class="${S.cls}" href="${esc(url)}">${S.rotulo}</a></span>`:'<span class="soon-label">em breve</span>'}</li>`;
         }).join('')}</ul>
       </article>`).join('');
-    try{history.replaceState(null,'','#serie-'+s.id);}catch(e){}
+    try{history.replaceState(null,'','#'+S.id+'-'+serie.id);}catch(e){}
   }
-  tabs.innerHTML=CONTEUDOS.map(s=>`<button class="tab" role="tab" data-id="${s.id}">${s.serie}</button>`).join('');
-  tabs.addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b) render(b.dataset.id);});
-  const m=location.hash.match(/serie-(\d)/);
-  render(m?m[1]:'1');
+  sec.innerHTML=SECOES.map(x=>`<button class="section" role="tab" data-id="${x.id}">${x.nome}</button>`).join('');
+  tabs.innerHTML=CONTEUDOS.map(x=>`<button class="tab" role="tab" data-id="${x.id}">${x.serie}</button>`).join('');
+  sec.addEventListener('click',e=>{const b=e.target.closest('.section'); if(b){estado.secao=b.dataset.id;render();}});
+  tabs.addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b){estado.serie=b.dataset.id;render();}});
+  const m=location.hash.match(/^#(\w+)-(\d)$/);
+  if(m){estado.secao=m[1];estado.serie=m[2];}
+  render();
 })();
 </script>
 </body>
