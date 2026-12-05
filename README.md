@@ -34,6 +34,10 @@ assets/
 3. Escreva os slides. Elementos com `class="frag"` aparecem um de cada vez.
 4. Em `assets/data/conteudos.js`, acrescente `aula: "aulas/1-serie/velocidade-media.html"` ao tópico.
 
+## Ao alterar CSS ou JS
+
+O GitHub Pages guarda os arquivos em cache por cerca de 10 minutos. Ao mudar `aula.css`, `aula.js`, `site.css` ou `conteudos.js`, aumente o número da versão nos links das páginas (por exemplo `aula.css?v=2` → `aula.css?v=3`) para os navegadores buscarem a versão nova.
+
 ## Fórmulas em LaTeX
 
 - No meio do texto: `\( v = \dfrac{\Delta s}{\Delta t} \)`
