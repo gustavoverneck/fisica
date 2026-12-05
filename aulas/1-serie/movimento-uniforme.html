@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movimento Uniforme · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<!-- 1. CAPA -->
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Cinemática</p>
+  <h1>Movimento<br>Uniforme</h1>
+  <p class="lead">Quando a velocidade não muda, a posição muda sempre do mesmo jeito.</p>
+  <svg class="cover-art" viewBox="0 0 820 190" aria-hidden="true">
+    <line class="ca-road" x1="20" y1="120" x2="800" y2="120"/>
+    <g>
+      <line class="ca-tick" x1="70" y1="110" x2="70" y2="130"/><line class="ca-tick" x1="240" y1="110" x2="240" y2="130"/>
+      <line class="ca-tick" x1="410" y1="110" x2="410" y2="130"/><line class="ca-tick" x1="580" y1="110" x2="580" y2="130"/>
+      <line class="ca-tick" x1="750" y1="110" x2="750" y2="130"/>
+    </g>
+    <circle class="ca-dot" cx="70" cy="95" r="14" opacity=".3"/><circle class="ca-dot" cx="240" cy="95" r="14" opacity=".45"/>
+    <circle class="ca-dot" cx="410" cy="95" r="14" opacity=".6"/><circle class="ca-dot" cx="580" cy="95" r="14" opacity=".8"/>
+    <circle class="ca-dot" cx="750" cy="95" r="14"/>
+    <text class="ca-txt" x="70" y="165" text-anchor="middle">0 s</text><text class="ca-txt" x="240" y="165" text-anchor="middle">1 s</text>
+    <text class="ca-txt" x="410" y="165" text-anchor="middle">2 s</text><text class="ca-txt" x="580" y="165" text-anchor="middle">3 s</text>
+    <text class="ca-txt" x="750" y="165" text-anchor="middle">4 s</text>
+    <path class="ca-ds" d="M80 60 Q155 20 230 60"/><path class="ca-ds" d="M250 60 Q325 20 400 60"/>
+    <path class="ca-ds" d="M420 60 Q495 20 570 60"/><path class="ca-ds" d="M590 60 Q665 20 740 60"/>
+    <text class="ca-dstxt" x="155" y="28" text-anchor="middle">Δs</text><text class="ca-dstxt" x="325" y="28" text-anchor="middle">Δs</text>
+    <text class="ca-dstxt" x="495" y="28" text-anchor="middle">Δs</text><text class="ca-dstxt" x="665" y="28" text-anchor="middle">Δs</text>
+  </svg>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204FISa/ES · EM13CNT301FISa/ES</p>
+ </div>
+</section>
+
+<!-- 2. CONCEITO + FÓRMULA -->
+<section class="slide s-concept" aria-label="Conceito">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O que é Movimento Uniforme?</h2>
+  <div class="cols">
+   <div>
+    <p>No <strong>MU</strong>, a velocidade é <mark>constante</mark>: o corpo percorre <strong>distâncias iguais em intervalos de tempo iguais</strong>.</p>
+    <ul class="points">
+     <li class="frag">A velocidade não muda: nem o valor, nem o sentido.</li>
+     <li class="frag">A aceleração é zero.</li>
+     <li class="frag">O gráfico da posição pelo tempo (s × t) é uma reta.</li>
+    </ul>
+   </div>
+   <div class="formula-card card">
+    <p class="label">Função horária da posição</p>
+    <div class="formula">\(s = s_0 + v \cdot t\)</div>
+    <dl class="legend">
+     <div><dt>\(s\)</dt><dd>posição no instante t (m)</dd></div>
+     <div><dt>\(s_0\)</dt><dd>posição inicial (m)</dd></div>
+     <div><dt>\(v\)</dt><dd>velocidade (m/s)</dd></div>
+     <div><dt>\(t\)</dt><dd>tempo (s)</dd></div>
+    </dl>
+    <p class="note frag">Lembrete: \(v = \dfrac{\Delta s}{\Delta t}\)</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 3. SIMULAÇÃO -->
+<section class="slide s-sim" aria-label="Simulação">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Mexa nos valores e observe</h2>
+  <div class="sim">
+   <canvas class="track card" id="track" aria-label="Pista com o carrinho e as marcas de cada segundo"></canvas>
+   <div class="sim-bottom">
+    <div class="controls card">
+     <label><span class="row"><span>Posição inicial \(s_0\)</span><output id="o-s0">10 m</output></span>
+      <input type="range" id="in-s0" min="0" max="100" step="5" value="10"></label>
+     <label><span class="row"><span>Velocidade \(v\)</span><output id="o-v">5 m/s</output></span>
+      <input type="range" id="in-v" min="-10" max="10" step="1" value="5"></label>
+     <div class="btns"><button class="btn primary" id="b-play">▶ Iniciar</button><button class="btn" id="b-reset">↺ Zerar</button></div>
+     <div class="readout"><span id="r-t"></span><span id="r-s"></span></div>
+     <p class="eq" id="eq"></p>
+    </div>
+    <canvas class="graph card" id="graph" aria-label="Gráfico da posição pelo tempo"></canvas>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 4. EXEMPLO RESOLVIDO -->
+<section class="slide s-example" aria-label="Exemplo resolvido">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Onde estará o ônibus?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um ônibus passa pelo <strong>km 20</strong> de uma rodovia e segue com velocidade constante de <strong>60 km/h</strong>, no sentido crescente da quilometragem.</p>
+    <p><strong>Em que km ele estará após 2 h?</strong></p>
+    <p class="hint">Avance (→ ou toque) para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Dados:</strong> <span class="m">\(s_0 = 20\ \text{km}\) &nbsp; \(v = 60\ \text{km/h}\) &nbsp; \(t = 2\ \text{h}\)</span></div></li>
+    <li class="frag card"><div><strong>Função horária:</strong> <span class="m">\(s = 20 + 60 \cdot t\)</span></div></li>
+    <li class="frag card"><div><strong>Substituir t = 2 h:</strong> <span class="m">\(s = 20 + 60 \cdot 2 = 20 + 120\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> <span class="m">\(s = 140\ \text{km}\)</span> O ônibus estará no km 140.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 5. PERGUNTA PARA A TURMA -->
+<section class="slide s-quiz" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Quando o ciclista passa pelos 60 m?</h2>
+  <div class="quiz">
+  <p>Um ciclista se move segundo a função \(s = 10 + 5\,t\) (SI). Em que instante ele passa pela posição 60 m?</p>
+  <div class="opts" role="group" aria-label="Alternativas">
+   <button class="opt"><b>A</b> 5 s</button>
+   <button class="opt" data-correct><b>B</b> 10 s</button>
+   <button class="opt"><b>C</b> 12 s</button>
+   <button class="opt"><b>D</b> 50 s</button>
+  </div>
+  <button class="btn primary reveal">Revelar resposta</button>
+  <div class="answer card frag">
+   <strong>Resposta: B) 10 s.</strong> <span class="m">\(60 = 10 + 5\,t \;\Rightarrow\; 50 = 5\,t \;\Rightarrow\; t = 10\ \text{s}\)</span>.
+   Quem marcou D esqueceu de dividir por 5.
+  </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Movimento Uniforme</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count">1 / 5</span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js"></script>
+<script src="../../assets/js/sims/mu-pista.js"></script>
+</body>
+</html>

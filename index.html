@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Física · Prof. Gustavo</title>
+<meta name="description" content="Aulas interativas de Física do ensino médio, seguindo o currículo do Espírito Santo.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <span class="tag">Ensino Médio · Currículo ES</span>
+  <h1>Física</h1>
+  <p>Aulas interativas com simulações, exemplos resolvidos e perguntas para a turma.</p>
+  <p class="who">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="tabs" role="tablist" aria-label="Série" id="tabs"></div>
+ <div class="grid" id="grid" role="tabpanel"></div>
+
+ <section class="more">
+  <h2>Em breve</h2>
+  <ul>
+   <li>Atividades em PDF para imprimir</li>
+   <li>Banco de questões</li>
+   <li>Vídeos</li>
+  </ul>
+ </section>
+</main>
+
+<footer><div class="wrap">Dica: nas aulas, use as setas do teclado ou o passador de slides; no celular, deslize o dedo. A tecla F abre a tela cheia.</div></footer>
+
+<script src="assets/data/conteudos.js"></script>
+<script>
+(function(){
+  const tabs=document.getElementById('tabs'), grid=document.getElementById('grid');
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  function link(href,cls,txt){return `<a class="${cls}" href="${esc(href)}">${txt}</a>`;}
+  function render(id){
+    const s=CONTEUDOS.find(x=>x.id===id)||CONTEUDOS[0];
+    [...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.id===s.id));
+    grid.innerHTML=s.unidades.map(u=>`
+      <article class="unit">
+        <span class="tri">${esc(u.tri)}</span>
+        <h2>${esc(u.titulo)}</h2>
+        <ul>${u.topicos.map(t=>{
+          const l=[t.aula&&link(t.aula,'aula','▶ Aula'),t.atividade&&link(t.atividade,'ativ','PDF'),
+                   t.questoes&&link(t.questoes,'quest','Questões'),t.video&&link(t.video,'video','Vídeo')].filter(Boolean);
+          return `<li class="topic${l.length?'':' soon'}"><span>${esc(t.titulo)}</span>${
+            l.length?`<span class="links">${l.join('')}</span>`:'<span class="soon-label">em breve</span>'}</li>`;
+        }).join('')}</ul>
+      </article>`).join('');
+    try{history.replaceState(null,'','#serie-'+s.id);}catch(e){}
+  }
+  tabs.innerHTML=CONTEUDOS.map(s=>`<button class="tab" role="tab" data-id="${s.id}">${s.serie}</button>`).join('');
+  tabs.addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b) render(b.dataset.id);});
+  const m=location.hash.match(/serie-(\d)/);
+  render(m?m[1]:'1');
+})();
+</script>
+</body>
+</html>

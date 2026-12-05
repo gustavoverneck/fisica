@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  MODELO DE AULA
+  Para criar uma aula nova:
+  1. Copie este arquivo para a pasta da série (ex.: aulas/1-serie/nome-da-aula.html).
+  2. Troque o título, a capa e o conteúdo dos slides.
+  3. Adicione a aula em assets/data/conteudos.js para ela aparecer na página inicial.
+
+  Peças disponíveis:
+  - <section class="slide">            um slide (o conteúdo vai dentro de <div class="inner">)
+  - class="frag"                       aparece só ao avançar (um de cada vez)
+  - \( ... \)  e  \[ ... \]             fórmula em LaTeX (no meio do texto / em destaque)
+  - <div class="cols">                 duas colunas (viram uma no celular)
+  - class="card"                       caixa com borda e sombra
+  - <div class="quiz">                 pergunta com alternativas e resposta revelada
+  - Simulações ficam em assets/js/sims/ (veja aulas/1-serie/movimento-uniforme.html)
+
+  Este arquivo fica em aulas/, por isso os caminhos começam com "../".
+  Numa aula dentro de aulas/1-serie/, use "../../".
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Título da aula · Física</title>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/aula.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<!-- 1. CAPA -->
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Unidade</p>
+  <h1>Título<br>da aula</h1>
+  <p class="lead">Uma frase que resume a ideia central da aula.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT000/ES</p>
+ </div>
+</section>
+
+<!-- 2. CONCEITO COM FÓRMULA -->
+<section class="slide" aria-label="Conceito">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Nome do conceito</h2>
+  <div class="cols">
+   <div>
+    <p>Texto curto explicando a ideia, com um termo <mark>destacado</mark>.</p>
+    <ul class="points">
+     <li class="frag">Primeiro ponto (aparece ao avançar).</li>
+     <li class="frag">Segundo ponto.</li>
+    </ul>
+   </div>
+   <div class="formula-card card">
+    <p class="label">Nome da fórmula</p>
+    <div class="formula">\(v = \dfrac{\Delta s}{\Delta t}\)</div>
+    <dl class="legend">
+     <div><dt>\(v\)</dt><dd>velocidade (m/s)</dd></div>
+     <div><dt>\(\Delta s\)</dt><dd>deslocamento (m)</dd></div>
+    </dl>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 3. EXEMPLO RESOLVIDO (cada passo aparece ao avançar) -->
+<section class="slide" aria-label="Exemplo resolvido">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Pergunta do exemplo</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Enunciado do problema.</p>
+    <p class="hint">Avance (→ ou toque) para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Dados:</strong> <span class="m">\(x = 1\)</span></div></li>
+    <li class="frag card"><div><strong>Cálculo:</strong> <span class="m">\(y = 2x = 2\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> <span class="m">\(y = 2\)</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 4. PERGUNTA PARA A TURMA (marque a certa com data-correct) -->
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Pergunta?</h2>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> alternativa</button>
+    <button class="opt" data-correct><b>B</b> alternativa certa</button>
+    <button class="opt"><b>C</b> alternativa</button>
+    <button class="opt"><b>D</b> alternativa</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Explicação curta.</div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · Título da aula</span>
+ <a class="btn" href="../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../assets/vendor/katex/katex.min.js"></script>
+<script src="../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../assets/js/aula.js"></script>
+</body>
+</html>
