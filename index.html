@@ -6,7 +6,7 @@
 <title>Física · Prof. Gustavo</title>
 <meta name="description" content="Aulas interativas de Física do ensino médio, seguindo o currículo do Espírito Santo.">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="assets/css/site.css?v=2">
+<link rel="stylesheet" href="assets/css/site.css?v=3">
 </head>
 <body>
 <header class="hero">
@@ -27,9 +27,12 @@
 
 </main>
 
-<footer><div class="wrap">Dica: nas aulas, use as setas do teclado ou o passador de slides; no celular, deslize o dedo. A tecla F abre a tela cheia.</div></footer>
+<footer><div class="wrap">
+ <p>Dica: nas aulas, use as setas do teclado ou o passador de slides; no celular, deslize o dedo. A tecla F abre a tela cheia.</p>
+ <p>Livro de referência: <em>Os Fundamentos da Física</em>, de Ramalho, Nicolau e Toledo (Editora Moderna), volumes 1, 2 e 3.</p>
+</div></footer>
 
-<script src="assets/data/conteudos.js?v=2"></script>
+<script src="assets/data/conteudos.js?v=3"></script>
 <script>
 (function(){
   const SECOES=[
@@ -55,7 +58,7 @@
         <h2>${esc(u.titulo)}</h2>
         <ul>${u.topicos.map(t=>{
           const url=t[S.campo];
-          return `<li class="topic${url?'':' soon'}"><span>${esc(t.titulo)}</span>${
+          return `<li class="topic${url?'':' soon'}"><span>${esc(t.titulo)}${t.ref?`<small class="ref">Livro: ${esc(t.ref)}</small>`:''}</span>${
             url?`<span class="links"><a class="${S.cls}" href="${esc(url)}">${S.rotulo}</a></span>`:'<span class="soon-label">em breve</span>'}</li>`;
         }).join('')}</ul>
       </article>`).join('');

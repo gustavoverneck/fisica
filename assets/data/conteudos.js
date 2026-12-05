@@ -1,84 +1,109 @@
 /* =====================================================================
    conteudos.js — lista de conteúdos e aulas da página inicial
-   Ordem baseada nas Orientações Curriculares ES 2026 (SEDU-ES),
-   percurso do Ensino Médio Integral. As turmas do técnico seguem
-   a mesma sequência de conteúdos, com outra distribuição nos trimestres.
 
-   Para publicar uma aula: no tópico, coloque  aula: "aulas/1-serie/arquivo.html"
-   Tópico sem "aula" aparece como "em breve".
-   Também aceita: atividade (PDF), questoes e video, com o endereço do material.
+   Trimestres: Orientações Curriculares ES 2026 (SEDU-ES), percurso do
+   Ensino Médio Integral. As turmas do técnico seguem a mesma sequência
+   de conteúdos, com outra distribuição nos trimestres.
+   Ordem dentro de cada unidade: pensada para que cada tópico se apoie
+   no anterior (pré-requisitos primeiro).
+
+   ref = capítulo de referência em "Os Fundamentos da Física"
+         (Ramalho, Nicolau e Toledo), volumes 1, 2 e 3.
+
+   Para publicar material num tópico, acrescente:
+     aula: "aulas/1-serie/arquivo.html"
+     atividade: "atividades/arquivo.pdf"
+     questoes: "questoes/arquivo.html"
+     video: "https://..."
+   Tópico sem o campo aparece como "em breve" naquela aba.
    ===================================================================== */
 window.CONTEUDOS = [
- { serie: "1ª série", id: "1", cor: "azul", unidades: [
+ { serie: "1ª série", id: "1", unidades: [
    { titulo: "História e Filosofia da Ciência", tri: "1º tri", topicos: [
      { titulo: "A ciência como construção humana" },
      { titulo: "Modelos sobre a origem da Vida, da Terra e do Universo" },
      { titulo: "Fake news na ciência" } ]},
    { titulo: "Cinemática", tri: "1º tri", topicos: [
-     { titulo: "Referencial, repouso e movimento" },
-     { titulo: "Notação científica" },
-     { titulo: "Vetores" },
-     { titulo: "Velocidade média" },
-     { titulo: "Movimento Uniforme", aula: "aulas/1-serie/movimento-uniforme.html" },
-     { titulo: "Aceleração e Movimento Uniformemente Variado" },
-     { titulo: "Queda livre e lançamento vertical" },
-     { titulo: "Lançamento horizontal e oblíquo" } ]},
+     { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1" },
+     { titulo: "Referencial, repouso e movimento", ref: "Vol. 1, cap. 2" },
+     { titulo: "Velocidade média", ref: "Vol. 1, cap. 2" },
+     { titulo: "Movimento Uniforme", ref: "Vol. 1, cap. 3", aula: "aulas/1-serie/movimento-uniforme.html" },
+     { titulo: "Aceleração e Movimento Uniformemente Variado", ref: "Vol. 1, cap. 4" },
+     { titulo: "Queda livre e lançamento vertical", ref: "Vol. 1, cap. 5" },
+     { titulo: "Gráficos do MU e do MUV", ref: "Vol. 1, cap. 6" },
+     { titulo: "Vetores", ref: "Vol. 1, cap. 7" },
+     { titulo: "Velocidade e aceleração vetoriais", ref: "Vol. 1, cap. 8" },
+     { titulo: "Lançamento horizontal e oblíquo", ref: "Vol. 1, cap. 9" } ]},
    { titulo: "Dinâmica", tri: "1º tri", topicos: [
-     { titulo: "Leis de Newton" },
-     { titulo: "Forças: peso, normal, elástica e atrito" },
-     { titulo: "Máquina de Atwood" } ]},
+     { titulo: "Força e as Leis de Newton", ref: "Vol. 1, cap. 11" },
+     { titulo: "Peso, normal e força elástica", ref: "Vol. 1, cap. 11" },
+     { titulo: "Força de atrito", ref: "Vol. 1, cap. 12" },
+     { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11" } ]},
    { titulo: "Energia", tri: "2º tri", topicos: [
-     { titulo: "Matriz energética e usinas" },
-     { titulo: "Energia cinética e potencial" },
-     { titulo: "Conservação da energia mecânica" },
-     { titulo: "Trabalho, potência e rendimento" } ]},
+     { titulo: "Trabalho de uma força", ref: "Vol. 1, cap. 14" },
+     { titulo: "Energia cinética e energia potencial", ref: "Vol. 1, cap. 15" },
+     { titulo: "Conservação da energia mecânica", ref: "Vol. 1, cap. 15" },
+     { titulo: "Impulso, quantidade de movimento e colisões", ref: "Vol. 1, cap. 16" },
+     { titulo: "Potência e rendimento", ref: "Vol. 1, cap. 14" },
+     { titulo: "Matriz energética e usinas" } ]},
    { titulo: "Termologia e Termodinâmica", tri: "3º tri", topicos: [
-     { titulo: "Temperatura, calor e escalas termométricas" },
-     { titulo: "Dilatação térmica" },
-     { titulo: "Calor sensível, latente e mudança de fase" },
-     { titulo: "Gases e máquinas térmicas" },
-     { titulo: "Leis da Termodinâmica e entropia" } ]}
+     { titulo: "Temperatura e escalas termométricas", ref: "Vol. 2, caps. 1 e 2" },
+     { titulo: "Dilatação térmica", ref: "Vol. 2, cap. 3" },
+     { titulo: "Calor sensível", ref: "Vol. 2, cap. 4" },
+     { titulo: "Calor latente e mudanças de fase", ref: "Vol. 2, cap. 5" },
+     { titulo: "Propagação do calor", ref: "Vol. 2, cap. 7" },
+     { titulo: "Estudo dos gases", ref: "Vol. 2, cap. 8" },
+     { titulo: "Leis da Termodinâmica, máquinas térmicas e entropia", ref: "Vol. 2, cap. 9" } ]}
  ]},
- { serie: "2ª série", id: "2", cor: "vermelho", unidades: [
+ { serie: "2ª série", id: "2", unidades: [
    { titulo: "Gravitação", tri: "1º tri", topicos: [
-     { titulo: "Modelos planetários ao longo da história" },
-     { titulo: "Leis de Kepler" },
-     { titulo: "Força gravitacional e satélites" },
+     { titulo: "Modelos planetários ao longo da história", ref: "Vol. 1, cap. 17" },
+     { titulo: "Movimento circular e força centrípeta", ref: "Vol. 1, caps. 10 e 13" },
+     { titulo: "Leis de Kepler", ref: "Vol. 1, cap. 17" },
+     { titulo: "Lei da Gravitação Universal", ref: "Vol. 1, cap. 17" },
+     { titulo: "Satélites, órbitas e velocidade de escape", ref: "Vol. 1, cap. 17" },
      { titulo: "Sistema Solar, eclipses e marés" } ]},
    { titulo: "Astronomia e Cosmologia", tri: "1º tri", topicos: [
      { titulo: "Evolução estelar" },
-     { titulo: "Fusão e fissão nuclear" },
+     { titulo: "Fusão e fissão nuclear", ref: "Vol. 3, cap. 20" },
      { titulo: "Matéria e energia escura" },
      { titulo: "Modelos cosmológicos" } ]},
-   { titulo: "Termodinâmica", tri: "2º tri", topicos: [
-     { titulo: "Calor e trocas de calor" },
-     { titulo: "Gases e Leis da Termodinâmica" } ]},
+   { titulo: "Termodinâmica (aprofundamento)", tri: "2º tri", topicos: [
+     { titulo: "Calor, trocas de calor e mudanças de fase", ref: "Vol. 2, caps. 4 a 6" },
+     { titulo: "Gases e Leis da Termodinâmica", ref: "Vol. 2, caps. 8 e 9" } ]},
    { titulo: "Ondas e Óptica", tri: "3º tri", topicos: [
-     { titulo: "Elementos e classificação das ondas" },
-     { titulo: "Espectro eletromagnético" },
-     { titulo: "Fenômenos ondulatórios" },
-     { titulo: "Reflexão e espelhos" },
-     { titulo: "Refração e lentes" },
-     { titulo: "Defeitos da visão" } ]}
+     { titulo: "Elementos e classificação das ondas", ref: "Vol. 2, cap. 17" },
+     { titulo: "Fenômenos ondulatórios", ref: "Vol. 2, caps. 17 e 18" },
+     { titulo: "Espectro eletromagnético", ref: "Vol. 3, cap. 17" },
+     { titulo: "Introdução à óptica: luz, sombra e cor", ref: "Vol. 2, cap. 10" },
+     { titulo: "Reflexão e espelhos planos", ref: "Vol. 2, cap. 11" },
+     { titulo: "Espelhos esféricos", ref: "Vol. 2, cap. 12" },
+     { titulo: "Refração e Lei de Snell", ref: "Vol. 2, cap. 13" },
+     { titulo: "Lentes esféricas", ref: "Vol. 2, cap. 14" },
+     { titulo: "O olho humano e os defeitos da visão", ref: "Vol. 2, cap. 15" } ]}
  ]},
- { serie: "3ª série", id: "3", cor: "amarelo", unidades: [
+ { serie: "3ª série", id: "3", unidades: [
    { titulo: "Acústica", tri: "1º tri", topicos: [
-     { titulo: "Ondas sonoras e qualidades do som" },
-     { titulo: "Fenômenos sonoros e efeito Doppler" } ]},
+     { titulo: "Ondas sonoras e qualidades do som", ref: "Vol. 2, cap. 19" },
+     { titulo: "Fenômenos sonoros e efeito Doppler", ref: "Vol. 2, cap. 19" } ]},
    { titulo: "Eletrostática", tri: "1º tri", topicos: [
-     { titulo: "Condutores e isolantes" },
-     { titulo: "Processos de eletrização" },
-     { titulo: "Lei de Coulomb e campo elétrico" } ]},
+     { titulo: "Carga elétrica, condutores e isolantes", ref: "Vol. 3, cap. 1" },
+     { titulo: "Processos de eletrização", ref: "Vol. 3, cap. 1" },
+     { titulo: "Lei de Coulomb", ref: "Vol. 3, cap. 1" },
+     { titulo: "Campo elétrico", ref: "Vol. 3, cap. 2" } ]},
    { titulo: "Eletrodinâmica", tri: "2º tri", topicos: [
-     { titulo: "Corrente elétrica e Lei de Ohm" },
-     { titulo: "Potência e energia elétrica" },
-     { titulo: "Circuitos em série, paralelo e misto" },
-     { titulo: "Geradores e transformadores" },
+     { titulo: "Potencial elétrico e descargas atmosféricas", ref: "Vol. 3, cap. 3" },
+     { titulo: "Corrente elétrica", ref: "Vol. 3, cap. 5" },
+     { titulo: "Resistores e Lei de Ohm", ref: "Vol. 3, cap. 6" },
+     { titulo: "Potência e energia elétrica", ref: "Vol. 3, cap. 6" },
+     { titulo: "Circuitos em série, paralelo e misto", ref: "Vol. 3, cap. 7" },
+     { titulo: "Pilhas, baterias e geradores elétricos", ref: "Vol. 3, cap. 9" },
      { titulo: "Matriz energética do ES e do Brasil" } ]},
    { titulo: "Magnetismo", tri: "3º tri", topicos: [
-     { titulo: "Ímãs, bússola e campo magnético" },
-     { titulo: "Força magnética" },
-     { titulo: "Experimento de Oersted e solenoides" },
-     { titulo: "Indução eletromagnética e Lei de Lenz" } ]}
+     { titulo: "Ímãs, bússola e campo magnético da Terra", ref: "Vol. 3, cap. 13" },
+     { titulo: "Campo magnético de correntes: Oersted, espira e solenoide", ref: "Vol. 3, cap. 13" },
+     { titulo: "Força magnética", ref: "Vol. 3, cap. 14" },
+     { titulo: "Indução eletromagnética e Lei de Lenz", ref: "Vol. 3, cap. 15" },
+     { titulo: "Geradores, transformadores e corrente alternada", ref: "Vol. 3, caps. 15 e 16" } ]}
  ]}
 ];
