@@ -45,15 +45,7 @@ window.CONTEUDOS = [
      { titulo: "Conservação da energia mecânica", ref: "Vol. 1, cap. 15" },
      { titulo: "Impulso, quantidade de movimento e colisões", ref: "Vol. 1, cap. 16" },
      { titulo: "Potência e rendimento", ref: "Vol. 1, cap. 14" },
-     { titulo: "Matriz energética e usinas" } ]},
-   { titulo: "Termologia e Termodinâmica", tri: "3º tri", topicos: [
-     { titulo: "Temperatura e escalas termométricas", ref: "Vol. 2, caps. 1 e 2" },
-     { titulo: "Dilatação térmica", ref: "Vol. 2, cap. 3" },
-     { titulo: "Calor sensível", ref: "Vol. 2, cap. 4" },
-     { titulo: "Calor latente e mudanças de fase", ref: "Vol. 2, cap. 5" },
-     { titulo: "Propagação do calor", ref: "Vol. 2, cap. 7" },
-     { titulo: "Estudo dos gases", ref: "Vol. 2, cap. 8" },
-     { titulo: "Leis da Termodinâmica, máquinas térmicas e entropia", ref: "Vol. 2, cap. 9" } ]}
+     { titulo: "Matriz energética e usinas" } ]}
  ]},
  { serie: "2ª série", id: "2", unidades: [
    { titulo: "Gravitação", tri: "1º tri", topicos: [
@@ -68,9 +60,14 @@ window.CONTEUDOS = [
      { titulo: "Fusão e fissão nuclear", ref: "Vol. 3, cap. 20" },
      { titulo: "Matéria e energia escura" },
      { titulo: "Modelos cosmológicos" } ]},
-   { titulo: "Termodinâmica (aprofundamento)", tri: "2º tri", topicos: [
-     { titulo: "Calor, trocas de calor e mudanças de fase", ref: "Vol. 2, caps. 4 a 6" },
-     { titulo: "Gases e Leis da Termodinâmica", ref: "Vol. 2, caps. 8 e 9" } ]},
+   { titulo: "Termologia e Termodinâmica", tri: "2º tri", topicos: [
+     { titulo: "Temperatura e escalas termométricas", ref: "Vol. 2, caps. 1 e 2" },
+     { titulo: "Dilatação térmica", ref: "Vol. 2, cap. 3" },
+     { titulo: "Calor sensível", ref: "Vol. 2, cap. 4" },
+     { titulo: "Calor latente e mudanças de fase", ref: "Vol. 2, cap. 5" },
+     { titulo: "Propagação do calor", ref: "Vol. 2, cap. 7" },
+     { titulo: "Estudo dos gases", ref: "Vol. 2, cap. 8" },
+     { titulo: "Leis da Termodinâmica, máquinas térmicas e entropia", ref: "Vol. 2, cap. 9" } ]},
    { titulo: "Ondas e Óptica", tri: "3º tri", topicos: [
      { titulo: "Elementos e classificação das ondas", ref: "Vol. 2, cap. 17" },
      { titulo: "Fenômenos ondulatórios", ref: "Vol. 2, caps. 17 e 18" },
