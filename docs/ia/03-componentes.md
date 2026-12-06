@@ -135,6 +135,7 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 
 | Arquivo | O que faz | Elementos que a página precisa |
 | --- | --- | --- |
+| `ceu-marte.js` | Céu visto da Terra com estrelas fixas, registros de noites, avanço habitual e sequência com recuo; iniciar, pausar e avançar | `.ceu-marte[data-ceu-marte]`, canvas e controles `data-ceu-*`; slide 2 de `aulas/2-serie/modelos-planetarios.html`. Mapa alinhado pelas estrelas; sem rotação diária ou datas reais. |
 | `retrogrado.js` | Duas origens para o mesmo modelo orbital didático e longitude aparente ligada | `[data-retrogrado]`, `[data-orbitas]`, `[data-longitude]`, `[data-tempo]`, `[data-etapa]`, `[data-retro-leitura]`, botões `[data-origem]`; modelo em `aulas/2-serie/modelos-planetarios.html` |
 | `som-gerador.js` | Gerador local de tom puro/harmônicos, amplitude, frequência, duração e pressão × tempo | `[data-som]` com ranges/outputs `data-som-*`, `[data-som-grafico]`, `[data-som-status]` e botões `data-timbre`, `data-ouvir`, `data-som-parar`; modelo em `aulas/3-serie/ondas-sonoras.html`. Áudio somente por clique e interrompido ao sair. |
 | `doppler.js` | Frentes de fonte móvel, observador parado e frequência recebida, com ar parado | `[data-doppler]`, canvas, ranges e outputs `data-doppler-*`, leitura e botões play/passo/reset; modelo em `aulas/3-serie/fenomenos-sonoros-doppler.html`. Caso colinear subsônico, tempo em ms e animação 10× lenta. |

@@ -6,18 +6,26 @@
 <title>Modelos planetários ao longo da história · Física</title>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="../../assets/css/aula.css?v=21">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=22">
 </head>
 <body>
 <div class="progress" aria-hidden="true"><span></span></div>
 
-<!-- Planejamento: Objetivo: comparar modelos e evidências sem anacronismo. Abertura: recuo de Marte. Concepções: antigos ingênuos; Copérnico imediatamente mais preciso. Visual: movimento relativo e linha do tempo. Exemplo: fases de Vênus. Pergunta: laçada decide o modelo?
+<!-- Planejamento: Objetivo: comparar modelos e evidências sem anacronismo. Abertura: recuo de Marte. Concepções: antigos ingênuos; Copérnico imediatamente mais preciso. Visual: céu visto da Terra (avanço, recuo, retomada), movimento relativo e linha do tempo. Exemplo: fases de Vênus. Pergunta: laçada decide o modelo?
 Tempos (50 min): abertura 3; previsão 5; observação 10; explicação 10; formalização 7; exemplo/atividade 8; pares e retomada 5; síntese 2.
 Fontes verificadas: docs/ia/fontes-modelos-e-acustica.md. -->
 <main class="deck">
 <section class="slide s-cover" aria-label="Capa"><div class="inner"><p class="kicker">Física · 2ª série</p><h1>Modelos<br>planetários</h1><p class="lead">Marte parece voltar no céu. O planeta realmente dá uma marcha a ré?</p><p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p><p class="skills">EM13CNT201FIS/ES · EM13CNT204 · EM13CNT209FIS/ES · EM13CNT302<br>2ª série · Integral e Técnico · 1º trimestre</p></div></section>
 
-<section class="slide" aria-label="Uma laçada no céu prova o quê?"><div class="inner"><p class="kicker">Prever · 5 min</p><h2>Uma laçada no céu prova o quê?</h2><p>Em algumas semanas, Marte muda temporariamente o sentido de seu deslocamento em relação às estrelas. Isso exige que:</p><div class="quiz"><div class="opts" role="group" aria-label="Alternativas"><button class="opt"><b>A</b> Marte inverta fisicamente o sentido de sua órbita.</button><button class="opt"><b>B</b> o Sol gire em torno da Terra.</button><button class="opt" data-correct><b>C</b> consideremos o movimento do observador para explicar o que vemos.</button><button class="opt"><b>D</b> as observações estejam erradas.</button></div><p class="predict-note">Vote e justifique. Vamos retomar a previsão no final.</p></div></div></section>
+<section class="slide" aria-label="Marte no céu visto da Terra"><div class="inner"><p class="kicker">Observar e prever · 5 min</p><h2>Marte entre as estrelas</h2>
+<div class="ceu-marte" data-ceu-marte>
+<canvas class="card ceu-cena" data-ceu-canvas role="img" aria-label="Mapa do céu visto da Terra: Marte diante de estrelas de referência em noites sucessivas"></canvas>
+<div class="btns"><button class="btn primary" data-ceu-modo="habitual" aria-pressed="true">Avanço habitual</button><button class="btn" data-ceu-modo="completo" aria-pressed="false">Sequência completa</button><button class="btn" data-ceu-play>▶ Iniciar</button><button class="btn" data-ceu-passo>+1 registro</button><button class="btn" data-ceu-reset>Zerar</button></div>
+<label class="ceu-registro"><output data-ceu-contador>Registro 1 de 14</output><input data-ceu-tempo type="range" min="0" max="13" step="1" value="0" aria-label="Registro de uma noite da sequência"></label>
+<p class="ceu-leitura" data-ceu-leitura aria-live="polite"></p></div>
+<div class="quiz"><p>O recuo aparente obriga Marte a inverter sua órbita?</p><div class="opts" role="group" aria-label="Aposta sobre a causa do recuo"><button class="opt"><b>A</b> Sim: Marte inverte a órbita.</button><button class="opt" data-correct><b>B</b> Não: há movimento relativo.</button></div></div>
+<p class="note">Compare os dois modos. Noites alinhadas pelas estrelas; rotação diária retirada. Modelo sem escala real.</p>
+</div></section>
 
 <section class="slide" aria-label="O mesmo movimento, duas origens"><div class="inner"><p class="kicker">Observar · 10 min</p><h2>O mesmo movimento, duas origens</h2><div class="astro-lab" data-retrogrado><div class="btns"><button class="btn primary" data-origem="sol" aria-pressed="true">Sol na origem</button><button class="btn" data-origem="terra" aria-pressed="false">Terra na origem</button></div>
 <div class="cols"><canvas class="card lab-cena" data-orbitas role="img" aria-label="Terra e Marte em órbitas circulares didáticas"></canvas><canvas class="card lab-cena" data-longitude role="img" aria-label="Longitude aparente de Marte vista da Terra pelo tempo do modelo"></canvas></div>
@@ -54,8 +62,9 @@ Fontes verificadas: docs/ia/fontes-modelos-e-acustica.md. -->
 
 <script src="../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../assets/vendor/katex/auto-render.min.js"></script>
-<script src="../../assets/js/aula.js?v=21"></script>
-<script src="../../assets/js/sims/retrogrado.js?v=21"></script>
-<script src="../../assets/js/sims/linha-do-tempo.js?v=21"></script>
+<script src="../../assets/js/aula.js?v=22"></script>
+<script src="../../assets/js/sims/ceu-marte.js?v=22"></script>
+<script src="../../assets/js/sims/retrogrado.js?v=22"></script>
+<script src="../../assets/js/sims/linha-do-tempo.js?v=22"></script>
 </body>
 </html>
