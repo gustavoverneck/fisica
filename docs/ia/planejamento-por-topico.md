@@ -81,7 +81,7 @@ A mesma lei explica a maçã caindo, a Lua em órbita e as marés.
 
 | Tópico | Abordagem | Erros comuns | Visual e interação |
 | --- | --- | --- | --- |
-| Modelos planetários na história (**pronta**) | Movimento retrógrado de Marte desafia o geocentrismo | Antigos ingênuos; Copérnico já previa melhor desde o início | Mesmo céu nos dois modelos, com a laçada de Marte |
+| Modelos planetários na história (**pronta**) | Movimento retrógrado de Marte desafia o geocentrismo | Antigos ingênuos; Copérnico já previa melhor desde o início | Céu visto da Terra com avanço/recuo entre estrelas (`ceu-marte.js`); comparação de origens e longitude (`retrogrado.js`) |
 | Movimento circular e força centrípeta | Carro na curva, roda-gigante, balde girando | Força centrífuga "empurra para fora" | Cortar o fio e ver o objeto sair pela tangente |
 | Leis de Kepler | Elipses, áreas iguais, período × raio | Órbitas muito achatadas; velocidade constante na órbita | Áreas varridas pintadas; T² × R³ com planetas reais |
 | Lei da Gravitação Universal | "A Lua está caindo o tempo todo" | No espaço não há gravidade | Canhão de Newton até entrar em órbita |
