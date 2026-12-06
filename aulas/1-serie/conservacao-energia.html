@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/conservacao_energia.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 45 min). Energia mecânica (Ec + Ep); conservação sem forças dissipativas;
+com atrito, a mecânica diminui e aparece energia térmica (a energia total se conserva); a velocidade
+na queda não depende da massa (EM13CNT101/ES, EM13CNT205FISa/ES, EM13CNT301FISa/ES).
+Pré-requisito: Energia cinética e energia potencial.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conservação da energia mecânica · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=35">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Energia</p>
+  <h1>Conservação da<br>energia mecânica</h1>
+  <p class="lead">A energia muda de forma, mas a conta fecha.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT101/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma bola pesada e uma leve descem rampas lisas iguais, da mesma altura. Lá embaixo:</h2>
+  <p><span style="display:block;max-width:190px"><svg class="illus" viewBox="0 0 240 160" role="img" aria-label="Duas bolas, uma pesada e uma leve, no alto de rampas iguais">
+ <path d="M10 30 Q60 140 230 145" fill="none" stroke="#111" stroke-width="5"/><path d="M0 150H240" stroke="#111" stroke-width="3"/>
+ <circle cx="22" cy="22" r="13" fill="#555" stroke="#111" stroke-width="3"/><circle cx="48" cy="26" r="8" fill="#ffd23f" stroke="#111" stroke-width="3"/>
+ <text x="64" y="24" font-size="14" font-weight="800">pesada e leve</text><text x="140" y="130" font-size="14" font-weight="800">v = ?</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A pesada está mais rápida.</button>
+    <button class="opt"><b>B</b> A leve está mais rápida.</button>
+    <button class="opt" data-correct><b>C</b> As duas têm a mesma velocidade.</button>
+    <button class="opt"><b>D</b> Depende do tamanho.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Energia mecânica">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Energia mecânica</h2>
+  <div class="cols">
+   <div>
+    <p>A <mark>energia mecânica</mark> é a soma da cinética com a potencial. Sem atrito nem resistência do ar, ela se <strong>conserva</strong>: o que uma perde, a outra ganha.</p>
+    <ul class="points">
+     <li class="frag">Descendo: a potencial vira cinética.</li>
+     <li class="frag">Subindo: a cinética vira potencial.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Conservação da energia mecânica</p>
+     <div class="formula">\(E_{c,A} + E_{p,A} = E_{c,B} + E_{p,B}\)</div>
+     <dl class="legend"><div><dt>\(A, B\)</dt><dd>dois pontos quaisquer do movimento</dd></div><div><dt>\(E_p\)</dt><dd>gravitacional e/ou elástica</dd></div></dl>
+     <p class="note frag">Vale quando só peso, normal e força elástica realizam trabalho.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: conservação da energia mecânica">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Na pista</h2>
+  <div class="sim-ep" data-montanha>
+   <canvas class="card cena" style="height:clamp(260px,56vh,440px)" data-mo-cena aria-label="Carrinho numa pista com barras de energia"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-mo-pista="u">Meia-pista</button><button class="btn" data-mo-pista="russa">Montanha-russa</button><button class="btn" data-mo-atrito>Atrito</button></div>
+    <div class="ctrl"><label>Altura de partida <output data-mo-o-h>8 m</output></label><input type="range" min="2" max="9" step="1" value="8" data-mo-h></div>
+    <div class="btns"><button class="btn primary" data-mo-play>▶ Soltar</button><button class="btn" data-mo-reset>↺</button></div>
+    <p class="pista-leitura" data-mo-leitura></p>
+    <p class="hint">Massa 50 kg; câmera lenta 2×. A linha vermelha marca a altura de partida.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="E com atrito?">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>E com atrito?</h2>
+  <div class="cols">
+   <div>
+    <p>Com atrito (ou resistência do ar), parte da energia mecânica vira <mark>energia térmica</mark>: pista, rodas e ar esquentam um pouco.</p>
+    <ul class="points">
+     <li class="frag">A energia mecânica <strong>diminui</strong>; o carrinho não volta à altura inicial.</li>
+     <li class="frag">A energia <strong>total</strong> (mecânica + térmica + som…) continua a mesma: energia não some, se transforma.</li>
+     <li class="frag">A energia dissipada é igual ao trabalho do atrito: \(E_{dissipada} = |W_{at}|\).</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 220 170" role="img" aria-label="Barras de energia: mecânica diminui e térmica aumenta, total igual"><path d="M10 150H210" stroke="#111" stroke-width="4"/><g stroke="#111" stroke-width="3"><rect x="20" y="30" width="40" height="120" fill="#ffd23f"/><rect x="90" y="70" width="40" height="80" fill="#ffd23f"/><rect x="90" y="30" width="40" height="40" fill="#bbb"/><rect x="160" y="90" width="40" height="60" fill="#ffd23f"/><rect x="160" y="30" width="40" height="60" fill="#bbb"/></g><text x="16" y="168" font-size="13" font-weight="800">início</text><text x="94" y="168" font-size="13" font-weight="800">depois</text><text x="150" y="168" font-size="13" font-weight="800">mais tarde</text><text x="66" y="22" font-size="12" font-weight="700">cinza: térmica</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Com atrito, a energia some.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela se transforma em energia térmica. A energia <strong>mecânica</strong> diminui; a <strong>total</strong>, não.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Quanto mais pesado, mais rápido chega embaixo.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Sem atrito, \(m g h = \tfrac{m v^2}{2}\): a massa aparece dos dois lados e se cancela. \(v = \sqrt{2 g h}\).</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: conservação da energia mecânica">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A descida da montanha-russa</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um carrinho parte do repouso no alto de uma montanha-russa, a <strong>20 m</strong> do chão. Despreze os atritos (\(g = 10\ \text{m/s}^2\)).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>No ponto mais baixo (h = 0):</strong> <span class='m'>\(m \cdot 10 \cdot 20 = \dfrac{m v^2}{2} \Rightarrow v = \sqrt{400} = 20\ \text{m/s}\)</span></div></li>
+    <li class="frag card"><div><strong>Num ponto a 15 m:</strong> desceu 5 m: <span class='m'>\(v = \sqrt{2 \cdot 10 \cdot 5} = 10\ \text{m/s}\)</span></div></li>
+    <li class="frag card final"><div><strong>Observação:</strong> a massa do carrinho não entrou na conta.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Até onde o skate sobe?</h2>
+  <p>Um skatista chega à base de uma rampa a 6,0 m/s. Desprezando atritos (\(g = 10\ \text{m/s}^2\)), até que altura ele sobe?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(0{,}6\ \text{m}\)</button>
+    <button class="opt" data-correct><b>B</b> \(1{,}8\ \text{m}\)</button>
+    <button class="opt"><b>C</b> \(3{,}6\ \text{m}\)</button>
+    <button class="opt"><b>D</b> \(6{,}0\ \text{m}\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Toda a cinética vira potencial: \(\tfrac{v^2}{2} = g h \Rightarrow h = \tfrac{6{,}0^2}{2 \cdot 10} = 1{,}8\ \text{m}\). Com atrito, subiria menos.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Mesma velocidade</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> A bola pesada tem mais energia potencial, mas também precisa de mais energia para ter a mesma velocidade. Na conta, a massa se cancela: \(v = \sqrt{2 g h}\).</p>
+    <p class="frag">Com resistência do ar, a bola leve e grande poderia chegar um pouco mais devagar, como vimos na queda livre: aí a energia mecânica <mark>não</mark> se conserva.</p>
+   </div><div style="max-width:220px"><svg class="illus" viewBox="0 0 240 160" role="img" aria-label="Duas bolas, uma pesada e uma leve, no alto de rampas iguais">
+ <path d="M10 30 Q60 140 230 145" fill="none" stroke="#111" stroke-width="5"/><path d="M0 150H240" stroke="#111" stroke-width="3"/>
+ <circle cx="22" cy="22" r="13" fill="#555" stroke="#111" stroke-width="3"/><circle cx="48" cy="26" r="8" fill="#ffd23f" stroke="#111" stroke-width="3"/>
+ <text x="64" y="24" font-size="14" font-weight="800">pesada e leve</text><text x="140" y="130" font-size="14" font-weight="800">v = ?</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Energia mecânica</h3><p>\(E_{mec} = E_c + E_p\). Sem atrito: constante.</p></div>
+   <div class="card"><h3>Com atrito</h3><p>A mecânica diminui; aparece energia térmica. A total se conserva.</p></div>
+   <div class="card"><h3>Na queda</h3><p>\(v = \sqrt{2 g h}\): não depende da massa.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Conservação da energia mecânica</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=35"></script>
+<script src="../../assets/js/sims/montanha.js?v=35"></script>
+</body>
+</html>

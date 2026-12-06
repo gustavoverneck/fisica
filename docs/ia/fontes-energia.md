@@ -18,3 +18,7 @@ Sem fatos históricos. Valores escolares; cos 60° = 0,5. `trabalho.js`: força 
 ## Energia cinética e energia potencial
 
 Sem fatos históricos. Na simulação de frenagem, a desaceleração de 7 m/s² é um valor escolar para pista seca (atrito pneu-asfalto da ordem de 0,7), declarado no slide; o tempo de reação não entra. g = 10 m/s².
+
+## Conservação da energia mecânica
+
+Sem fatos históricos. `montanha.js`: massa 50 kg, g = 10 m/s², desaceleração de atrito constante de 0,8 m/s² (ilustrativa, não medida), câmera lenta 2×. Sem atrito, a velocidade é recalculada pela energia a cada passo para não acumular erro numérico.
