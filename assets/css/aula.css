@@ -376,3 +376,11 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .vetores{display:grid;gap:.5em}
 .vetores canvas{height:clamp(260px,52vh,420px);touch-action:none;cursor:grab}
 .vetores .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+
+/* ===== CURVA (curva.js) ===== */
+.curva{display:grid;grid-template-columns:1.25fr 1fr;gap:1em;align-items:center}
+.curva canvas{height:clamp(260px,56vh,440px)}
+.curva .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+.curva .pista-leitura span{color:#111}
+.curva .pista-leitura{display:flex;flex-direction:column;gap:.15em;font-size:.8em}
+@media (max-width:860px), (orientation:portrait){ .curva{grid-template-columns:1fr} .curva .pista-leitura{flex-direction:row;flex-wrap:wrap} }

@@ -16,3 +16,7 @@ Conteúdo conceitual (inclinação e área), sem fatos históricos. Em `graficos
 ## Vetores
 
 Conteúdo matemático, sem fatos históricos. Valores trigonométricos usados: cos 30° ≈ 0,87, sen 30° = 0,50, cos 60° = 0,50; e os valores escolares aproximados cos 37° = 0,80 e sen 37° = 0,60 (triângulo 3-4-5), informados no enunciado.
+
+## Velocidade e aceleração vetoriais
+
+Conteúdo conceitual, sem fatos históricos. Em `curva.js`, pista de raio 50 m, rapidez de 5 a 20 m/s e, no modo "acelerando", aceleração tangencial de 1 m/s² (limite de 25 m/s). A seta verde mostra a aceleração total (centrípeta + tangencial).
