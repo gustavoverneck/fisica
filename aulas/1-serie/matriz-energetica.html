@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/matriz_energetica.py
+  (edite a fonte e monte de novo).
+  Cobertura: Sequência de 2 períodos com pausa: a mesma pergunta ("de onde vem a energia?") em dois blocos.
+Bloco 1: transformações de energia nas usinas (hidrelétrica, termelétrica, nuclear, eólica, solar), gerador,
+renováveis × não renováveis, potência de uma hidrelétrica. Bloco 2: matriz energética × matriz elétrica,
+dados oficiais do Brasil (EPE, BEN 2026, ano-base 2025) e do mundo (IEA 2023, via EPE), impactos ambientais,
+sociais e econômicos, desenvolvimento sustentável; debate em grupo com ficha.
+EM13CNT103FIS/ES, EM13CNT107, EM13CNT309FIS/ES, EM13CNT203 (1ª série · Integral · 2º tri).
+Funcionamento do gerador (indução) fica para a 3ª série.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matriz energética e usinas · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=38">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck" data-duracao-min="90" data-periodos="2">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Energia</p>
+  <h1>Matriz energética<br>e usinas</h1>
+  <p class="lead">De onde vem a energia que usamos?</p>
+  <p><strong>90 min estimados · 2 períodos</strong> · O professor ajusta as pausas.</p>
+  <div class="partes"><a class="btn" href="#2" onclick="deck.show(1);return false">Usinas e transformações</a><a class="btn" href="#10" onclick="deck.show(9);return false">Matriz, impactos e debate</a></div>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT309FIS/ES · EM13CNT203</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Na maior parte das usinas, a eletricidade que chega à tomada é produzida por:</h2>
+  <p><span style="display:block;max-width:170px"><svg class="illus" viewBox="0 0 200 170" role="img" aria-label="Tomada ligada por fios a uma usina distante">
+ <rect x="20" y="40" width="70" height="90" rx="10" fill="#fff" stroke="#111" stroke-width="4"/><circle cx="45" cy="80" r="7" fill="#111"/><circle cx="65" cy="80" r="7" fill="#111"/><circle cx="55" cy="104" r="6" fill="#111"/>
+ <path d="M90 85 C120 85 120 40 150 40" fill="none" stroke="#111" stroke-width="4" stroke-dasharray="8 6"/>
+ <text x="134" y="30" font-size="34" font-weight="800">?</text><text x="20" y="160" font-size="14" font-weight="800">de onde vem?</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Pilhas e baterias gigantes.</button>
+    <button class="opt" data-correct><b>B</b> Um gerador girado por uma turbina.</button>
+    <button class="opt"><b>C</b> Painéis solares.</button>
+    <button class="opt"><b>D</b> Raios guardados em tanques.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Usina: uma cadeia de transformações">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Usina: uma cadeia de transformações</h2>
+  <div class="cols">
+   <div>
+    <p>Uma usina não "cria" energia: ela <mark>transforma</mark> uma forma de energia em energia elétrica, em etapas.</p>
+    <ul class="points">
+     <li class="frag">Hidrelétrica, termelétrica, nuclear e eólica fazem uma <strong>turbina girar</strong>; a turbina gira um <strong>gerador</strong>.</li>
+     <li class="frag">O gerador transforma energia de rotação em elétrica (como funciona, veremos na 3ª série).</li>
+     <li class="frag">A solar fotovoltaica é a exceção: o painel gera eletricidade direto da luz.</li>
+     <li class="frag">Em cada etapa parte da energia é dissipada: o <strong>rendimento</strong> é menor que 100%.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 230 170" role="img" aria-label="Água movendo turbina ligada a gerador"><path d="M10 20h60v60H10z" fill="#9fd4ff" stroke="#111" stroke-width="4"/><path d="M70 60c30 0 40 20 50 50" fill="none" stroke="#2d5bff" stroke-width="10"/><circle cx="128" cy="118" r="22" fill="#ccc" stroke="#111" stroke-width="4"/><path d="M128 96v44M106 118h44" stroke="#111" stroke-width="4"/><path d="M150 118h22" stroke="#111" stroke-width="6"/><rect x="172" y="100" width="44" height="36" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M194 100l-6 12h8l-6 12" fill="none" stroke="#111" stroke-width="3"/><text x="10" y="14" font-size="12" font-weight="800">represa</text><text x="100" y="160" font-size="12" font-weight="800">turbina</text><text x="168" y="158" font-size="12" font-weight="800">gerador</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Explorar: cadeias de transformação nas usinas">
+ <div class="inner">
+  <p class="kicker">Explore</p>
+  <h2>Cada usina, uma cadeia</h2>
+  <div class="cadeia" data-cadeia>
+   <div class="btns"><button class="btn primary" data-u="hidro">Hidrelétrica</button><button class="btn" data-u="termo">Termelétrica</button><button class="btn" data-u="nuclear">Nuclear</button><button class="btn" data-u="eolica">Eólica</button><button class="btn" data-u="solar">Solar</button></div>
+   <ol data-cad-passos></ol>
+   <p data-cad-info></p>
+   <button class="btn primary" data-cad-proximo>Próxima etapa ▶</button>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Renováveis e não renováveis">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Renováveis e não renováveis</h2>
+  <div class="cols">
+   <div>
+    <p><strong>Renovável</strong>: a fonte se refaz na escala do tempo humano (água das chuvas, vento, Sol, biomassa replantada). <strong>Não renovável</strong>: estoque que leva milhões de anos para se formar ou que não se refaz (petróleo, gás, carvão, urânio).</p>
+    <ul class="points">
+     <li class="frag">Quase todas as fontes vêm, no fundo, da energia do <strong>Sol</strong>: chuva, vento, plantas e até os combustíveis fósseis.</li>
+     <li class="frag">Renovável <strong>não</strong> quer dizer sem impacto: toda usina muda o ambiente de algum jeito.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Energia renovável não tem impacto ambiental.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Hidrelétricas alagam áreas e deslocam comunidades; parques eólicos e solares ocupam terra. O impacto é <strong>diferente</strong>, não zero.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Energia é o mesmo que eletricidade.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Eletricidade é só uma parte. Gasolina, diesel, gás de cozinha e lenha também são energia, e entram na <strong>matriz energética</strong>.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: potência de uma hidrelétrica">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A potência de uma hidrelétrica</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Numa usina, <strong>100 m³</strong> de água (100 000 kg) descem <strong>50 m</strong> a cada segundo. Suponha rendimento de <strong>90%</strong> (\(g = 10\ \text{m/s}^2\)).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Energia potencial liberada por segundo:</strong> <span class='m'>\(m g h = 100\,000 \cdot 10 \cdot 50 = 5{,}0 \times 10^7\ \text{J}\)</span></div></li>
+    <li class="frag card"><div><strong>Potência disponível:</strong> \(5{,}0 \times 10^7\ \text{W} = 50\ \text{MW}\)</div></li>
+    <li class="frag card final"><div><strong>Potência elétrica:</strong> <span class='m'>\(0{,}90 \cdot 50 = 45\ \text{MW}\)</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>A cadeia da eólica</h2>
+  <p>Qual sequência descreve as transformações de energia numa usina eólica?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Química → térmica → elétrica.</button>
+    <button class="opt" data-correct><b>B</b> Cinética do vento → rotação das pás → elétrica.</button>
+    <button class="opt"><b>C</b> Luz → elétrica.</button>
+    <button class="opt"><b>D</b> Potencial gravitacional → cinética → elétrica.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O vento move as pás; o rotor gira o gerador. A opção D é a hidrelétrica; a C, a solar; a A, a termelétrica (com vapor e turbina no meio).</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>Fechando o bloco 1</h2>
+  <div class="summary">
+   <div class="card"><h3>Usina</h3><p>Transforma energia em etapas; quase sempre turbina + gerador.</p></div>
+   <div class="card"><h3>Fontes</h3><p>Renováveis se refazem; não renováveis se esgotam. Todas têm impactos.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide pausa" aria-label="Matriz, impactos e debate">
+ <div class="inner">
+  <p class="kicker">Retomada e novo objetivo</p>
+  <h2>Matriz, impactos e debate</h2>
+  <p><strong>Pausa sugerida · próximo período de 50 min.</strong></p>
+  <p>Objetivo: ler a matriz energética e a elétrica do Brasil, comparar com o mundo e avaliar impactos de cada fonte.</p>
+  <div class="card esquema" style="padding:.8em 1.1em"><p><strong>Retome:</strong> cadeia de transformações nas usinas; renováveis × não renováveis; rendimento < 100%.</p></div>
+  <p class="hint">O professor pode continuar ou interromper aqui, conforme a turma.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Somando tudo (eletricidade, combustíveis, lenha…), quanto da energia usada no Brasil vem de fontes renováveis?</h2>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Cerca de 10%.</button>
+    <button class="opt" data-correct><b>B</b> Cerca de metade.</button>
+    <button class="opt"><b>C</b> Quase 90%.</button>
+    <button class="opt"><b>D</b> 100%.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Matriz energética × matriz elétrica">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Matriz energética × matriz elétrica</h2>
+  <div class="cols">
+   <div>
+    <p>A <mark>matriz energética</mark> reúne <strong>todas</strong> as fontes de energia de um país: combustíveis para carros e caminhões, gás, lenha, eletricidade. A <mark>matriz elétrica</mark> é só a parte usada para gerar eletricidade.</p>
+    <ul class="points">
+     <li class="frag">No Brasil, a eletricidade é muito renovável, graças às hidrelétricas, à eólica e à solar.</li>
+     <li class="frag">Mas o transporte usa muito petróleo: por isso a matriz energética é bem menos renovável.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Gráficos: matriz elétrica e matriz energética do Brasil">
+ <div class="inner">
+  <p class="kicker">Dados oficiais</p>
+  <h2>O Brasil em números</h2>
+  <div class="cols" style="grid-template-columns:1fr 1fr;gap:1.2em"><div><div class="barras"><h3>Matriz elétrica · Brasil 2025</h3><div class="linha"><span>Hidráulica*</span><div><div class="barra" style="width:94.7%;--cor:#7ccf6a"></div></div><span class="val">52,1%</span></div><div class="linha"><span>Eólica</span><div><div class="barra" style="width:27.1%;--cor:#7ccf6a"></div></div><span class="val">14,9%</span></div><div class="linha"><span>Solar</span><div><div class="barra" style="width:20.7%;--cor:#7ccf6a"></div></div><span class="val">11,4%</span></div><div class="linha"><span>Biomassa</span><div><div class="barra" style="width:15.3%;--cor:#7ccf6a"></div></div><span class="val">8,4%</span></div><div class="linha"><span>Gás natural</span><div><div class="barra" style="width:13.6%;--cor:#ffb3a8"></div></div><span class="val">7,5%</span></div><div class="linha"><span>Carvão</span><div><div class="barra" style="width:4.0%;--cor:#ffb3a8"></div></div><span class="val">2,2%</span></div><div class="linha"><span>Nuclear</span><div><div class="barra" style="width:3.6%;--cor:#ffb3a8"></div></div><span class="val">2,0%</span></div><div class="linha"><span>Derivados de petróleo</span><div><div class="barra" style="width:2.7%;--cor:#ffb3a8"></div></div><span class="val">1,5%</span></div></div><p class="hint" style="margin:.3em 0 0"><strong>Renováveis: 86,8%</strong></p></div><div><div class="barras"><h3>Matriz energética · Brasil 2025</h3><div class="linha"><span>Petróleo e derivados</span><div><div class="barra" style="width:93.6%;--cor:#ffb3a8"></div></div><span class="val">33,7%</span></div><div class="linha"><span>Biomassa da cana</span><div><div class="barra" style="width:43.9%;--cor:#7ccf6a"></div></div><span class="val">15,8%</span></div><div class="linha"><span>Hidráulica*</span><div><div class="barra" style="width:29.7%;--cor:#7ccf6a"></div></div><span class="val">10,7%</span></div><div class="linha"><span>Gás natural</span><div><div class="barra" style="width:28.6%;--cor:#ffb3a8"></div></div><span class="val">10,3%</span></div><div class="linha"><span>Outras renováveis</span><div><div class="barra" style="width:24.7%;--cor:#7ccf6a"></div></div><span class="val">8,9%</span></div><div class="linha"><span>Lenha e carvão vegetal</span><div><div class="barra" style="width:23.1%;--cor:#7ccf6a"></div></div><span class="val">8,3%</span></div><div class="linha"><span>Eólica e solar</span><div><div class="barra" style="width:15.8%;--cor:#7ccf6a"></div></div><span class="val">5,7%</span></div><div class="linha"><span>Carvão mineral</span><div><div class="barra" style="width:12.5%;--cor:#ffb3a8"></div></div><span class="val">4,5%</span></div><div class="linha"><span>Urânio e outras</span><div><div class="barra" style="width:5.8%;--cor:#ffb3a8"></div></div><span class="val">2,1%</span></div></div><p class="hint" style="margin:.3em 0 0"><strong>Renováveis: cerca de 49%</strong> · no mundo (2023): 14,5%</p></div></div><p class="hint" style="margin-top:.4em">Fonte: EPE, Balanço Energético Nacional 2026, Relatório Síntese (ano-base 2025); mundo: IEA, via EPE. *Hidráulica inclui a eletricidade importada (quase toda de Itaipu). Verde: renováveis.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Toda escolha tem custos">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Toda escolha tem custos</h2>
+  <div class="cols">
+   <div>
+    <p>Decidir que usina construir envolve o <mark>ambiente</mark>, as <mark>pessoas</mark> e o <mark>dinheiro</mark>:</p>
+    <ul class="points">
+     <li class="frag"><strong>Ambiental:</strong> emissões de gás carbônico e poluentes, alagamento, uso de água e de terra, rejeitos.</li>
+     <li class="frag"><strong>Social:</strong> comunidades deslocadas, empregos, saúde, risco de acidentes.</li>
+     <li class="frag"><strong>Econômico:</strong> custo de construção e do combustível, se gera o tempo todo ou só com sol e vento.</li>
+     <li class="frag">Desenvolvimento sustentável também passa por <strong>economizar</strong> e usar aparelhos de maior rendimento.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Atividade em grupo">
+ <div class="inner">
+  <p class="kicker">Atividade em grupo</p>
+  <h2>Conselho de energia</h2>
+  <div class="cols"><div>
+    <p>Uma cidade precisa de uma nova usina. Cada grupo defende <strong>uma fonte</strong> (hidrelétrica, termelétrica a gás, nuclear, eólica ou solar).</p>
+    <ol class="points"><li class="frag">Monte a cadeia de transformações da sua usina.</li><li class="frag">Liste duas vantagens e dois impactos (ambiental, social, econômico).</li><li class="frag">Diga em que situação a sua fonte é a melhor escolha.</li><li class="frag">Apresente em 1 minuto; a turma vota.</li></ol>
+   </div><div class="card" style="padding:1em 1.2em"><p><strong>15 min</strong> · ficha do grupo nos materiais.</p><p>Regra: toda vantagem precisa de um argumento físico ou de um dado.</p></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta do bloco 2">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Cerca de metade</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Em 2025, cerca de 49% da matriz energética brasileira foi renovável, contra 14,5% na média mundial (2023). Na matriz elétrica, o número sobe para 86,8%.</p>
+    <p class="frag">A diferença está nos <mark>transportes</mark>, que ainda dependem muito de derivados de petróleo. Etanol, biodiesel e veículos elétricos são caminhos para mudar isso.</p>
+   </div><div class="card" style="padding:1em 1.2em"><p class="hint">Fonte: EPE, BEN 2026 (ano-base 2025); IEA, via EPE.</p></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Usinas</h3><p>Cadeias de transformação; turbina + gerador, exceto a solar fotovoltaica.</p></div>
+   <div class="card"><h3>Matrizes</h3><p>Energética: todas as fontes. Elétrica: só eletricidade. Brasil: ~49% e ~87% renováveis (2025).</p></div>
+   <div class="card"><h3>Escolhas</h3><p>Toda fonte tem impactos; avaliar ambiente, pessoas e custos, e economizar.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Matriz energética e usinas</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=38"></script>
+<script src="../../assets/js/sims/cadeia-energia.js?v=38"></script>
+</body>
+</html>

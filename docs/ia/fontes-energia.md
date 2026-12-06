@@ -30,3 +30,12 @@ Sem fatos históricos. `impulso.js`: tempos de contato de 0,02 s (rígido) e 0,2
 ## Potência e rendimento
 
 Sem fatos históricos nem rendimentos de aparelhos reais (os exemplos usam valores hipotéticos declarados no enunciado). `potencia.js`: escada de 12 m, g = 10 m/s²; o fluxo usa larguras proporcionais às potências.
+
+## Matriz energética e usinas
+
+- Matriz elétrica brasileira 2025: 86,8% renovável; eólica + solar 26,4% da geração (EPE, notícia "EPE publica o Relatório Síntese do Balanço Energético Nacional 2026", epe.gov.br). Fatias por fonte (hidráulica 51,2% + importação 0,9%; eólica 14,9%; solar 11,4%; biomassa 8,4%; gás natural 7,5%; carvão 2,2%; nuclear 2,0%; derivados de petróleo 1,5%): EPE, BEN 2026 Relatório Síntese, p. 36. O livro do BEN (dashboard.epe.gov.br) dá hidráulica 52,2% e renováveis 86,6% no relatório final: a aula usa os números da Síntese e arredonda no texto.
+- Matriz energética brasileira 2025 (Síntese, p. 17): petróleo e derivados 33,7%; biomassa da cana 15,8%; hidráulica 10,7%; gás natural 10,3%; outras renováveis 8,9%; lenha e carvão vegetal 8,3%; eólica e solar 5,7%; carvão mineral 4,5%; urânio e outras 2,1%. Renováveis: 49,4% na Síntese e 49,5% na página "Matriz Energética e Elétrica" da EPE; a aula diz "cerca de 49%".
+- Mundo 2023: 14,5% de renováveis na matriz energética (IEA, citado pela EPE na página "Matriz Energética e Elétrica").
+- Ano anterior, para conferência: BEN 2025 (ano-base 2024) dava 88,2% (elétrica) e 50% (energética) (Agência Gov/MME, 29/05/2025).
+- Impactos de cada usina: descrição qualitativa geral, sem números. Rendimento de 90% da hidrelétrica no exemplo é hipótese declarada no enunciado.
+- Atualizar os gráficos quando sair o BEN seguinte (publicado anualmente no fim do 1º semestre).

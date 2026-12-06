@@ -129,7 +129,11 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/potencia-rendimento-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/potencia-rendimento-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/potencia-rendimento-quadro.pdf" } ] },
-     { titulo: "Matriz energética e usinas" } ]}
+     { titulo: "Matriz energética e usinas", aula: "aulas/1-serie/matriz-energetica.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/matriz-energetica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/matriz-energetica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/matriz-energetica-quadro.pdf" },
+       { titulo: "Ficha da atividade em grupos", url: "atividades/1-serie/matriz-energetica-ficha-grupos.pdf" } ] } ]}
  ]},
  { serie: "2ª série", id: "2", unidades: [
    { titulo: "Gravitação", tri: "1º tri", topicos: [

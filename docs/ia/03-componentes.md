@@ -155,6 +155,13 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 | `acao-reacao.js` | Dois patinadores no gelo se empurram: forças iguais e opostas, acelerações e velocidades diferentes | `[data-acao]` com `data-a-*`; modelo em `aulas/1-serie/forca-leis-newton-parte-2.html` |
 | `mola.js` | Massa pendurada em mola (k escolhido), Terra/Lua/Marte, régua em cm e gráfico F × x | `[data-mola]` com `data-m-*`; modelo em `aulas/1-serie/peso-normal-elastica.html` |
 | `atwood.js` | Máquina de Atwood e bloco na mesa com polia: aceleração, tração e forças | `[data-atwood]` com `data-w-*`; modelo em `aulas/1-serie/aplicacoes-newton.html` |
+| `trabalho.js` | Caixa arrastada por força inclinada (0° a 180°), componentes, W = F·d·cos θ e área do gráfico Fx × d | `[data-trabalho]` com `data-t-*`; modelo em `aulas/1-serie/trabalho.html` |
+| `energia-formas.js` | `[data-ecin]`: carro, energia cinética e frenagem; `[data-epot]`: caixa na altura e mola, barras Epg, Ec, Epel | filhos `data-k-*` e `data-p-*`; modelo em `aulas/1-serie/energia-cinetica-potencial.html` |
+| `montanha.js` | Meia-pista e montanha-russa com barras Epg, Ec, térmica e mecânica; atrito opcional | `[data-montanha]` com `data-mo-*`; modelo em `aulas/1-serie/conservacao-energia.html` |
+| `impulso.js` | Carrinho contra muro rígido ou barreira macia; gráfico F × t com áreas iguais | `[data-impulso]` com `data-i-*`; modelo em `aulas/1-serie/impulso-colisoes-parte-1.html` |
+| `colisao.js` | Dois carrinhos num trilho, coeficiente de restituição; Q e Ec antes e depois | `[data-colisao]` com `data-c2-*`; modelo em `aulas/1-serie/impulso-colisoes-parte-2.html` |
+| `potencia.js` | Escada (trabalho × potência) e fluxo de energia com rendimento | `[data-potencia]` com `data-po-*`, blocos `.po-escada` e `.po-fluxo`; modelo em `aulas/1-serie/potencia-rendimento.html` |
+| `cadeia-energia.js` | Cadeia de transformações de cada tipo de usina, passo a passo, com selo renovável e impactos | `[data-cadeia]` com botões `data-u`, `data-cad-*`; modelo em `aulas/1-serie/matriz-energetica.html` |
 | `calendario-cosmico.js` | História do Universo comprimida em um ano, com zoom em 31 de dezembro | `div.cc[data-cc][data-idade]` + JSON `[{"nome","anos","texto"}]` |
 
 ### Laboratórios térmicos
@@ -163,7 +170,7 @@ Carregue `termica-modelos.js` e `termica.js` depois de `aula.js`. Um `<div data-
 
 Os 20 modelos e suas grandezas fixas estão em `TermicaModelos.configs`; equações são reveladas por botão. Animação, passo e reinício servem à comparação; a varredura de cinco segundos não é um tempo físico. O motor pausa ao sair do slide e ao ocultar a página. Veja as sete aulas de `aulas/2-serie/` e os [limites de cada modelo](fontes-termologia.md).
 
-Para sequências longas, use `.partes` na capa com links que chamem `deck.show(indice)`, e slides `.pausa` para retomadas. A contagem visual começa em 1 e o índice de `deck.show` em 0.
+Para sequências longas, prefira `montar_aula.py` com `PERIODOS`, `DURACAO_MIN`, `PARTES` e `pausa(...)`: ele monta o índice e os atributos. À mão, use `.partes` na capa com links que chamem `deck.show(indice)`, e slides `.pausa` para retomadas. A contagem visual começa em 1 e o índice de `deck.show` em 0.
 
 ### Como escrever uma simulação nova
 
@@ -173,3 +180,5 @@ Para sequências longas, use `.partes` na capa com links que chamem `deck.show(i
 4. Controles grandes (mínimo 44 px de altura) e funcionando com toque. Deslizar sobre `input`, `canvas` e botões não troca de slide.
 5. Valores mostrados com `tex()` e vírgula decimal (`toLocaleString('pt-BR')`).
 6. Prefira motores reutilizáveis (pista 1D, gráficos, trajetória 2D, corpo livre, barras de energia, órbitas, partículas, ondas, raios de luz, campos e circuitos). A lista com as aulas atendidas por cada um está em `planejamento-por-topico.md`.
+
+Layout comum das simulações de energia: `.sim-ep` (cena `canvas.cena` + painel; gráfico opcional `canvas.graf`). Gráfico de barras estático em HTML: `.barras` com `.linha`, `.barra` (`--cor`) e `.val`.

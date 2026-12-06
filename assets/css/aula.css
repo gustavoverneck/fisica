@@ -471,3 +471,18 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .sim-ep .pista-leitura span{color:#111}
 .sim-ep .pista-leitura{display:flex;flex-wrap:wrap;gap:.1em .8em;font-size:.78em;margin:.3em 0 0}
 @media (max-width:860px), (orientation:portrait){ .sim-ep{grid-template-columns:1fr} }
+
+/* ===== CADEIA DE ENERGIA (cadeia-energia.js) e GRÁFICO DE BARRAS EM HTML (.barras) ===== */
+.cadeia .btns .btn{font-size:.72em;min-height:38px;padding:.25em .6em}
+.cadeia ol{list-style:none;display:flex;flex-wrap:wrap;gap:.4em;padding:0;margin:.6em 0;align-items:stretch;counter-reset:passo}
+.cadeia li{flex:1 1 9em;padding:.6em .8em;font-size:.82em;font-weight:700;position:relative;counter-increment:passo}
+.cadeia li::before{content:counter(passo);display:inline-block;background:#111;color:#fff;border-radius:50%;width:1.5em;height:1.5em;text-align:center;line-height:1.5em;margin-right:.4em;font-size:.85em}
+.cadeia li.oculto{visibility:hidden}
+.cadeia .selo{display:inline-block;padding:.15em .6em;border:3px solid #111;border-radius:6px;font-weight:800;margin-right:.4em}
+.cadeia .selo.ren{background:#7ccf6a}.cadeia .selo.nren{background:#ffb3a8}
+.cadeia [data-cad-info]{font-size:.82em}
+.barras{display:grid;gap:.25em;font-size:.72em}
+.barras .linha{display:grid;grid-template-columns:9.5em 1fr 3.4em;align-items:center;gap:.5em}
+.barras .barra{height:1.1em;border:2px solid #111;background:var(--cor,#ffd23f)}
+.barras .val{font-weight:800;text-align:right}
+.barras h3{margin:.2em 0;font-size:1.1em}
