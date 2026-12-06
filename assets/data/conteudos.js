@@ -25,7 +25,11 @@
 window.CONTEUDOS = [
  { serie: "1ª série", id: "1", unidades: [
    { titulo: "História e Filosofia da Ciência", tri: "1º tri", topicos: [
-     { titulo: "A ciência como construção humana" },
+     { titulo: "A ciência como construção humana", aula: "aulas/1-serie/ciencia-construcao-humana.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/ciencia-construcao-humana-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/ciencia-construcao-humana-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/ciencia-construcao-humana-quadro.pdf" },
+       { titulo: "Ficha da atividade em grupos, com os cartões", url: "atividades/1-serie/ciencia-construcao-humana-ficha-grupos.pdf" } ] },
      { titulo: "Modelos sobre a origem da Vida, da Terra e do Universo" },
      { titulo: "Fake news na ciência" } ]},
    { titulo: "Cinemática", tri: "1º tri", topicos: [
