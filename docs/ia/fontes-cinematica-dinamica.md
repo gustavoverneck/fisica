@@ -1,0 +1,10 @@
+# Fontes de verificação: Cinemática e Dinâmica (1ª série)
+
+As aulas, questões, figuras e simulações são próprias. As referências abaixo serviram para conferir fatos e valores, não para copiar textos, questões ou imagens.
+
+## Queda livre e lançamento vertical
+
+- [NASA: The Apollo 15 Hammer-Feather Drop](https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html): em 1971, na Lua, um martelo e uma pena soltos juntos chegaram juntos ao chão.
+- Valor de g: cerca de 9,8 m/s² na superfície da Terra; nas contas escolares, 10 m/s².
+
+Cuidados didáticos: em `queda.js`, a resistência do ar é proporcional a v², com velocidades terminais escolhidas para a didática (60 m/s para a bola de boliche e 2 m/s para a folha), não medidas. A animação é 2 vezes mais lenta que o tempo físico. As marcas são a cada 0,2 s.
