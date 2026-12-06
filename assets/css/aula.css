@@ -323,3 +323,28 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
  .pista-1d canvas.graph{height:240px}
  .pista-formula{font-size:1.25em}
 }
+
+/* ===== LABORATÓRIOS DE ASTRONOMIA E ACÚSTICA ===== */
+/* Componentes locais, com controles de toque e canvas adaptado por cada motor. */
+.lab-cena{height:clamp(230px,38vh,340px)}
+.lab-frentes{height:clamp(180px,30vh,260px)}
+.astro-lab{display:grid;gap:.45em}
+.astro-lab .cols{gap:1em}
+.lab-range{display:block;font-size:.85em}
+.lab-range output{font-weight:800;margin-left:.8em}
+.lab-range input,.lab-controles input,.som-lab input{min-height:44px}
+.lab-controles{display:grid;grid-template-columns:repeat(3,1fr);gap:.7em;margin:.5em 0}
+.lab-controles label{font-size:.8em;display:flex;flex-direction:column}
+.som-lab .controls{padding:.6em .8em;gap:.25em}
+.som-lab .controls label{gap:0}
+.lab-formula{font-size:1.6em}
+@media (max-width:860px), (orientation:portrait){
+ .lab-controles{grid-template-columns:1fr}
+ .lab-cena{height:260px}
+ .lab-formula{font-size:1.25em}
+}
+
+/* Dimensões dos painéis orbitais e cartões desta linha do tempo. */
+.astro-lab .lab-cena{height:clamp(200px,28vh,230px)}
+.tl[data-tl="tl-planetas"]{gap:.55em}
+.tl[data-tl="tl-planetas"] .tl-card{padding:.75em 1em}
