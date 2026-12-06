@@ -412,3 +412,13 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .acao .pista-leitura span{color:#111}
 .acao .pista-leitura{display:flex;flex-direction:column;gap:.1em;font-size:.8em}
 @media (max-width:860px), (orientation:portrait){ .acao{grid-template-columns:1fr} .acao .pista-leitura{flex-direction:row;flex-wrap:wrap} }
+
+/* ===== MOLA (mola.js) ===== */
+.mola{display:grid;grid-template-columns:1fr 1.1fr;gap:1em;align-items:center}
+.mola canvas[data-m-cena]{height:clamp(260px,56vh,440px)}
+.mola canvas[data-m-graf]{height:clamp(130px,24vh,200px);margin-top:.4em}
+.mola .btns .btn{font-size:.72em;min-height:38px;padding:.25em .6em}
+.mola .ctrl{margin:.2em 0}
+.mola .pista-leitura span{color:#111}
+.mola .pista-leitura{display:flex;flex-wrap:wrap;gap:.1em .8em;font-size:.78em}
+@media (max-width:860px), (orientation:portrait){ .mola{grid-template-columns:1fr} }

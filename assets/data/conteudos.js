@@ -91,7 +91,10 @@ window.CONTEUDOS = [
        { titulo: "Parte 2 gabarito", url: "atividades/1-serie/forca-leis-newton-parte-2-gabarito.pdf" },
        { titulo: "Parte 2 lista", url: "atividades/1-serie/forca-leis-newton-parte-2-lista.pdf" },
        { titulo: "Parte 2 quadro", url: "atividades/1-serie/forca-leis-newton-parte-2-quadro.pdf" } ] },
-     { titulo: "Peso, normal e força elástica", ref: "Vol. 1, cap. 11" },
+     { titulo: "Peso, normal e força elástica", ref: "Vol. 1, cap. 11", aula: "aulas/1-serie/peso-normal-elastica.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/peso-normal-elastica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/peso-normal-elastica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/peso-normal-elastica-quadro.pdf" } ] },
      { titulo: "Força de atrito", ref: "Vol. 1, cap. 12" },
      { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11" } ]},
    { titulo: "Energia", tri: "2º tri", topicos: [

@@ -30,3 +30,8 @@ Sem fatos históricos na aula (a independência dos movimentos é apresentada se
 - Dividida em duas aulas pela regra de dimensionamento: as três leis com simulações e exemplos passam de 50 min.
 - Nenhuma data histórica nos slides. "Segurar 1 kg exige cerca de 10 N" usa g ≈ 10 m/s² (9,8 m/s² no valor padrão).
 - `forcas.js`: g = 10 m/s²; μe = 0,4 e μc = 0,3 por padrão (ajustáveis por data-mue e data-muc). `acao-reacao.js`: empurrão de 0,5 s, gelo sem atrito.
+
+## Peso, normal e força elástica
+
+- Gravidade na superfície da Lua ≈ 1,62 m/s² e de Marte ≈ 3,7 m/s² (NASA, fichas planetárias "Moon Fact Sheet" e "Mars Fact Sheet", nssdc.gsfc.nasa.gov). Nos slides: 1,6 e 3,7; Terra 10 (escolar; padrão 9,80665).
+- `mola.js`: molas de 10, 25 e 50 N/m; massas até 500 g; o gráfico só guarda pontos de equilíbrio.
