@@ -13,35 +13,38 @@ Site: https://gustavoverneck.github.io/fisica/
 ## Estrutura
 
 ```
-index.html                  página inicial, organizada por série
-aulas/
-  modelo-de-aula.html       modelo comentado para copiar
-  1-serie/                  aulas da 1ª série
-assets/
-  css/aula.css              visual de todas as aulas
-  css/site.css              visual da página inicial
-  js/aula.js                navegação, perguntas e fórmulas
-  js/sims/                  simulações reutilizáveis
-  data/conteudos.js         lista de conteúdos e aulas da página inicial
-  fonts/                    fontes Archivo (OFL)
-  vendor/katex/             KaTeX (MIT), para as fórmulas em LaTeX
+index.html                  página inicial: Aulas, Materiais e Banco de questões, por série
+aulas/<serie>/              as aulas (um arquivo por tema) e o modelo-de-aula.html
+atividades/<serie>/         PDFs: listas, gabaritos, conteúdo de quadro, fichas
+materiais/fontes/           fontes editáveis dos materiais (.py e .md)
+assets/                     visual (css), motor e simulações (js), ilustrações (img),
+                            conteúdos da página inicial (data), fontes e KaTeX locais
+ferramentas/                teste das aulas, geração de PDFs, atualização de versão
+docs/ia/                    guias de didática, visual, componentes, materiais e currículo
 ```
 
 ## Criar uma aula nova
 
-1. Copie `aulas/modelo-de-aula.html` para a pasta da série, por exemplo `aulas/1-serie/velocidade-media.html`.
-2. Corrija os caminhos: o modelo usa `../assets/`; dentro de `aulas/1-serie/` use `../../assets/`.
-3. Escreva os slides. Elementos com `class="frag"` aparecem um de cada vez.
-4. Em `assets/data/conteudos.js`, acrescente `aula: "aulas/1-serie/velocidade-media.html"` ao tópico.
+Siga o passo a passo de `docs/ia/04-pipeline-aula.md` (resumo em `AGENTS.md`): planejar, escrever os slides a partir de `aulas/modelo-de-aula.html`, ilustrar, gerar os materiais, testar e publicar.
 
 ## Ao alterar CSS ou JS
 
-O GitHub Pages guarda os arquivos em cache por cerca de 10 minutos. Ao mudar `aula.css`, `aula.js`, `site.css` ou `conteudos.js`, aumente o número da versão nos links das páginas (por exemplo `aula.css?v=2` → `aula.css?v=3`) para os navegadores buscarem a versão nova.
+O GitHub Pages guarda os arquivos em cache por cerca de 10 minutos. Ao mudar algo em `assets/css`, `assets/js` ou `assets/data`, rode `python3 ferramentas/atualizar_versao.py` para os navegadores buscarem a versão nova.
 
 ## Fórmulas em LaTeX
 
 - No meio do texto: `\( v = \dfrac{\Delta s}{\Delta t} \)`
 - Em destaque: `\[ s = s_0 + v\,t \]`
+
+## Trabalhando com IA
+
+Este repositório tem guias para assistentes de IA (Claude, ChatGPT/Codex, Gemini, Copilot, Cursor) e para colaboradores:
+
+- `AGENTS.md`: regras, estrutura e o pipeline de criação de aulas.
+- `docs/ia/`: didática, identidade visual, componentes, materiais, currículo, publicação, checklist e o planejamento de cada tópico.
+- `ferramentas/`: teste automático das aulas, geração dos PDFs e atualização de versão.
+
+Para pedir uma aula nova a qualquer IA, basta dizer: "Siga o AGENTS.md e crie a aula de <tema> da <série>, com os materiais."
 
 ## Licenças de terceiros
 

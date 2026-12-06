@@ -6,7 +6,7 @@
 <title>Notação científica e ordem de grandeza · Física 1ª série</title>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="../../assets/css/aula.css?v=5">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=11">
 </head>
 <body>
 <div class="progress" aria-hidden="true"><span></span></div>
@@ -28,6 +28,7 @@
 <section class="slide" aria-label="Previsão">
  <div class="inner">
   <p class="kicker">Faça sua aposta</p>
+  <img class="icon-hero" src="../../assets/img/ilustracoes/coracao.svg" alt="">
   <h2>Quantas vezes o seu coração bate em 80 anos de vida?</h2>
   <div class="quiz">
    <div class="opts" role="group" aria-label="Alternativas">
@@ -47,9 +48,9 @@
   <p class="kicker">O problema</p>
   <h2>A Física vai do gigante ao minúsculo</h2>
   <div class="bignums">
-   <div class="card frag"><span>Distância da Terra ao Sol</span><span class="num">150 000 000 000 m</span></div>
-   <div class="card frag"><span>Espessura de um fio de cabelo</span><span class="num">0,0001 m</span></div>
-   <div class="card frag"><span>Massa de um elétron</span><span class="num">0,000 000 000 000 000 000 000 000 000 000 91 kg</span></div>
+   <div class="card frag"><span><img class="icon-sm" src="../../assets/img/ilustracoes/sol-terra.svg" alt="">Distância da Terra ao Sol</span><span class="num">150 000 000 000 m</span></div>
+   <div class="card frag"><span><img class="icon-sm" src="../../assets/img/ilustracoes/cabelo.svg" alt="">Espessura de um fio de cabelo</span><span class="num">0,0001 m</span></div>
+   <div class="card frag"><span><img class="icon-sm" src="../../assets/img/ilustracoes/atomo.svg" alt="">Massa de um elétron</span><span class="num">0,000 000 000 000 000 000 000 000 000 000 91 kg</span></div>
   </div>
   <p class="frag" style="margin-top:1em"><strong>Difícil de ler, fácil de errar um zero.</strong> Precisamos de um jeito mais curto e seguro de escrever esses números.</p>
  </div>
@@ -169,8 +170,13 @@
   <div class="cols">
    <div class="problem card">
     <p>A luz viaja a <strong>\(3{,}0 \times 10^{8}\ \text{m/s}\)</strong> e o Sol está a <strong>\(1{,}5 \times 10^{11}\ \text{m}\)</strong> da Terra.</p>
+    <figure class="fig"><svg class="illus" viewBox="0 0 520 170" role="img" aria-label="A luz sai do Sol e percorre 1,5 × 10¹¹ m até a Terra">
+     <circle cx="20" cy="85" r="62" fill="#ffcc00" stroke="#111" stroke-width="4"/><text x="18" y="93" font-size="22" class="t-big">Sol</text>
+     <path d="M96 85H440" stroke="#ff7a1a" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M432 74l14 11l-14 11" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+     <circle cx="478" cy="85" r="16" fill="#2d5bff" stroke="#111" stroke-width="4"/><text x="478" y="132" text-anchor="middle" font-size="20" class="t-big">Terra</text>
+     <text x="268" y="62" text-anchor="middle" font-size="21">d = 1,5 × 10¹¹ m</text><text x="268" y="122" text-anchor="middle" font-size="19">luz: 3,0 × 10⁸ m/s</text>
+    </svg></figure>
     <p><strong>Quanto tempo a luz do Sol leva para chegar aqui?</strong></p>
-    <p class="hint">Avance para revelar cada passo.</p>
    </div>
    <ol class="steps">
     <li class="frag card"><div><strong>Tempo = distância ÷ velocidade:</strong> <span class="m">\(t = d / v\)</span></div></li>
@@ -213,6 +219,7 @@
   <h2>Os batimentos de uma vida</h2>
   <div class="cols">
    <div class="problem card">
+    <img class="icon-hero" src="../../assets/img/ilustracoes/coracao.svg" alt="" style="width:4.5em;height:4.5em">
     <p>Um coração em repouso bate cerca de <strong>70 vezes por minuto</strong>. Vamos estimar para <strong>80 anos</strong>.</p>
     <p class="hint">Estimar é usar valores redondos e cuidar dos expoentes.</p>
    </div>
@@ -271,7 +278,7 @@
 
 <script src="../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../assets/vendor/katex/auto-render.min.js"></script>
-<script src="../../assets/js/aula.js?v=4"></script>
-<script src="../../assets/js/sims/potencias-de-10.js?v=3"></script>
+<script src="../../assets/js/aula.js?v=11"></script>
+<script src="../../assets/js/sims/potencias-de-10.js?v=11"></script>
 </body>
 </html>

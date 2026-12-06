@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Coração batendo">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#ffcc00"/>
+<g clip-path="url(#c)"><path d="M60 96 C24 70 16 50 26 36 C36 22 54 26 60 40 C66 26 84 22 94 36 C104 50 96 70 60 96Z" fill="#ff4f3a" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M8 62H40L48 48L56 76L64 54L70 62H112" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

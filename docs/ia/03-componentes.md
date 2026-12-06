@@ -1,0 +1,140 @@
+# 03 · Componentes dos slides
+
+Uma aula é um único arquivo HTML que usa os arquivos comuns de `assets/`. Copie `aulas/modelo-de-aula.html` e troque o conteúdo. Abaixo, cada peça disponível. Exemplos reais: `aulas/1-serie/notacao-cientifica.html`, `movimento-uniforme.html` e `ciencia-construcao-humana.html`.
+
+## Esqueleto da página
+
+```html
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=N">
+...
+<div class="progress" aria-hidden="true"><span></span></div>
+<main class="deck">
+  <section class="slide" aria-label="Nome do slide"><div class="inner"> ... </div></section>
+  ...
+</main>
+<nav class="ui"> ... (copie do modelo: ⌂, ◀, contador, ▶, tela cheia) </nav>
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=N"></script>
+<script src="../../assets/js/sims/<simulacao>.js?v=N"></script>   <!-- só se usar -->
+```
+
+Aulas em `aulas/<serie>/` usam caminhos `../../`. Troque N pelo número de versão atual das outras aulas (veja `07-publicacao.md`).
+
+## Navegação e revelação
+
+- Setas, espaço, Enter, PageUp/PageDown (passador de slides), Home/End, toque (deslizar) e os botões da barra. `F` abre tela cheia.
+- `class="frag"` em qualquer elemento: ele aparece só ao avançar, um de cada vez, na ordem do HTML. Voltar esconde de novo.
+- O endereço guarda o slide (`aula.html#5` abre no 5º).
+
+## Texto e fórmulas
+
+- `<p class="kicker">Conceito</p>` etiqueta acima do título.
+- `<h2>` título do slide. `<mark>` marca-texto amarelo. `<strong>` negrito.
+- LaTeX: `\( ... \)` no meio do texto e `\[ ... \]` em destaque. Use `{,}` para vírgula decimal: `\(3{,}0 \times 10^{8}\ \text{m/s}\)`.
+
+## Tipos de slide
+
+### Capa
+```html
+<section class="slide s-cover" aria-label="Capa"><div class="inner">
+  <p class="kicker">Física · 1ª série · Cinemática</p>
+  <h1>Movimento<br>Uniforme</h1>
+  <p class="lead">Frase que resume a ideia central.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204FISa/ES · EM13CNT301FISa/ES</p>
+</div></section>
+```
+Títulos longos (3 linhas ou mais) não cabem: quebre em 2 linhas ou reduza com `style="font-size:3.5em"` no `h1`.
+
+### Previsão (aposta antes de ver)
+Um `.quiz` sem botão de revelar, mais o aviso: `<p class="predict-note">Anote sua aposta. A resposta vem no fim da aula.</p>`. Resolva a previsão num slide perto do fim.
+
+### Conceito com fórmula
+```html
+<div class="cols">
+  <div><p>Explicação curta.</p><ul class="points"><li class="frag">Ponto 1</li></ul></div>
+  <div class="formula-card card">
+    <p class="label">Nome da fórmula</p>
+    <div class="formula">\(s = s_0 + v \cdot t\)</div>
+    <dl class="legend"><div><dt>\(s\)</dt><dd>posição (m)</dd></div></dl>
+  </div>
+</div>
+```
+
+### "Muita gente pensa que…"
+```html
+<div class="myth pair">
+  <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Concepção errada.</p></div>
+  <div class="card right frag"><span class="tagline">Na verdade</span><p>Explicação correta.</p></div>
+</div>
+```
+Até dois pares por slide.
+
+### Exemplo resolvido
+```html
+<div class="cols">
+  <div class="problem card"><p>Enunciado</p><p class="hint">Avance para revelar cada passo.</p></div>
+  <ol class="steps">
+    <li class="frag card"><div><strong>Dados:</strong> <span class="m">\(...\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> ...</div></li>
+  </ol>
+</div>
+```
+No máximo 4 passos curtos. O último leva `final` (fundo amarelo).
+
+### Pergunta para a turma
+```html
+<div class="quiz">
+  <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> ...</button>
+    <button class="opt" data-correct><b>B</b> ...</button>
+  </div>
+  <button class="btn primary reveal">Revelar resposta</button>
+  <div class="answer card frag"><strong>Resposta: B.</strong> Por quê, e qual erro leva às outras.</div>
+</div>
+```
+Clicar numa alternativa a marca; ao revelar, a certa fica verde e a marcada errada, vermelha.
+
+### Números por extenso
+`<div class="bignums"><div class="card frag"><span>Descrição</span><span class="num">150 000 000 000 m</span></div></div>`
+
+### Síntese
+`<div class="summary">` com três `<div class="card"><h3>Palavra</h3><p>Frase.</p></div>`.
+
+### Linha do tempo interativa
+```html
+<div class="tl" data-tl="tl-meu-tema" data-base="../../"></div>
+<script type="application/json" id="tl-meu-tema">
+[{"quando":"1687","onde":"Inglaterra","quem":"Isaac Newton","oque":"O que fez.","porque":"Por que importa.","img":"newton"}]
+</script>
+```
+Requer `assets/js/sims/linha-do-tempo.js`. `img` (opcional) é o nome de um SVG em `assets/img/ilustracoes/`.
+
+### Figuras
+Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com texto (`<figure class="fig"><svg class="illus">`).
+
+## JavaScript disponível (`aula.js`)
+
+- `deck.next()`, `deck.prev()`, `deck.show(n)`, `deck.reveal(elemento)`.
+- Eventos em `document`: `slidechange`, `fragshown`, `fraghidden` (o elemento vem em `e.detail`).
+- `tex(elemento, "latex", "texto alternativo")` desenha LaTeX via JS (para valores que mudam).
+
+## Simulações (`assets/js/sims/`)
+
+| Arquivo | O que faz | Elementos que a página precisa |
+| --- | --- | --- |
+| `mu-pista.js` | Carrinho em MU, marcas a cada segundo e gráfico s × t | `canvas#track`, `canvas#graph`, `input#in-s0`, `input#in-v`, `output#o-s0`, `output#o-v`, `#b-play`, `#b-reset`, `#r-t`, `#r-s`, `#eq` |
+| `potencias-de-10.js` | Régua de potências de 10 com 15 objetos reais | `canvas#ruler`, `input#in-obj`, `#b-menor`, `#b-maior`, `#s-nome`, `#s-valor`, `#s-og`, `#s-razao` |
+| `linha-do-tempo.js` | Linha do tempo clicável | `div.tl[data-tl]` + JSON |
+
+### Como escrever uma simulação nova
+
+1. Um arquivo em `assets/js/sims/<nome>.js`, com o código dentro de `(function(){ ... })();` e um comentário no topo listando os elementos que a página precisa.
+2. Desenhe em `<canvas>` ajustado ao `devicePixelRatio`, e redimensione em `resize` e no evento `slidechange` (o canvas só tem tamanho quando o slide aparece).
+3. Leia as cores das variáveis CSS (`--sim-road`, `--sim-car`, `--sim-mark`, `--sim-line`, `--sim-grid`, `--sim-text`, `--sim-muted`), nunca fixe cores no JS.
+4. Controles grandes (mínimo 44 px de altura) e funcionando com toque. Deslizar sobre `input`, `canvas` e botões não troca de slide.
+5. Valores mostrados com `tex()` e vírgula decimal (`toLocaleString('pt-BR')`).
+6. Prefira motores reutilizáveis (pista 1D, gráficos, trajetória 2D, corpo livre, barras de energia, órbitas, partículas, ondas, raios de luz, campos e circuitos). A lista com as aulas atendidas por cada um está em `planejamento-por-topico.md`.

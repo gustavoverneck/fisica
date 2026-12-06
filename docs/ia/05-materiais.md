@@ -1,0 +1,85 @@
+# 05 · Materiais impressos
+
+Cada tema tem, no mínimo, três materiais em PDF na aba **Materiais** do site: lista de exercícios, gabarito e conteúdo de quadro. Atividades em grupo ganham também uma ficha.
+
+## Regras gerais
+
+- Questões **contextualizadas** (situações reais, de preferência do Espírito Santo) e em **dificuldade crescente**.
+- Fórmulas em LaTeX entre `$...$`, vírgula decimal (`$3{,}0 \times 10^{8}$`), unidade em toda grandeza.
+- Nenhum nome, nota ou dado de aluno.
+- Texto e questões originais: não copie de livros, provas ou sites.
+- Toda conta do gabarito conferida rodando o cálculo.
+
+## Cabeçalho (gerado automaticamente)
+
+```
+EEEFM Jesus Cristo Rei
+Disciplina: Física  Turma: ________  Data: ___/___/____
+Professor(a): Gustavo  Aluno(a): ________________
+```
+
+A turma fica em branco porque o mesmo material serve a várias turmas da série.
+
+## Modelos
+
+| Material | Conteúdo | Arquivo gerado |
+| --- | --- | --- |
+| Lista de exercícios | Tema, códigos e 10 questões em ordem crescente (7 objetivas com 5 alternativas, 3 discursivas com espaço para resposta) | `<slug>-lista.pdf` |
+| Gabarito | Resposta e resolução de todas as questões; critérios de correção das discursivas, com peso de cada parte | `<slug>-gabarito.pdf` |
+| Conteúdo de quadro | Título, definições, fórmulas, esquema em texto e um exemplo rápido. **Cabe em um quadro** (1 página) | `<slug>-quadro.pdf` |
+| Ficha de atividade em grupo | Instruções, perguntas com espaço e cartões para recortar | `<slug>-ficha-grupos.pdf` |
+
+Outros modelos, quando o professor pedir:
+
+- **Avaliação/prova:** valor total e de cada questão, 10 questões (8 objetivas no estilo Enem e 2 discursivas); gabarito, resolução e critérios em separado. **Não publique provas no site** antes de serem aplicadas.
+- **Roteiro de experimento:** objetivo, materiais de baixo custo, segurança, procedimento numerado, tabela de dados, perguntas de análise e conclusão, com uma alternativa sem laboratório.
+- **Material adaptado:** linguagem simplificada, frases curtas, menos itens, um conceito por vez, apoio visual e um exemplo antes de cada tipo de questão. Mantém o objetivo de aprendizagem.
+
+## Arquivo-fonte
+
+Os materiais nascem de um arquivo Python em `materiais/fontes/<slug_com_underline>.py`. Exemplo mínimo:
+
+```python
+SLUG = "velocidade-media"          # nome usado nos PDFs
+SERIE = "1-serie"                  # pasta em atividades/
+TEMA = "Velocidade média"
+CODIGOS = "EM13CNT301FISa/ES · EM13CNT204FISa/ES (1ª série · Integral)"
+
+Q = [
+  # (enunciado, alternativas ou None, letra certa ou None, resolução)
+  ("Enunciado com $v = \\dfrac{\\Delta s}{\\Delta t}$.",
+   ["alt A", "alt B", "alt C", "alt D", "alt E"], "B", "Resolução curta."),
+  ("Discursiva.\n\na) item a\n\nb) item b", None, None,
+   "a) ...\n\nb) ...\n\n**Critérios:** a) ... (50%); b) ... (50%)."),
+]
+
+QUADRO = r"""
+## TÍTULO DA SEÇÃO
+
+Definição, fórmula $...$ e exemplo.
+"""
+
+RODAPE = "Cabe em um quadro. Copie na ordem: ..."    # opcional
+FICHA_TITULO = "Ficha da atividade em grupos"       # opcional
+FICHA = r"""..."""                                   # opcional
+```
+
+- Dentro de strings normais, a barra do LaTeX é dupla (`\\times`). Em strings `r"""..."""`, simples.
+- Parágrafos: linha em branco (`\n\n`). Negrito: `**texto**`. Listas: `- item`.
+- Não use sequências de `____` no Markdown (viram itálico); para linhas de preencher, use pontos (`......`).
+
+## Gerar
+
+```
+python3 ferramentas/gerar_materiais.py materiais/fontes/velocidade_media.py
+```
+
+Gera os PDFs em `atividades/<SERIE>/` e a versão completa em Markdown em `materiais/fontes/<SLUG>.md` (para o professor editar). Depois, liste os PDFs no tópico em `assets/data/conteudos.js`:
+
+```js
+materiais: [
+  { titulo: "Lista de exercícios", url: "atividades/1-serie/velocidade-media-lista.pdf" },
+  { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/velocidade-media-gabarito.pdf" },
+  { titulo: "Conteúdo de quadro", url: "atividades/1-serie/velocidade-media-quadro.pdf" }
+]
+```

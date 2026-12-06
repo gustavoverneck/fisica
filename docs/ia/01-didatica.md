@@ -1,0 +1,45 @@
+# 01 · Didática
+
+Cada aula parte de um fenômeno que a turma tenta prever, e só depois chega à fórmula. A matemática fecha a ideia, não a abre.
+
+## Roteiro de uma aula de 50 minutos
+
+| Etapa | Tempo | O que acontece | Slide típico |
+| --- | --- | --- | --- |
+| 1. Fenômeno ou pergunta-gatilho | 3 min | Situação real, de preferência do cotidiano capixaba, que gera dúvida | Capa + pergunta |
+| 2. Previsão da turma | 5 min | Cada aluno aposta antes de ver (dedos ou cartões A/B/C/D) | Previsão (`.quiz` sem botão de revelar) |
+| 3. Observação | 10 min | Simulação, demonstração ou vídeo curto que confirma ou derruba a previsão | Simulação |
+| 4. Explicação e conceito | 10 min | O porquê, em palavras e desenho, antes de qualquer equação | Conceito, "Muita gente pensa que…" |
+| 5. Formalização | 7 min | A fórmula aparece como resumo do que já foi visto, cada símbolo ligado à imagem | Conceito com fórmula |
+| 6. Exemplo resolvido | 8 min | Passo a passo revelado por partes, unidade em cada linha | Exemplo resolvido |
+| 7. Pergunta conceitual | 5 min | Votação, conversa em duplas e nova votação (instrução por pares) | Pergunta para a turma |
+| 8. Síntese | 2 min | Uma frase e um desenho para o caderno | Síntese |
+
+Uma aula tem em geral de 8 a 13 slides. Não é preciso usar todas as etapas em toda aula: aulas de História da Ciência, por exemplo, trocam a simulação por uma linha do tempo e uma atividade em grupo.
+
+## Princípios
+
+- **Prever, observar, explicar:** a previsão errada é o melhor momento da aula. O aluno se compromete com uma resposta e depois reconcilia o que viu. Quando possível, volte à previsão no fim da aula e resolva-a com o conteúdo aprendido.
+- **Concepções alternativas na frente:** cada tópico enfrenta de propósito os erros mais comuns, com um slide "Muita gente pensa que…". A lista de erros de cada tópico está em `planejamento-por-topico.md`.
+- **Várias representações ligadas:** a mesma grandeza aparece na cena, no diagrama, no gráfico e na equação, sempre com a mesma cor (veja `02-identidade-visual.md`). Numa simulação, mexer numa representação atualiza as outras.
+- **Uma ideia por slide:** texto curto na tela. A explicação longa é a fala do professor. Detalhes aparecem por partes (`class="frag"`).
+- **Estimar antes de calcular:** pedir a ordem de grandeza antes da conta cria o hábito de checar se o resultado faz sentido.
+- **Contexto local:** BR-101, Terceira Ponte, porto de Vitória, praias, Mestre Álvaro, usinas e indústrias do estado, sempre que encaixar sem forçar.
+- **Diversidade:** ao contar a história da ciência, inclua contribuições de vários povos, de mulheres e de cientistas brasileiros, sempre com fatos verificados.
+
+## Linguagem dos slides
+
+- Frases curtas, voz ativa, palavras do dia a dia. Termo técnico novo vem com explicação na primeira vez.
+- Títulos em forma de pergunta ou afirmação clara ("Por que Plutão deixou de ser planeta?", "Contas ficam mais fáceis").
+- Números sempre com unidade e vírgula decimal. Notação científica com ×, nunca com "e" (escreva `3{,}0 \times 10^{8}`).
+- Nada de "como vimos", "é fácil ver que" ou "obviamente".
+
+## Perguntas para a turma
+
+- Alternativas plausíveis: cada errada representa um erro real de raciocínio, e a explicação diz qual erro leva a ela ("Quem marcou D esqueceu de dividir por 5").
+- Uma só correta, marcada com `data-correct`.
+- Preferir perguntas conceituais a contas longas.
+
+## Avaliação e materiais
+
+Toda aula tem, no mínimo: lista de exercícios, gabarito com critérios e conteúdo de quadro. Veja `05-materiais.md`.

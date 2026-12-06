@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Fios de cabelo">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#ffcc00"/>
+<g clip-path="url(#c)"><g fill="none" stroke-linecap="round"><path d="M18 30 q18 14 26 34 t30 34" stroke="#111" stroke-width="11"/><path d="M18 30 q18 14 26 34 t30 34" stroke="#6b4a2c" stroke-width="6"/>
+<path d="M40 18 q14 18 22 38 t28 40" stroke="#111" stroke-width="11"/><path d="M40 18 q14 18 22 38 t28 40" stroke="#6b4a2c" stroke-width="6"/>
+<path d="M64 12 q12 18 20 38 t26 40" stroke="#111" stroke-width="11"/><path d="M64 12 q12 18 20 38 t26 40" stroke="#6b4a2c" stroke-width="6"/></g></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

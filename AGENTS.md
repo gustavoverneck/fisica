@@ -1,0 +1,81 @@
+# Guia para IAs e colaboradores
+
+Este é o guia principal do repositório `fisica`. Os arquivos `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md` e `.cursor/rules/` apenas apontam para cá. Vale para qualquer assistente de IA (Claude, ChatGPT/Codex, Gemini, Copilot, Cursor e outros) e para pessoas. Leia este arquivo inteiro antes de criar ou mudar qualquer coisa, e consulte os arquivos de `docs/ia/` indicados em cada etapa.
+
+## O projeto
+
+Site de aulas de Física do ensino médio do **professor Gustavo**, da **EEEFM Jesus Cristo Rei** (rede estadual do Espírito Santo), publicado no GitHub Pages: https://gustavoverneck.github.io/fisica/
+
+- **Público:** alunos de 1ª, 2ª e 3ª série (14 a 18 anos), em escola pública. Muitos usam só o celular.
+- **Uso em sala:** o professor projeta as aulas com projetor comum, às vezes sem internet.
+- **Currículo:** Orientações Curriculares ES 2026 (SEDU-ES). Veja `docs/ia/06-curriculo.md`.
+- **Idioma:** tudo em **português do Brasil**: textos, nomes de arquivos de conteúdo, comentários de código e mensagens de commit.
+
+## Regras que nunca mudam
+
+1. **Site estático puro:** HTML, CSS e JavaScript sem frameworks, sem build e sem instalação. Uma aula deve abrir com dois cliques no arquivo, até de um pendrive.
+2. **Tudo local:** nada de CDN, fontes ou scripts da internet nas páginas. KaTeX e fontes ficam em `assets/`. O teste reprova qualquer pedido externo.
+3. **Três telas:** cada aula precisa funcionar no projetor (1280×720), no computador e no celular (390 px de largura). Todo slide precisa caber na tela do projetor sem rolar.
+4. **Direitos autorais:** o repositório é público. Não copie textos, figuras, exercícios ou questões de livros, apostilas ou sites. O livro de referência do professor (Ramalho, Nicolau e Toledo, *Os Fundamentos da Física*) serve só para conferir conteúdo e nível. Escreva tudo com palavras próprias e desenhe as próprias ilustrações.
+5. **Nada de fotos de pessoas reais** nas aulas, nem de personalidades históricas. Use ilustrações de objetos e situações.
+6. **Nada de dados de alunos:** nenhum nome, nota ou informação pessoal em lugar nenhum do repositório.
+7. **Fatos conferidos:** datas, números e nomes históricos devem ser verificados em fonte confiável antes de publicar. Em dúvida, escreva de forma mais geral ou deixe de fora.
+8. **Física correta:** confira toda conta (rode o cálculo, não faça de cabeça), use unidades em todas as grandezas e vírgula decimal (`3,0 × 10^8`).
+
+## Estrutura
+
+```
+index.html                    página inicial: abas Aulas, Materiais e Banco de questões, por série
+aulas/
+  modelo-de-aula.html         modelo comentado para copiar
+  1-serie/ 2-serie/ 3-serie/  as aulas (um arquivo .html por tema)
+atividades/<serie>/           PDFs dos materiais (lista, gabarito, quadro, fichas)
+materiais/fontes/             fonte editável dos materiais (.py) e versão em Markdown (.md)
+assets/
+  css/aula.css                visual de todas as aulas (estilo "pôster")
+  css/site.css                visual da página inicial
+  js/aula.js                  motor dos slides, perguntas e LaTeX
+  js/sims/                    simulações e componentes reutilizáveis
+  img/ilustracoes/            ilustrações SVG no estilo do site
+  data/conteudos.js           lista de séries, unidades, tópicos e materiais da página inicial
+  fonts/  vendor/katex/       fontes Archivo e KaTeX (locais)
+ferramentas/
+  testar_aula.py              teste automático das aulas
+  gerar_materiais.py          gera os PDFs a partir de materiais/fontes/
+  atualizar_versao.py         aumenta o ?v= dos links (evita cache antigo)
+docs/ia/                      guias detalhados (leia conforme a tarefa)
+```
+
+## Pipeline para criar uma aula nova
+
+Siga as etapas em ordem. O detalhe de cada uma está em `docs/ia/04-pipeline-aula.md`.
+
+1. **Localizar o tema:** ache o tópico em `assets/data/conteudos.js` e a abordagem planejada em `docs/ia/planejamento-por-topico.md`. Pegue os códigos de habilidade em `docs/ia/06-curriculo.md` (nunca invente códigos).
+2. **Planejar:** objetivo, fenômeno de abertura, concepções alternativas a enfrentar e a simulação ou ilustração principal (`docs/ia/01-didatica.md`).
+3. **Escrever os slides:** copie `aulas/modelo-de-aula.html` para `aulas/<serie>/<slug>.html` e siga o roteiro de 50 minutos. Use os componentes de `docs/ia/03-componentes.md`.
+4. **Ilustrar:** desenhe as figuras em SVG no estilo do site (`docs/ia/02-identidade-visual.md`).
+5. **Produzir os materiais:** lista de exercícios, gabarito, conteúdo de quadro e, se houver atividade em grupo, a ficha (`docs/ia/05-materiais.md`).
+6. **Testar:** `python3 ferramentas/testar_aula.py aulas/<serie>/<slug>.html --fotos /tmp/fotos` e olhe as capturas. Só siga com "RESULTADO: tudo certo".
+7. **Revisar:** passe pela lista de `docs/ia/08-checklist-revisao.md`.
+8. **Publicar:** atualize `conteudos.js`, aumente as versões `?v=` dos arquivos alterados e faça o commit (`docs/ia/07-publicacao.md`).
+
+## Guias detalhados
+
+| Arquivo | Quando ler |
+| --- | --- |
+| `docs/ia/01-didatica.md` | Antes de planejar qualquer aula |
+| `docs/ia/02-identidade-visual.md` | Antes de desenhar, mudar cores ou criar ilustrações |
+| `docs/ia/03-componentes.md` | Ao escrever slides e simulações |
+| `docs/ia/04-pipeline-aula.md` | Passo a passo completo de uma aula |
+| `docs/ia/05-materiais.md` | Ao fazer listas, gabaritos, quadro e fichas |
+| `docs/ia/06-curriculo.md` | Para códigos de habilidade e ordem dos conteúdos |
+| `docs/ia/07-publicacao.md` | Antes de publicar (cache, versões, commit) |
+| `docs/ia/08-checklist-revisao.md` | Antes de dar uma tarefa por concluída |
+| `docs/ia/planejamento-por-topico.md` | Abordagem, erros comuns e visual de cada tópico |
+
+## Como trabalhar com o professor
+
+- Mostre o resultado, não o processo. Ao terminar, diga em poucas linhas o que foi feito e onde está.
+- Peça confirmação antes de mudar a estrutura do site, o visual geral ou a ordem dos conteúdos.
+- Quando uma escolha for pedagógica e não óbvia, proponha e explique em uma frase.
+- Com o professor, a conversa pode ser técnica; os slides e materiais são para alunos do ensino médio.
