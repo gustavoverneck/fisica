@@ -30,7 +30,9 @@ window.CONTEUDOS = [
      { titulo: "Fake news na ciência" } ]},
    { titulo: "Cinemática", tri: "1º tri", topicos: [
      { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1", aula: "aulas/1-serie/notacao-cientifica.html", materiais: [
-       { titulo: "Lista de exercícios", url: "atividades/1-serie/notacao-cientifica-lista.pdf" } ] },
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/notacao-cientifica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/notacao-cientifica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/notacao-cientifica-quadro.pdf" } ] },
      { titulo: "Referencial, repouso e movimento", ref: "Vol. 1, cap. 2" },
      { titulo: "Velocidade média", ref: "Vol. 1, cap. 2" },
      { titulo: "Movimento Uniforme", ref: "Vol. 1, cap. 3", aula: "aulas/1-serie/movimento-uniforme.html" },
