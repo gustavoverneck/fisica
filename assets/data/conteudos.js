@@ -120,7 +120,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/ondas-sonoras-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/ondas-sonoras-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/ondas-sonoras-quadro.pdf" } ] },
-     { titulo: "Fenômenos sonoros e efeito Doppler", ref: "Vol. 2, cap. 19" } ]},
+     { titulo: "Fenômenos sonoros e efeito Doppler", ref: "Vol. 2, cap. 19", aula: "aulas/3-serie/fenomenos-sonoros-doppler.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/fenomenos-sonoros-doppler-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/fenomenos-sonoros-doppler-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/fenomenos-sonoros-doppler-quadro.pdf" } ] } ]},
    { titulo: "Eletrostática", tri: "1º tri", topicos: [
      { titulo: "Carga elétrica, condutores e isolantes", ref: "Vol. 3, cap. 1" },
      { titulo: "Processos de eletrização", ref: "Vol. 3, cap. 1" },
