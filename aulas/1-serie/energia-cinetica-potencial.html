@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/energia_cinetica_potencial.py
+  (edite a fonte e monte de novo).
+  Cobertura: Sequência de 2 períodos com pausa (mesma ideia aprofundada: energia associada ao estado do corpo).
+Bloco 1: energia cinética (Ec = m·v²/2) e teorema da energia cinética (W_total = ΔEc), com frenagem.
+Bloco 2: energia potencial gravitacional (m·g·h, nível de referência) e elástica (k·x²/2, área do gráfico).
+EM13CNT101/ES, EM13CNT205FISa/ES, EM13CNT301FISa/ES (1ª série · 2º tri). Conservação: próxima aula.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energia cinética e energia potencial · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=34">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck" data-duracao-min="95" data-periodos="2">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Energia</p>
+  <h1>Energia cinética<br>e potencial</h1>
+  <p class="lead">A energia do movimento e a energia guardada.</p>
+  <p><strong>95 min estimados · 2 períodos</strong> · O professor ajusta as pausas.</p>
+  <div class="partes"><a class="btn" href="#2" onclick="deck.show(1);return false">Energia cinética</a><a class="btn" href="#11" onclick="deck.show(10);return false">Energias potenciais</a></div>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT101/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Dois carros iguais: um a 40 km/h e outro a 80 km/h. A energia de movimento do mais rápido é:</h2>
+  <p><span style="display:block;max-width:190px"><svg class="illus" viewBox="0 0 240 150" role="img" aria-label="Dois carros iguais, a 40 km/h e a 80 km/h">
+ <path d="M0 60H240M0 130H240" stroke="#555" stroke-width="22"/>
+ <g stroke="#111" stroke-width="3"><rect x="20" y="46" width="44" height="22" rx="5" fill="#ffd23f"/><rect x="20" y="116" width="44" height="22" rx="5" fill="#ffd23f"/></g>
+ <path d="M70 57h30" stroke="#ff4f3a" stroke-width="5"/><path d="M106 57l-9-6v12z" fill="#ff4f3a"/><path d="M70 127h60" stroke="#ff4f3a" stroke-width="5"/><path d="M136 127l-9-6v12z" fill="#ff4f3a"/>
+ <text x="112" y="40" font-size="16" font-weight="800">40 km/h</text><text x="142" y="110" font-size="16" font-weight="800">80 km/h</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Igual.</button>
+    <button class="opt"><b>B</b> O dobro.</button>
+    <button class="opt"><b>C</b> O triplo.</button>
+    <button class="opt" data-correct><b>D</b> O quádruplo.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Energia cinética">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Energia cinética</h2>
+  <div class="cols">
+   <div>
+    <p>Todo corpo em movimento tem <mark>energia cinética</mark>: a capacidade de realizar trabalho por estar se movendo.</p>
+    <ul class="points">
+     <li class="frag">Cresce com a massa: um caminhão a 40 km/h tem mais que um carro a 40 km/h.</li>
+     <li class="frag">Cresce com o <strong>quadrado</strong> da velocidade: dobrar \(v\) multiplica a energia por 4.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Energia cinética</p>
+     <div class="formula">\(E_c = \dfrac{m \cdot v^2}{2}\)</div>
+     <dl class="legend"><div><dt>\(m\)</dt><dd>massa, em kg</dd></div><div><dt>\(v\)</dt><dd>velocidade, em m/s</dd></div><div><dt>\(E_c\)</dt><dd>energia, em J</dd></div></dl>
+     <p class="note frag">Converta km/h para m/s: divida por 3,6.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: energia cinética e frenagem">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Velocidade e frenagem</h2>
+  <div class="sim-ep" data-ecin>
+   <canvas class="card cena" data-k-cena aria-label="Carro na estrada com a barra de energia cinética e a distância de frenagem"></canvas>
+   <div>
+    <div class="ctrl"><label>Velocidade <output data-k-o-v>40 km/h</output></label><input type="range" min="0" max="120" step="10" value="40" data-k-v></div>
+    <div class="ctrl"><label>Massa <output data-k-o-m>1000 kg</output></label><input type="range" min="500" max="2000" step="250" value="1000" data-k-m></div>
+    <div class="btns"><button class="btn primary" data-k-frear>Frear</button><button class="btn" data-k-reset>↺</button></div>
+    <p class="pista-leitura" data-k-leitura></p>
+    <p class="hint">Frenagem supondo desaceleração de 7 m/s² (pista seca). Não inclui o tempo de reação.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Teorema da energia cinética">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Teorema da energia cinética</h2>
+  <div class="cols">
+   <div>
+    <p>O trabalho de todas as forças sobre um corpo é igual à <mark>variação</mark> da sua energia cinética.</p>
+    <ul class="points">
+     <li class="frag">Trabalho total positivo: o corpo ganha velocidade.</li>
+     <li class="frag">Trabalho total negativo (freios, atrito): o corpo perde velocidade.</li>
+     <li class="frag">Para parar, os freios precisam "retirar" toda a energia cinética: velocidade dobrada, distância de frenagem quatro vezes maior.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Teorema da energia cinética</p>
+     <div class="formula">\(W_{total} = \Delta E_c\)</div>
+     <dl class="legend"><div><dt>\(W_{total}\)</dt><dd>soma dos trabalhos, em J</dd></div><div><dt>\(\Delta E_c\)</dt><dd>\(E_{c,final} - E_{c,inicial}\)</dd></div></dl>
+     <p class="note frag">Liga a aula de trabalho à de energia.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A energia cinética dobra quando a velocidade dobra.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela <strong>quadruplica</strong>: \(E_c\) depende de \(v^2\).</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Energia e força são a mesma coisa.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Força é uma interação (N); energia é uma quantidade que se transfere e se transforma (J).</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: teorema da energia cinética">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>O carro que freia</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um carro de <strong>1 000 kg</strong> anda a <strong>20 m/s</strong> (72 km/h) e freia até parar. A força de atrito total vale <strong>8 000 N</strong>.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Energia cinética inicial:</strong> <span class='m'>\(E_c = \dfrac{1\,000 \cdot 20^2}{2} = 200\,000\ \text{J}\)</span></div></li>
+    <li class="frag card"><div><strong>Teorema:</strong> \(W_{at} = 0 - 200\,000 = -200\,000\ \text{J}\)</div></li>
+    <li class="frag card final"><div><strong>Distância:</strong> <span class='m'>\(-8\,000 \cdot d = -200\,000 \Rightarrow d = 25\ \text{m}\)</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>E a 40 m/s?</h2>
+  <p>O mesmo carro, com a mesma força de frenagem, agora anda a 40 m/s. A distância de frenagem passa a ser:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 25 m</button>
+    <button class="opt"><b>B</b> 50 m</button>
+    <button class="opt"><b>C</b> 75 m</button>
+    <button class="opt" data-correct><b>D</b> 100 m</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: D.</strong> \(E_c = \tfrac{1\,000 \cdot 40^2}{2} = 800\,000\ \text{J}\), quatro vezes mais. Com a mesma força, \(d = 800\,000 / 8\,000 = 100\ \text{m}\).</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta do bloco 1">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O quádruplo</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: D.</strong> 80 km/h é o dobro de 40 km/h, e \(E_c\) depende de \(v^2\): \(2^2 = 4\).</p>
+    <p class="frag">É por isso que pequenos aumentos de velocidade fazem tanta diferença numa batida ou na frenagem: a energia que precisa ser dissipada cresce muito mais rápido que a velocidade.</p>
+   </div><div style="max-width:230px"><svg class="illus" viewBox="0 0 240 150" role="img" aria-label="Dois carros iguais, a 40 km/h e a 80 km/h">
+ <path d="M0 60H240M0 130H240" stroke="#555" stroke-width="22"/>
+ <g stroke="#111" stroke-width="3"><rect x="20" y="46" width="44" height="22" rx="5" fill="#ffd23f"/><rect x="20" y="116" width="44" height="22" rx="5" fill="#ffd23f"/></g>
+ <path d="M70 57h30" stroke="#ff4f3a" stroke-width="5"/><path d="M106 57l-9-6v12z" fill="#ff4f3a"/><path d="M70 127h60" stroke="#ff4f3a" stroke-width="5"/><path d="M136 127l-9-6v12z" fill="#ff4f3a"/>
+ <text x="112" y="40" font-size="16" font-weight="800">40 km/h</text><text x="142" y="110" font-size="16" font-weight="800">80 km/h</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>Fechando o bloco 1</h2>
+  <div class="summary">
+   <div class="card"><h3>Energia cinética</h3><p>\(E_c = m v^2 / 2\). Depende do quadrado da velocidade.</p></div>
+   <div class="card"><h3>Teorema</h3><p>\(W_{total} = \Delta E_c\).</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide pausa" aria-label="Energias potenciais">
+ <div class="inner">
+  <p class="kicker">Retomada e novo objetivo</p>
+  <h2>Energias potenciais</h2>
+  <p><strong>Pausa sugerida · próximo período de 50 min.</strong></p>
+  <p>Objetivo: reconhecer a energia guardada pela posição (altura) ou pela deformação (mola).</p>
+  <div class="card esquema" style="padding:.8em 1.1em"><p><strong>Retome:</strong> \(E_c = m v^2/2\) e \(W_{total} = \Delta E_c\). Trabalho do peso: \(\pm m g h\).</p></div>
+  <p class="hint">O professor pode continuar ou interromper aqui, conforme a turma.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Você ergue uma mochila de 5 kg do chão até a mesa. A energia que você gastou nisso:</h2>
+  <p><span style="display:block;max-width:170px"><svg class="illus" viewBox="0 0 220 170" role="img" aria-label="Mochila erguida do chão até a mesa">
+ <path d="M0 160H220" stroke="#111" stroke-width="5"/><rect x="110" y="70" width="100" height="12" fill="#c9b79c" stroke="#111" stroke-width="4"/><path d="M120 82v78M200 82v78" stroke="#111" stroke-width="6"/>
+ <rect x="30" y="122" width="34" height="38" rx="6" fill="#9fd4ff" stroke="#111" stroke-width="3"/><rect x="140" y="32" width="34" height="38" rx="6" fill="#9fd4ff" stroke="#111" stroke-width="3" opacity=".9"/>
+ <path d="M70 120 Q100 40 134 50" fill="none" stroke="#2d5bff" stroke-width="4" stroke-dasharray="7 6"/><path d="M138 52l-14 2 8-12z" fill="#2d5bff"/>
+ <text x="74" y="104" font-size="15" font-weight="800">1 m</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Sumiu.</button>
+    <button class="opt" data-correct><b>B</b> Ficou guardada por causa da altura.</button>
+    <button class="opt"><b>C</b> Virou energia cinética da mochila.</button>
+    <button class="opt"><b>D</b> Virou peso.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Energia potencial gravitacional">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Energia potencial gravitacional</h2>
+  <div class="cols">
+   <div>
+    <p>Um corpo no alto pode cair e ganhar velocidade: tem energia <mark>guardada pela posição</mark>.</p>
+    <ul class="points">
+     <li class="frag">É igual ao trabalho que o peso faria se o corpo descesse até o nível de referência.</li>
+     <li class="frag">A altura \(h\) é medida a partir de um <strong>nível de referência</strong> que você escolhe (chão, mesa…). O que importa são as <strong>diferenças</strong>.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Energia potencial gravitacional</p>
+     <div class="formula">\(E_{pg} = m \cdot g \cdot h\)</div>
+     <dl class="legend"><div><dt>\(h\)</dt><dd>altura acima da referência, em m</dd></div><div><dt>\(g\)</dt><dd>10 m/s² (aproximado)</dd></div></dl>
+     <p class="note frag">Na mochila: \(5 \cdot 10 \cdot 1 = 50\ \text{J}\) guardados.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: energias potenciais">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Energia guardada</h2>
+  <div class="sim-ep" data-epot>
+   <canvas class="card cena" data-p-cena aria-label="Caixa numa prateleira e mola comprimida, com barras de energia"></canvas>
+   <div>
+    <div class="ctrl"><label>Altura da caixa <output data-p-o-h>4 m</output></label><input type="range" min="0" max="10" step="1" value="4" data-p-h></div>
+    <div class="ctrl"><label>Massa da caixa <output data-p-o-m>2 kg</output></label><input type="range" min="1" max="5" step="1" value="2" data-p-m></div>
+    <div class="ctrl"><label>Compressão da mola <output data-p-o-x>10 cm</output></label><input type="range" min="0" max="50" step="5" value="10" data-p-x></div>
+    <div class="ctrl"><label>Constante da mola <output data-p-o-k>400 N/m</output></label><input type="range" min="200" max="2000" step="200" value="400" data-p-k></div>
+    <div class="btns"><button class="btn primary" data-p-solta>Soltar a caixa</button><button class="btn" data-p-reset>↺</button></div>
+    <p class="pista-leitura" data-p-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Energia potencial elástica">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Energia potencial elástica</h2>
+  <div class="cols">
+   <div>
+    <p>Uma mola comprimida ou esticada (um estilingue, um arco) guarda energia <mark>pela deformação</mark>.</p>
+    <ul class="points">
+     <li class="frag">A força da mola cresce com a deformação: \(F = k x\).</li>
+     <li class="frag">A energia guardada é a área do triângulo no gráfico \(F \times x\): \(\tfrac{x \cdot kx}{2}\).</li>
+     <li class="frag">Dobrar a deformação quadruplica a energia.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Energia potencial elástica</p>
+     <div class="formula">\(E_{pel} = \dfrac{k \cdot x^2}{2}\)</div>
+     <dl class="legend"><div><dt>\(k\)</dt><dd>constante elástica, em N/m</dd></div><div><dt>\(x\)</dt><dd>deformação, em m</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: energias potenciais">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Subindo a escada e armando a mola</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>a) Uma pessoa de <strong>60 kg</strong> sobe três andares (<strong>9 m</strong>). b) Uma mola de <strong>400 N/m</strong> é comprimida <strong>10 cm</strong>.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>a) Gravitacional:</strong> <span class='m'>\(E_{pg} = 60 \cdot 10 \cdot 9 = 5\,400\ \text{J}\)</span></div></li>
+    <li class="frag card"><div><strong>b) Converta:</strong> \(10\ \text{cm} = 0{,}10\ \text{m}\)</div></li>
+    <li class="frag card final"><div><strong>b) Elástica:</strong> <span class='m'>\(E_{pel} = \dfrac{400 \cdot 0{,}10^2}{2} = 2{,}0\ \text{J}\)</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Estilingue</h2>
+  <p>Você estica o elástico de um estilingue o dobro do que esticava antes. A energia guardada fica:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> igual.</button>
+    <button class="opt"><b>B</b> o dobro.</button>
+    <button class="opt" data-correct><b>C</b> o quádruplo.</button>
+    <button class="opt"><b>D</b> a metade.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> \(E_{pel}\) depende de \(x^2\): dobrar \(x\) multiplica por 4 (supondo que o elástico siga \(F = kx\)).</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta do bloco 2">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A energia ficou guardada</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> A mochila na mesa tem \(E_{pg} = 5 \cdot 10 \cdot 1 = 50\ \text{J}\) a mais que no chão (referência no chão).</p>
+    <p class="frag">Se ela cair da mesa, essa energia volta a aparecer como <mark>energia cinética</mark>. É essa troca que estudaremos na conservação da energia mecânica.</p>
+   </div><div style="max-width:210px"><svg class="illus" viewBox="0 0 220 170" role="img" aria-label="Mochila erguida do chão até a mesa">
+ <path d="M0 160H220" stroke="#111" stroke-width="5"/><rect x="110" y="70" width="100" height="12" fill="#c9b79c" stroke="#111" stroke-width="4"/><path d="M120 82v78M200 82v78" stroke="#111" stroke-width="6"/>
+ <rect x="30" y="122" width="34" height="38" rx="6" fill="#9fd4ff" stroke="#111" stroke-width="3"/><rect x="140" y="32" width="34" height="38" rx="6" fill="#9fd4ff" stroke="#111" stroke-width="3" opacity=".9"/>
+ <path d="M70 120 Q100 40 134 50" fill="none" stroke="#2d5bff" stroke-width="4" stroke-dasharray="7 6"/><path d="M138 52l-14 2 8-12z" fill="#2d5bff"/>
+ <text x="74" y="104" font-size="15" font-weight="800">1 m</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Cinética</h3><p>\(E_c = m v^2/2\); \(W_{total} = \Delta E_c\).</p></div>
+   <div class="card"><h3>Gravitacional</h3><p>\(E_{pg} = m g h\), a partir de um nível de referência.</p></div>
+   <div class="card"><h3>Elástica</h3><p>\(E_{pel} = k x^2/2\), a área do gráfico \(F \times x\).</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Energia cinética e energia potencial</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=34"></script>
+<script src="../../assets/js/sims/energia-formas.js?v=34"></script>
+</body>
+</html>

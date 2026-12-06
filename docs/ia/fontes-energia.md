@@ -14,3 +14,7 @@ Decisões de duração (ver `01-didatica.md`, "Dimensionar"):
 ## Trabalho de uma força
 
 Sem fatos históricos. Valores escolares; cos 60° = 0,5. `trabalho.js`: força constante, ângulo de 0° a 180°.
+
+## Energia cinética e energia potencial
+
+Sem fatos históricos. Na simulação de frenagem, a desaceleração de 7 m/s² é um valor escolar para pista seca (atrito pneu-asfalto da ordem de 0,7), declarado no slide; o tempo de reação não entra. g = 10 m/s².
