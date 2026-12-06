@@ -12,9 +12,13 @@
 
    Para publicar material num tópico, acrescente:
      aula: "aulas/1-serie/arquivo.html"
-     atividade: "atividades/arquivo.pdf"
-     questoes: "questoes/arquivo.html"
-     video: "https://..."
+     atividades: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/arquivo.pdf" },
+       { titulo: "Roteiro de experimento", url: "atividades/1-serie/outro.pdf" }
+     ]
+     questoes: [ { titulo: "...", url: "..." } ]
+     videos:   [ { titulo: "...", url: "https://..." } ]
+   Cada tema pode ter quantos recursos quiser em cada aba.
    Tópico sem o campo aparece como "em breve" naquela aba.
    ===================================================================== */
 window.CONTEUDOS = [
@@ -24,7 +28,8 @@ window.CONTEUDOS = [
      { titulo: "Modelos sobre a origem da Vida, da Terra e do Universo" },
      { titulo: "Fake news na ciência" } ]},
    { titulo: "Cinemática", tri: "1º tri", topicos: [
-     { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1", aula: "aulas/1-serie/notacao-cientifica.html", atividade: "atividades/1-serie/notacao-cientifica-lista.pdf" },
+     { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1", aula: "aulas/1-serie/notacao-cientifica.html", atividades: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/notacao-cientifica-lista.pdf" } ] },
      { titulo: "Referencial, repouso e movimento", ref: "Vol. 1, cap. 2" },
      { titulo: "Velocidade média", ref: "Vol. 1, cap. 2" },
      { titulo: "Movimento Uniforme", ref: "Vol. 1, cap. 3", aula: "aulas/1-serie/movimento-uniforme.html" },

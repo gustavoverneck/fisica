@@ -46,3 +46,27 @@ footer{border-top:4px solid #111;padding:1.2em 0 2em;font-size:.85em}
 @media (max-width:600px){.sections{padding:0}.section{flex:1 1 0;padding:.7em .15em;font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:.85em;border-left:0!important}}
 .topic small.ref{display:block;font-size:.72em;color:#8a826f;font-weight:500;margin-top:.1em}
 footer p{margin:.3em 0}
+
+/* recursos (várias atividades por tema) */
+.topic.stack{flex-direction:column;align-items:stretch;gap:.45em;padding:.6em 0}
+.t-name{font-weight:700;color:#111}
+.t-name .count{display:inline-block;margin-left:.5em;font-size:.68em;font-weight:800;background:#111;color:#fff4d6;border-radius:6px;padding:.05em .45em;vertical-align:middle}
+.res{list-style:none;margin:0;padding:0;display:grid;gap:.45em}
+.res-link{display:flex;justify-content:space-between;align-items:center;gap:.7em;text-decoration:none;color:#111;background:#fff;
+  border:2px solid #111;border-radius:10px;padding:.45em .7em;box-shadow:3px 3px 0 #111;font-weight:700;font-size:.85em}
+.res-link:hover{background:#fff4d6}
+.res-link:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+.res-link:focus-visible{outline:3px solid #ff4f3a;outline-offset:3px}
+.res-meta{display:flex;gap:.4em;align-items:center;flex:none}
+.res-meta .fmt{font-size:.75em;font-weight:800;border:2px solid #111;border-radius:6px;padding:.05em .4em;background:#ffcc00}
+.res-meta .go{font-size:.8em;font-weight:800;color:#fff;background:#2d5bff;border-radius:6px;padding:.15em .55em}
+.res-link.quest .go{background:#11a36a}
+.res-link.video .go{background:#ff4f3a}
+
+/* abas de materiais: unidades em largura total, tema à esquerda e recursos à direita */
+.grid.wide{grid-template-columns:1fr}
+.grid.wide .unit ul:not(.res){gap:0}
+.grid.wide .topic.stack{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:.6em 1.4em;align-items:start}
+.grid.wide .topic.soon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:1.4em}
+.grid.wide .topic.soon .soon-label{justify-self:start}
+@media (max-width:700px){.grid.wide .topic.stack{grid-template-columns:1fr;gap:.4em}.grid.wide .topic.soon{grid-template-columns:1fr auto;gap:.6em}}

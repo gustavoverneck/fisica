@@ -6,7 +6,7 @@
 <title>Física · Prof. Gustavo</title>
 <meta name="description" content="Aulas interativas de Física do ensino médio, seguindo o currículo do Espírito Santo.">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="assets/css/site.css?v=3">
+<link rel="stylesheet" href="assets/css/site.css?v=5">
 </head>
 <body>
 <header class="hero">
@@ -32,34 +32,50 @@
  <p>Livro de referência: <em>Os Fundamentos da Física</em>, de Ramalho, Nicolau e Toledo (Editora Moderna), volumes 1, 2 e 3.</p>
 </div></footer>
 
-<script src="assets/data/conteudos.js?v=6"></script>
+<script src="assets/data/conteudos.js?v=7"></script>
 <script>
 (function(){
   const SECOES=[
-    {id:'aulas',     nome:'Aulas',      campo:'aula',      rotulo:'▶ Abrir',  cls:'aula',  intro:'Slides interativos para usar em sala, com simulações e perguntas.'},
-    {id:'atividades',nome:'Atividades', campo:'atividade', rotulo:'PDF',      cls:'ativ',  intro:'Listas e atividades em PDF para imprimir ou entregar.'},
-    {id:'questoes',  nome:'Questões',   campo:'questoes',  rotulo:'Praticar', cls:'quest', intro:'Banco de questões para estudar por conteúdo.'},
-    {id:'videos',    nome:'Vídeos',     campo:'video',     rotulo:'▶ Assistir',cls:'video',intro:'Vídeos para rever o conteúdo em casa.'}
+    {id:'aulas',     nome:'Aulas',      campos:['aula','aulas'],          rotulo:'▶ Abrir',   cls:'aula',  intro:'Slides interativos para usar em sala, com simulações e perguntas.'},
+    {id:'atividades',nome:'Atividades', campos:['atividade','atividades'],rotulo:'Baixar',    cls:'ativ',  intro:'Listas, roteiros e atividades para imprimir ou entregar.', lista:true},
+    {id:'questoes',  nome:'Questões',   campos:['questoes'],              rotulo:'Praticar',  cls:'quest', intro:'Banco de questões para estudar por conteúdo.', lista:true},
+    {id:'videos',    nome:'Vídeos',     campos:['video','videos'],        rotulo:'▶ Assistir',cls:'video', intro:'Vídeos para rever o conteúdo em casa.', lista:true}
   ];
   const sec=document.getElementById('sections'), tabs=document.getElementById('tabs'),
         grid=document.getElementById('grid'), intro=document.getElementById('intro');
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  /* Junta os recursos de um tópico: aceita texto (um endereço) ou lista de {titulo, url} */
+  function recursos(t,S){
+    const out=[];
+    S.campos.forEach(c=>{ const v=t[c]; if(!v) return;
+      (Array.isArray(v)?v:[v]).forEach(r=>out.push(typeof r==='string'?{titulo:'',url:r}:r)); });
+    return out;
+  }
+  const formato=u=>{const m=String(u).toLowerCase().match(/\.(pdf|docx?|html?|png|jpe?g)(?:$|[?#])/);
+    return m?({htm:'Página',html:'Página',doc:'Word',docx:'Word',jpeg:'Imagem',jpg:'Imagem',png:'Imagem'}[m[1]]||m[1].toUpperCase()):(/^https?:/.test(u)?'Link':'');};
   let estado={secao:'aulas',serie:'1'};
   function render(){
     const S=SECOES.find(x=>x.id===estado.secao)||SECOES[0];
     const serie=CONTEUDOS.find(x=>x.id===estado.serie)||CONTEUDOS[0];
     [...sec.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.id===S.id));
     [...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.id===serie.id));
-    const total=serie.unidades.reduce((n,u)=>n+u.topicos.filter(t=>t[S.campo]).length,0);
+    const total=serie.unidades.reduce((n,u)=>n+u.topicos.reduce((k,t)=>k+recursos(t,S).length,0),0);
     intro.textContent=S.intro+(total?'':' Ainda não há '+S.nome.toLowerCase()+' para a '+serie.serie+'.');
+    grid.classList.toggle('wide',!!S.lista);
     grid.innerHTML=serie.unidades.map(u=>`
       <article class="unit">
         <span class="tri">${esc(u.tri)}</span>
         <h2>${esc(u.titulo)}</h2>
         <ul>${u.topicos.map(t=>{
-          const url=t[S.campo];
-          return `<li class="topic${url?'':' soon'}"><span>${esc(t.titulo)}</span>${
-            url?`<span class="links"><a class="${S.cls}" href="${esc(url)}">${S.rotulo}</a></span>`:'<span class="soon-label">em breve</span>'}</li>`;
+          const rs=recursos(t,S);
+          if(!rs.length) return `<li class="topic soon"><span>${esc(t.titulo)}</span><span class="soon-label">em breve</span></li>`;
+          if(!S.lista && rs.length===1)
+            return `<li class="topic"><span>${esc(t.titulo)}</span><span class="links"><a class="${S.cls}" href="${esc(rs[0].url)}">${S.rotulo}</a></span></li>`;
+          return `<li class="topic stack"><span class="t-name">${esc(t.titulo)}<small class="count">${rs.length} ${rs.length>1?'recursos':'recurso'}</small></span>
+            <ul class="res">${rs.map(r=>{const f=formato(r.url);
+              return `<li><a class="res-link ${S.cls}" href="${esc(r.url)}"${/^https?:/.test(r.url)?' target="_blank" rel="noopener"':''}>
+                <span class="res-title">${esc(r.titulo||S.nome)}</span>
+                <span class="res-meta">${f?`<span class="fmt">${esc(f)}</span>`:''}<span class="go">${S.rotulo}</span></span></a></li>`;}).join('')}</ul></li>`;
         }).join('')}</ul>
       </article>`).join('');
     try{history.replaceState(null,'','#'+S.id+'-'+serie.id);}catch(e){}
