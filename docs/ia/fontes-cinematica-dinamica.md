@@ -20,3 +20,7 @@ Conteúdo matemático, sem fatos históricos. Valores trigonométricos usados: c
 ## Velocidade e aceleração vetoriais
 
 Conteúdo conceitual, sem fatos históricos. Em `curva.js`, pista de raio 50 m, rapidez de 5 a 20 m/s e, no modo "acelerando", aceleração tangencial de 1 m/s² (limite de 25 m/s). A seta verde mostra a aceleração total (centrípeta + tangencial).
+
+## Lançamento horizontal e oblíquo
+
+Sem fatos históricos na aula (a independência dos movimentos é apresentada sem atribuição). `lancamento.js` usa g = 10 m/s², sem ar, câmera lenta 2×, marcas a cada 0,2 s. Alcance máximo a 45° vale apenas para saída e chegada no mesmo nível, sem ar: o slide diz isso.

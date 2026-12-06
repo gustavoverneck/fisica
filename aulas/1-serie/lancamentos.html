@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/lancamentos.py
+  (edite a fonte e monte de novo).
+  Cobertura: Noções de lançamento horizontal e oblíquo sem resistência do ar (EM13CNT204FISa/ES,
+EM13CNT301FISa/ES, EM13CNT205FISb/ES): independência dos movimentos, horizontal em MU e vertical como
+queda livre/lançamento vertical; decomposição de v0; alcance máximo a 45° (mesmo nível).
+Pré-requisitos: MU, Queda livre e Vetores.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lançamento horizontal e oblíquo · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=27">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Cinemática</p>
+  <h1>Lançamento<br>horizontal e oblíquo</h1>
+  <p class="lead">Dois movimentos simples, ao mesmo tempo.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204FISa/ES · EM13CNT301FISa/ES · EM13CNT205FISb/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma bola é solta da beira da mesa e outra é empurrada para fora, no mesmo instante. Qual chega primeiro ao chão?</h2>
+  <p><span style="display:block;max-width:180px"><svg class="illus" viewBox="0 0 240 190" role="img" aria-label="Duas bolas saindo da mesa: uma solta e outra empurrada">
+ <rect x="10" y="60" width="110" height="14" fill="#c9b79c" stroke="#111" stroke-width="4"/><path d="M25 74V170M105 74V170" stroke="#111" stroke-width="6"/>
+ <path d="M0 172H240" stroke="#111" stroke-width="5"/>
+ <circle cx="112" cy="48" r="11" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M112 66v40" stroke="#111" stroke-width="3" stroke-dasharray="6 5"/>
+ <circle cx="96" cy="48" r="11" fill="#ff4f3a" stroke="#111" stroke-width="3"/><path d="M118 48 q60 4 90 110" fill="none" stroke="#ff4f3a" stroke-width="3" stroke-dasharray="6 5"/>
+ <text x="128" y="36" font-size="15" font-weight="800">empurrada</text><text x="128" y="96" font-size="15" font-weight="800">solta</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A solta.</button>
+    <button class="opt"><b>B</b> A empurrada.</button>
+    <button class="opt" data-correct><b>C</b> Chegam juntas.</button>
+    <button class="opt"><b>D</b> Depende da força do empurrão.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: lançamentos">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Lançando a bola</h2>
+  <div class="lanc" data-lanc>
+   <canvas class="card" data-l-cena aria-label="Trajetória da bola com marcas a cada 0,2 s e sombras nos eixos"></canvas>
+   <div>
+    <div class="ctrl"><label>Ângulo <output data-l-o-ang>0°</output></label><input type="range" min="0" max="85" step="5" value="0" data-l-ang></div>
+    <div class="ctrl"><label>Velocidade inicial <output data-l-o-v0>10 m/s</output></label><input type="range" min="2" max="25" step="1" value="10" data-l-v0></div>
+    <div class="ctrl"><label>Altura <output data-l-o-h>10 m</output></label><input type="range" min="0" max="20" step="1" value="10" data-l-h></div>
+    <div class="btns"><button class="btn primary" data-l-play>▶ Lançar</button><button class="btn" data-l-reset>↺</button><button class="btn" data-l-solta>Bola solta junto</button></div>
+    <p class="pista-leitura" data-l-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Um movimento vira dois">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Um movimento vira dois</h2>
+  <div class="cols">
+   <div>
+    <p>Sem resistência do ar, o movimento da bola pode ser separado em <mark>dois movimentos independentes</mark>:</p>
+    <ul class="points">
+     <li class="frag"><strong>Horizontal</strong>: nada empurra nem freia a bola para o lado. É um <strong>MU</strong>.</li>
+     <li class="frag"><strong>Vertical</strong>: só a gravidade age. É uma <strong>queda livre</strong> (ou um lançamento vertical).</li>
+     <li class="frag">Os dois acontecem ao mesmo tempo, com o <strong>mesmo relógio</strong>: é o tempo de queda que manda no tempo de voo.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Lançamento horizontal</p>
+     <div class="formula">\(x = v_0\, t \qquad y = \dfrac{g\, t^2}{2}\)</div>
+     <dl class="legend"><div><dt>\(x\)</dt><dd>distância na horizontal, em m</dd></div><div><dt>\(y\)</dt><dd>quanto caiu, em m</dd></div></dl>
+     <p class="note frag">Use \(g = 10\ \text{m/s}^2\).</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Quem é lançado mais rápido para o lado demora mais para cair.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O tempo de queda só depende da <strong>altura</strong>. A velocidade para o lado muda só o <strong>alcance</strong>.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>A bola anda reto e depois cai, como nos desenhos animados.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela começa a cair <strong>no mesmo instante</strong> em que sai da mesa. A trajetória é uma curva (parábola) desde o início.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: lançamento horizontal">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A bola rola para fora da mesa</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma bola sai da beira de uma mesa de <strong>1,25 m</strong> de altura, a <strong>2,0 m/s</strong> na horizontal. Quanto tempo leva para cair e a que distância da mesa toca o chão?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Tempo (vertical):</strong> <span class='m'>\(1{,}25 = \dfrac{10\, t^2}{2} \Rightarrow t^2 = 0{,}25 \Rightarrow t = 0{,}5\ \text{s}\)</span></div></li>
+    <li class="frag card"><div><strong>Alcance (horizontal):</strong> <span class='m'>\(x = 2{,}0 \cdot 0{,}5 = 1{,}0\ \text{m}\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> cai em 0,5 s, a 1,0 m do pé da mesa.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: lançamento oblíquo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Lançamento oblíquo</h2>
+  <div class="cols">
+   <div>
+    <p>Quando a bola sai inclinada, decompomos \(v_0\) como nos vetores:</p>
+    <ul class="points">
+     <li class="frag">Horizontal: \(v_x = v_0 \cos\theta\), que <strong>não muda</strong> (MU).</li>
+     <li class="frag">Vertical: \(v_y = v_0 \operatorname{sen}\theta\), que diminui 10 m/s a cada segundo, zera no ponto mais alto e depois cresce para baixo.</li>
+     <li class="frag">No ponto mais alto, a velocidade <strong>não é zero</strong>: sobra a horizontal.</li>
+     <li class="frag">Saindo e chegando no mesmo nível, o maior alcance é com <strong>45°</strong>.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 290 220" role="img" aria-label="Parábola: velocidade horizontal constante, vertical para cima na saída e para baixo na chegada">
+ <defs><marker id="pv" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff4f3a"/></marker></defs>
+ <path d="M0 150H270" stroke="#111" stroke-width="5"/>
+ <path d="M20 150 Q130 -50 240 150" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="7 6"/>
+ <g stroke="#ff4f3a" stroke-width="5" marker-end="url(#pv)"><path d="M20 150h34"/><path d="M20 150v-50"/><path d="M130 50h34"/><path d="M240 150h34"/><path d="M240 150v50"/></g>
+ <circle cx="20" cy="150" r="7" fill="#111"/><circle cx="130" cy="50" r="7" fill="#111"/><circle cx="240" cy="150" r="7" fill="#111"/>
+ <g font-size="15" font-weight="800" fill="#ff4f3a"><text x="44" y="140">v<tspan font-size="11" dy="4">x</tspan></text><text x="28" y="96">v<tspan font-size="11" dy="4">y</tspan></text>
+ <text x="210" y="196">v<tspan font-size="11" dy="4">y</tspan></text></g>
+ <text x="98" y="34" font-size="15" font-weight="800">só v<tspan font-size="11" dy="4">x</tspan></text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>O chute de meta</h2>
+  <p>Uma bola sai do chão a 20 m/s, com 30° de inclinação (\(\operatorname{sen}30° = 0{,}50\)). Quanto tempo ela leva para chegar ao ponto mais alto?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(0{,}5\ \text{s}\)</button>
+    <button class="opt" data-correct><b>B</b> \(1{,}0\ \text{s}\)</button>
+    <button class="opt"><b>C</b> \(2{,}0\ \text{s}\)</button>
+    <button class="opt"><b>D</b> \(3{,}0\ \text{s}\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> \(v_y = 20 \cdot 0{,}50 = 10\ \text{m/s}\). Perdendo 10 m/s a cada segundo, zera em \(1{,}0\ \text{s}\). O voo todo dura 2,0 s e a altura máxima é \(\tfrac{10 \cdot 1^2}{2} = 5\ \text{m}\).</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>As duas chegam juntas</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> Na vertical, as duas bolas fazem a mesma queda livre: partem da mesma altura, com velocidade vertical zero. O empurrão só dá velocidade <strong>horizontal</strong>.</p>
+    <p class="frag">Teste em casa: com uma régua, empurre uma moeda para fora da mesa enquanto outra cai da beira. Você vai ouvir <mark>um só "tlim"</mark>.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 240 190" role="img" aria-label="Duas bolas saindo da mesa: uma solta e outra empurrada">
+ <rect x="10" y="60" width="110" height="14" fill="#c9b79c" stroke="#111" stroke-width="4"/><path d="M25 74V170M105 74V170" stroke="#111" stroke-width="6"/>
+ <path d="M0 172H240" stroke="#111" stroke-width="5"/>
+ <circle cx="112" cy="48" r="11" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M112 66v40" stroke="#111" stroke-width="3" stroke-dasharray="6 5"/>
+ <circle cx="96" cy="48" r="11" fill="#ff4f3a" stroke="#111" stroke-width="3"/><path d="M118 48 q60 4 90 110" fill="none" stroke="#ff4f3a" stroke-width="3" stroke-dasharray="6 5"/>
+ <text x="128" y="36" font-size="15" font-weight="800">empurrada</text><text x="128" y="96" font-size="15" font-weight="800">solta</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Independência</h3><p>Horizontal: MU. Vertical: queda livre. Mesmo tempo para os dois.</p></div>
+   <div class="card"><h3>Horizontal</h3><p>\(x = v_0 t\), \(y = g t^2/2\). Tempo de voo depende só da altura.</p></div>
+   <div class="card"><h3>Oblíquo</h3><p>\(v_x = v_0\cos\theta\) constante; \(v_y = v_0\operatorname{sen}\theta\) muda. Mesmo nível: alcance máximo a 45°.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Lançamento horizontal e oblíquo</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=27"></script>
+<script src="../../assets/js/sims/lancamento.js?v=27"></script>
+</body>
+</html>

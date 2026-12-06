@@ -77,7 +77,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/velocidade-aceleracao-vetoriais-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/velocidade-aceleracao-vetoriais-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/velocidade-aceleracao-vetoriais-quadro.pdf" } ] },
-     { titulo: "Lançamento horizontal e oblíquo", ref: "Vol. 1, cap. 9" } ]},
+     { titulo: "Lançamento horizontal e oblíquo", ref: "Vol. 1, cap. 9", aula: "aulas/1-serie/lancamentos.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/lancamentos-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/lancamentos-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/lancamentos-quadro.pdf" } ] } ]},
    { titulo: "Dinâmica", tri: "1º tri", topicos: [
      { titulo: "Força e as Leis de Newton", ref: "Vol. 1, cap. 11" },
      { titulo: "Peso, normal e força elástica", ref: "Vol. 1, cap. 11" },
