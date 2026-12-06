@@ -39,3 +39,7 @@ Sem fatos históricos na aula (a independência dos movimentos é apresentada se
 ## Força de atrito
 
 Sem fatos históricos. Coeficientes são valores escolares ilustrativos (μe = 0,4 e μc = 0,3 na simulação; μc = 0,7 para pneu em asfalto seco na lista, ordem de grandeza usual). A menção ao ABS é qualitativa: roda sem travar usa atrito estático, maior que o cinético.
+
+## Aplicações: blocos, polias e Máquina de Atwood
+
+A frase "a máquina foi usada para estudar a queda em câmera lenta" é geral e não cita datas: a máquina leva o nome de George Atwood, que a descreveu em "A Treatise on the Rectilinear Motion and Rotation of Bodies" (Cambridge, 1784) para demonstrar as leis de Newton (Caltech Archives; MacTutor, St Andrews). `atwood.js`: fio e polia ideais, sem atrito, g = 10 m/s².

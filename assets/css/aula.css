@@ -426,3 +426,12 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .forcas.com-graf canvas[data-f-cena]{height:clamp(180px,38vh,320px)}
 .forcas.com-graf canvas[data-f-graf]{height:clamp(110px,20vh,170px)}
 .forcas.com-graf .pista-leitura{flex-direction:row;flex-wrap:wrap;column-gap:.8em}
+
+/* ===== POLIAS (atwood.js) ===== */
+.atwood{display:grid;grid-template-columns:1.4fr 1fr;gap:1em;align-items:center}
+.atwood canvas{height:clamp(260px,56vh,440px)}
+.atwood .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+.atwood .ctrl{margin:.2em 0}
+.atwood .pista-leitura span{color:#111}
+.atwood .pista-leitura{display:flex;flex-direction:column;gap:.1em;font-size:.8em}
+@media (max-width:860px), (orientation:portrait){ .atwood{grid-template-columns:1fr} .atwood .pista-leitura{flex-direction:row;flex-wrap:wrap} }

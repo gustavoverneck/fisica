@@ -99,7 +99,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/forca-atrito-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/forca-atrito-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/forca-atrito-quadro.pdf" } ] },
-     { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11" } ]},
+     { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11", aula: "aulas/1-serie/aplicacoes-newton.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/aplicacoes-newton-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/aplicacoes-newton-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/aplicacoes-newton-quadro.pdf" } ] } ]},
    { titulo: "Energia", tri: "2º tri", topicos: [
      { titulo: "Trabalho de uma força", ref: "Vol. 1, cap. 14" },
      { titulo: "Energia cinética e energia potencial", ref: "Vol. 1, cap. 15" },
