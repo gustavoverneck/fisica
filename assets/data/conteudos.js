@@ -69,7 +69,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/graficos-mu-muv-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/graficos-mu-muv-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/graficos-mu-muv-quadro.pdf" } ] },
-     { titulo: "Vetores", ref: "Vol. 1, cap. 7" },
+     { titulo: "Vetores", ref: "Vol. 1, cap. 7", aula: "aulas/1-serie/vetores.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/vetores-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/vetores-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/vetores-quadro.pdf" } ] },
      { titulo: "Velocidade e aceleração vetoriais", ref: "Vol. 1, cap. 8" },
      { titulo: "Lançamento horizontal e oblíquo", ref: "Vol. 1, cap. 9" } ]},
    { titulo: "Dinâmica", tri: "1º tri", topicos: [

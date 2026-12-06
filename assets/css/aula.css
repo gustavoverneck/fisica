@@ -371,3 +371,8 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .graficos canvas.g-pista{height:clamp(70px,11vh,100px)}
 .graficos .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
 @media (max-width:860px), (orientation:portrait){ .graficos .g-trio{grid-template-columns:1fr} }
+
+/* ===== VETORES (vetores.js) ===== */
+.vetores{display:grid;gap:.5em}
+.vetores canvas{height:clamp(260px,52vh,420px);touch-action:none;cursor:grab}
+.vetores .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}

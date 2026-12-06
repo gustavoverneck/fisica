@@ -12,3 +12,7 @@ Cuidados didáticos: em `queda.js`, a resistência do ar é proporcional a v², 
 ## Gráficos do MU e do MUV
 
 Conteúdo conceitual (inclinação e área), sem fatos históricos. Em `graficos.js`, as cinco histórias usam valores escolares (por exemplo, freada de 12 m/s com a = −2 m/s²) e o intervalo de 6 s.
+
+## Vetores
+
+Conteúdo matemático, sem fatos históricos. Valores trigonométricos usados: cos 30° ≈ 0,87, sen 30° = 0,50, cos 60° = 0,50; e os valores escolares aproximados cos 37° = 0,80 e sen 37° = 0,60 (triângulo 3-4-5), informados no enunciado.
