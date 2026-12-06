@@ -32,15 +32,18 @@
  <p>Livro de referência: <em>Os Fundamentos da Física</em>, de Ramalho, Nicolau e Toledo (Editora Moderna), volumes 1, 2 e 3.</p>
 </div></footer>
 
-<script src="assets/data/conteudos.js?v=7"></script>
+<script src="assets/data/conteudos.js?v=8"></script>
 <script>
 (function(){
   const SECOES=[
-    {id:'aulas',     nome:'Aulas',      campos:['aula','aulas'],          rotulo:'▶ Abrir',   cls:'aula',  intro:'Slides interativos para usar em sala, com simulações e perguntas.'},
-    {id:'atividades',nome:'Atividades', campos:['atividade','atividades'],rotulo:'Baixar',    cls:'ativ',  intro:'Listas, roteiros e atividades para imprimir ou entregar.', lista:true},
-    {id:'questoes',  nome:'Questões',   campos:['questoes'],              rotulo:'Praticar',  cls:'quest', intro:'Banco de questões para estudar por conteúdo.', lista:true},
-    {id:'videos',    nome:'Vídeos',     campos:['video','videos'],        rotulo:'▶ Assistir',cls:'video', intro:'Vídeos para rever o conteúdo em casa.', lista:true}
+    {id:'aulas',     nome:'Aulas',             campos:['aula','aulas'], rotulo:'▶ Abrir', cls:'aula',
+     intro:'Slides interativos para usar em sala, com simulações e perguntas.'},
+    {id:'materiais', nome:'Materiais',         campos:['materiais','atividade','atividades','video','videos'], rotulo:'Abrir', cls:'ativ',
+     intro:'Listas de exercícios, roteiros, resumos e vídeos de cada tema.', lista:true},
+    {id:'questoes',  nome:'Banco de questões', campos:['questoes'], rotulo:'Praticar', cls:'quest',
+     intro:'Questões para estudar e praticar por conteúdo.', lista:true}
   ];
+  const ANTIGAS={atividades:'materiais',videos:'materiais'};
   const sec=document.getElementById('sections'), tabs=document.getElementById('tabs'),
         grid=document.getElementById('grid'), intro=document.getElementById('intro');
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -52,6 +55,7 @@
     return out;
   }
   const formato=u=>{const m=String(u).toLowerCase().match(/\.(pdf|docx?|html?|png|jpe?g)(?:$|[?#])/);
+    if(/youtu\.?be|vimeo/.test(String(u))) return 'Vídeo';
     return m?({htm:'Página',html:'Página',doc:'Word',docx:'Word',jpeg:'Imagem',jpg:'Imagem',png:'Imagem'}[m[1]]||m[1].toUpperCase()):(/^https?:/.test(u)?'Link':'');};
   let estado={secao:'aulas',serie:'1'};
   function render(){
@@ -75,7 +79,7 @@
             <ul class="res">${rs.map(r=>{const f=formato(r.url);
               return `<li><a class="res-link ${S.cls}" href="${esc(r.url)}"${/^https?:/.test(r.url)?' target="_blank" rel="noopener"':''}>
                 <span class="res-title">${esc(r.titulo||S.nome)}</span>
-                <span class="res-meta">${f?`<span class="fmt">${esc(f)}</span>`:''}<span class="go">${S.rotulo}</span></span></a></li>`;}).join('')}</ul></li>`;
+                <span class="res-meta">${f?`<span class="fmt">${esc(f)}</span>`:''}<span class="go">${f==='PDF'||f==='Word'?'Baixar':f==='Vídeo'?'▶ Assistir':S.rotulo}</span></span></a></li>`;}).join('')}</ul></li>`;
         }).join('')}</ul>
       </article>`).join('');
     try{history.replaceState(null,'','#'+S.id+'-'+serie.id);}catch(e){}
@@ -85,7 +89,7 @@
   sec.addEventListener('click',e=>{const b=e.target.closest('.section'); if(b){estado.secao=b.dataset.id;render();}});
   tabs.addEventListener('click',e=>{const b=e.target.closest('.tab'); if(b){estado.serie=b.dataset.id;render();}});
   const m=location.hash.match(/^#(\w+)-(\d)$/);
-  if(m){estado.secao=m[1];estado.serie=m[2];}
+  if(m){estado.secao=ANTIGAS[m[1]]||m[1];estado.serie=m[2];}
   render();
 })();
 </script>

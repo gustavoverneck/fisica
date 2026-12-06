@@ -12,12 +12,13 @@
 
    Para publicar material num tópico, acrescente:
      aula: "aulas/1-serie/arquivo.html"
-     atividades: [
+     materiais: [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/arquivo.pdf" },
-       { titulo: "Roteiro de experimento", url: "atividades/1-serie/outro.pdf" }
+       { titulo: "Roteiro de experimento", url: "atividades/1-serie/outro.pdf" },
+       { titulo: "Vídeo: ...", url: "https://www.youtube.com/..." }
      ]
      questoes: [ { titulo: "...", url: "..." } ]
-     videos:   [ { titulo: "...", url: "https://..." } ]
+   Abas do site: Aulas (aula), Materiais (materiais) e Banco de questões (questoes).
    Cada tema pode ter quantos recursos quiser em cada aba.
    Tópico sem o campo aparece como "em breve" naquela aba.
    ===================================================================== */
@@ -28,7 +29,7 @@ window.CONTEUDOS = [
      { titulo: "Modelos sobre a origem da Vida, da Terra e do Universo" },
      { titulo: "Fake news na ciência" } ]},
    { titulo: "Cinemática", tri: "1º tri", topicos: [
-     { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1", aula: "aulas/1-serie/notacao-cientifica.html", atividades: [
+     { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1", aula: "aulas/1-serie/notacao-cientifica.html", materiais: [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/notacao-cientifica-lista.pdf" } ] },
      { titulo: "Referencial, repouso e movimento", ref: "Vol. 1, cap. 2" },
      { titulo: "Velocidade média", ref: "Vol. 1, cap. 2" },
