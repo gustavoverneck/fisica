@@ -34,7 +34,7 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/origem-vida-terra-universo-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/origem-vida-terra-universo-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/origem-vida-terra-universo-quadro.pdf" },
-       { titulo: "Ficha da atividade em grupos: narrativas e modelos", url: "atividades/1-serie/origem-vida-terra-universo-ficha-grupos.pdf" } ] },
+       { titulo: "Ficha da atividade em grupos", url: "atividades/1-serie/origem-vida-terra-universo-ficha-grupos.pdf" } ] },
      { titulo: "Fake news na ciência", aula: "aulas/1-serie/fake-news-ciencia.html", materiais: [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/fake-news-ciencia-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/fake-news-ciencia-gabarito.pdf" },
@@ -45,7 +45,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/notacao-cientifica-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/notacao-cientifica-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/notacao-cientifica-quadro.pdf" } ] },
-     { titulo: "Referencial, repouso e movimento", ref: "Vol. 1, cap. 2" },
+     { titulo: "Referencial, repouso e movimento", ref: "Vol. 1, cap. 2", aula: "aulas/1-serie/referencial-repouso-movimento.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/referencial-repouso-movimento-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/referencial-repouso-movimento-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/referencial-repouso-movimento-quadro.pdf" } ] },
      { titulo: "Velocidade média", ref: "Vol. 1, cap. 2" },
      { titulo: "Movimento Uniforme", ref: "Vol. 1, cap. 3", aula: "aulas/1-serie/movimento-uniforme.html" },
      { titulo: "Aceleração e Movimento Uniformemente Variado", ref: "Vol. 1, cap. 4" },

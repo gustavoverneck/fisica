@@ -138,6 +138,7 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 | `mu-pista.js` | Carrinho em MU, marcas a cada segundo e gráfico s × t | `canvas#track`, `canvas#graph`, `input#in-s0`, `input#in-v`, `output#o-s0`, `output#o-v`, `#b-play`, `#b-reset`, `#r-t`, `#r-s`, `#eq` |
 | `potencias-de-10.js` | Régua de potências de 10 com 15 objetos reais | `canvas#ruler`, `input#in-obj`, `#b-menor`, `#b-maior`, `#s-nome`, `#s-valor`, `#s-og`, `#s-razao` |
 | `linha-do-tempo.js` | Linha do tempo clicável | `div.tl[data-tl]` + JSON |
+| `referencial.js` | A mesma queda vista de dois referenciais (calçada e ônibus) | `canvas#ref-canvas`, `#ref-chao`, `#ref-onibus`, `#ref-soltar`, `#ref-zerar`, `#ref-texto` |
 | `jogo-vf.js` | Jogo de verdadeiro ou falso em rodadas; cada resposta acrescenta um critério à lista "Como checar" | `div.vf[data-vf]` + JSON `[{"afirmacao","verdade","explicacao","criterio"}]` |
 | `calendario-cosmico.js` | História do Universo comprimida em um ano, com zoom em 31 de dezembro | `div.cc[data-cc][data-idade]` + JSON `[{"nome","anos","texto"}]` |
 
