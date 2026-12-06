@@ -113,6 +113,12 @@ Clicar numa alternativa a marca; ao revelar, a certa fica verde e a marcada erra
 ```
 Requer `assets/js/sims/linha-do-tempo.js`. `img` (opcional) é o nome de um SVG em `assets/img/ilustracoes/`.
 
+### Narrativas lado a lado
+`<div class="story">` com cartões `<div class="card"><h3>Povo</h3><p class="who">Onde vive</p><p>Texto.</p></div>`. Use para narrativas de origem e outras tradições, sempre com respeito e com fontes conferidas.
+
+### Tabela comparativa
+`<table class="compare">` com `<thead>` (colunas comparadas) e linhas `<tr class="frag"><th>Critério</th><td>…</td><td>…</td></tr>`, que aparecem uma a uma.
+
 ### Figuras
 Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com texto (`<figure class="fig"><svg class="illus">`).
 
@@ -129,6 +135,7 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 | `mu-pista.js` | Carrinho em MU, marcas a cada segundo e gráfico s × t | `canvas#track`, `canvas#graph`, `input#in-s0`, `input#in-v`, `output#o-s0`, `output#o-v`, `#b-play`, `#b-reset`, `#r-t`, `#r-s`, `#eq` |
 | `potencias-de-10.js` | Régua de potências de 10 com 15 objetos reais | `canvas#ruler`, `input#in-obj`, `#b-menor`, `#b-maior`, `#s-nome`, `#s-valor`, `#s-og`, `#s-razao` |
 | `linha-do-tempo.js` | Linha do tempo clicável | `div.tl[data-tl]` + JSON |
+| `calendario-cosmico.js` | História do Universo comprimida em um ano, com zoom em 31 de dezembro | `div.cc[data-cc][data-idade]` + JSON `[{"nome","anos","texto"}]` |
 
 ### Como escrever uma simulação nova
 

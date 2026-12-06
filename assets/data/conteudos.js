@@ -30,7 +30,11 @@ window.CONTEUDOS = [
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/ciencia-construcao-humana-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/ciencia-construcao-humana-quadro.pdf" },
        { titulo: "Ficha da atividade em grupos, com os cartões", url: "atividades/1-serie/ciencia-construcao-humana-ficha-grupos.pdf" } ] },
-     { titulo: "Modelos sobre a origem da Vida, da Terra e do Universo" },
+     { titulo: "Modelos sobre a origem da Vida, da Terra e do Universo", aula: "aulas/1-serie/origem-vida-terra-universo.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/origem-vida-terra-universo-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/origem-vida-terra-universo-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/origem-vida-terra-universo-quadro.pdf" },
+       { titulo: "Ficha da atividade em grupos: narrativas e modelos", url: "atividades/1-serie/origem-vida-terra-universo-ficha-grupos.pdf" } ] },
      { titulo: "Fake news na ciência" } ]},
    { titulo: "Cinemática", tri: "1º tri", topicos: [
      { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1", aula: "aulas/1-serie/notacao-cientifica.html", materiais: [

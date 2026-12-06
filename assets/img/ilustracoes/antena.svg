@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Antena captando radiação do espaço">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#1b2a6b"/>
+<g clip-path="url(#c)"><circle cx="20" cy="30" r="1.8" fill="#fff"/><circle cx="98" cy="24" r="1.8" fill="#fff"/><circle cx="104" cy="82" r="1.8" fill="#fff"/><circle cx="26" cy="92" r="1.8" fill="#fff"/><circle cx="84" cy="104" r="1.8" fill="#fff"/><circle cx="14" cy="62" r="1.8" fill="#fff"/><path d="M0 100H120V120H0z" fill="#11a36a" stroke="#111" stroke-width="4"/>
+<path d="M30 92L58 74L96 30L104 62L66 84L50 100Z" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M96 30L104 62" stroke="#111" stroke-width="5"/>
+<path d="M40 100V88M62 100V84" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><g stroke="#ffcc00" stroke-width="3" stroke-linecap="round" fill="none"><path d="M16 22q6 6 0 12"/><path d="M24 18q9 10 0 20"/></g></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

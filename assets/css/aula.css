@@ -241,3 +241,34 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .icon-sm{width:2.4em;height:2.4em;flex:none}
 .bignums .card > span:first-child{display:flex;align-items:center;gap:.6em}
 .problem .fig{margin:.6em 0}
+
+/* ===== CALENDÁRIO CÓSMICO ===== */
+.cc{display:grid;gap:.7em}
+.cc-row{display:grid;grid-template-columns:7em 1fr;align-items:center;gap:.8em}
+.cc-lbl{font-weight:800;font-size:.75em;text-transform:uppercase;letter-spacing:.04em}
+.cc-bar{position:relative;display:flex;height:3em;border:3px solid #111;border-radius:10px;background:#fff;box-shadow:4px 4px 0 #111}
+.cc-bar span{flex:1;border-right:2px solid #e2d3a8;font-size:.6em;font-weight:700;padding:.2em .3em;color:var(--muted);display:flex;align-items:flex-end}
+.cc-bar span:last-child{border-right:0}
+.cc-day{background:#1b2a6b}
+.cc-day span{color:#bfe3ff;border-color:#33448a}
+.cc-mk{position:absolute;top:38%;width:1.05em;height:1.05em;margin:-.52em 0 0 -.52em;border-radius:50%;border:3px solid #111;background:#fff;cursor:pointer;padding:0}
+.cc-mk.seen{background:var(--mark-bg)}
+.cc-mk.on{background:var(--accent2);transform:scale(1.4);z-index:2}
+.cc-card{padding:.8em 1.2em}
+.cc-card .cc-date{display:inline-block;font-family:var(--font-title);font-size:.9em;background:var(--accent);color:#fff;border:3px solid #111;border-radius:8px;padding:.1em .5em}
+.cc-card h3{font-family:var(--font-title);text-transform:uppercase;margin:.3em 0 0;font-size:1.2em}
+.cc-card .tl-where{color:var(--muted);font-size:.8em;font-weight:700;margin:0}
+.cc-card .tl-what{margin:.25em 0 0}
+.compare{width:100%;border-collapse:separate;border-spacing:0;border:3px solid #111;border-radius:12px;overflow:hidden;box-shadow:6px 6px 0 #111;background:#fff;font-size:.85em}
+.compare th,.compare td{padding:.5em .8em;text-align:left;vertical-align:top;border-bottom:2px solid #e2d3a8}
+.compare thead th{background:#111;color:#fff4d6;font-family:var(--font-title);text-transform:uppercase;font-size:.9em}
+.compare tbody th{background:#fff4d6;width:22%}
+.compare tr:last-child td,.compare tr:last-child th{border-bottom:0}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:1.2em}
+.story .card{padding:.9em 1.1em}
+.story h3{font-family:var(--font-title);text-transform:uppercase;margin:0 0 .3em;font-size:1em}
+.story .who{font-size:.75em;color:var(--muted);font-weight:700;margin:0 0 .4em}
+@media (max-width:860px), (orientation:portrait){
+  .story{grid-template-columns:1fr}
+  .cc-row{grid-template-columns:1fr;gap:.3em}
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Telescópio apontado para o céu">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#1b2a6b"/>
+<g clip-path="url(#c)"><circle cx="20" cy="30" r="1.8" fill="#fff"/><circle cx="98" cy="24" r="1.8" fill="#fff"/><circle cx="104" cy="82" r="1.8" fill="#fff"/><circle cx="26" cy="92" r="1.8" fill="#fff"/><circle cx="84" cy="104" r="1.8" fill="#fff"/><circle cx="14" cy="62" r="1.8" fill="#fff"/><path d="M0 104H120V120H0z" fill="#11a36a" stroke="#111" stroke-width="4"/>
+<g transform="rotate(-32 58 58)"><rect x="24" y="48" width="64" height="20" rx="4" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><rect x="86" y="44" width="12" height="28" rx="3" fill="#2d5bff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><rect x="16" y="52" width="10" height="12" rx="2" fill="#2d5bff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+<path d="M58 66L44 104M58 66L72 104M58 66V104" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

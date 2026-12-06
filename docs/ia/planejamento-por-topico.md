@@ -20,13 +20,14 @@ Construídos uma vez, cada um atende a várias aulas.
 | Campos e circuitos | Cargas com linhas de campo; circuitos com corrente animada | Eletrostática, eletrodinâmica, magnetismo, indução | A fazer |
 | Régua de potências de 10 | Objetos reais do próton ao universo | Notação científica, escalas da astronomia | Pronto (`potencias-de-10.js`) |
 | Linha do tempo | Eventos clicáveis com ilustração | História da ciência, modelos planetários, cosmologia | Pronto (`linha-do-tempo.js`) |
+| Calendário cósmico | A história do Universo comprimida em um ano, com zoom no último dia | Origem do Universo, evolução estelar, escalas de tempo geológico | Pronto (`calendario-cosmico.js`) |
 
 ## 1ª série · História e Filosofia da Ciência
 
 | Tópico | Abordagem | Erros comuns | Visual e interação |
 | --- | --- | --- | --- |
 | A ciência como construção humana (**pronta**) | Desenhar um cientista; linha do tempo com vários povos; o caso de Plutão | Ciência como lista de verdades prontas; cientista como gênio isolado | Linha do tempo ilustrada; ciclo da ciência; Plutão em escala |
-| Origem da Vida, da Terra e do Universo | Comparar explicações de culturas diferentes, incluindo indígenas e afro-brasileiras, e o que a ciência pede como evidência | Confundir mito com hipótese; achar que teoria é "palpite" | Quadro comparativo: explicação, de onde vem, como se testa |
+| Origem da Vida, da Terra e do Universo (**pronta**) | Narrativas iorubá e Guarani Mbyá com respeito; comparação com modelos; Big Bang, formação da Terra, Redi e Pasteur; calendário cósmico | Confundir narrativa com hipótese; achar que a ciência já sabe tudo sobre a origem da vida; Big Bang como explosão num ponto | Tabela comparativa; balão em expansão; linha do tempo do Big Bang; disco de poeira; frasco de Pasteur; calendário cósmico |
 | Fake news na ciência | Analisar manchetes e checar fontes em grupo | Acreditar no que tem aparência científica | Jogo "verdadeiro ou falso" com critérios revelados a cada rodada |
 
 ## 1ª série · Cinemática
