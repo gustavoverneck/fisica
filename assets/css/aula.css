@@ -207,16 +207,18 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .tl-dot.on i{background:var(--accent2);transform:scale(1.35)}
 .tl-dot.seen i{background:var(--mark-bg)}
 .tl-dot:focus-visible i{outline:3px solid var(--accent);outline-offset:3px}
-.tl-card{padding:1em 1.3em;display:grid;grid-template-columns:auto 1fr;gap:.2em 1.2em;align-items:start}
-.tl-card .tl-when{grid-row:span 3;font-family:var(--font-title);font-size:1.25em;background:var(--accent);color:#fff;border:3px solid #111;border-radius:10px;padding:.3em .6em;text-align:center;max-width:7em;line-height:1.1}
-.tl-card h3{font-family:var(--font-title);text-transform:uppercase;margin:0;font-size:1.2em;line-height:1.1}
+.tl-card{padding:1em 1.3em;display:grid;grid-template-columns:1fr;gap:.3em 1.3em;align-items:center}
+.tl-card.has-img{grid-template-columns:auto 1fr}
+.tl-img{width:7.5em;height:7.5em;display:block}
+.tl-body{display:flex;flex-direction:column;gap:.15em}
+.tl-card .tl-when{align-self:flex-start;font-family:var(--font-title);font-size:.85em;background:var(--accent);color:#fff;border:3px solid #111;border-radius:8px;padding:.1em .5em;line-height:1.2}
+.tl-card h3{font-family:var(--font-title);text-transform:uppercase;margin:.15em 0 0;font-size:1.25em;line-height:1.1}
 .tl-card .tl-where{color:var(--muted);font-size:.8em;font-weight:700;margin:0}
-.tl-card .tl-what{margin:.3em 0 0}
-.tl-card .tl-why{grid-column:1/-1;margin:.5em 0 0;padding:.4em .7em;background:var(--mark-bg);border-radius:8px;font-weight:700;font-size:.9em}
+.tl-card .tl-what{margin:.25em 0 0}
+.tl-card .tl-why{grid-column:1/-1;margin:.4em 0 0;padding:.4em .7em;background:var(--mark-bg);border-radius:8px;font-weight:700;font-size:.9em}
 .tl-nav{display:flex;gap:.6em;justify-content:flex-end}
 @media (max-width:860px), (orientation:portrait){
-  .tl-card{grid-template-columns:1fr}
-  .tl-card .tl-when{grid-row:auto;max-width:none;justify-self:start}
+  .tl-img{width:5em;height:5em}
   .tl-dot{min-width:3.4em}
 }
 
@@ -228,3 +230,10 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .cycle .arc{fill:none;stroke:#111;stroke-width:3}
 .cycle .center{font-family:var(--font-title);font-size:28px;text-transform:uppercase}
 .cycle .frag{transform:none}
+
+/* ===== ILUSTRAÇÕES ===== */
+.illus{display:block;width:100%;height:auto}
+.illus text{font-family:var(--font-body);font-weight:700;fill:#111}
+.illus .t-big{font-family:var(--font-title);text-transform:uppercase}
+.fig{margin:0}
+.fig figcaption{font-size:.7em;color:var(--muted);margin-top:.3em}

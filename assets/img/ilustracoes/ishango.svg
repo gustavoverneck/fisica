@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Osso com riscos de contagem">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#ffcc00"/>
+<g clip-path="url(#c)"><path d="M26 60 q-12 -8 -2 -16 q10 -6 16 4 h40 q6 -10 16 -4 q10 8 -2 16 q12 8 2 16 q-10 6 -16 -4 h-40 q-6 10 -16 4 q-10 -8 2 -16z" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g stroke="#111" stroke-width="3" stroke-linecap="round"><path d="M46 53v14M51 53v14M56 53v14"/><path d="M64 53v14M68 53v14M72 53v14M76 53v14"/></g></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

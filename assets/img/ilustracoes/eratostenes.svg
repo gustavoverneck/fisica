@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Varetas e sombras do Sol sobre a Terra curva">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#bfe3ff"/>
+<g clip-path="url(#c)"><circle cx="60" cy="190" r="110" fill="#11a36a" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="32" cy="34" r="12" fill="#ffcc00" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g stroke="#ff7a1a" stroke-width="3.5" stroke-dasharray="5 4"><path d="M60 14V54"/><path d="M99.6 14V60"/></g>
+<path d="M60 80V54" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M92 84.8L99.6 59.9" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 84.8L99.6 87.4" stroke="#111" stroke-width="7" stroke-linecap="round"/></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

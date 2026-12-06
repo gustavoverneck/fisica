@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Raios cósmicos chegando a uma montanha">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#bfe3ff"/>
+<g clip-path="url(#c)"><path d="M-4 112L40 50L56 68L78 36L124 112Z" fill="#8a826f" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68 50L78 36L88 50L82 47L78 52L73 47Z" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+<g stroke="#ff4f3a" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 5"><path d="M22 4L46 46"/><path d="M62 0L72 30"/><path d="M110 8L90 40"/></g>
+<g fill="#ffcc00" stroke="#111" stroke-width="2"><circle cx="46" cy="46" r="4"/><circle cx="72" cy="30" r="4"/><circle cx="90" cy="40" r="4"/></g></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>
