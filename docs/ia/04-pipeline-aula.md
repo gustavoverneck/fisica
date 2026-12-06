@@ -18,10 +18,12 @@ Escreva em poucas linhas:
 - [ ] Duas concepções alternativas a enfrentar.
 - [ ] Simulação ou ilustração principal.
 - [ ] Exemplo resolvido e pergunta conceitual.
+- [ ] **Dimensionar:** some os tempos dos slides e confira a cobertura do currículo (`01-didatica.md`, seção "Dimensionar"). Se passar de 50 minutos ou de duas ideias novas com fórmula, divida em partes.
 
 ## 3. Escrever os slides
 
-- [ ] `cp aulas/modelo-de-aula.html aulas/<serie>/<slug>.html` e ajuste os caminhos para `../../`.
+- [ ] Caminho recomendado: descreva os slides em `aulas/fontes/<slug_com_underline>.py` (exemplo: `aulas/fontes/queda_livre.py`) com as funções `capa`, `previsao`, `conceito`, `mitos`, `exemplo`, `pergunta`, `sintese` e `livre`, e rode `python3 ferramentas/montar_aula.py aulas/fontes/<arquivo>.py`. O montador cria o HTML com o esqueleto, a navegação e as versões certas.
+- [ ] Caminho alternativo: `cp aulas/modelo-de-aula.html aulas/<serie>/<slug>.html`, ajuste os caminhos para `../../` e escreva o HTML.
 - [ ] Siga o roteiro de 50 minutos de `01-didatica.md` (8 a 13 slides).
 - [ ] Use os componentes de `03-componentes.md`. Não invente classes CSS se já existe uma; se precisar de estilo novo e reutilizável, acrescente em `assets/css/aula.css`, na seção certa, com comentário.
 - [ ] Título da página (`<title>`), barra inferior (`.tag`) e capa com o nome do tema.
@@ -43,9 +45,12 @@ Escreva em poucas linhas:
 
 - [ ] `python3 ferramentas/testar_aula.py aulas/<serie>/<slug>.html --fotos /tmp/fotos`
 - [ ] Resultado precisa ser "tudo certo": sem erro de JavaScript, sem erro de LaTeX, sem pedido à internet e nenhum slide rolando no projetor.
+- [ ] Leia a **duração estimada** que o teste mostra. Acima de 50 minutos, corte ou divida em partes.
 - [ ] Olhe as capturas de cada slide (projetor e celular): nada cortado, sobreposto ou pequeno demais.
 
 ## 7. Revisar
+
+- [ ] Registre as fontes usadas para conferir fatos e os cuidados didáticos (simplificações do modelo, parâmetros que não são dados reais) em `docs/ia/fontes-<unidade>.md`.
 
 - [ ] Passe pela lista de `08-checklist-revisao.md`.
 

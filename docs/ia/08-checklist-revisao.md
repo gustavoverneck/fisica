@@ -5,12 +5,14 @@ Antes de dar uma aula por pronta, confira cada item.
 ## Conteúdo
 - [ ] Física correta; toda conta conferida rodando o cálculo.
 - [ ] Unidades em todas as grandezas; vírgula decimal; notação científica com ×.
-- [ ] Datas, nomes e números históricos verificados em fonte confiável.
+- [ ] Datas, nomes e números históricos verificados em fonte confiável e registrados em `docs/ia/fontes-<unidade>.md`.
 - [ ] Códigos de habilidade copiados de `06-curriculo.md`, da série e do trimestre certos.
 - [ ] Pelo menos duas concepções alternativas enfrentadas.
 - [ ] Texto e questões originais (nada copiado de livros ou sites).
 
 ## Didática
+- [ ] Cabe em 50 minutos (duração estimada pelo teste) e tem no máximo duas ideias novas com fórmula; se não, foi dividida em partes.
+- [ ] Cobre os objetos do currículo do tópico, ou diz para onde foi o que ficou de fora (comentário no topo do HTML).
 - [ ] Abre com fenômeno ou pergunta, com previsão da turma.
 - [ ] A fórmula vem depois da ideia, com cada símbolo explicado.
 - [ ] Exemplo resolvido em passos curtos.

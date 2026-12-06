@@ -17,6 +17,35 @@ Cada aula parte de um fenômeno que a turma tenta prever, e só depois chega à 
 
 Uma aula tem em geral de 8 a 13 slides. Não é preciso usar todas as etapas em toda aula: aulas de História da Ciência, por exemplo, trocam a simulação por uma linha do tempo e uma atividade em grupo.
 
+## Dimensionar: uma aula ou mais?
+
+Antes de escrever, e de novo antes de publicar, confira se o tema **cabe** em 50 minutos e se está **completo**.
+
+**Está longo demais se** qualquer um destes for verdade:
+
+- a soma dos tempos abaixo passa de 50 minutos;
+- tem mais de 13 slides;
+- apresenta mais de **duas ideias novas com fórmula** (por exemplo: 1ª e 2ª leis de Newton já são duas; a 3ª lei vai para outra aula);
+- precisa de mais de uma simulação longa ou de uma simulação e uma atividade em grupo.
+
+| Tipo de slide | Tempo de referência |
+| --- | --- |
+| Capa | 1 min |
+| Previsão, "muita gente pensa que", conceito simples | 3 a 5 min |
+| Simulação ou demonstração | 8 a 10 min |
+| Exemplo resolvido | 6 a 8 min |
+| Pergunta para a turma (votar, discutir, votar de novo) | 5 min |
+| Atividade em grupo | 15 min |
+| Síntese | 2 min |
+
+`ferramentas/testar_aula.py` mostra uma estimativa de duração: entre 51 e 60 minutos é aviso (corte um slide ou confira); acima de 60 minutos, ou mais de 14 slides, o teste reprova e a aula deve ser dividida.
+
+**Está completo se** cobre todos os objetos de conhecimento do currículo para o tópico (`06-curriculo.md`) e tudo o que está na linha do tópico em `planejamento-por-topico.md`. O que ficar de fora precisa ter destino: outra aula (diga qual) ou os materiais. Anote a cobertura num comentário no topo do HTML da aula.
+
+**Quando dividir:** cada parte é uma aula completa de 50 minutos, com previsão, síntese e pergunta própria. A parte 2 abre retomando a parte 1 em um slide. Use os arquivos `<slug>-parte-1.html`, `<slug>-parte-2.html`; os materiais (lista, gabarito, quadro) podem ser únicos para o tópico, com a lista cobrindo as partes em ordem. `ferramentas/registrar_topico.py` reconhece as partes sozinho.
+
+**Quando juntar:** se um tópico rende menos de 25 minutos, junte com o seguinte numa mesma aula, desde que continue cabendo.
+
 ## Princípios
 
 - **Prever, observar, explicar:** a previsão errada é o melhor momento da aula. O aluno se compromete com uma resposta e depois reconcilia o que viu. Quando possível, volte à previsão no fim da aula e resolva-a com o conteúdo aprendido.
