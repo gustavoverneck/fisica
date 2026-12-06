@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/aplicacoes_newton.py
+  (edite a fonte e monte de novo).
+  Cobertura: Aplicações das Leis de Newton (EM13CNT303FISa/ES, EM13CNT205FISb/ES): método de isolar os corpos
+e desenhar as forças; blocos encostados (força de contato); fio e polia ideais (tração); bloco na mesa
+puxado por bloco pendurado; Máquina de Atwood, a = (m2 − m1)g/(m1 + m2). Sem atrito, g = 10 m/s².
+Pré-requisitos: Leis de Newton; Peso, normal e força elástica.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplicações: blocos, polias e Máquina de Atwood · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=32">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Dinâmica</p>
+  <h1>Blocos, polias e<br>Máquina de Atwood</h1>
+  <p class="lead">Juntando tudo: forças, Newton e um método.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Soltos na polia, o bloco de 3 kg desce com aceleração:</h2>
+  <p><span style="display:block;max-width:170px"><svg class="illus" viewBox="0 0 200 200" role="img" aria-label="Máquina de Atwood com blocos de 2 kg e 3 kg">
+ <path d="M100 0v30" stroke="#555" stroke-width="8"/><circle cx="100" cy="40" r="28" fill="#ccc" stroke="#111" stroke-width="4"/>
+ <path d="M72 40v80M128 40v50" stroke="#111" stroke-width="3"/>
+ <rect x="52" y="120" width="40" height="40" fill="#9fd4ff" stroke="#111" stroke-width="4"/><rect x="104" y="90" width="48" height="48" fill="#ffb3a8" stroke="#111" stroke-width="4"/>
+ <text x="56" y="146" font-size="16" font-weight="800">2 kg</text><text x="110" y="120" font-size="16" font-weight="800">3 kg</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Igual a g (10 m/s²), como em queda livre.</button>
+    <button class="opt" data-correct><b>B</b> Menor que g.</button>
+    <button class="opt"><b>C</b> Maior que g.</button>
+    <button class="opt"><b>D</b> Zero: fica parado.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Um método para qualquer problema">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Um método para qualquer problema</h2>
+  <div class="cols">
+   <div>
+    <p>Problemas com vários corpos ficam simples se você seguir <mark>sempre os mesmos passos</mark>:</p>
+    <ul class="points">
+     <li class="frag"><strong>1.</strong> Separe cada corpo e desenhe <strong>todas</strong> as forças nele (peso, normal, tração, contato…).</li>
+     <li class="frag"><strong>2.</strong> Escolha o sentido do movimento como positivo e escreva \(F_R = m \cdot a\) para cada corpo.</li>
+     <li class="frag"><strong>3.</strong> Corpos ligados por fio esticado têm a <strong>mesma aceleração</strong>.</li>
+     <li class="frag"><strong>Fio e polia ideais</strong>: o fio puxa as duas pontas com a mesma <strong>tração</strong> \(T\); a polia só muda a direção.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 230 190" role="img" aria-label="Diagrama de forças de um bloco isolado"><rect x="75" y="70" width="80" height="60" fill="#ffd23f" stroke="#111" stroke-width="4"/><g stroke="#111" stroke-width="5"><path d="M115 100v70"/><path d="M115 100V30"/><path d="M155 100h55"/><path d="M75 100H25"/></g><path d="M115 182l-8-14h16zM115 18l-8 14h16zM222 100l-14-8v16zM13 100l14-8v16z"/><g font-size="17" font-weight="800"><text x="122" y="168">P</text><text x="122" y="30">N</text><text x="186" y="90">T</text><text x="14" y="90">F</text></g><text x="40" y="60" font-size="13" font-weight="700">corpo isolado</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: blocos encostados">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Dois blocos encostados</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Num piso sem atrito, você empurra com <strong>20 N</strong> o bloco A (<strong>2 kg</strong>), que empurra o bloco B (<strong>3 kg</strong>). Qual a aceleração e a força que A faz em B?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Os dois juntos:</strong> <span class='m'>\(a = \dfrac{20}{2 + 3} = 4{,}0\ \text{m/s}^2\)</span></div></li>
+    <li class="frag card"><div><strong>Só o bloco B:</strong> a única força horizontal nele é a de A: \(F_{AB} = m_B \cdot a\)</div></li>
+    <li class="frag card"><div><strong>Força de contato:</strong> <span class='m'>\(F_{AB} = 3 \cdot 4{,}0 = 12\ \text{N}\)</span></div></li>
+    <li class="frag card final"><div><strong>Conferindo em A:</strong> \(20 - 12 = 8 = 2 \cdot 4{,}0\) ✓</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: Atwood e mesa com polia">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Polias</h2>
+  <div class="atwood" data-atwood>
+   <canvas class="card" data-w-cena aria-label="Blocos ligados por um fio que passa por uma polia, com as forças"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-w-modo="atwood">Máquina de Atwood</button><button class="btn" data-w-modo="mesa">Mesa e polia</button></div>
+    <div class="ctrl"><label>Massa do bloco 1 (azul) <output data-w-o-m1>2 kg</output></label><input type="range" min="1" max="8" step="1" value="2" data-w-m1></div>
+    <div class="ctrl"><label>Massa do bloco 2 (vermelho) <output data-w-o-m2>3 kg</output></label><input type="range" min="1" max="8" step="1" value="3" data-w-m2></div>
+    <div class="btns"><button class="btn primary" data-w-solta>▶ Soltar</button><button class="btn" data-w-reset>↺</button></div>
+    <p class="pista-leitura" data-w-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Máquina de Atwood">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Máquina de Atwood</h2>
+  <div class="cols">
+   <div>
+    <p>Dois blocos pendurados num fio que passa por uma polia. O mais pesado desce, o mais leve sobe, <mark>com a mesma aceleração</mark>.</p>
+    <ul class="points">
+     <li class="frag">Bloco que desce: \(P_2 - T = m_2 \cdot a\).</li>
+     <li class="frag">Bloco que sobe: \(T - P_1 = m_1 \cdot a\).</li>
+     <li class="frag">Somando as duas, a tração some:</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Aceleração na Atwood</p>
+     <div class="formula">\(a = \dfrac{(m_2 - m_1)\, g}{m_1 + m_2}\)</div>
+     <dl class="legend"><div><dt>\(m_2\)</dt><dd>massa maior (desce)</dd></div><div><dt>\(m_1\)</dt><dd>massa menor (sobe)</dd></div></dl>
+     <p class="note frag">Massas iguais: \(a = 0\). Atenção: acelerando, a tração não é igual a nenhum dos pesos.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: Máquina de Atwood">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A Atwood da aposta</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Blocos de <strong>2 kg</strong> e <strong>3 kg</strong> (\(g = 10\ \text{m/s}^2\)). Calcule a aceleração e a tração.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Aceleração:</strong> <span class='m'>\(a = \dfrac{(3 - 2) \cdot 10}{2 + 3} = 2{,}0\ \text{m/s}^2\)</span></div></li>
+    <li class="frag card"><div><strong>Tração (no bloco que sobe):</strong> <span class='m'>\(T - 20 = 2 \cdot 2{,}0 \Rightarrow T = 24\ \text{N}\)</span></div></li>
+    <li class="frag card final"><div><strong>Conferindo (no que desce):</strong> \(30 - 24 = 6 = 3 \cdot 2{,}0\) ✓</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Bloco na mesa</h2>
+  <p>Um bloco de 4 kg está numa mesa sem atrito, preso por um fio que passa por uma polia na borda a um bloco pendurado de 1 kg. Qual é a aceleração?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(10\ \text{m/s}^2\)</button>
+    <button class="opt"><b>B</b> \(2{,}5\ \text{m/s}^2\)</button>
+    <button class="opt" data-correct><b>C</b> \(2{,}0\ \text{m/s}^2\)</button>
+    <button class="opt"><b>D</b> \(0{,}5\ \text{m/s}^2\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> Só o peso do bloco pendurado puxa o conjunto: \(a = \dfrac{1 \cdot 10}{4 + 1} = 2{,}0\ \text{m/s}^2\). A tração vale \(T = 4 \cdot 2{,}0 = 8\ \text{N}\), menor que o peso de 10 N.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Menor que g</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> O bloco de 3 kg não cai livre: o fio o segura com 24 N. A resultante nele é só \(30 - 24 = 6\ \text{N}\), e \(a = 2{,}0\ \text{m/s}^2\).</p>
+    <p class="frag">Por isso a máquina foi usada para estudar a queda em <mark>câmera lenta</mark>: com massas quase iguais, a aceleração fica pequena e fácil de medir.</p>
+   </div><div style="max-width:200px"><svg class="illus" viewBox="0 0 200 200" role="img" aria-label="Máquina de Atwood com blocos de 2 kg e 3 kg">
+ <path d="M100 0v30" stroke="#555" stroke-width="8"/><circle cx="100" cy="40" r="28" fill="#ccc" stroke="#111" stroke-width="4"/>
+ <path d="M72 40v80M128 40v50" stroke="#111" stroke-width="3"/>
+ <rect x="52" y="120" width="40" height="40" fill="#9fd4ff" stroke="#111" stroke-width="4"/><rect x="104" y="90" width="48" height="48" fill="#ffb3a8" stroke="#111" stroke-width="4"/>
+ <text x="56" y="146" font-size="16" font-weight="800">2 kg</text><text x="110" y="120" font-size="16" font-weight="800">3 kg</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Método</h3><p>Isole cada corpo, desenhe as forças, aplique \(F_R = m a\) a cada um.</p></div>
+   <div class="card"><h3>Fio ideal</h3><p>Mesma tração nas pontas e mesma aceleração nos corpos ligados.</p></div>
+   <div class="card"><h3>Atwood</h3><p>\(a = (m_2 - m_1) g / (m_1 + m_2)\). Massas iguais: \(a = 0\).</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Aplicações: blocos, polias e Máquina de Atwood</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=32"></script>
+<script src="../../assets/js/sims/atwood.js?v=32"></script>
+</body>
+</html>

@@ -8,7 +8,7 @@ Uso:
 Exemplo:
   python3 ferramentas/registrar_topico.py "Velocidade média" velocidade-media 1-serie
 
-Usa aulas/<serie>/<slug>.html (se existir) e os PDFs atividades/<serie>/<slug>-*.pdf
+Usa aulas/<serie>/<slug>.html (ou as partes <slug>-parte-1.html, -parte-2.html...) e os PDFs atividades/<serie>/<slug>-*.pdf
 (lista, gabarito, quadro, ficha-grupos e outros). Se o tópico já tiver aula ou
 materiais, eles são substituídos. Lembre de rodar ferramentas/atualizar_versao.py.
 """
@@ -28,7 +28,16 @@ def main():
     ref = re.search(r'ref: "[^"]*"', bloco)
     partes = [f'titulo: "{titulo}"'] + ([ref.group(0)] if ref else [])
     aula = RAIZ / 'aulas' / serie / f'{slug}.html'
+    partes_aula = sorted((RAIZ / 'aulas' / serie).glob(f'{slug}-parte-*.html'), key=lambda p: int(re.findall(r'(\d+)$', p.stem)[0]))
     if aula.exists(): partes.append(f'aula: "aulas/{serie}/{slug}.html"')
+    elif partes_aula:
+        itens_a = []
+        for k, pa in enumerate(partes_aula, 1):
+            tit = re.search(r'<title>(.*?) ·', pa.read_text(encoding='utf-8'))
+            nome = f'Parte {k}: ' + (tit.group(1).split(': ',1)[-1] if tit else '')
+            itens_a.append(f'{{ titulo: "{nome}", url: "aulas/{serie}/{pa.name}" }}')
+        partes.append('aulas: [\n       ' + ',\n       '.join(itens_a) + ' ]')
+        aula = partes_aula[0]
     pdfs = sorted((RAIZ / 'atividades' / serie).glob(f'{slug}-*.pdf'))
     def chave(p):
         tipo = p.stem[len(slug) + 1:]

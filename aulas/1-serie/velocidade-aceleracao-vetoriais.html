@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/velocidade_aceleracao_vetoriais.py
+  (edite a fonte e monte de novo).
+  Cobertura: Velocidade média vetorial (deslocamento ÷ tempo) comparada à escalar; velocidade vetorial
+tangente à trajetória; aceleração que muda o módulo (tangencial) e a que muda a direção (centrípeta,
+a = v²/R) (EM13CNT204FISa/ES, EM13CNT301FISa/ES, EM13CNT205FISb/ES). Pré-requisito: Vetores.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velocidade e aceleração vetoriais · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=32">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Cinemática</p>
+  <h1>Velocidade e<br>aceleração vetoriais</h1>
+  <p class="lead">Fazer a curva também é acelerar.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204FISa/ES · EM13CNT301FISa/ES · EM13CNT205FISb/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Na rotatória, o velocímetro fica parado em 30 km/h. O carro está acelerando?</h2>
+  <p><span style="display:block;max-width:150px"><svg class="illus" viewBox="0 0 220 200" role="img" aria-label="Carro fazendo a curva numa rotatória">
+ <circle cx="110" cy="100" r="70" fill="none" stroke="#555" stroke-width="30"/><circle cx="110" cy="100" r="70" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/>
+ <circle cx="110" cy="100" r="40" fill="#7ccf6a" stroke="#111" stroke-width="4"/>
+ <rect x="166" y="86" width="28" height="18" rx="3" fill="#ffd23f" stroke="#111" stroke-width="3" transform="rotate(-90 180 95)"/>
+ <path d="M180 80V36" stroke="#ff4f3a" stroke-width="6"/><path d="M180 24l-9 14h18z" fill="#ff4f3a"/>
+ <text x="188" y="44" font-size="20" font-weight="800" fill="#ff4f3a">v</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Não: a velocidade não muda.</button>
+    <button class="opt" data-correct><b>B</b> Sim: a direção da velocidade muda.</button>
+    <button class="opt"><b>C</b> Só se frear.</button>
+    <button class="opt"><b>D</b> Só na reta.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Velocidade média vetorial">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Velocidade média vetorial</h2>
+  <div class="cols">
+   <div>
+    <p>Até agora usamos a velocidade média <strong>escalar</strong>: distância percorrida ÷ tempo. A vetorial usa o <mark>deslocamento</mark>: a seta do ponto de partida ao ponto de chegada.</p>
+    <ul class="points">
+     <li class="frag">Numa reta, sem voltar, as duas dão o mesmo valor.</li>
+     <li class="frag">Numa curva, o deslocamento é menor que o caminho.</li>
+     <li class="frag">Numa volta completa, o deslocamento é <strong>zero</strong>: a velocidade média vetorial também.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Velocidade média vetorial</p>
+     <div class="formula">\(\vec v_m = \dfrac{\Delta \vec r}{\Delta t}\)</div>
+     <dl class="legend"><div><dt>\(\Delta \vec r\)</dt><dd>deslocamento (vetor), em m</dd></div><div><dt>\(\Delta t\)</dt><dd>intervalo de tempo, em s</dd></div></dl>
+     <p class="note frag">A direção e o sentido de \(\vec v_m\) são os do deslocamento.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: velocidade e aceleração na curva">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Um carro na pista circular</h2>
+  <div class="curva" data-curva>
+   <canvas class="card" data-c-cena aria-label="Carro numa pista circular com setas de velocidade, aceleração e deslocamento"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-c-modo="constante">Módulo constante</button><button class="btn" data-c-modo="acelerando">Acelerando</button></div>
+    <div class="ctrl"><label>Rapidez inicial <output data-c-o-v>10 m/s</output></label><input type="range" min="5" max="20" step="1" value="10" data-c-v></div>
+    <div class="btns"><button class="btn primary" data-c-play>▶ Iniciar</button><button class="btn" data-c-reset>↺</button></div>
+    <p class="pista-leitura" data-c-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="A velocidade é tangente à trajetória">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A velocidade é tangente à trajetória</h2>
+  <div class="cols">
+   <div>
+    <p>Em cada instante, a velocidade aponta para onde o corpo <mark>iria</mark> se a pista acabasse ali: tangente à curva.</p>
+    <ul class="points">
+     <li class="frag">Mudar o <strong>módulo</strong> (acelerar ou frear) exige aceleração.</li>
+     <li class="frag">Mudar a <strong>direção</strong> (fazer a curva) também exige aceleração, apontando para o centro da curva: a <strong>centrípeta</strong>.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Aceleração centrípeta</p>
+     <div class="formula">\(a_{cp} = \dfrac{v^2}{R}\)</div>
+     <dl class="legend"><div><dt>\(v\)</dt><dd>módulo da velocidade, em m/s</dd></div><div><dt>\(R\)</dt><dd>raio da curva, em m</dd></div></dl>
+     <p class="note frag">Dobrar a rapidez quadruplica a aceleração na curva.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Velocímetro parado no mesmo número = sem aceleração.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O velocímetro mostra só o <strong>módulo</strong>. Na curva, a direção muda: há aceleração centrípeta.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Na curva, o carro é jogado para fora.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Sem nada segurando, ele seguiria <strong>reto, pela tangente</strong>. A sensação de ser jogado para fora é o seu corpo tentando seguir reto.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: escalar × vetorial">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A volta no quarteirão da escola</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um aluno dá uma volta completa num quarteirão quadrado de <strong>100 m</strong> de lado em <strong>200 s</strong>, voltando ao portão.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Distância:</strong> \(4 \cdot 100 = 400\ \text{m}\)</div></li>
+    <li class="frag card"><div><strong>Média escalar:</strong> \(400 \div 200 = 2{,}0\ \text{m/s}\)</div></li>
+    <li class="frag card"><div><strong>Deslocamento:</strong> voltou ao portão: \(\Delta \vec r = \vec 0\)</div></li>
+    <li class="frag card final"><div><strong>Média vetorial:</strong> \(0 \div 200 = 0\): terminou onde começou.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Quanto acelera na curva?</h2>
+  <p>Um carro faz uma curva de raio 40 m a 20 m/s, com velocímetro constante. Qual é a aceleração centrípeta?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(0\)</button>
+    <button class="opt"><b>B</b> \(0{,}5\ \text{m/s}^2\)</button>
+    <button class="opt" data-correct><b>C</b> \(10\ \text{m/s}^2\)</button>
+    <button class="opt"><b>D</b> \(800\ \text{m/s}^2\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> \(a_{cp} = \dfrac{v^2}{R} = \dfrac{20^2}{40} = \dfrac{400}{40} = 10\ \text{m/s}^2\). Mesmo com o velocímetro parado, há aceleração.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Sim, ele está acelerando</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Aceleração é qualquer mudança no <strong>vetor</strong> velocidade. Na rotatória, o módulo fica em 30 km/h, mas a direção muda o tempo todo.</p>
+    <p class="frag">É o atrito dos pneus com o chão que faz essa aceleração para o centro. Em pista molhada, o atrito pode não bastar, e o carro <mark>sai pela tangente</mark>.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 220 200" role="img" aria-label="Carro fazendo a curva numa rotatória">
+ <circle cx="110" cy="100" r="70" fill="none" stroke="#555" stroke-width="30"/><circle cx="110" cy="100" r="70" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/>
+ <circle cx="110" cy="100" r="40" fill="#7ccf6a" stroke="#111" stroke-width="4"/>
+ <rect x="166" y="86" width="28" height="18" rx="3" fill="#ffd23f" stroke="#111" stroke-width="3" transform="rotate(-90 180 95)"/>
+ <path d="M180 80V36" stroke="#ff4f3a" stroke-width="6"/><path d="M180 24l-9 14h18z" fill="#ff4f3a"/>
+ <text x="188" y="44" font-size="20" font-weight="800" fill="#ff4f3a">v</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Média vetorial</h3><p>\(\vec v_m = \Delta \vec r / \Delta t\). Volta completa: zero.</p></div>
+   <div class="card"><h3>Velocidade</h3><p>Sempre tangente à trajetória.</p></div>
+   <div class="card"><h3>Aceleração</h3><p>Muda o módulo ou a direção. Na curva: \(a_{cp} = v^2/R\), para o centro.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Velocidade e aceleração vetoriais</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=32"></script>
+<script src="../../assets/js/sims/curva.js?v=32"></script>
+</body>
+</html>

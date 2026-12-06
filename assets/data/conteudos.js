@@ -61,16 +61,48 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/aceleracao-muv-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/aceleracao-muv-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/aceleracao-muv-quadro.pdf" } ] },
-     { titulo: "Queda livre e lançamento vertical", ref: "Vol. 1, cap. 5" },
-     { titulo: "Gráficos do MU e do MUV", ref: "Vol. 1, cap. 6" },
-     { titulo: "Vetores", ref: "Vol. 1, cap. 7" },
-     { titulo: "Velocidade e aceleração vetoriais", ref: "Vol. 1, cap. 8" },
-     { titulo: "Lançamento horizontal e oblíquo", ref: "Vol. 1, cap. 9" } ]},
+     { titulo: "Queda livre e lançamento vertical", ref: "Vol. 1, cap. 5", aula: "aulas/1-serie/queda-livre.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/queda-livre-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/queda-livre-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/queda-livre-quadro.pdf" } ] },
+     { titulo: "Gráficos do MU e do MUV", ref: "Vol. 1, cap. 6", aula: "aulas/1-serie/graficos-mu-muv.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/graficos-mu-muv-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/graficos-mu-muv-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/graficos-mu-muv-quadro.pdf" } ] },
+     { titulo: "Vetores", ref: "Vol. 1, cap. 7", aula: "aulas/1-serie/vetores.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/vetores-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/vetores-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/vetores-quadro.pdf" } ] },
+     { titulo: "Velocidade e aceleração vetoriais", ref: "Vol. 1, cap. 8", aula: "aulas/1-serie/velocidade-aceleracao-vetoriais.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/velocidade-aceleracao-vetoriais-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/velocidade-aceleracao-vetoriais-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/velocidade-aceleracao-vetoriais-quadro.pdf" } ] },
+     { titulo: "Lançamento horizontal e oblíquo", ref: "Vol. 1, cap. 9", aula: "aulas/1-serie/lancamentos.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/lancamentos-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/lancamentos-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/lancamentos-quadro.pdf" } ] } ]},
    { titulo: "Dinâmica", tri: "1º tri", topicos: [
-     { titulo: "Força e as Leis de Newton", ref: "Vol. 1, cap. 11" },
-     { titulo: "Peso, normal e força elástica", ref: "Vol. 1, cap. 11" },
-     { titulo: "Força de atrito", ref: "Vol. 1, cap. 12" },
-     { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11" } ]},
+     { titulo: "Força e as Leis de Newton", ref: "Vol. 1, cap. 11", aulas: [
+       { titulo: "Parte 1: inércia e 2ª lei", url: "aulas/1-serie/forca-leis-newton-parte-1.html" },
+       { titulo: "Parte 2: ação e reação", url: "aulas/1-serie/forca-leis-newton-parte-2.html" } ], materiais: [
+       { titulo: "Parte 1 gabarito", url: "atividades/1-serie/forca-leis-newton-parte-1-gabarito.pdf" },
+       { titulo: "Parte 1 lista", url: "atividades/1-serie/forca-leis-newton-parte-1-lista.pdf" },
+       { titulo: "Parte 1 quadro", url: "atividades/1-serie/forca-leis-newton-parte-1-quadro.pdf" },
+       { titulo: "Parte 2 gabarito", url: "atividades/1-serie/forca-leis-newton-parte-2-gabarito.pdf" },
+       { titulo: "Parte 2 lista", url: "atividades/1-serie/forca-leis-newton-parte-2-lista.pdf" },
+       { titulo: "Parte 2 quadro", url: "atividades/1-serie/forca-leis-newton-parte-2-quadro.pdf" } ] },
+     { titulo: "Peso, normal e força elástica", ref: "Vol. 1, cap. 11", aula: "aulas/1-serie/peso-normal-elastica.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/peso-normal-elastica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/peso-normal-elastica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/peso-normal-elastica-quadro.pdf" } ] },
+     { titulo: "Força de atrito", ref: "Vol. 1, cap. 12", aula: "aulas/1-serie/forca-atrito.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/forca-atrito-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/forca-atrito-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/forca-atrito-quadro.pdf" } ] },
+     { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11", aula: "aulas/1-serie/aplicacoes-newton.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/aplicacoes-newton-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/aplicacoes-newton-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/aplicacoes-newton-quadro.pdf" } ] } ]},
    { titulo: "Energia", tri: "2º tri", topicos: [
      { titulo: "Trabalho de uma força", ref: "Vol. 1, cap. 14" },
      { titulo: "Energia cinética e energia potencial", ref: "Vol. 1, cap. 15" },

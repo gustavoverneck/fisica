@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/vetores.py
+  (edite a fonte e monte de novo).
+  Cobertura: Grandezas escalares e vetoriais; módulo, direção e sentido; soma de vetores de mesma direção,
+perpendiculares (Pitágoras) e oblíquos (regra da ponta à cauda); decomposição em componentes
+(EM13CNT204FISa/ES, EM13CNT301FISa/ES, EM13CNT205FISb/ES). Velocidade e aceleração vetoriais ficam
+para a aula seguinte.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vetores · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=32">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Cinemática</p>
+  <h1>Vetores</h1>
+  <p class="lead">Quando só o número não basta.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204FISa/ES · EM13CNT301FISa/ES · EM13CNT205FISb/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Barco a 4 m/s rumo à outra margem, rio a 3 m/s. Qual a velocidade vista da margem?</h2>
+  <p><span style="display:block;max-width:190px"><svg class="illus" viewBox="0 0 260 200" role="img" aria-label="Barco atravessando um rio com correnteza">
+ <rect x="0" y="30" width="260" height="140" fill="#9fd4ff" stroke="#111" stroke-width="4"/>
+ <rect x="0" y="0" width="260" height="30" fill="#7ccf6a"/><rect x="0" y="170" width="260" height="30" fill="#7ccf6a"/>
+ <path d="M20 100h60M150 60h60M150 140h60" stroke="#fff" stroke-width="4" stroke-dasharray="10 8"/>
+ <path d="M110 150l12-22 12 22z" fill="#ffd23f" stroke="#111" stroke-width="4"/>
+ <path d="M122 124V60" stroke="#ff4f3a" stroke-width="6"/><path d="M122 50l-9 14h18z" fill="#ff4f3a"/>
+ <path d="M140 160h56" stroke="#2d5bff" stroke-width="6"/><path d="M206 160l-14-9v18z" fill="#2d5bff"/>
+ <text x="132" y="80" font-size="18" font-weight="800">4 m/s</text><text x="150" y="190" font-size="18" font-weight="800" fill="#111">3 m/s</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 7 m/s</button>
+    <button class="opt"><b>B</b> 1 m/s</button>
+    <button class="opt" data-correct><b>C</b> 5 m/s</button>
+    <button class="opt"><b>D</b> 3,5 m/s</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Escalar ou vetorial?">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Escalar ou vetorial?</h2>
+  <div class="cols">
+   <div>
+    <p>Algumas grandezas ficam completas com um número e a unidade. Outras precisam dizer <mark>para onde</mark>.</p>
+    <ul class="points">
+     <li class="frag"><strong>Escalares</strong>: massa, tempo, temperatura, energia. Ex.: 2 kg, 30 s.</li>
+     <li class="frag"><strong>Vetoriais</strong>: deslocamento, velocidade, aceleração, força.</li>
+     <li class="frag">Um vetor tem <strong>módulo</strong> (o tamanho), <strong>direção</strong> (a reta: horizontal, vertical…) e <strong>sentido</strong> (para que lado da reta).</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 240 170" role="img" aria-label="Vetor com módulo, direção e sentido"><path d="M20 130 L190 50" stroke="#ccc" stroke-width="3" stroke-dasharray="8 6"/><path d="M40 121 L170 60" stroke="#111" stroke-width="7"/><path d="M190 50 l-26 -2 l10 22z" fill="#111"/><text x="60" y="160" font-size="17">direção: a reta</text><text x="120" y="40" font-size="17">sentido: a ponta</text><text x="40" y="95" font-size="17">módulo: o tamanho</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: soma de vetores">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Somando vetores</h2>
+  <div class="vetores" data-vetores>
+   <div class="btns">
+    <button class="btn" data-v-preset="mesmo">Mesmo sentido</button><button class="btn" data-v-preset="oposto">Opostos</button>
+    <button class="btn" data-v-preset="perp">Perpendiculares</button><button class="btn" data-v-preset="obliquo">Oblíquos</button>
+    <button class="btn" data-v-comp>Componentes x e y</button>
+   </div>
+   <canvas class="card" data-v-cena aria-label="Malha com os vetores A, B e a resultante R; arraste as pontas"></canvas>
+   <p class="pista-leitura" data-v-leitura style="margin:0"></p>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Como somar vetores">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Como somar vetores</h2>
+  <div class="cols">
+   <div>
+    <p>Coloque o início de um na <mark>ponta do outro</mark>. A resultante vai do começo do primeiro até a ponta do último.</p>
+    <ul class="points">
+     <li class="frag"><strong>Mesmo sentido</strong>: soma os módulos (3 + 2 = 5).</li>
+     <li class="frag"><strong>Sentidos opostos</strong>: subtrai, e R fica no sentido do maior (5 − 2 = 3).</li>
+     <li class="frag"><strong>Perpendiculares</strong>: forma um triângulo retângulo; use Pitágoras.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Vetores perpendiculares</p>
+     <div class="formula">\(R^2 = A^2 + B^2\)</div>
+     <dl class="legend"><div><dt>\(A, B\)</dt><dd>módulos dos vetores</dd></div><div><dt>\(R\)</dt><dd>módulo da resultante</dd></div></dl>
+     <p class="note frag">Em geral, \(|R| \le |A| + |B|\): só é igual quando têm o mesmo sentido.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>3 + 4 sempre dá 7, com vetores também.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Depende do ângulo: a resultante de 3 e 4 pode ser de <strong>1 até 7</strong>. Perpendiculares dão 5.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Vetor é só um número com sinal.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O sinal só basta numa reta. No plano, é preciso dizer a <strong>direção</strong> também.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Decompor: separar em x e y">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Decompor: separar em x e y</h2>
+  <div class="cols">
+   <div>
+    <p>Todo vetor inclinado pode ser trocado por <mark>dois vetores</mark>, um horizontal e um vertical.</p>
+    <ul class="points">
+     <li class="frag">Componente horizontal: \(A_x = A \cdot \cos\theta\).</li>
+     <li class="frag">Componente vertical: \(A_y = A \cdot \operatorname{sen}\theta\).</li>
+     <li class="frag">\(\theta\) é o ângulo com o eixo horizontal. Use a tabela: \(\cos 30° \approx 0{,}87\), \(\operatorname{sen} 30° = 0{,}50\).</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 240 180" role="img" aria-label="Vetor decomposto em componentes x e y"><path d="M30 150H200M30 150V20" stroke="#999" stroke-width="3"/><path d="M30 150H190" stroke="#11a36a" stroke-width="6" stroke-dasharray="10 6"/><path d="M190 150V50" stroke="#11a36a" stroke-width="6" stroke-dasharray="10 6"/><path d="M30 150L180 56" stroke="#111" stroke-width="7"/><path d="M194 47l-26 2 12 20z" fill="#111"/><path d="M70 150a40 40 0 0 0 -6 -22" fill="none" stroke="#111" stroke-width="3"/><text x="74" y="138" font-size="18">θ</text><text x="95" y="174" font-size="18" fill="#11a36a" font-weight="800">A<tspan font-size="12" dy="4">x</tspan></text><text x="198" y="105" font-size="18" fill="#11a36a" font-weight="800">A<tspan font-size="12" dy="4">y</tspan></text><text x="90" y="88" font-size="18">A</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: decomposição de uma força">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Puxando a caixa pela corda</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma corda puxa uma caixa com força de <strong>20 N</strong>, inclinada <strong>30°</strong> acima da horizontal. Quanto dessa força puxa a caixa para frente e quanto puxa para cima?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Para frente (x):</strong> <span class='m'>\(F_x = 20 \cdot \cos 30° \approx 20 \cdot 0{,}87 \approx 17\ \text{N}\)</span></div></li>
+    <li class="frag card"><div><strong>Para cima (y):</strong> <span class='m'>\(F_y = 20 \cdot \operatorname{sen} 30° = 20 \cdot 0{,}50 = 10\ \text{N}\)</span></div></li>
+    <li class="frag card"><div><strong>Conferindo:</strong> <span class='m'>\(\sqrt{17{,}3^2 + 10^2} \approx 20\ \text{N}\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> cerca de 17 N para frente e 10 N para cima.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Andando no bairro</h2>
+  <p>Você anda 6 quarteirões para o leste e depois 8 para o norte. Qual é o módulo do seu deslocamento, em quarteirões?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 14</button>
+    <button class="opt"><b>B</b> 2</button>
+    <button class="opt" data-correct><b>C</b> 10</button>
+    <button class="opt"><b>D</b> 48</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> Os deslocamentos são perpendiculares: \(R = \sqrt{6^2 + 8^2} = \sqrt{100} = 10\). Você <strong>andou</strong> 14 quarteirões, mas ficou a 10 do ponto de partida.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O barco anda a 5 m/s</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> As velocidades são perpendiculares: \(v = \sqrt{4^2 + 3^2} = \sqrt{25} = 5\ \text{m/s}\).</p>
+    <p class="frag">O barco não chega bem em frente: ele desce o rio enquanto atravessa. Para chegar em frente, o barqueiro precisa <mark>apontar um pouco contra a correnteza</mark>.</p>
+   </div><div style="max-width:260px"><svg class="illus" viewBox="0 0 260 200" role="img" aria-label="Barco atravessando um rio com correnteza">
+ <rect x="0" y="30" width="260" height="140" fill="#9fd4ff" stroke="#111" stroke-width="4"/>
+ <rect x="0" y="0" width="260" height="30" fill="#7ccf6a"/><rect x="0" y="170" width="260" height="30" fill="#7ccf6a"/>
+ <path d="M20 100h60M150 60h60M150 140h60" stroke="#fff" stroke-width="4" stroke-dasharray="10 8"/>
+ <path d="M110 150l12-22 12 22z" fill="#ffd23f" stroke="#111" stroke-width="4"/>
+ <path d="M122 124V60" stroke="#ff4f3a" stroke-width="6"/><path d="M122 50l-9 14h18z" fill="#ff4f3a"/>
+ <path d="M140 160h56" stroke="#2d5bff" stroke-width="6"/><path d="M206 160l-14-9v18z" fill="#2d5bff"/>
+ <text x="132" y="80" font-size="18" font-weight="800">4 m/s</text><text x="150" y="190" font-size="18" font-weight="800" fill="#111">3 m/s</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Vetor</h3><p>Módulo, direção e sentido. Escalar: só número e unidade.</p></div>
+   <div class="card"><h3>Soma</h3><p>Ponta à cauda. Mesmo sentido: soma. Opostos: subtrai. Perpendiculares: \(R^2 = A^2 + B^2\).</p></div>
+   <div class="card"><h3>Decomposição</h3><p>\(A_x = A\cos\theta\), \(A_y = A\operatorname{sen}\theta\).</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Vetores</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=32"></script>
+<script src="../../assets/js/sims/vetores.js?v=32"></script>
+</body>
+</html>

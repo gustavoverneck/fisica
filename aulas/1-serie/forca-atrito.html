@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/forca_atrito.py
+  (edite a fonte e monte de novo).
+  Cobertura: Atrito de deslizamento: estático (de zero até μe·N) e cinético (μc·N), com μc < μe; atrito
+contrário ao deslizamento ou à tendência; papel útil do atrito (andar, frear) (EM13CNT303FISa/ES,
+EM13CNT205FISb/ES). Pré-requisitos: Leis de Newton; Peso e normal.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Força de atrito · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=32">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Dinâmica</p>
+  <h1>Força de atrito</h1>
+  <p class="lead">A força que atrapalha e que nos deixa andar.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>O armário enfim começou a deslizar. Para mantê-lo andando, você precisa de:</h2>
+  <p><span style="display:block;max-width:180px"><svg class="illus" viewBox="0 0 230 180" role="img" aria-label="Pessoa empurrando um armário pesado">
+ <path d="M0 160H230" stroke="#111" stroke-width="5"/>
+ <rect x="110" y="40" width="90" height="120" fill="#c9b79c" stroke="#111" stroke-width="4"/><path d="M155 40v120" stroke="#111" stroke-width="3"/>
+ <circle cx="146" cy="100" r="4" fill="#111"/><circle cx="164" cy="100" r="4" fill="#111"/>
+ <g stroke="#111" stroke-width="4" fill="#9fd4ff"><circle cx="58" cy="58" r="13"/><path d="M60 72 L82 108" fill="none"/><path d="M76 96 L108 86 M74 90 L108 72" fill="none"/><path d="M82 108 L60 160 M82 108 L96 160" fill="none"/></g>
+ <path d="M205 100h20" stroke="#111" stroke-width="5"/><path d="M230 100l-9-6v12z"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Mais força que antes.</button>
+    <button class="opt"><b>B</b> A mesma força.</button>
+    <button class="opt" data-correct><b>C</b> Menos força.</button>
+    <button class="opt"><b>D</b> Nenhuma força.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="O que é o atrito?">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O que é o atrito?</h2>
+  <div class="cols">
+   <div>
+    <p>Atrito é uma força de contato <mark>paralela à superfície</mark>, que se opõe ao deslizamento (ou à tendência de deslizar).</p>
+    <ul class="points">
+     <li class="frag">Vem das irregularidades e da "grudação" microscópica entre as superfícies.</li>
+     <li class="frag">Depende dos materiais (borracha no asfalto: muito; gelo: pouco) e de quão forte as superfícies se apertam: a <strong>normal</strong>.</li>
+     <li class="frag">Sem atrito, não dá para andar, frear ou segurar um copo.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 240 150" role="img" aria-label="Superfícies ásperas vistas de perto"><path d="M10 70 l15 -15 l12 18 l14 -22 l12 16 l16 -14 l12 20 l15 -18 l14 16 l16 -20 l14 18 l15 -14 l14 18 l16 -16 l15 14 L230 20 H10z" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M10 90 l14 14 l14 -16 l15 20 l13 -14 l16 16 l14 -18 l15 14 l14 -12 l16 18 l13 -16 l16 14 l14 -18 l15 16 l16 -12 L230 140 H10z" fill="#c9b79c" stroke="#111" stroke-width="4"/><text x="70" y="86" font-size="14" font-weight="800">visto de muito perto</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: atrito estático e cinético">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Empurrando cada vez mais forte</h2>
+  <div class="forcas com-graf" data-forcas data-atrito-ligado data-mue="0,4" data-muc="0,3">
+   <canvas class="card" data-f-cena aria-label="Bloco no chão com atrito e as setas das forças"></canvas>
+   <div>
+    <div class="ctrl"><label>Força aplicada F <output data-f-o-F>0 N</output></label><input type="range" min="0" max="40" step="2" value="0" data-f-F></div>
+    <div class="ctrl"><label>Massa <output data-f-o-m>5 kg</output></label><input type="range" min="1" max="10" step="1" value="5" data-f-m></div>
+    <div class="btns"><button class="btn" data-f-zero>Soltar (F = 0)</button><button class="btn" data-f-atrito>Atrito</button><button class="btn" data-f-reset>↺</button></div>
+    <p class="pista-leitura" data-f-leitura></p>
+    <canvas class="card" data-f-graf aria-label="Gráfico do atrito em função da força aplicada"></canvas>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Estático e cinético">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Estático e cinético</h2>
+  <div class="cols">
+   <div>
+    <p>Parado: atrito <strong>estático</strong>, que se ajusta até um limite. Deslizando: atrito <strong>cinético</strong>, um pouco menor.</p>
+    <ul class="points">
+     <li class="frag">Estático: \(0 \le F_{at} \le \mu_e N\).</li>
+     <li class="frag">Cinético: \(F_{at} = \mu_c N\), com \(\mu_c < \mu_e\).</li>
+     <li class="frag">\(\mu\) não tem unidade e depende dos materiais.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Atrito máximo e cinético</p>
+     <div class="formula">\(F_{at,máx} = \mu_e N \qquad F_{at,c} = \mu_c N\)</div>
+     <dl class="legend"><div><dt>\(\mu_e, \mu_c\)</dt><dd>coeficientes estático e cinético</dd></div><div><dt>\(N\)</dt><dd>força normal, em N</dd></div></dl>
+     <p class="note frag">No chão horizontal, sem outras forças verticais: \(N = P = m g\).</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>O atrito só atrapalha.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Para andar, o pé empurra o chão para trás e o <strong>atrito</strong> empurra você para frente. Freios e pneus funcionam graças a ele.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Corpo parado com uma força puxando: o atrito vale sempre μ·N.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Parado, o atrito vale <strong>o que for preciso</strong> para equilibrar. μe·N é só o máximo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: atrito estático e cinético">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Arrastando a caixa de livros</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma caixa de <strong>40 kg</strong> está no chão (\(g = 10\ \text{m/s}^2\)), com \(\mu_e = 0{,}5\) e \(\mu_c = 0{,}3\).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Normal:</strong> <span class='m'>\(N = P = 40 \cdot 10 = 400\ \text{N}\)</span></div></li>
+    <li class="frag card"><div><strong>Para começar a mover:</strong> <span class='m'>\(F > \mu_e N = 0{,}5 \cdot 400 = 200\ \text{N}\)</span></div></li>
+    <li class="frag card"><div><strong>Deslizando, o atrito vale:</strong> <span class='m'>\(\mu_c N = 0{,}3 \cdot 400 = 120\ \text{N}\)</span></div></li>
+    <li class="frag card final"><div><strong>Empurrando com 150 N, já em movimento:</strong> \(a = \dfrac{150 - 120}{40} = 0{,}75\ \text{m/s}^2\)</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Ela se mexe?</h2>
+  <p>Uma caixa de 10 kg está parada no chão, com \(\mu_e = 0{,}4\). Você a empurra com 30 N. O que acontece?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Desliza, com atrito de 40 N.</button>
+    <button class="opt" data-correct><b>B</b> Fica parada, com atrito de 30 N.</button>
+    <button class="opt"><b>C</b> Fica parada, com atrito de 40 N.</button>
+    <button class="opt"><b>D</b> Desliza, sem atrito.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O atrito máximo é \(0{,}4 \cdot 100 = 40\ \text{N}\). Como 30 N < 40 N, a caixa fica parada, e o atrito estático vale só 30 N: o suficiente para equilibrar.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Depois que desliza, fica mais fácil</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> Para tirar do lugar, é preciso vencer o atrito estático máximo, \(\mu_e N\). Andando, basta equilibrar o cinético, \(\mu_c N\), que é menor.</p>
+    <p class="frag">É por isso que o freio ABS evita travar as rodas: a roda girando sem deslizar usa o atrito <mark>estático</mark>, maior, e o carro para em menos espaço.</p>
+   </div><div style="max-width:220px"><svg class="illus" viewBox="0 0 230 180" role="img" aria-label="Pessoa empurrando um armário pesado">
+ <path d="M0 160H230" stroke="#111" stroke-width="5"/>
+ <rect x="110" y="40" width="90" height="120" fill="#c9b79c" stroke="#111" stroke-width="4"/><path d="M155 40v120" stroke="#111" stroke-width="3"/>
+ <circle cx="146" cy="100" r="4" fill="#111"/><circle cx="164" cy="100" r="4" fill="#111"/>
+ <g stroke="#111" stroke-width="4" fill="#9fd4ff"><circle cx="58" cy="58" r="13"/><path d="M60 72 L82 108" fill="none"/><path d="M76 96 L108 86 M74 90 L108 72" fill="none"/><path d="M82 108 L60 160 M82 108 L96 160" fill="none"/></g>
+ <path d="M205 100h20" stroke="#111" stroke-width="5"/><path d="M230 100l-9-6v12z"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Atrito</h3><p>Paralelo à superfície, contra o deslizamento. Depende dos materiais e da normal.</p></div>
+   <div class="card"><h3>Estático</h3><p>Ajusta-se de 0 até \(\mu_e N\). Corpo parado.</p></div>
+   <div class="card"><h3>Cinético</h3><p>\(\mu_c N\), menor que o estático máximo. Corpo deslizando.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Força de atrito</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=32"></script>
+<script src="../../assets/js/sims/forcas.js?v=32"></script>
+</body>
+</html>

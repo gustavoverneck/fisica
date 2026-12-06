@@ -11,9 +11,9 @@ Construídos uma vez, cada um atende a várias aulas.
 | Motor | O que mostra | Aulas que atende | Estado |
 | --- | --- | --- | --- |
 | Pista 1D | Móveis numa reta, marcas a cada segundo, vetores de velocidade e aceleração | Referencial, velocidade média, MU, MUV, encontro de móveis, queda livre | MU (`mu-pista.js`) e aceleração constante (`movimento-1d.js`) |
-| Gráficos ligados | s × t, v × t e a × t sincronizados com o movimento, com área e inclinação | Gráficos do MU e MUV, trabalho, energia | s × t em `mu-pista.js`; v × t em `movimento-1d.js`; área e a × t a fazer |
-| Trajetória 2D | Lançamentos e MCU com rastro e decomposição de vetores | Vetores, lançamentos, movimento circular, órbitas | A fazer |
-| Corpo livre | Bloco, rampa, polia e mola com as forças e a resultante | Leis de Newton, atrito, Atwood, plano inclinado | A fazer |
+| Gráficos ligados | s × t, v × t e a × t sincronizados com o movimento, com área e inclinação | Gráficos do MU e MUV, trabalho, energia | Feito: `graficos.js` (três gráficos ligados, área sob v × t); também `mu-pista.js` e `movimento-1d.js` |
+| Trajetória 2D | Lançamentos e MCU com rastro e decomposição de vetores | Vetores, lançamentos, movimento circular, órbitas | Feito: `vetores.js`, `lancamento.js`, `curva.js` |
+| Corpo livre | Bloco, rampa, polia e mola com as forças e a resultante | Leis de Newton, atrito, Atwood, plano inclinado | Feito: `forcas.js`, `acao-reacao.js`, `mola.js`, `atwood.js`; plano inclinado a fazer |
 | Barras de energia | Cinética, potencial e térmica em barras que mudam com o movimento | Energia, conservação, colisões, rendimento | A fazer |
 | Órbitas | Corpos sob gravidade, áreas varridas, velocidade orbital | Kepler, gravitação, satélites, marés | Modelo circular cinemático para movimento relativo em `retrogrado.js`; dinâmica gravitacional a fazer |
 | Partículas e laboratórios térmicos | Cenas, valores, gráficos e equações ligados; partículas esquemáticas | Todos os sete tópicos de Termologia e Termodinâmica | `termica-modelos.js` e `termica.js`: 20 modelos |

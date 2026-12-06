@@ -44,6 +44,7 @@ ferramentas/
   gerar_materiais.py          gera os PDFs a partir de materiais/fontes/
   atualizar_versao.py         aumenta o ?v= dos links (evita cache antigo)
   registrar_topico.py         liga aula e PDFs a um tópico da página inicial
+  montar_aula.py              monta o HTML de uma aula a partir de aulas/fontes/<slug>.py
 docs/ia/                      guias detalhados (leia conforme a tarefa)
 ```
 
@@ -52,12 +53,12 @@ docs/ia/                      guias detalhados (leia conforme a tarefa)
 Siga as etapas em ordem. O detalhe de cada uma está em `docs/ia/04-pipeline-aula.md`.
 
 1. **Localizar o tema:** ache o tópico em `assets/data/conteudos.js` e a abordagem planejada em `docs/ia/planejamento-por-topico.md`. Pegue os códigos de habilidade em `docs/ia/06-curriculo.md` (nunca invente códigos).
-2. **Planejar:** objetivo, fenômeno de abertura, concepções alternativas a enfrentar e a simulação ou ilustração principal (`docs/ia/01-didatica.md`).
-3. **Escrever os slides:** copie `aulas/modelo-de-aula.html` para `aulas/<serie>/<slug>.html` e planeje a duração necessária (um ou mais períodos de 50 min), com partes e pausas quando o tema exigir. Use os componentes de `docs/ia/03-componentes.md`.
+2. **Planejar e dimensionar:** objetivo, fenômeno de abertura, concepções alternativas a enfrentar e a simulação ou ilustração principal. Estime quantos períodos de 50 minutos são necessários e confira a cobertura do currículo; escolha partes ou uma sequência longa com pausas (`docs/ia/01-didatica.md`, seção "Dimensionar").
+3. **Escrever os slides:** descreva a aula em `aulas/fontes/<slug>.py` e rode `python3 ferramentas/montar_aula.py aulas/fontes/<slug>.py` (ou copie `aulas/modelo-de-aula.html` e escreva o HTML à mão). Use o roteiro por período e indique a duração total, as partes e as pausas; use os componentes de `docs/ia/03-componentes.md`.
 4. **Ilustrar:** desenhe as figuras em SVG no estilo do site (`docs/ia/02-identidade-visual.md`).
 5. **Produzir os materiais:** lista de exercícios, gabarito, conteúdo de quadro e, se houver atividade em grupo, a ficha (`docs/ia/05-materiais.md`).
-6. **Testar:** `python3 ferramentas/testar_aula.py aulas/<serie>/<slug>.html --fotos /tmp/fotos` e olhe as capturas. Só siga com "RESULTADO: tudo certo".
-7. **Revisar:** passe pela lista de `docs/ia/08-checklist-revisao.md`.
+6. **Testar:** `python3 ferramentas/testar_aula.py aulas/<serie>/<slug>.html --fotos /tmp/fotos` e olhe as capturas. Só siga com "RESULTADO: tudo certo" e com duração total planejada e indicada.
+7. **Revisar:** passe pela lista de `docs/ia/08-checklist-revisao.md` e registre as fontes de verificação em `docs/ia/fontes-<unidade>.md`.
 8. **Publicar:** `python3 ferramentas/registrar_topico.py "<tópico>" <slug> <serie>`, depois `python3 ferramentas/atualizar_versao.py` e o commit (`docs/ia/07-publicacao.md`).
 
 ## Duração e extensão dos temas

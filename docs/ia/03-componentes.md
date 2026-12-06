@@ -146,6 +146,15 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 | `viagem.js` | Viagem de 100 km em dois trechos com parada; relógio, odômetro, velocímetro e gráfico s × t | `canvas#vg-estrada`, `canvas#vg-grafico`, `#vg-v1`, `#vg-v2`, `#vg-parada`, `#vg-o1`, `#vg-o2`, `#vg-op`, `#vg-play`, `#vg-zerar`, `#vg-relogio`, `#vg-odometro`, `#vg-velocimetro`, `#vg-resultado` (painel: `.painel`) |
 | `referencial.js` | A mesma queda vista de dois referenciais (calçada e ônibus) | `canvas#ref-canvas`, `#ref-chao`, `#ref-onibus`, `#ref-soltar`, `#ref-zerar`, `#ref-texto` |
 | `jogo-vf.js` | Jogo de verdadeiro ou falso em rodadas; cada resposta acrescenta um critério à lista "Como checar" | `div.vf[data-vf]` + JSON `[{"afirmacao","verdade","explicacao","criterio"}]` |
+| `queda.js` | Queda de bola de boliche e folha, com ar ou no vácuo, marcas a cada 0,2 s, lançamento vertical opcional | `[data-queda]` com `data-q-*` (cena, v0, ar, vácuo, play, reset, leitura); modelo em `aulas/1-serie/queda-livre.html` |
+| `graficos.js` | Cinco histórias de movimento com carro na pista e gráficos s × t, v × t (área pintada) e a × t ligados | `[data-graficos]` com `data-g-*` e botões `data-historia`; modelo em `aulas/1-serie/graficos-mu-muv.html` |
+| `vetores.js` | Dois vetores com pontas arrastáveis na malha, resultante, comparação \|A\|+\|B\| e componentes x e y | `[data-vetores]` com `data-v-*` e `data-v-preset`; modelo em `aulas/1-serie/vetores.html` |
+| `curva.js` | Carro em pista circular: velocidade tangente, aceleração (centrípeta e tangencial), deslocamento e médias escalar × vetorial | `[data-curva]` com `data-c-*`; modelo em `aulas/1-serie/velocidade-aceleracao-vetoriais.html` |
+| `lancamento.js` | Lançamento horizontal e oblíquo (ângulo, v0, altura), marcas a cada 0,2 s, sombras nos eixos e bola solta para comparar | `[data-lanc]` com `data-l-*`; modelo em `aulas/1-serie/lancamentos.html` |
+| `forcas.js` | Bloco no chão (gelo ou com atrito): força aplicada, massa, setas F, Fat, P, N e resultante, 2ª lei; gráfico atrito × força opcional | `[data-forcas]` (opcional `data-mue`, `data-muc`, `data-atrito-ligado`, classe `com-graf`) com `data-f-*`; modelos em `forca-leis-newton-parte-1.html` e `forca-atrito.html` |
+| `acao-reacao.js` | Dois patinadores no gelo se empurram: forças iguais e opostas, acelerações e velocidades diferentes | `[data-acao]` com `data-a-*`; modelo em `aulas/1-serie/forca-leis-newton-parte-2.html` |
+| `mola.js` | Massa pendurada em mola (k escolhido), Terra/Lua/Marte, régua em cm e gráfico F × x | `[data-mola]` com `data-m-*`; modelo em `aulas/1-serie/peso-normal-elastica.html` |
+| `atwood.js` | Máquina de Atwood e bloco na mesa com polia: aceleração, tração e forças | `[data-atwood]` com `data-w-*`; modelo em `aulas/1-serie/aplicacoes-newton.html` |
 | `calendario-cosmico.js` | História do Universo comprimida em um ano, com zoom em 31 de dezembro | `div.cc[data-cc][data-idade]` + JSON `[{"nome","anos","texto"}]` |
 
 ### Laboratórios térmicos

@@ -389,3 +389,75 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 
 /* Fórmulas extensas mantêm acesso por toque em telas estreitas. */
 .termologia .formula-card{max-width:100%;overflow-x:auto}
+
+/* ===== GRÁFICOS LIGADOS (graficos.js) ===== */
+.graficos{display:grid;gap:.5em}
+.graficos .g-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:.6em}
+.graficos .g-trio canvas{height:clamp(150px,26vh,230px)}
+.graficos canvas.g-pista{height:clamp(70px,11vh,100px)}
+.graficos .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+@media (max-width:860px), (orientation:portrait){ .graficos .g-trio{grid-template-columns:1fr} }
+
+/* ===== VETORES (vetores.js) ===== */
+.vetores{display:grid;gap:.5em}
+.vetores canvas{height:clamp(260px,52vh,420px);touch-action:none;cursor:grab}
+.vetores .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+
+/* ===== CURVA (curva.js) ===== */
+.curva{display:grid;grid-template-columns:1.25fr 1fr;gap:1em;align-items:center}
+.curva canvas{height:clamp(260px,56vh,440px)}
+.curva .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+.curva .pista-leitura span{color:#111}
+.curva .pista-leitura{display:flex;flex-direction:column;gap:.15em;font-size:.8em}
+@media (max-width:860px), (orientation:portrait){ .curva{grid-template-columns:1fr} .curva .pista-leitura{flex-direction:row;flex-wrap:wrap} }
+
+/* ===== LANÇAMENTOS (lancamento.js) ===== */
+.lanc{display:grid;grid-template-columns:1.5fr 1fr;gap:1em;align-items:center}
+.lanc canvas{height:clamp(260px,56vh,440px)}
+.lanc .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+.lanc .ctrl{margin:.2em 0}
+.lanc .pista-leitura span{color:#111}
+.lanc .pista-leitura{display:flex;flex-direction:column;gap:.1em;font-size:.78em}
+@media (max-width:860px), (orientation:portrait){ .lanc{grid-template-columns:1fr} .lanc .pista-leitura{flex-direction:row;flex-wrap:wrap} }
+
+/* ===== FORÇAS (forcas.js) ===== */
+.forcas{display:grid;grid-template-columns:1.5fr 1fr;gap:1em;align-items:center}
+.forcas canvas[data-f-cena]{height:clamp(220px,46vh,380px)}
+.forcas canvas[data-f-graf]{height:clamp(130px,22vh,190px);margin-top:.4em}
+.forcas .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+.forcas .ctrl{margin:.2em 0}
+.forcas .pista-leitura span{color:#111}
+.forcas .pista-leitura{display:flex;flex-direction:column;gap:.1em;font-size:.8em}
+@media (max-width:860px), (orientation:portrait){ .forcas{grid-template-columns:1fr} .forcas .pista-leitura{flex-direction:row;flex-wrap:wrap} }
+
+/* ===== AÇÃO E REAÇÃO (acao-reacao.js) ===== */
+.acao{display:grid;grid-template-columns:1.5fr 1fr;gap:1em;align-items:center}
+.acao canvas{height:clamp(220px,46vh,380px)}
+.acao .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+.acao .ctrl{margin:.2em 0}
+.acao .pista-leitura span{color:#111}
+.acao .pista-leitura{display:flex;flex-direction:column;gap:.1em;font-size:.8em}
+@media (max-width:860px), (orientation:portrait){ .acao{grid-template-columns:1fr} .acao .pista-leitura{flex-direction:row;flex-wrap:wrap} }
+
+/* ===== MOLA (mola.js) ===== */
+.mola{display:grid;grid-template-columns:1fr 1.1fr;gap:1em;align-items:center}
+.mola canvas[data-m-cena]{height:clamp(260px,56vh,440px)}
+.mola canvas[data-m-graf]{height:clamp(130px,24vh,200px);margin-top:.4em}
+.mola .btns .btn{font-size:.72em;min-height:38px;padding:.25em .6em}
+.mola .ctrl{margin:.2em 0}
+.mola .pista-leitura span{color:#111}
+.mola .pista-leitura{display:flex;flex-wrap:wrap;gap:.1em .8em;font-size:.78em}
+@media (max-width:860px), (orientation:portrait){ .mola{grid-template-columns:1fr} }
+
+.forcas.com-graf canvas[data-f-cena]{height:clamp(180px,38vh,320px)}
+.forcas.com-graf canvas[data-f-graf]{height:clamp(110px,20vh,170px)}
+.forcas.com-graf .pista-leitura{flex-direction:row;flex-wrap:wrap;column-gap:.8em}
+
+/* ===== POLIAS (atwood.js) ===== */
+.atwood{display:grid;grid-template-columns:1.4fr 1fr;gap:1em;align-items:center}
+.atwood canvas{height:clamp(260px,56vh,440px)}
+.atwood .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+.atwood .ctrl{margin:.2em 0}
+.atwood .pista-leitura span{color:#111}
+.atwood .pista-leitura{display:flex;flex-direction:column;gap:.1em;font-size:.8em}
+@media (max-width:860px), (orientation:portrait){ .atwood{grid-template-columns:1fr} .atwood .pista-leitura{flex-direction:row;flex-wrap:wrap} }

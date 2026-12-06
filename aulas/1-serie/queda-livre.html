@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/queda_livre.py
+  (edite a fonte e monte de novo).
+  Cobertura: Lançamento vertical e queda livre (EM13CNT301FISa/ES, EM13CNT204FISa/ES): papel do ar,
+aceleração da gravidade, funções horárias como MUV com a = -g, altura máxima, simetria subida/descida.
+Pré-requisito: Aceleração e MUV. Lançamento horizontal e oblíquo ficam para a aula de Lançamentos.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queda livre e lançamento vertical · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=32">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Cinemática</p>
+  <h1>Queda livre e<br>lançamento vertical</h1>
+  <p class="lead">Por que, sem o ar, tudo cai do mesmo jeito.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT301FISa/ES · EM13CNT204FISa/ES · EM13CNT205FISb/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma bola de boliche e uma folha de papel caem de 20 m. Sem o ar, qual chega primeiro?</h2>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A bola de boliche, porque é mais pesada.</button>
+    <button class="opt"><b>B</b> A folha, porque é mais leve.</button>
+    <button class="opt" data-correct><b>C</b> As duas chegam juntas.</button>
+    <button class="opt"><b>D</b> Depende da altura.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: queda com ar e no vácuo">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Com ar e no vácuo</h2>
+  <div class="sim queda" data-queda>
+   <canvas class="track card" data-q-cena style="height:clamp(220px,40vh,360px)" aria-label="Dois objetos caindo de 20 m, com marcas a cada 0,2 s"></canvas>
+   <div class="cols" style="grid-template-columns:auto 1fr;align-items:center;gap:1em">
+    <div class="btns">
+     <button class="btn" data-q-ar>Com ar</button><button class="btn" data-q-vacuo>No vácuo</button>
+     <button class="btn primary" data-q-play>▶ Soltar</button><button class="btn" data-q-reset>↺</button>
+    </div>
+    <div>
+     <label class="lab-range">Velocidade inicial para cima <output data-q-o-v0></output><input type="range" data-q-v0 min="0" max="15" step="5" value="0"></label>
+     <p data-q-leitura class="pista-leitura" style="margin:0"></p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="A aceleração da gravidade">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A aceleração da gravidade</h2>
+  <div class="cols">
+   <div>
+    <p>Sem a resistência do ar, todos os corpos caem com a <mark>mesma aceleração</mark>, não importa a massa.</p>
+    <ul class="points">
+     <li class="frag">É a <strong>aceleração da gravidade</strong>: perto da superfície da Terra, cerca de \(9{,}8\ \text{m/s}^2\). Nas contas, usamos \(10\ \text{m/s}^2\).</li>
+     <li class="frag">A cada segundo de queda, a velocidade aumenta cerca de <strong>10 m/s</strong>.</li>
+     <li class="frag">Em 1971, na Lua, sem ar, um astronauta da Apollo 15 soltou um martelo e uma pena: chegaram juntos ao chão.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Aceleração na queda livre</p>
+     <div class="formula">\(a = g \approx 10\ \text{m/s}^2\)</div>
+     <dl class="legend"><div><dt>\(g\)</dt><dd>aceleração da gravidade, sempre para baixo</dd></div></dl>
+     <p class="note frag">Queda livre é um MUV: as fórmulas que você já conhece valem com \(a = g\).</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Corpos mais pesados caem mais rápido.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>No vácuo, todos caem juntos. Com ar, a diferença vem da <strong>resistência do ar</strong>, que atrapalha mais a folha do que a bola.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>No ponto mais alto de um lançamento, a aceleração é zero, porque a velocidade é zero.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A velocidade é zero só por um instante. A aceleração continua sendo \(g\), <strong>para baixo</strong>, o tempo todo: é ela que faz a bola voltar.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Equações da queda e do lançamento">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>As equações da queda</h2>
+  <div class="cols">
+   <div>
+    <p>Vamos orientar o eixo <strong>para cima</strong>. Então a aceleração é \(a = -g\), e valem as funções do MUV:</p>
+    <ul class="points">
+     <li class="frag">Velocidade: \(v = v_0 - g\,t\)</li>
+     <li class="frag">Altura: \(h = h_0 + v_0\,t - \dfrac{g\,t^2}{2}\)</li>
+     <li class="frag">Torricelli: \(v^2 = v_0^2 - 2\,g\,\Delta h\)</li>
+    </ul>
+   </div>
+   <div>
+    <div class="card" style="padding:1em 1.2em">
+     <p><strong>Lançamento para cima:</strong> \(v_0 &gt; 0\).</p>
+     <p><strong>Queda livre:</strong> soltar do repouso, \(v_0 = 0\).</p>
+     <p class="frag"><strong>No ponto mais alto:</strong> \(v = 0\). Daí sai a altura máxima: \(h_{\text{máx}} = \dfrac{v_0^2}{2g}\).</p>
+     <p class="frag">A subida e a descida levam o <mark>mesmo tempo</mark>, sem ar.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Uma pedra cai de 20 m">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Uma pedra cai de 20 m</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma pedra é solta, do repouso, do alto de um prédio de <strong>20 m</strong>. Use \(g = 10\ \text{m/s}^2\) e despreze o ar.</p><p><strong>Quanto tempo ela leva e com que velocidade chega ao chão?</strong></p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Dados:</strong> <span class='m'>\(h_0 = 20\ \text{m}\), \(v_0 = 0\), \(g = 10\ \text{m/s}^2\)</span></div></li>
+    <li class="frag card"><div><strong>Tempo (chega em h = 0):</strong> <span class='m'>\(0 = 20 - 5\,t^2 \Rightarrow t^2 = 4 \Rightarrow t = 2\ \text{s}\)</span></div></li>
+    <li class="frag card"><div><strong>Velocidade:</strong> <span class='m'>\(v = 0 - 10 \cdot 2 = -20\ \text{m/s}\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> 2 s e 20 m/s (o sinal negativo indica que está descendo). São 72 km/h!</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: lançamento vertical">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Até onde a bola sobe?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma bola é lançada verticalmente para cima com <strong>20 m/s</strong>. Use \(g = 10\ \text{m/s}^2\).</p><p><strong>Quanto tempo ela sobe e qual a altura máxima?</strong></p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>No topo, v = 0:</strong> <span class='m'>\(0 = 20 - 10\,t \Rightarrow t = 2\ \text{s}\)</span></div></li>
+    <li class="frag card"><div><strong>Altura máxima:</strong> <span class='m'>\(h_{\text{máx}} = \dfrac{20^2}{2 \cdot 10} = 20\ \text{m}\)</span></div></li>
+    <li class="frag card final"><div><strong>E a volta?</strong> Mais 2 s para descer: ela volta à mão em 4 s, com os mesmos 20 m/s, agora para baixo.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>No ponto mais alto</h2>
+  <p>Uma bola é lançada verticalmente para cima. No instante em que ela está no ponto mais alto:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> v = 0 e a = 0</button>
+    <button class="opt" data-correct><b>B</b> v = 0 e a = g, para baixo</button>
+    <button class="opt"><b>C</b> v = g e a = 0</button>
+    <button class="opt"><b>D</b> v e a apontam para cima</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> A velocidade se anula por um instante, mas a gravidade continua puxando: \(a = g\), para baixo. Se a aceleração fosse zero, a bola ficaria parada lá em cima.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Sem o ar, chegam juntas</h2>
+  <div class="cols">
+   <div>
+    <p><strong>Resposta: C.</strong> No vácuo, a bola de boliche e a folha caem com a mesma aceleração e chegam juntas.</p>
+    <ul class="points">
+     <li class="frag">Com ar, a folha cai devagar porque o ar a freia muito: ela atinge logo uma velocidade máxima, a <strong>velocidade terminal</strong>.</li>
+     <li class="frag">Amasse a folha numa bolinha e solte junto com um caderno: a diferença quase some.</li>
+    </ul>
+   </div>
+   <div class="card" style="padding:1em 1.2em"><p><strong>Experimente em casa:</strong> solte uma moeda e uma folha lisa; depois, ponha a folha <em>em cima</em> do caderno e solte os dois juntos.</p><p class="frag">A folha cai junto: o caderno a protege do ar.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Gravidade</h3><p>Sem ar, todos os corpos caem com \(a = g \approx 10\ \text{m/s}^2\), para baixo.</p></div>
+   <div class="card"><h3>Equações</h3><p>MUV com \(a = -g\): \(v = v_0 - g t\) e \(h = h_0 + v_0 t - \frac{g t^2}{2}\).</p></div>
+   <div class="card"><h3>Ponto mais alto</h3><p>\(v = 0\), mas \(a = g\). Altura máxima: \(\frac{v_0^2}{2g}\).</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Queda livre e lançamento vertical</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=32"></script>
+<script src="../../assets/js/sims/queda.js?v=32"></script>
+</body>
+</html>
