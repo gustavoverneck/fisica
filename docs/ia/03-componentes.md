@@ -135,6 +135,9 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 
 | Arquivo | O que faz | Elementos que a página precisa |
 | --- | --- | --- |
+| `retrogrado.js` | Duas origens para o mesmo modelo orbital didático e longitude aparente ligada | `[data-retrogrado]`, `[data-orbitas]`, `[data-longitude]`, `[data-tempo]`, `[data-etapa]`, `[data-retro-leitura]`, botões `[data-origem]`; modelo em `aulas/2-serie/modelos-planetarios.html` |
+| `som-gerador.js` | Gerador local de tom puro/harmônicos, amplitude, frequência, duração e pressão × tempo | `[data-som]` com ranges/outputs `data-som-*`, `[data-som-grafico]`, `[data-som-status]` e botões `data-timbre`, `data-ouvir`, `data-som-parar`; modelo em `aulas/3-serie/ondas-sonoras.html`. Áudio somente por clique e interrompido ao sair. |
+| `doppler.js` | Frentes de fonte móvel, observador parado e frequência recebida, com ar parado | `[data-doppler]`, canvas, ranges e outputs `data-doppler-*`, leitura e botões play/passo/reset; modelo em `aulas/3-serie/fenomenos-sonoros-doppler.html`. Caso colinear subsônico, tempo em ms e animação 10× lenta. |
 | `movimento-1d.js` | Pista com aceleração constante (inclui a = 0), marcas de 1 s, setas v/a e gráfico v × t; passo, pausa e reinício | `.pista-1d[data-pista]` e filhos `data-pista-*`; modelo em `aulas/1-serie/aceleracao-muv.html` |
 | `mu-pista.js` | Carrinho em MU, marcas a cada segundo e gráfico s × t | `canvas#track`, `canvas#graph`, `input#in-s0`, `input#in-v`, `output#o-s0`, `output#o-v`, `#b-play`, `#b-reset`, `#r-t`, `#r-s`, `#eq` |
 | `potencias-de-10.js` | Régua de potências de 10 com 15 objetos reais | `canvas#ruler`, `input#in-obj`, `#b-menor`, `#b-maior`, `#s-nome`, `#s-valor`, `#s-og`, `#s-razao` |

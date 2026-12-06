@@ -13,9 +13,9 @@ Construídos uma vez, cada um atende a várias aulas.
 | Trajetória 2D | Lançamentos e MCU com rastro e decomposição de vetores | Vetores, lançamentos, movimento circular, órbitas | A fazer |
 | Corpo livre | Bloco, rampa, polia e mola com as forças e a resultante | Leis de Newton, atrito, Atwood, plano inclinado | A fazer |
 | Barras de energia | Cinética, potencial e térmica em barras que mudam com o movimento | Energia, conservação, colisões, rendimento | A fazer |
-| Órbitas | Corpos sob gravidade, áreas varridas, velocidade orbital | Kepler, gravitação, satélites, marés | A fazer |
+| Órbitas | Corpos sob gravidade, áreas varridas, velocidade orbital | Kepler, gravitação, satélites, marés | Modelo circular cinemático para movimento relativo em `retrogrado.js`; dinâmica gravitacional a fazer |
 | Partículas | Agitação térmica, pressão, mudança de fase, trocas de calor | Temperatura, calor, gases, Termodinâmica | A fazer |
-| Ondas | Corda e superfície com frequência, amplitude e superposição | Ondas, fenômenos ondulatórios, acústica | A fazer |
+| Ondas | Corda e superfície com frequência, amplitude e superposição | Ondas, fenômenos ondulatórios, acústica | Pressão × tempo e áudio em `som-gerador.js`; frentes móveis em `doppler.js`; corda/superfície a fazer |
 | Raios de luz | Espelhos e lentes com raios notáveis e imagem formada | Reflexão, espelhos, refração, lentes, visão | A fazer |
 | Campos e circuitos | Cargas com linhas de campo; circuitos com corrente animada | Eletrostática, eletrodinâmica, magnetismo, indução | A fazer |
 | Régua de potências de 10 | Objetos reais do próton ao universo | Notação científica, escalas da astronomia | Pronto (`potencias-de-10.js`) |
@@ -81,7 +81,7 @@ A mesma lei explica a maçã caindo, a Lua em órbita e as marés.
 
 | Tópico | Abordagem | Erros comuns | Visual e interação |
 | --- | --- | --- | --- |
-| Modelos planetários na história | Movimento retrógrado de Marte desafia o geocentrismo | Antigos ingênuos; Copérnico já previa melhor desde o início | Mesmo céu nos dois modelos, com a laçada de Marte |
+| Modelos planetários na história (**pronta**) | Movimento retrógrado de Marte desafia o geocentrismo | Antigos ingênuos; Copérnico já previa melhor desde o início | Mesmo céu nos dois modelos, com a laçada de Marte |
 | Movimento circular e força centrípeta | Carro na curva, roda-gigante, balde girando | Força centrífuga "empurra para fora" | Cortar o fio e ver o objeto sair pela tangente |
 | Leis de Kepler | Elipses, áreas iguais, período × raio | Órbitas muito achatadas; velocidade constante na órbita | Áreas varridas pintadas; T² × R³ com planetas reais |
 | Lei da Gravitação Universal | "A Lua está caindo o tempo todo" | No espaço não há gravidade | Canhão de Newton até entrar em órbita |
@@ -137,8 +137,8 @@ Eletricidade é invisível: a visualização é a própria aula. Analogia que at
 
 | Tópico | Abordagem | Erros comuns | Visual e interação |
 | --- | --- | --- | --- |
-| Ondas sonoras e qualidades do som | Mesma nota no violão e no piano | Alto = agudo; som no vácuo | Gerador de som com forma de onda |
-| Fenômenos sonoros e Doppler | Sirene que muda ao passar | A fonte muda a frequência emitida | Frentes de onda de fonte em movimento |
+| Ondas sonoras e qualidades do som (**pronta**) | Mesma nota no violão e no piano | Alto = agudo; som no vácuo | Gerador de som com forma de onda |
+| Fenômenos sonoros e Doppler (**pronta**) | Sirene que muda ao passar | A fonte muda a frequência emitida | Frentes de onda de fonte em movimento |
 | Carga, condutores e isolantes | Choque na maçaneta | Cargas positivas se movem; eletrizar cria carga | Elétrons livres no metal, presos no plástico |
 | Processos de eletrização | Pente atraindo papel | Corpo neutro sem carga; só o atrito eletriza | Atrito, contato e indução contando elétrons |
 | Lei de Coulomb | Comparar com a gravitação | A carga maior faz mais força | Duas cargas com forças iguais e opostas |

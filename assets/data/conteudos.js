@@ -81,7 +81,10 @@ window.CONTEUDOS = [
  ]},
  { serie: "2ª série", id: "2", unidades: [
    { titulo: "Gravitação", tri: "1º tri", topicos: [
-     { titulo: "Modelos planetários ao longo da história", ref: "Vol. 1, cap. 17" },
+     { titulo: "Modelos planetários ao longo da história", ref: "Vol. 1, cap. 17", aula: "aulas/2-serie/modelos-planetarios.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/modelos-planetarios-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/modelos-planetarios-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/modelos-planetarios-quadro.pdf" } ] },
      { titulo: "Movimento circular e força centrípeta", ref: "Vol. 1, caps. 10 e 13" },
      { titulo: "Leis de Kepler", ref: "Vol. 1, cap. 17" },
      { titulo: "Lei da Gravitação Universal", ref: "Vol. 1, cap. 17" },
@@ -113,8 +116,14 @@ window.CONTEUDOS = [
  ]},
  { serie: "3ª série", id: "3", unidades: [
    { titulo: "Acústica", tri: "1º tri", topicos: [
-     { titulo: "Ondas sonoras e qualidades do som", ref: "Vol. 2, cap. 19" },
-     { titulo: "Fenômenos sonoros e efeito Doppler", ref: "Vol. 2, cap. 19" } ]},
+     { titulo: "Ondas sonoras e qualidades do som", ref: "Vol. 2, cap. 19", aula: "aulas/3-serie/ondas-sonoras.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/ondas-sonoras-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/ondas-sonoras-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/ondas-sonoras-quadro.pdf" } ] },
+     { titulo: "Fenômenos sonoros e efeito Doppler", ref: "Vol. 2, cap. 19", aula: "aulas/3-serie/fenomenos-sonoros-doppler.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/fenomenos-sonoros-doppler-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/fenomenos-sonoros-doppler-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/fenomenos-sonoros-doppler-quadro.pdf" } ] } ]},
    { titulo: "Eletrostática", tri: "1º tri", topicos: [
      { titulo: "Carga elétrica, condutores e isolantes", ref: "Vol. 3, cap. 1" },
      { titulo: "Processos de eletrização", ref: "Vol. 3, cap. 1" },
