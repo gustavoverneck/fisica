@@ -8,3 +8,7 @@ As aulas, questões, figuras e simulações são próprias. As referências abai
 - Valor de g: cerca de 9,8 m/s² na superfície da Terra; nas contas escolares, 10 m/s².
 
 Cuidados didáticos: em `queda.js`, a resistência do ar é proporcional a v², com velocidades terminais escolhidas para a didática (60 m/s para a bola de boliche e 2 m/s para a folha), não medidas. A animação é 2 vezes mais lenta que o tempo físico. As marcas são a cada 0,2 s.
+
+## Gráficos do MU e do MUV
+
+Conteúdo conceitual (inclinação e área), sem fatos históricos. Em `graficos.js`, as cinco histórias usam valores escolares (por exemplo, freada de 12 m/s com a = −2 m/s²) e o intervalo de 6 s.

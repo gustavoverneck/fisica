@@ -65,7 +65,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/queda-livre-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/queda-livre-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/queda-livre-quadro.pdf" } ] },
-     { titulo: "Gráficos do MU e do MUV", ref: "Vol. 1, cap. 6" },
+     { titulo: "Gráficos do MU e do MUV", ref: "Vol. 1, cap. 6", aula: "aulas/1-serie/graficos-mu-muv.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/graficos-mu-muv-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/graficos-mu-muv-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/graficos-mu-muv-quadro.pdf" } ] },
      { titulo: "Vetores", ref: "Vol. 1, cap. 7" },
      { titulo: "Velocidade e aceleração vetoriais", ref: "Vol. 1, cap. 8" },
      { titulo: "Lançamento horizontal e oblíquo", ref: "Vol. 1, cap. 9" } ]},

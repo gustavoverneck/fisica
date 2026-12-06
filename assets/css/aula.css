@@ -363,3 +363,11 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
  .ceu-cena{height:240px}
  .ceu-registro{flex-direction:column;align-items:stretch;gap:0}
 }
+
+/* ===== GRÁFICOS LIGADOS (graficos.js) ===== */
+.graficos{display:grid;gap:.5em}
+.graficos .g-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:.6em}
+.graficos .g-trio canvas{height:clamp(150px,26vh,230px)}
+.graficos canvas.g-pista{height:clamp(70px,11vh,100px)}
+.graficos .btns .btn{font-size:.75em;min-height:40px;padding:.3em .7em}
+@media (max-width:860px), (orientation:portrait){ .graficos .g-trio{grid-template-columns:1fr} }
