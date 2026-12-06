@@ -272,3 +272,28 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
   .story{grid-template-columns:1fr}
   .cc-row{grid-template-columns:1fr;gap:.3em}
 }
+
+/* ===== JOGO VERDADEIRO OU FALSO ===== */
+.vf{display:grid;grid-template-columns:1.5fr 1fr;gap:1.2em;align-items:start}
+.vf-main{padding:1em 1.2em;display:flex;flex-direction:column;gap:.6em}
+.vf-count{margin:0;font-size:.75em;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.vf-claim{margin:0;font-family:var(--font-title);font-size:1.25em;line-height:1.2}
+.vf-btns{display:flex;gap:.7em}
+.vf-btns .btn{flex:1;font-weight:800}
+.vf-v{background:var(--ok-bg)}
+.vf-f{background:var(--bad-bg)}
+.vf-btns .btn.chosen{outline:4px solid var(--accent);outline-offset:2px}
+.vf-btns .btn:disabled{cursor:default;opacity:.85}
+.vf-res{font-size:.85em;min-height:1em}
+.vf-res.is-true,.vf-res.is-false{padding:.6em .8em;border:3px solid #111;border-radius:10px}
+.vf-res.is-true{background:var(--ok-bg)}
+.vf-res.is-false{background:var(--bad-bg)}
+.vf-side{padding:.9em 1.1em}
+.vf-side h3{font-family:var(--font-title);text-transform:uppercase;margin:0 0 .4em;font-size:1em}
+.vf-list{margin:0;padding-left:1.2em;font-size:.8em;display:grid;gap:.35em}
+.vf-list:empty::before{content:"Responda às rodadas para montar a lista.";color:var(--muted);margin-left:-1.2em}
+/* lista de checagem (síntese) */
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.55em;counter-reset:ck}
+.checklist li{display:flex;gap:.8em;align-items:center;padding:.5em .9em;counter-increment:ck}
+.checklist li::before{content:counter(ck);flex:none;width:1.7em;height:1.7em;display:grid;place-items:center;font-weight:800;background:var(--accent2);color:#fff;border-radius:8px}
+@media (max-width:860px), (orientation:portrait){ .vf{grid-template-columns:1fr} }

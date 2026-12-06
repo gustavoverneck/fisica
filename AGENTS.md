@@ -43,6 +43,7 @@ ferramentas/
   testar_aula.py              teste automático das aulas
   gerar_materiais.py          gera os PDFs a partir de materiais/fontes/
   atualizar_versao.py         aumenta o ?v= dos links (evita cache antigo)
+  registrar_topico.py         liga aula e PDFs a um tópico da página inicial
 docs/ia/                      guias detalhados (leia conforme a tarefa)
 ```
 
@@ -57,7 +58,7 @@ Siga as etapas em ordem. O detalhe de cada uma está em `docs/ia/04-pipeline-aul
 5. **Produzir os materiais:** lista de exercícios, gabarito, conteúdo de quadro e, se houver atividade em grupo, a ficha (`docs/ia/05-materiais.md`).
 6. **Testar:** `python3 ferramentas/testar_aula.py aulas/<serie>/<slug>.html --fotos /tmp/fotos` e olhe as capturas. Só siga com "RESULTADO: tudo certo".
 7. **Revisar:** passe pela lista de `docs/ia/08-checklist-revisao.md`.
-8. **Publicar:** atualize `conteudos.js`, aumente as versões `?v=` dos arquivos alterados e faça o commit (`docs/ia/07-publicacao.md`).
+8. **Publicar:** `python3 ferramentas/registrar_topico.py "<tópico>" <slug> <serie>`, depois `python3 ferramentas/atualizar_versao.py` e o commit (`docs/ia/07-publicacao.md`).
 
 ## Guias detalhados
 

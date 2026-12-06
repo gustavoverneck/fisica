@@ -62,6 +62,7 @@ Definição, fórmula $...$ e exemplo.
 RODAPE = "Cabe em um quadro. Copie na ordem: ..."    # opcional
 FICHA_TITULO = "Ficha da atividade em grupos"       # opcional
 FICHA = r"""..."""                                   # opcional
+FICHA_GABARITO = r"""..."""                          # opcional: respostas da ficha, vão para o gabarito
 ```
 
 - Dentro de strings normais, a barra do LaTeX é dupla (`\\times`). Em strings `r"""..."""`, simples.

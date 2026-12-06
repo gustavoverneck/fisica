@@ -51,7 +51,7 @@ Escreva em poucas linhas:
 
 ## 8. Publicar
 
-- [ ] Em `assets/data/conteudos.js`, no tópico: `aula: "aulas/<serie>/<slug>.html"` e a lista `materiais` com os PDFs.
+- [ ] Ligue a aula e os PDFs ao tópico: `python3 ferramentas/registrar_topico.py "<título exato do tópico>" <slug> <serie>`.
 - [ ] Aumente o `?v=` dos arquivos comuns que você mudou (`07-publicacao.md`).
 - [ ] Commit com mensagem em português descrevendo a aula e os materiais.
 
@@ -69,3 +69,5 @@ python3 -m playwright install chromium
 | `python3 ferramentas/testar_aula.py --todas` | Testa todas as aulas |
 | `python3 ferramentas/testar_aula.py <aula.html> --fotos <pasta>` | Testa uma aula e salva capturas de cada slide |
 | `python3 ferramentas/gerar_materiais.py <fonte.py>` | Gera lista, gabarito, quadro, ficha e a versão em Markdown |
+| `python3 ferramentas/registrar_topico.py "<tópico>" <slug> <serie>` | Liga aula e PDFs ao tópico na página inicial |
+| `python3 ferramentas/atualizar_versao.py` | Aumenta o `?v=` de todos os links |

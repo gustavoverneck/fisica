@@ -14,7 +14,7 @@ Saída (em atividades/<SERIE>/):
 E em materiais/fontes/<SLUG>.md: tudo em Markdown editável (versão do professor).
 
 O arquivo-fonte define: SLUG, SERIE, TEMA, CODIGOS, Q (questões), QUADRO,
-e opcionalmente FICHA, FICHA_TITULO e RODAPE.
+e opcionalmente FICHA, FICHA_TITULO, FICHA_GABARITO (vai para o gabarito) e RODAPE.
 Cada questão de Q é (enunciado, alternativas ou None, letra certa ou None, resolução).
 Requer: pip install playwright markdown && python3 -m playwright install chromium
 """
@@ -87,6 +87,8 @@ def html_gabarito(F):
     b = [f'<h1>Gabarito e resolução · {F.TEMA}</h1>']
     for i, (enun, alts, resp, res) in enumerate(F.Q, 1):
         b.append('<div class="sol">' + md2html(f"**{i}.** " + (f"**{resp}.** " if resp else "") + res) + '</div>')
+    if getattr(F, 'FICHA_GABARITO', None):
+        b.append(f'<h2>{F.FICHA_TITULO}: respostas esperadas</h2><div class="sol">{md2html(F.FICHA_GABARITO)}</div>')
     return ''.join(b)
 
 def html_quadro(F):
@@ -107,6 +109,8 @@ def markdown_professor(F):
         out += [f'**{i}.** ' + (f'**{resp}.** ' if resp else '') + res, '']
     if getattr(F, 'FICHA', None):
         out += ['---', '', f'# {F.FICHA_TITULO} · {F.TEMA}', F.FICHA]
+    if getattr(F, 'FICHA_GABARITO', None):
+        out += ['', f'## {F.FICHA_TITULO}: respostas esperadas', F.FICHA_GABARITO]
     return '\n'.join(out)
 
 async def pdfs(trabalhos):

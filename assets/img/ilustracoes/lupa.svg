@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Lupa sobre um texto: checar a informação">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="56"/></clipPath></defs>
+<circle cx="60" cy="60" r="56" fill="#ffcc00"/>
+<g clip-path="url(#c)"><rect x="22" y="26" width="50" height="62" rx="6" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M30 38H62M30 48H62M30 58H50" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<circle cx="66" cy="66" r="20" fill="#bfe3ff" fill-opacity=".85" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M80 80L98 98" stroke="#111" stroke-width="10" stroke-linecap="round"/></g>
+<circle cx="60" cy="60" r="56" fill="none" stroke="#111" stroke-width="5"/>
+</svg>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake news na ciência · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=15">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<!-- 1. CAPA -->
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · História e Filosofia da Ciência</p>
+  <h1>Fake news<br>na ciência</h1>
+  <p class="lead">Como saber se uma notícia científica é confiável.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT201/ES · EM13CNT208/ES · EM13CNT303/ES</p>
+ </div>
+</section>
+
+<!-- 2. APOSTA -->
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <img class="icon-hero" src="../../assets/img/ilustracoes/celular.svg" alt="">
+  <h2>Nas redes sociais, o que se espalha mais rápido?</h2>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> As notícias verdadeiras</button>
+    <button class="opt"><b>B</b> As duas na mesma velocidade</button>
+    <button class="opt" data-correct><b>C</b> As notícias falsas</button>
+    <button class="opt"><b>D</b> Depende só de quem compartilha primeiro</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem de uma pesquisa, mais adiante.</p>
+ </div>
+</section>
+
+<!-- 3. CONCEITO -->
+<section class="slide" aria-label="O que é fake news">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O que é uma fake news científica?</h2>
+  <div class="cols">
+   <div>
+    <p>É uma informação falsa <mark>feita para parecer ciência</mark>, ou uma pesquisa verdadeira contada de um jeito distorcido.</p>
+    <ul class="points">
+     <li class="frag"><strong>Aparência científica:</strong> jaleco, gráfico, palavras difíceis, "cientistas dizem".</li>
+     <li class="frag"><strong>Emoção:</strong> medo, raiva ou surpresa fazem a gente compartilhar sem pensar.</li>
+     <li class="frag"><strong>Novidade:</strong> o que parece inédito chama mais atenção do que o que é verdadeiro.</li>
+    </ul>
+   </div>
+   <div class="card" style="padding:1em 1.2em;text-align:center">
+    <img src="../../assets/img/ilustracoes/lupa.svg" alt="" style="width:7em;height:7em">
+    <p class="frag"><strong>Por que isso importa?</strong> Decisões sobre saúde, dinheiro e meio ambiente dependem de informação correta.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 4. MUITA GENTE PENSA QUE -->
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Se tem gráfico, número e "estudo comprova", é científico.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Aparência não é evidência. O que importa é <strong>quem fez o estudo, como foi feito e se outros confirmaram</strong>.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Se muita gente compartilhou, deve ser verdade.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Popularidade não é prova. Notícias falsas costumam ser <strong>mais compartilhadas</strong> que as verdadeiras.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 5. JOGO -->
+<section class="slide" aria-label="Jogo: verdadeiro ou falso">
+ <div class="inner">
+  <p class="kicker">Jogo · Verdadeiro ou falso?</p>
+  <h2>Você checaria antes de compartilhar?</h2>
+  <div class="vf" data-vf="vf-dados"></div>
+ </div>
+</section>
+<script type="application/json" id="vf-dados">
+[
+ {"afirmacao":"Usamos só 10% do nosso cérebro.","verdade":false,"explicacao":"Exames de imagem mostram atividade em todas as regiões do cérebro ao longo do dia, e lesões em qualquer região causam algum efeito.","criterio":"Quem disse isso, e com base em quê? Frase repetida sem fonte não é evidência."},
+ {"afirmacao":"Um raio pode cair duas vezes no mesmo lugar.","verdade":true,"explicacao":"Estruturas altas são atingidas muitas vezes. Segundo o Serviço Nacional de Meteorologia dos EUA, o Empire State, em Nova York, recebe em média mais de 20 raios por ano.","criterio":"Ditado popular não é dado: procure medições de órgãos oficiais."},
+ {"afirmacao":"A Muralha da China pode ser vista da Lua a olho nu.","verdade":false,"explicacao":"Ela é muito comprida, mas tem só alguns metros de largura. Da Lua, seria como tentar ver um fio de cabelo a 6 km de distância.","criterio":"Faça a conta: a afirmação é fisicamente possível?"},
+ {"afirmacao":"Um estudo de 1998 provou que vacinas causam autismo.","verdade":false,"explicacao":"O estudo tinha só 12 crianças e foi considerado fraudulento. A revista o retirou em 2010, e o autor perdeu o registro de médico. Pesquisas com centenas de milhares de crianças não encontraram relação.","criterio":"Um estudo só, pequeno, não prova nada. Outros estudos confirmam? Ele não foi retirado?"},
+ {"afirmacao":"Na Estação Espacial não existe gravidade; por isso os astronautas flutuam.","verdade":false,"explicacao":"A cerca de 400 km de altura, a gravidade ainda é quase 90% da que sentimos aqui. Os astronautas flutuam porque estão em queda livre contínua, em órbita.","criterio":"Desconfie do que parece óbvio: confira a explicação em fontes de quem estuda o assunto."},
+ {"afirmacao":"URGENTE! Cientistas comprovam: chocolate emagrece. Compartilhe!","verdade":false,"explicacao":"Em 2015, um jornalista fez de propósito um estudo ruim, com cerca de 15 pessoas, para testar a imprensa. Muitos sites publicaram a manchete sem checar.","criterio":"Manchete exagerada, urgência e pedido para compartilhar são sinais de alerta."}
+]
+</script>
+
+<!-- 6. FÍSICA PARA CHECAR -->
+<section class="slide" aria-label="Exemplo: a Muralha da China vista da Lua">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido · A Física checa</p>
+  <h2>Dá para ver a Muralha da China da Lua?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>A Muralha tem cerca de <strong>6 m de largura</strong>. A Lua está a <strong>\(3{,}84 \times 10^{8}\ \text{m}\)</strong> da Terra.</p>
+    <p><strong>Ver algo depende da razão entre o tamanho e a distância.</strong></p>
+    <p class="hint">Avance para ver a conta.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Razão largura/distância:</strong> <span class="m">\(\dfrac{6}{3{,}84 \times 10^{8}} \approx 1{,}6 \times 10^{-8}\)</span></div></li>
+    <li class="frag card"><div><strong>Um fio de cabelo (0,1 mm) com a mesma razão:</strong> <span class="m">\(\dfrac{1 \times 10^{-4}\ \text{m}}{1{,}6 \times 10^{-8}} \approx 6 \times 10^{3}\ \text{m}\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> seria como ver um fio de cabelo a <strong>6 km</strong> de distância. Impossível a olho nu.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 7. CASO REAL -->
+<section class="slide" aria-label="Caso real: a ciência se corrige">
+ <div class="inner">
+  <p class="kicker">Caso real · Ética na ciência</p>
+  <h2>Quando um estudo falso escapa</h2>
+  <ol class="steps">
+   <li class="frag card"><div><strong>1998:</strong> uma revista médica publica um estudo com só <strong>12 crianças</strong> que sugeria ligação entre uma vacina e o autismo.</div></li>
+   <li class="frag card"><div><strong>Anos seguintes:</strong> outras equipes testam, com muito mais crianças, e <strong>não encontram relação</strong>.</div></li>
+   <li class="frag card"><div><strong>Investigação:</strong> descobre-se que dados das crianças foram distorcidos. Em <strong>2010</strong>, a revista retira o artigo, e o autor perde o registro de médico.</div></li>
+   <li class="frag card final"><div><strong>Lição:</strong> a ciência se corrigiu, mas a notícia falsa continuou circulando por anos, e houve queda na vacinação em vários países.</div></li>
+  </ol>
+ </div>
+</section>
+
+<!-- 8. VOLTANDO À APOSTA -->
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>As falsas correm mais</h2>
+  <div class="cols">
+   <div>
+    <p>Em 2018, pesquisadores do MIT, nos EUA, analisaram cerca de <strong>126 mil histórias</strong> compartilhadas no Twitter por cerca de <strong>3 milhões de pessoas</strong>, entre 2006 e 2017.</p>
+    <ul class="points">
+     <li class="frag">As falsas foram <strong>mais longe e mais rápido</strong> que as verdadeiras, em todos os temas.</li>
+     <li class="frag">As verdadeiras levavam cerca de <strong>6 vezes mais tempo</strong> para alcançar 1.500 pessoas.</li>
+     <li class="frag">O motivo principal não eram robôs: eram <strong>pessoas</strong> compartilhando o que parecia novidade.</li>
+    </ul>
+   </div>
+   <div class="card" style="padding:1em 1.2em">
+    <p><strong>Resposta: C.</strong></p>
+    <p class="frag">Ou seja: <mark>parar e checar</mark> antes de compartilhar faz diferença de verdade.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 9. CHECKLIST -->
+<section class="slide" aria-label="Antes de compartilhar">
+ <div class="inner">
+  <p class="kicker">Ferramenta</p>
+  <h2>Antes de compartilhar, pergunte</h2>
+  <ol class="checklist">
+   <li class="frag card"><div><strong>Quem disse?</strong> A fonte tem nome, é especialista no assunto?</div></li>
+   <li class="frag card"><div><strong>Onde foi publicado?</strong> Revista científica, universidade, órgão oficial, ou só uma corrente?</div></li>
+   <li class="frag card"><div><strong>Outras fontes confirmam?</strong> Procure em sites de checagem e em outros veículos.</div></li>
+   <li class="frag card"><div><strong>Qual é a evidência?</strong> Quantas pessoas no estudo? É só um estudo? Faz sentido fisicamente?</div></li>
+   <li class="frag card"><div><strong>Está mexendo com a minha emoção?</strong> Urgência, medo e "compartilhe já" são sinais de alerta.</div></li>
+  </ol>
+ </div>
+</section>
+
+<!-- 10. PERGUNTA -->
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>O que fazer com esta mensagem?</h2>
+  <p>"URGENTE!!! A NASA confirmou que a Terra vai ficar 6 dias no escuro no mês que vem. Repasse para todos os seus contatos!"</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Repassar logo, para avisar todos.</button>
+    <button class="opt"><b>B</b> Acreditar, porque cita a NASA.</button>
+    <button class="opt" data-correct><b>C</b> Conferir no site da NASA e em sites de checagem.</button>
+    <button class="opt"><b>D</b> Repassar com "não sei se é verdade".</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> Urgência e "repasse" são sinais de alerta, e citar a NASA não é prova. Repassar "na dúvida" (D) também espalha a mentira.</div>
+  </div>
+ </div>
+</section>
+
+<!-- 11. ATIVIDADE EM GRUPOS -->
+<section class="slide" aria-label="Atividade em grupos">
+ <div class="inner">
+  <p class="kicker">Atividade em grupos · 15 minutos</p>
+  <h2>Agência de checagem da turma</h2>
+  <div class="cols">
+   <div>
+    <p>Cada grupo recebe <strong>manchetes</strong> e vira uma agência de checagem:</p>
+    <ol class="steps">
+     <li class="card"><div>Use as 5 perguntas para analisar cada manchete.</div></li>
+     <li class="card"><div>Dê um selo: <strong>confiável</strong>, <strong>enganosa</strong> ou <strong>falsa</strong>.</div></li>
+     <li class="card"><div>Justifique o selo com pelo menos dois critérios.</div></li>
+    </ol>
+   </div>
+   <div class="card" style="padding:1em 1.2em">
+    <p><strong>No fim:</strong> cada grupo apresenta uma manchete em 1 minuto.</p>
+    <p class="frag">A turma vota: <mark>qual sinal de alerta apareceu mais vezes?</mark></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 12. SÍNTESE -->
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Aparência</h3><p>Gráfico, jaleco e "estudo comprova" não são evidência. Fake news imita a ciência.</p></div>
+   <div class="card"><h3>Evidência</h3><p>Confira quem disse, onde foi publicado, se outros confirmam e se faz sentido fisicamente.</p></div>
+   <div class="card"><h3>Atitude</h3><p>Pare antes de compartilhar. Notícias falsas se espalham mais rápido que as verdadeiras.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Fake news na ciência</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=15"></script>
+<script src="../../assets/js/sims/jogo-vf.js?v=15"></script>
+</body>
+</html>
