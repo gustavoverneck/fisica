@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/forca_leis_newton_parte_1.py
+  (edite a fonte e monte de novo).
+  Cobertura: Parte 1 de 2. Força como interação (vetor, newton, resultante); 1ª lei (inércia) e 2ª lei
+(F_R = m·a) (EM13CNT303FISa/ES, EM13CNT205FISb/ES). A 3ª lei (ação e reação) fica para a Parte 2,
+porque as três leis com exemplos e simulação passam de 50 minutos.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Força e as Leis de Newton · Parte 1 · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=28">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Dinâmica</p>
+  <h1>Força e as<br>Leis de Newton</h1>
+  <p class="lead">Parte 1: inércia e o princípio fundamental.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Longe de tudo, no espaço, uma nave desliga os motores. O que acontece com ela?</h2>
+  <p><span style="display:block;max-width:200px"><svg class="illus" viewBox="0 0 240 160" role="img" aria-label="Nave no espaço com os motores desligados">
+ <rect width="240" height="160" fill="#1b1f3b"/><g fill="#fff"><circle cx="30" cy="30" r="2"/><circle cx="200" cy="20" r="2"/><circle cx="160" cy="130" r="2"/><circle cx="60" cy="120" r="2"/><circle cx="110" cy="40" r="1.5"/></g>
+ <path d="M70 80 L150 60 L180 80 L150 100z" fill="#ffd23f" stroke="#111" stroke-width="4"/><circle cx="145" cy="80" r="8" fill="#9fd4ff" stroke="#111" stroke-width="3"/>
+ <path d="M70 80 L55 66 M70 80 L55 94" stroke="#111" stroke-width="4"/><text x="18" y="152" font-size="15" font-weight="800" fill="#fff">motores desligados</text>
+ <path d="M190 80h34" stroke="#ff4f3a" stroke-width="6"/><path d="M232 80l-12-8v16z" fill="#ff4f3a"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Vai parando aos poucos.</button>
+    <button class="opt"><b>B</b> Para na hora.</button>
+    <button class="opt" data-correct><b>C</b> Segue reto, com a mesma velocidade.</button>
+    <button class="opt"><b>D</b> Começa a cair.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="O que é força?">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O que é força?</h2>
+  <div class="cols">
+   <div>
+    <p>Força é uma <mark>interação</mark> entre dois corpos: um puxa ou empurra o outro, encostando ou à distância.</p>
+    <ul class="points">
+     <li class="frag">É um <strong>vetor</strong>: tem módulo, direção e sentido.</li>
+     <li class="frag">Unidade: <strong>newton (N)</strong>. Segurar 1 kg exige cerca de 10 N.</li>
+     <li class="frag">Várias forças num corpo se somam como vetores: a soma é a <strong>força resultante</strong> \(\vec F_R\).</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 240 150" role="img" aria-label="Duas pessoas puxando uma caixa em sentidos opostos"><rect x="90" y="60" width="60" height="50" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M0 110H240" stroke="#111" stroke-width="4"/><path d="M150 85h60" stroke="#111" stroke-width="6"/><path d="M222 85l-14-9v18z"/><path d="M90 85h-36" stroke="#111" stroke-width="6"/><path d="M42 85l14-9v18z"/><text x="180" y="72" font-size="17" font-weight="800">60 N</text><text x="40" y="72" font-size="17" font-weight="800">35 N</text><text x="70" y="140" font-size="17" font-weight="800">F<tspan font-size='12' dy='4'>R</tspan><tspan dy='-4'></tspan> = 25 N →</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: força e movimento">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Empurrando um bloco</h2>
+  <div class="forcas" data-forcas>
+   <canvas class="card" data-f-cena aria-label="Bloco no chão com as setas das forças e da velocidade"></canvas>
+   <div>
+    <div class="ctrl"><label>Força aplicada F <output data-f-o-F>0 N</output></label><input type="range" min="-40" max="40" step="5" value="0" data-f-F></div>
+    <div class="ctrl"><label>Massa <output data-f-o-m>5 kg</output></label><input type="range" min="1" max="10" step="1" value="5" data-f-m></div>
+    <div class="btns"><button class="btn" data-f-zero>Soltar (F = 0)</button><button class="btn" data-f-atrito>Atrito</button><button class="btn" data-f-pn>Peso e normal</button><button class="btn" data-f-reset>↺</button></div>
+    <p class="pista-leitura" data-f-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="1ª lei: inércia">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>1ª lei: inércia</h2>
+  <div class="cols">
+   <div>
+    <p>Se a força resultante é <mark>zero</mark>, o corpo mantém o que está fazendo:</p>
+    <ul class="points">
+     <li class="frag">Parado, continua parado.</li>
+     <li class="frag">Em movimento, continua em <strong>linha reta</strong> com a <strong>mesma velocidade</strong> (MU).</li>
+     <li class="frag">Inércia é essa tendência de manter a velocidade. Quanto mais massa, mais inércia.</li>
+     <li class="frag">No dia a dia, as coisas param porque existe <strong>atrito</strong>, que é uma força.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 240 160" role="img" aria-label="Ônibus freando e passageiro indo para frente"><rect x="20" y="40" width="200" height="80" rx="10" fill="#ffd23f" stroke="#111" stroke-width="4"/><circle cx="60" cy="125" r="14" fill="#555" stroke="#111" stroke-width="4"/><circle cx="180" cy="125" r="14" fill="#555" stroke="#111" stroke-width="4"/><rect x="40" y="52" width="160" height="30" fill="#9fd4ff" stroke="#111" stroke-width="3"/><circle cx="120" cy="62" r="9" fill="#ffb3a8" stroke="#111" stroke-width="3"/><path d="M120 72v24" stroke="#111" stroke-width="4"/><path d="M132 62h40" stroke="#ff4f3a" stroke-width="5"/><path d="M182 62l-12-8v16z" fill="#ff4f3a"/><text x="40" y="22" font-size="16" font-weight="800">ônibus freia → você segue</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Para um corpo continuar se movendo, é preciso uma força empurrando.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Sem atrito, ele segue sozinho. A força é necessária para <strong>mudar</strong> a velocidade, não para mantê-la.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Se o corpo está parado, não há forças sobre ele.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Pode haver várias, desde que a <strong>resultante</strong> seja zero. Um livro na mesa tem peso e normal.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="2ª lei: o princípio fundamental">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>2ª lei: o princípio fundamental</h2>
+  <div class="cols">
+   <div>
+    <p>Quando a resultante não é zero, o corpo <mark>acelera</mark>, no sentido da resultante.</p>
+    <ul class="points">
+     <li class="frag">Mais força, mais aceleração.</li>
+     <li class="frag">Mais massa, menos aceleração para a mesma força.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">2ª lei de Newton</p>
+     <div class="formula">\(F_R = m \cdot a\)</div>
+     <dl class="legend"><div><dt>\(F_R\)</dt><dd>força resultante, em N</dd></div><div><dt>\(m\)</dt><dd>massa, em kg</dd></div><div><dt>\(a\)</dt><dd>aceleração, em m/s²</dd></div></dl>
+     <p class="note frag">\(1\ \text{N} = 1\ \text{kg} \cdot \text{m/s}^2\).</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: 2ª lei">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>O carrinho do supermercado</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Você empurra um carrinho de <strong>20 kg</strong> com <strong>60 N</strong> para frente. O atrito com o chão vale <strong>20 N</strong>, para trás. Qual é a aceleração?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Resultante:</strong> <span class='m'>\(F_R = 60 - 20 = 40\ \text{N}\)</span> (para frente)</div></li>
+    <li class="frag card"><div><strong>2ª lei:</strong> <span class='m'>\(a = \dfrac{F_R}{m} = \dfrac{40}{20} = 2{,}0\ \text{m/s}^2\)</span></div></li>
+    <li class="frag card final"><div><strong>E se você empurrar com 20 N?</strong> \(F_R = 0\): o carrinho segue com velocidade constante (1ª lei).</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Bicicleta ou caminhão?</h2>
+  <p>A mesma força resultante de 600 N age numa bicicleta com ciclista (100 kg) e num caminhão (6 000 kg). Qual é a aceleração do caminhão?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(6{,}0\ \text{m/s}^2\)</button>
+    <button class="opt" data-correct><b>B</b> \(0{,}10\ \text{m/s}^2\)</button>
+    <button class="opt"><b>C</b> \(600\ \text{m/s}^2\)</button>
+    <button class="opt"><b>D</b> \(10\ \text{m/s}^2\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> \(a = 600 / 6\,000 = 0{,}10\ \text{m/s}^2\). A bicicleta: \(600/100 = 6{,}0\ \text{m/s}^2\). Mesma força, 60 vezes mais massa, 60 vezes menos aceleração.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A nave segue reto</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> Longe de tudo, não há atrito nem outra força: a resultante é zero. Pela 1ª lei, a nave mantém a velocidade, em linha reta.</p>
+    <p class="frag">É assim que sondas espaciais viajam anos com os motores desligados: só ligam para <mark>mudar</mark> a velocidade.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 240 160" role="img" aria-label="Nave no espaço com os motores desligados">
+ <rect width="240" height="160" fill="#1b1f3b"/><g fill="#fff"><circle cx="30" cy="30" r="2"/><circle cx="200" cy="20" r="2"/><circle cx="160" cy="130" r="2"/><circle cx="60" cy="120" r="2"/><circle cx="110" cy="40" r="1.5"/></g>
+ <path d="M70 80 L150 60 L180 80 L150 100z" fill="#ffd23f" stroke="#111" stroke-width="4"/><circle cx="145" cy="80" r="8" fill="#9fd4ff" stroke="#111" stroke-width="3"/>
+ <path d="M70 80 L55 66 M70 80 L55 94" stroke="#111" stroke-width="4"/><text x="18" y="152" font-size="15" font-weight="800" fill="#fff">motores desligados</text>
+ <path d="M190 80h34" stroke="#ff4f3a" stroke-width="6"/><path d="M232 80l-12-8v16z" fill="#ff4f3a"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Força</h3><p>Interação entre corpos; vetor; newton (N). A soma é a resultante.</p></div>
+   <div class="card"><h3>1ª lei</h3><p>Resultante zero: parado fica parado; em movimento segue em MU.</p></div>
+   <div class="card"><h3>2ª lei</h3><p>\(F_R = m \cdot a\). A aceleração tem o sentido da resultante.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Força e as Leis de Newton · Parte 1</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=28"></script>
+<script src="../../assets/js/sims/forcas.js?v=28"></script>
+</body>
+</html>

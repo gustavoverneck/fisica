@@ -24,3 +24,9 @@ Conteúdo conceitual, sem fatos históricos. Em `curva.js`, pista de raio 50 m, 
 ## Lançamento horizontal e oblíquo
 
 Sem fatos históricos na aula (a independência dos movimentos é apresentada sem atribuição). `lancamento.js` usa g = 10 m/s², sem ar, câmera lenta 2×, marcas a cada 0,2 s. Alcance máximo a 45° vale apenas para saída e chegada no mesmo nível, sem ar: o slide diz isso.
+
+## Força e as Leis de Newton (partes 1 e 2)
+
+- Dividida em duas aulas pela regra de dimensionamento: as três leis com simulações e exemplos passam de 50 min.
+- Nenhuma data histórica nos slides. "Segurar 1 kg exige cerca de 10 N" usa g ≈ 10 m/s² (9,8 m/s² no valor padrão).
+- `forcas.js`: g = 10 m/s²; μe = 0,4 e μc = 0,3 por padrão (ajustáveis por data-mue e data-muc). `acao-reacao.js`: empurrão de 0,5 s, gelo sem atrito.

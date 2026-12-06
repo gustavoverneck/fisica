@@ -34,7 +34,7 @@ Q = [
   "a) $500 = 5 t^2 \\Rightarrow t = 10$ s.\n\nb) $x = 100 \\cdot 10 = 1\\,000$ m antes do alvo.\n\nc) Bem em cima da caixa: os dois têm a mesma velocidade horizontal.\n\n**Critérios:** a) 35%; b) 35%; c) 30%."),
  ("Um jogador chuta uma bola a 20 m/s, a 30° da horizontal ($\\cos 30° \\approx 0{,}87$; $\\operatorname{sen} 30° = 0{,}50$; $g = 10$ m/s²).\n\na) Calcule $v_x$ e $v_y$ iniciais.\n\nb) Calcule o tempo de subida e a altura máxima.\n\nc) Calcule o alcance.",
   None, None,
-  "a) $v_x \\approx 17{,}4$ m/s; $v_y = 10$ m/s.\n\nb) Subida: $10 / 10 = 1{,}0$ s. Altura: $10 \\cdot 1^2 / 2 = 5{,}0$ m.\n\nc) Voo de 2,0 s: $17{,}4 \\cdot 2{,}0 \\approx 35$ m.\n\n**Critérios:** a) 30%; b) 35%; c) 35%."),
+  "a) $v_x \\approx 17{,}3$ m/s; $v_y = 10$ m/s.\n\nb) Subida: $10 / 10 = 1{,}0$ s. Altura: $10 \\cdot 1^2 / 2 = 5{,}0$ m.\n\nc) Voo de 2,0 s: $17{,}3 \\cdot 2{,}0 \\approx 35$ m.\n\n**Critérios:** a) 30%; b) 35%; c) 35%."),
  ("Explique, usando a independência dos movimentos, por que uma bola lançada para cima por uma pessoa dentro de um ônibus em movimento reto e constante cai de volta na mão dela.",
   None, None,
   "A bola sai da mão já com a mesma velocidade horizontal do ônibus e da pessoa. Na horizontal ela faz MU com essa velocidade, acompanhando a mão; na vertical, sobe e desce. Por isso volta à mão.\n\n**Critérios:** velocidade horizontal compartilhada (50%); separação horizontal/vertical (50%)."),

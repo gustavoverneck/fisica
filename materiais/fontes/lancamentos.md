@@ -138,11 +138,11 @@ c) Bem em cima da caixa: os dois têm a mesma velocidade horizontal.
 
 **Critérios:** a) 35%; b) 35%; c) 30%.
 
-**9.** a) $v_x \approx 17{,}4$ m/s; $v_y = 10$ m/s.
+**9.** a) $v_x \approx 17{,}3$ m/s; $v_y = 10$ m/s.
 
 b) Subida: $10 / 10 = 1{,}0$ s. Altura: $10 \cdot 1^2 / 2 = 5{,}0$ m.
 
-c) Voo de 2,0 s: $17{,}4 \cdot 2{,}0 \approx 35$ m.
+c) Voo de 2,0 s: $17{,}3 \cdot 2{,}0 \approx 35$ m.
 
 **Critérios:** a) 30%; b) 35%; c) 35%.
 

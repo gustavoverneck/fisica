@@ -82,7 +82,15 @@ window.CONTEUDOS = [
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/lancamentos-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/lancamentos-quadro.pdf" } ] } ]},
    { titulo: "Dinâmica", tri: "1º tri", topicos: [
-     { titulo: "Força e as Leis de Newton", ref: "Vol. 1, cap. 11" },
+     { titulo: "Força e as Leis de Newton", ref: "Vol. 1, cap. 11", aulas: [
+       { titulo: "Parte 1: inércia e 2ª lei", url: "aulas/1-serie/forca-leis-newton-parte-1.html" },
+       { titulo: "Parte 2: ação e reação", url: "aulas/1-serie/forca-leis-newton-parte-2.html" } ], materiais: [
+       { titulo: "Parte 1 gabarito", url: "atividades/1-serie/forca-leis-newton-parte-1-gabarito.pdf" },
+       { titulo: "Parte 1 lista", url: "atividades/1-serie/forca-leis-newton-parte-1-lista.pdf" },
+       { titulo: "Parte 1 quadro", url: "atividades/1-serie/forca-leis-newton-parte-1-quadro.pdf" },
+       { titulo: "Parte 2 gabarito", url: "atividades/1-serie/forca-leis-newton-parte-2-gabarito.pdf" },
+       { titulo: "Parte 2 lista", url: "atividades/1-serie/forca-leis-newton-parte-2-lista.pdf" },
+       { titulo: "Parte 2 quadro", url: "atividades/1-serie/forca-leis-newton-parte-2-quadro.pdf" } ] },
      { titulo: "Peso, normal e força elástica", ref: "Vol. 1, cap. 11" },
      { titulo: "Força de atrito", ref: "Vol. 1, cap. 12" },
      { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11" } ]},
