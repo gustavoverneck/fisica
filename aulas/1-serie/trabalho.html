@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/trabalho.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 45 min). Trabalho mecânico como transferência de energia por uma força ao longo de
+um deslocamento: W = F·d·cos θ, unidade joule; trabalho motor, resistente e nulo; trabalho do peso
+(±m·g·h); área do gráfico F × d (EM13CNT101FIS/ES, EM13CNT205FISa/ES, EM13CNT301FISa/ES).
+Uma aula basta: uma fórmula central e um gráfico. O teorema da energia cinética fica na aula seguinte.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trabalho de uma força · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=33">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Energia</p>
+  <h1>Trabalho de<br>uma força</h1>
+  <p class="lead">Quando uma força transfere energia.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT101FIS/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Você carrega uma caixa pesada por 20 m, no plano, em velocidade constante. O trabalho do peso da caixa foi:</h2>
+  <p><span style="display:block;max-width:170px"><svg class="illus" viewBox="0 0 240 170" role="img" aria-label="Pessoa carregando uma caixa andando no plano">
+ <path d="M0 158H240" stroke="#111" stroke-width="5"/>
+ <g stroke="#111" stroke-width="4" fill="#9fd4ff"><circle cx="100" cy="36" r="14"/><path d="M100 50v52M100 102l-14 56M100 102l16 56" fill="none"/></g>
+ <rect x="112" y="58" width="56" height="42" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M100 64l14 6M100 76l14 4" stroke="#111" stroke-width="4"/>
+ <path d="M150 120h64" stroke="#2d5bff" stroke-width="6"/><path d="M226 120l-14-9v18z" fill="#2d5bff"/><text x="160" y="142" font-size="15" font-weight="800" fill="#2d5bff">20 m</text>
+ <path d="M140 100v36" stroke="#111" stroke-width="5"/><path d="M140 148l-8-14h16z"/><text x="146" y="134" font-size="15" font-weight="800">P</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Positivo.</button>
+    <button class="opt"><b>B</b> Negativo.</button>
+    <button class="opt" data-correct><b>C</b> Zero.</button>
+    <button class="opt"><b>D</b> Depende da massa.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Trabalho, em Física">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Trabalho, em Física</h2>
+  <div class="cols">
+   <div>
+    <p>Uma força realiza <mark>trabalho</mark> quando o corpo se desloca e a força tem uma parte na direção desse deslocamento. O trabalho mede a <strong>energia transferida</strong> pela força.</p>
+    <ul class="points">
+     <li class="frag">Só conta a parte da força <strong>ao longo</strong> do deslocamento: \(F \cos\theta\).</li>
+     <li class="frag">Unidade: <strong>joule (J)</strong> = newton × metro.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Trabalho de força constante</p>
+     <div class="formula">\(W = F \cdot d \cdot \cos\theta\)</div>
+     <dl class="legend"><div><dt>\(F\)</dt><dd>força, em N</dd></div><div><dt>\(d\)</dt><dd>deslocamento, em m</dd></div><div><dt>\(\theta\)</dt><dd>ângulo entre força e deslocamento</dd></div></dl>
+     <p class="note frag">\(\cos 0° = 1\), \(\cos 90° = 0\), \(\cos 180° = -1\).</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: trabalho de uma força">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Arrastando uma caixa</h2>
+  <div class="sim-ep" data-trabalho>
+   <canvas class="card cena" data-t-cena aria-label="Caixa arrastada por uma força inclinada"></canvas>
+   <div>
+    <div class="ctrl"><label>Força F <output data-t-o-F>40 N</output></label><input type="range" min="0" max="100" step="10" value="40" data-t-F></div>
+    <div class="ctrl"><label>Ângulo θ com o deslocamento <output data-t-o-ang>0°</output></label><input type="range" min="0" max="180" step="15" value="0" data-t-ang></div>
+    <div class="ctrl"><label>Deslocamento d <output data-t-o-d>6 m</output></label><input type="range" min="1" max="10" step="1" value="6" data-t-d></div>
+    <div class="btns"><button class="btn primary" data-t-play>▶ Arrastar</button><button class="btn" data-t-reset>↺</button><button class="btn" data-t-pn>Peso e normal</button></div>
+    <p class="pista-leitura" data-t-leitura></p>
+    <canvas class="card graf" data-t-graf aria-label="Gráfico da força horizontal pelo deslocamento, com a área pintada"></canvas>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Motor, resistente ou nulo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Motor, resistente ou nulo</h2>
+  <div class="cols">
+   <div>
+    <p>O <strong>sinal</strong> do trabalho diz se a força dá ou tira energia do corpo:</p>
+    <ul class="points">
+     <li class="frag"><strong>Motor</strong> (\(W > 0\)): a força tem parte a favor do movimento. Ex.: quem empurra o carrinho.</li>
+     <li class="frag"><strong>Resistente</strong> (\(W < 0\)): a força tem parte contra o movimento. Ex.: o atrito.</li>
+     <li class="frag"><strong>Nulo</strong> (\(W = 0\)): força perpendicular ao deslocamento. Ex.: peso e normal num movimento horizontal.</li>
+     <li class="frag">Peso numa subida ou descida de altura \(h\): \(W_P = -m g h\) subindo; \(W_P = +m g h\) descendo.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 220 180" role="img" aria-label="Três setas de força: a favor, contra e perpendicular ao deslocamento"><path d="M20 160h180" stroke="#2d5bff" stroke-width="5"/><path d="M210 160l-12-8v16z" fill="#2d5bff"/><text x="80" y="150" font-size="14" font-weight="800" fill="#2d5bff">deslocamento</text><g stroke="#111" stroke-width="5"><path d="M30 30h60"/><path d="M190 80h-60"/><path d="M110 130V90"/></g><path d="M100 30l-14-8v16zM120 80l14-8v16zM110 80l-8 14h16z"/><text x="96" y="36" font-size="13" font-weight="800" fill="#11a36a">motor</text><text x="20" y="86" font-size="13" font-weight="800" fill="#ff4f3a">resistente</text><text x="120" y="120" font-size="13" font-weight="800">nulo</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Cansou, então realizou trabalho.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Segurar uma mochila parado cansa os músculos, mas o trabalho da sua força sobre a mochila é <strong>zero</strong>: não há deslocamento.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Toda força que age num corpo em movimento realiza trabalho.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Forças <strong>perpendiculares</strong> ao deslocamento não realizam trabalho, por maiores que sejam.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: trabalho de várias forças">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Puxando a mala de rodinhas</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Você puxa uma mala com <strong>50 N</strong>, alça a <strong>60°</strong> do chão, por <strong>10 m</strong>. O atrito vale <strong>15 N</strong>. Qual o trabalho de cada força?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Sua força:</strong> <span class='m'>\(W_F = 50 \cdot 10 \cdot \cos 60° = 50 \cdot 10 \cdot 0{,}5 = 250\ \text{J}\)</span></div></li>
+    <li class="frag card"><div><strong>Atrito (contra, 180°):</strong> <span class='m'>\(W_{at} = 15 \cdot 10 \cdot (-1) = -150\ \text{J}\)</span></div></li>
+    <li class="frag card"><div><strong>Peso e normal:</strong> perpendiculares: \(W = 0\).</div></li>
+    <li class="frag card final"><div><strong>Total:</strong> \(250 - 150 = 100\ \text{J}\).</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Subindo a caixa</h2>
+  <p>Um elevador sobe uma caixa de 20 kg por 3,0 m (\(g = 10\ \text{m/s}^2\)). Qual é o trabalho do <strong>peso</strong> da caixa?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(+600\ \text{J}\)</button>
+    <button class="opt" data-correct><b>B</b> \(-600\ \text{J}\)</button>
+    <button class="opt"><b>C</b> \(0\)</button>
+    <button class="opt"><b>D</b> \(-60\ \text{J}\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O peso (200 N, para baixo) é oposto ao deslocamento (para cima): \(W_P = -m g h = -20 \cdot 10 \cdot 3{,}0 = -600\ \text{J}\). Quem fez trabalho positivo foi o cabo do elevador.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O trabalho do peso foi zero</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> O peso é vertical e o deslocamento é horizontal: \(\theta = 90°\) e \(\cos 90° = 0\).</p>
+    <p class="frag">E o cansaço? Seus músculos gastam energia para sustentar a caixa e para andar, mas isso não é trabalho do <mark>peso</mark>. Em Física, "trabalho" tem um significado mais estreito que no dia a dia.</p>
+   </div><div style="max-width:220px"><svg class="illus" viewBox="0 0 240 170" role="img" aria-label="Pessoa carregando uma caixa andando no plano">
+ <path d="M0 158H240" stroke="#111" stroke-width="5"/>
+ <g stroke="#111" stroke-width="4" fill="#9fd4ff"><circle cx="100" cy="36" r="14"/><path d="M100 50v52M100 102l-14 56M100 102l16 56" fill="none"/></g>
+ <rect x="112" y="58" width="56" height="42" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M100 64l14 6M100 76l14 4" stroke="#111" stroke-width="4"/>
+ <path d="M150 120h64" stroke="#2d5bff" stroke-width="6"/><path d="M226 120l-14-9v18z" fill="#2d5bff"/><text x="160" y="142" font-size="15" font-weight="800" fill="#2d5bff">20 m</text>
+ <path d="M140 100v36" stroke="#111" stroke-width="5"/><path d="M140 148l-8-14h16z"/><text x="146" y="134" font-size="15" font-weight="800">P</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Trabalho</h3><p>\(W = F d \cos\theta\), em joules: energia transferida por uma força.</p></div>
+   <div class="card"><h3>Sinal</h3><p>Motor (+), resistente (−) ou nulo (força perpendicular).</p></div>
+   <div class="card"><h3>Gráfico</h3><p>No gráfico \(F_x \times d\), a área é o trabalho.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Trabalho de uma força</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=33"></script>
+<script src="../../assets/js/sims/trabalho.js?v=33"></script>
+</body>
+</html>

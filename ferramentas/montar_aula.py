@@ -8,6 +8,10 @@ Uso:
 A descrição define:
   SLUG, SERIE, TITULO (vai no <title> e na barra), COBERTURA (comentário no topo),
   SCRIPTS (simulações de assets/js/sims/ que a aula usa) e SLIDES (lista),
+  e, para sequências de vários períodos num só HTML: PERIODOS, DURACAO_MIN e
+  PARTES (títulos dos blocos). Separe os blocos com pausa(...): o montador
+  põe na capa a duração e o índice de partes, e marca o .deck com
+  data-duracao-min e data-periodos (veja docs/ia/01-didatica.md).
   montada com as funções abaixo (capa, previsao, conceito, mitos, exemplo,
   pergunta, sintese, livre). Cada função devolve o HTML de um slide.
 Fórmulas em LaTeX: \\( ... \\) e \\[ ... \\]. Use strings r"..." para não dobrar as barras.
@@ -30,7 +34,7 @@ def capa(kicker, titulo, lead, habilidades, estilo_h1=''):
  <div class="inner">
   <p class="kicker">{kicker}</p>
   <h1{st}>{titulo}</h1>
-  <p class="lead">{lead}</p>
+  <p class="lead">{lead}</p><!--PARTES-->
   <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
   <p class="skills">Habilidades: {habilidades}</p>
  </div>
@@ -137,13 +141,26 @@ def pergunta(titulo, texto, opcoes, correta, resposta, icone='', kicker='Pergunt
  </div>
 </section>'''
 
-def sintese(cartoes, extra=''):
+def pausa(titulo, objetivo, retome):
+    """Slide de retomada entre blocos de uma sequência de vários períodos."""
+    return f'''<section class="slide pausa" aria-label="{titulo}">
+ <div class="inner">
+  <p class="kicker">Retomada e novo objetivo</p>
+  <h2>{titulo}</h2>
+  <p><strong>Pausa sugerida · próximo período de 50 min.</strong></p>
+  <p>{objetivo}</p>
+  <div class="card esquema" style="padding:.8em 1.1em"><p><strong>Retome:</strong> {retome}</p></div>
+  <p class="hint">O professor pode continuar ou interromper aqui, conforme a turma.</p>
+ </div>
+</section>'''
+
+def sintese(cartoes, extra='', titulo='O que levar desta aula'):
     cs = ''.join(f'\n   <div class="card"><h3>{h}</h3><p>{p}</p></div>' for h, p in cartoes)
     ex = f'\n  <p class="frag" style="margin-top:1em">{extra}</p>' if extra else ''
     return f'''<section class="slide" aria-label="Síntese">
  <div class="inner">
   <p class="kicker">Para o caderno</p>
-  <h2>O que levar desta aula</h2>
+  <h2>{titulo}</h2>
   <div class="summary">{cs}
   </div>{ex}
  </div>
@@ -168,6 +185,18 @@ def montar(F):
     v = versao_atual()
     sims = ''.join(f'\n<script src="../../assets/js/sims/{s}?v={v}"></script>' for s in getattr(F, 'SCRIPTS', []))
     cobertura = getattr(F, 'COBERTURA', '').strip()
+    slides = list(F.SLIDES)
+    periodos = getattr(F, 'PERIODOS', 1)
+    deck_attr = ''
+    if periodos > 1:
+        dur = F.DURACAO_MIN
+        inicios = [1] + [i for i, sl in enumerate(slides) if 'class="slide pausa"' in sl]
+        nomes = getattr(F, 'PARTES', [f'Parte {k+1}' for k in range(len(inicios))])
+        links = ''.join(f'<a class="btn" href="#{i+1}" onclick="deck.show({i});return false">{n}</a>' for i, n in zip(inicios, nomes))
+        bloco = f'\n  <p><strong>{dur} min estimados · {periodos} períodos</strong> · O professor ajusta as pausas.</p>\n  <div class="partes">{links}</div>'
+        slides[0] = slides[0].replace('<!--PARTES-->', bloco)
+        deck_attr = f' data-duracao-min="{dur}" data-periodos="{periodos}"'
+    slides = [sl.replace('<!--PARTES-->', '') for sl in slides]
     serie_txt = {'1-serie': '1ª série', '2-serie': '2ª série', '3-serie': '3ª série'}[F.SERIE]
     html = f'''<!DOCTYPE html>
 <html lang="pt-BR">
@@ -187,9 +216,9 @@ def montar(F):
 <body>
 <div class="progress" aria-hidden="true"><span></span></div>
 
-<main class="deck">
+<main class="deck"{deck_attr}>
 
-{(chr(10) + chr(10)).join(F.SLIDES)}
+{(chr(10) + chr(10)).join(slides)}
 
 </main>
 
@@ -210,7 +239,7 @@ def montar(F):
 '''
     destino = RAIZ / 'aulas' / F.SERIE / f'{F.SLUG}.html'
     destino.write_text(html, encoding='utf-8')
-    print('ok', destino.relative_to(RAIZ), f'({len(F.SLIDES)} slides)')
+    print('ok', destino.relative_to(RAIZ), f'({len(slides)} slides' + (f', {periodos} períodos' if periodos > 1 else '') + ')')
 
 if __name__ == '__main__':
     if len(sys.argv) < 2: print(__doc__); sys.exit(1)

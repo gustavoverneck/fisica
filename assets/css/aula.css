@@ -461,3 +461,13 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .atwood .pista-leitura span{color:#111}
 .atwood .pista-leitura{display:flex;flex-direction:column;gap:.1em;font-size:.8em}
 @media (max-width:860px), (orientation:portrait){ .atwood{grid-template-columns:1fr} .atwood .pista-leitura{flex-direction:row;flex-wrap:wrap} }
+
+/* ===== SIMULAÇÕES DE ENERGIA (trabalho.js e outras): layout padrão cena + painel ===== */
+.sim-ep{display:grid;grid-template-columns:1.45fr 1fr;gap:1em;align-items:center}
+.sim-ep canvas.cena{height:clamp(220px,46vh,380px)}
+.sim-ep canvas.graf{height:clamp(120px,22vh,190px);margin-top:.4em}
+.sim-ep .btns .btn{font-size:.72em;min-height:38px;padding:.25em .6em}
+.sim-ep .ctrl{margin:.15em 0}
+.sim-ep .pista-leitura span{color:#111}
+.sim-ep .pista-leitura{display:flex;flex-wrap:wrap;gap:.1em .8em;font-size:.78em;margin:.3em 0 0}
+@media (max-width:860px), (orientation:portrait){ .sim-ep{grid-template-columns:1fr} }

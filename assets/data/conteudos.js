@@ -104,7 +104,10 @@ window.CONTEUDOS = [
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/aplicacoes-newton-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/aplicacoes-newton-quadro.pdf" } ] } ]},
    { titulo: "Energia", tri: "2º tri", topicos: [
-     { titulo: "Trabalho de uma força", ref: "Vol. 1, cap. 14" },
+     { titulo: "Trabalho de uma força", ref: "Vol. 1, cap. 14", aula: "aulas/1-serie/trabalho.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/trabalho-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/trabalho-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/trabalho-quadro.pdf" } ] },
      { titulo: "Energia cinética e energia potencial", ref: "Vol. 1, cap. 15" },
      { titulo: "Conservação da energia mecânica", ref: "Vol. 1, cap. 15" },
      { titulo: "Impulso, quantidade de movimento e colisões", ref: "Vol. 1, cap. 16" },
