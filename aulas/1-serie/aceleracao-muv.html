@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aceleração e Movimento Uniformemente Variado · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=20">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- Planejamento de 50 minutos
+Objetivo: interpretar aceleração e seus sinais em uma reta; reconhecer MUV;
+prever velocidade e posição e escolher a relação de Torricelli quando não há tempo.
+Abertura: carro saindo do sinal; prever espaçamento das marcas de 1 s.
+Concepções: velocidade alta implica aceleração alta; aceleração negativa sempre freia.
+Visual: pista 1D com marcas, setas de v e a, gráfico v x t e controles sincronizados.
+Exemplo: veículo parte do repouso em s0 = 10 m, a = 2 m/s², durante 4 s.
+Pergunta conceitual: v = -6 m/s e a = +2 m/s²; rapidez aumenta ou diminui?
+Tempos: abertura 3; previsão 5; simulação e registro 10; explicação 10;
+formalização 7 (inclui Torricelli); exemplo 8; pares e retomada 5; síntese 2.
+Gráficos detalhados e vetores em curvas ficam nos tópicos seguintes do currículo.
+-->
+<main class="deck">
+<section class="slide s-cover" aria-label="Capa"><div class="inner">
+<p class="kicker">Física · 1ª série · Cinemática</p><h1>Aceleração<br>e MUV</h1>
+<p class="lead">O sinal abriu. Como muda o movimento de um carro que começa a andar?</p>
+<p>Movimento Uniformemente Variado</p><p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+<p class="skills">EM13CNT301FISa/ES · Integral e Técnico · 1º trimestre<br>EM13CNT204FISa/ES · Integral · 1º trimestre</p>
+</div></section>
+
+<section class="slide " aria-label="Previsão da turma"><div class="inner">
+<p class="kicker">Prever · 5 min</p><h2>As marcas ficarão como?</h2>
+
+<p>Um carro parte do repouso em uma rua reta. Sua velocidade aumenta <strong>2 m/s a cada segundo</strong>. Imagine uma foto a cada <strong>1 s</strong>.</p>
+<div class="quiz"><div class="opts" role="group" aria-label="Aposta da turma">
+<button class="opt"><b>A</b> As marcas terão espaçamentos iguais.</button><button class="opt" data-correct><b>B</b> Os espaços entre marcas vão aumentar.</button>
+<button class="opt"><b>C</b> Os espaços vão diminuir.</button><button class="opt"><b>D</b> As marcas ficarão no mesmo lugar.</button>
+</div></div><p class="predict-note">Vote e justifique. Guarde a resposta para comparar com a pista.</p>
+</div></section>
+
+<section class="slide " aria-label="Pista com aceleração constante"><div class="inner">
+<p class="kicker">Observar · 10 min com o registro seguinte</p><h2>Veja a velocidade mudar</h2>
+
+<div class="sim pista-1d" data-pista>
+<canvas class="track card" data-pista-cena role="img" aria-label="Pista orientada para a direita, marcas a cada segundo, velocidade vermelha e aceleração verde"></canvas>
+<div class="sim-bottom">
+<div class="controls card">
+<label><span class="row"><span>Posição inicial</span><output data-pista-o-s0></output></span><input data-pista-s0 type="range" min="0" max="60" step="5" value="0"></label>
+<label><span class="row"><span>Velocidade inicial</span><output data-pista-o-v0></output></span><input data-pista-v0 type="range" min="-10" max="10" step="1" value="0"></label>
+<label><span class="row"><span>Aceleração</span><output data-pista-o-a></output></span><input data-pista-a type="range" min="-3" max="3" step="1" value="2"></label>
+<div class="btns"><button class="btn primary" data-pista-play>▶ Iniciar</button><button class="btn" data-pista-passo>+1 s</button><button class="btn" data-pista-reset>Zerar</button></div>
+</div>
+<div class="pista-painel"><canvas class="graph card" data-pista-grafico role="img" aria-label="Gráfico da velocidade pelo tempo, com ponto ligado ao movimento"></canvas>
+<p class="pista-leitura" data-pista-leitura aria-live="off"></p></div>
+</div></div>
+</div></section>
+
+<section class="slide " aria-label="Registro e definição de aceleração"><div class="inner">
+<p class="kicker">Observar e explicar</p><h2>Ganha 2 m/s a cada segundo</h2>
+
+<div class="cols"><table class="compare"><thead><tr><th>t</th><th>s</th><th>v</th></tr></thead><tbody>
+<tr><th>0 s</th><td>0 m</td><td>0 m/s</td></tr><tr><th>1 s</th><td>1 m</td><td>2 m/s</td></tr><tr><th>2 s</th><td>4 m</td><td>4 m/s</td></tr><tr><th>3 s</th><td>9 m</td><td>6 m/s</td></tr>
+</tbody></table><div><p>Na simulação, use <strong>+1 s</strong> para observar cada registro.</p><p class="frag">Os deslocamentos são 1 m, 3 m e 5 m. A velocidade varia sempre +2 m/s em 1 s.</p>
+<p class="frag">Aceleração média: \(a_m=\dfrac{\Delta v}{\Delta t}\).</p><p class="frag">\(a_m=\dfrac{2\ \text{m/s}}{1\ \text{s}}=2\ \text{m/s}^2\)</p></div></div>
+<p class="note frag">No MUV em uma reta, a aceleração é constante e igual à aceleração média em qualquer intervalo.</p>
+</div></section>
+
+<section class="slide " aria-label="Velocidade não é aceleração"><div class="inner">
+<p class="kicker">Muita gente pensa que…</p><h2>Mais rápido é mais acelerado?</h2>
+
+<div class="myth pair"><div class="card wrong"><span class="tagline">Muita gente pensa</span><p>“Um carro a 80 km/h tem mais aceleração que um carro saindo do sinal.”</p></div>
+<div class="card right frag"><span class="tagline">Na verdade</span><p>Se mantém 80 km/h em linha reta, sua aceleração é zero. Ao sair do repouso e mudar a velocidade, o outro carro tem aceleração.</p></div></div>
+<p class="note frag">Velocidade descreve a mudança da posição. Aceleração descreve a mudança da velocidade.</p>
+</div></section>
+
+<section class="slide " aria-label="O significado dos sinais"><div class="inner">
+<p class="kicker">Muita gente pensa que…</p><h2>Aceleração negativa sempre freia?</h2>
+
+<div class="myth pair"><div class="card wrong"><span class="tagline">Muita gente pensa</span><p>“O sinal de a basta para dizer se o carro fica mais lento.”</p></div>
+<div class="card right frag"><span class="tagline">Na verdade</span><p>Compare v e a: sinais iguais aumentam o módulo da velocidade; sinais opostos o diminuem, até parar.</p></div></div>
+<p class="note frag">Teste na pista: v₀ = −4 m/s e a = −2 m/s². Após 1 s: v = −6 m/s. O módulo aumenta de 4 m/s para 6 m/s.</p>
+<p class="note frag">Se v chega a zero e a continua diferente de zero, o móvel pode inverter o sentido.</p>
+</div></section>
+
+<section class="slide " aria-label="Função horária da velocidade"><div class="inner">
+<p class="kicker">Formalizar · 7 min entre as equações</p><h2>Como prever a velocidade?</h2>
+
+<div class="cols"><div><p>A cada segundo, a mesma variação se soma à velocidade.</p><p class="frag">\(\Delta v=a\,t\)</p><p class="frag">Exemplo: \(v_0=0\ \text{m/s}\), \(a=2\ \text{m/s}^2\). Após 3 s: \(v=6\ \text{m/s}\).</p></div>
+<div class="formula-card card"><p class="label">Aceleração constante</p><div class="formula">\(v=v_0+a\,t\)</div><dl class="legend"><div><dt>\(v\)</dt><dd>velocidade no instante t (m/s)</dd></div><div><dt>\(v_0\)</dt><dd>velocidade inicial (m/s)</dd></div><div><dt>\(a\)</dt><dd>aceleração (m/s²)</dd></div><div><dt>\(t\)</dt><dd>tempo desde o início (s)</dd></div></dl></div></div>
+<p class="note">Aqui, t = 0 s é o início da observação. No gráfico v × t, a inclinação da reta indica a aceleração.</p>
+</div></section>
+
+<section class="slide " aria-label="Função horária da posição"><div class="inner">
+<p class="kicker">Formalizar</p><h2>A posição não cresce sempre igual</h2>
+
+<p>No MUV, a velocidade média no intervalo é \(v_m=\dfrac{v_0+v}{2}\). Assim, \(\Delta s=v_m\,t\).</p>
+<div class="formula-card card"><p class="label">Posição com aceleração constante</p><div class="formula pista-formula">\(s=s_0+v_0t+\dfrac{a\,t^2}{2}\)</div></div>
+<p class="note">s e s₀: posições (m); v₀: velocidade inicial (m/s); a: aceleração (m/s²); t: tempo desde o início (s).</p>
+<p class="frag">Se parte do repouso, o deslocamento cresce com t²: na simulação, 1 s → 1 m; 2 s → 4 m; 3 s → 9 m.</p>
+<p class="note frag">A média entre velocidades inicial e final vale porque a aceleração é constante.</p>
+</div></section>
+
+<section class="slide " aria-label="Exemplo resolvido de MUV"><div class="inner">
+<p class="kicker">Aplicar · 8 min</p><h2>Qual a posição depois de 4 s?</h2>
+
+<div class="cols"><div class="problem card"><p>Em uma rua reta, um veículo parte do repouso na posição <strong>10 m</strong> e mantém aceleração <strong>+2 m/s²</strong> por <strong>4 s</strong>.</p><p>Determine sua velocidade e sua posição finais.</p><p class="hint">Estime: percorre mais ou menos que 32 m? Compare com um veículo que já sai a 8 m/s.</p></div>
+<ol class="steps"><li class="frag card"><div>\(v_0=0\ \text{m/s}\), \(s_0=10\ \text{m}\)<br>\(a=2\ \text{m/s}^2\), \(t=4\ \text{s}\)</div></li>
+<li class="frag card"><div>\(v=0\ \text{m/s}+(2\ \text{m/s}^2)(4\ \text{s})\)<br>\(v=8\ \text{m/s}\)</div></li>
+<li class="frag card"><div>\(\Delta s=\dfrac{(2\ \text{m/s}^2)(4\ \text{s})^2}{2}=16\ \text{m}\)</div></li>
+<li class="frag card final"><div>\(s=10\ \text{m}+16\ \text{m}=26\ \text{m}\)<br>Percorre 16 m, não 26 m.</div></li></ol></div>
+</div></section>
+
+<section class="slide " aria-label="Relação de Torricelli"><div class="inner">
+<p class="kicker">Formalizar</p><h2>E quando o tempo não aparece?</h2>
+
+<div class="formula-card card"><p class="label">Relação de Torricelli · aceleração constante</p><div class="formula pista-formula">\(v^2=v_0^2+2a\,\Delta s\)</div></div>
+<p class="note">v e v₀ em m/s; a em m/s²; Δs = s − s₀ em m. A relação resulta de eliminar t das equações anteriores.</p>
+<p class="frag">Um carrinho parte do repouso com a = +2 m/s² e avança 9 m.</p>
+<p class="frag">\(v^2=0+2(2\ \text{m/s}^2)(9\ \text{m})=36\ \text{m}^2/\text{s}^2\)</p>
+<p class="frag">\(v=+6\ \text{m/s}\): o sentido é positivo. A raiz fornece o módulo; o contexto define o sinal.</p>
+</div></section>
+
+<section class="slide " aria-label="Pergunta conceitual em duplas"><div class="inner">
+<p class="kicker">Votar · conversar · votar · 5 min</p><h2>Aceleração positiva pode frear?</h2>
+
+<p>Um carrinho está com <strong>v = −6 m/s</strong> e mantém <strong>a = +2 m/s²</strong> durante o próximo segundo.</p>
+<div class="quiz"><div class="opts" role="group" aria-label="Alternativas">
+<button class="opt"><b>A</b> Fica mais rápido: a é positiva.</button><button class="opt" data-correct><b>B</b> Fica mais lento: o módulo passa a 4 m/s.</button>
+<button class="opt"><b>C</b> Passa a mover-se para a direita.</button><button class="opt"><b>D</b> Mantém −6 m/s: os sinais se cancelam.</button></div>
+<button class="btn primary reveal">Revelar resposta</button><div class="answer card frag"><strong>B.</strong> v passa a −4 m/s, ainda para o lado negativo. A ignora o sinal de v; C confunde redução do módulo com inversão; D ignora a variação da velocidade.</div></div>
+</div></section>
+
+<section class="slide " aria-label="Retomada da previsão"><div class="inner">
+<p class="kicker">Voltar à aposta</p><h2>As marcas se afastam</h2>
+
+<div class="cols"><div><p><strong>Resposta B à previsão.</strong> Ao sair do repouso e ganhar 2 m/s a cada segundo, o carro percorre cada vez mais em 1 s.</p><p class="frag">Os espaços são 1 m, 3 m, 5 m e 7 m. Não são iguais.</p><p class="note frag">A descreve MU; C descreveria redução do módulo da velocidade; D descreve repouso durante todo o intervalo.</p></div>
+<figure class="fig"><svg class="illus" viewBox="0 0 520 220" role="img" aria-label="Posições em escala a cada segundo: 0 m, 1 m, 4 m, 9 m e 16 m; marcas cada vez mais afastadas">
+<path d="M35 120H490l-12 -8m12 8l-12 8" fill="none" stroke="#111" stroke-width="3"/>
+<g fill="#2d5bff"><circle cx="45" cy="100" r="6"/><circle cx="71" cy="100" r="6"/><circle cx="149" cy="100" r="6"/><circle cx="279" cy="100" r="6"/><circle cx="461" cy="100" r="6"/></g>
+<g font-size="24" text-anchor="middle"><text x="40" y="65">0 s</text><text x="80" y="35">1 s</text><text x="149" y="65">2 s</text><text x="279" y="65">3 s</text><text x="461" y="65">4 s</text>
+<text x="40" y="155">0 m</text><text x="80" y="190">1 m</text><text x="149" y="155">4 m</text><text x="279" y="155">9 m</text><text x="461" y="155">16 m</text></g></svg><figcaption>Posições em escala. Tempos entre marcas: 1 s.</figcaption></figure></div>
+<p class="note">O que você mudaria em sua justificativa inicial?</p>
+</div></section>
+
+<section class="slide " aria-label="Síntese para o caderno"><div class="inner">
+<p class="kicker">Sintetizar · 2 min</p><h2>Constante é a aceleração</h2>
+
+<div class="summary"><div class="card"><h3>Velocidade</h3><p>\(v=v_0+at\)</p><p>Varia igualmente em tempos iguais.</p></div><div class="card"><h3>Posição</h3><p>\(\Delta s=v_0t+\frac{at^2}{2}\)</p><p>Some s₀ para obter a posição.</p></div><div class="card"><h3>Sem tempo</h3><p>\(v^2=v_0^2+2a\Delta s\)</p><p>O sentido define o sinal de v.</p></div></div>
+<p class="note">Sinais de v e a iguais: módulo aumenta. Opostos: diminui até parar.</p>
+<p class="note">Saída: v₀ = +6 m/s e a = −2 m/s². Após 2 s, qual é v? O móvel já inverteu o sentido?</p>
+</div></section>
+</main>
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Aceleração e MUV</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=20"></script>
+<script src="../../assets/js/sims/movimento-1d.js?v=20"></script>
+</body>
+</html>

@@ -302,3 +302,24 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .painel{display:flex;gap:.6em;flex-wrap:wrap}
 .painel div{flex:1;min-width:6em;background:#111;color:#c8ff3a;border-radius:10px;padding:.3em .6em;font-family:var(--font-title);text-align:center}
 .painel small{display:block;color:#fff4d6;font-family:var(--font-body);font-size:.55em;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+
+/* ===== PISTA 1D COM ACELERAÇÃO CONSTANTE ===== */
+/* Mantém controles e gráfico legíveis no projetor; no celular a simulação rola. */
+.pista-1d canvas.track{height:clamp(160px,22vh,180px)}
+.pista-1d canvas.graph{height:clamp(220px,33vh,290px)}
+.pista-1d .controls{padding:.5em .8em;gap:.25em}
+.pista-1d input[type=range]{min-height:44px;height:44px}
+.pista-1d .btns{gap:.4em}
+.pista-1d [data-pista-o-s0]{color:var(--accent)}
+.pista-1d [data-pista-o-v0]{color:var(--accent2)}
+.pista-1d [data-pista-o-a]{color:var(--ok)}
+.pista-painel{min-width:0}
+.pista-leitura{display:flex;flex-wrap:wrap;gap:.3em 1em;font-size:.85em;margin:.5em 0 0}
+.pista-leitura > span:nth-child(2){color:var(--accent)}
+.pista-leitura > span:nth-child(3){color:var(--accent2)}
+.pista-formula{font-size:1.6em}
+@media (max-width:860px), (orientation:portrait){
+ .pista-1d canvas.track{height:180px}
+ .pista-1d canvas.graph{height:240px}
+ .pista-formula{font-size:1.25em}
+}
