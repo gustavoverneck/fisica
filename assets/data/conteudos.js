@@ -116,7 +116,10 @@ window.CONTEUDOS = [
  ]},
  { serie: "3ª série", id: "3", unidades: [
    { titulo: "Acústica", tri: "1º tri", topicos: [
-     { titulo: "Ondas sonoras e qualidades do som", ref: "Vol. 2, cap. 19" },
+     { titulo: "Ondas sonoras e qualidades do som", ref: "Vol. 2, cap. 19", aula: "aulas/3-serie/ondas-sonoras.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/ondas-sonoras-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/ondas-sonoras-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/ondas-sonoras-quadro.pdf" } ] },
      { titulo: "Fenômenos sonoros e efeito Doppler", ref: "Vol. 2, cap. 19" } ]},
    { titulo: "Eletrostática", tri: "1º tri", topicos: [
      { titulo: "Carga elétrica, condutores e isolantes", ref: "Vol. 3, cap. 1" },
