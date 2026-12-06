@@ -24,7 +24,7 @@ window.CONTEUDOS = [
      { titulo: "Modelos sobre a origem da Vida, da Terra e do Universo" },
      { titulo: "Fake news na ciência" } ]},
    { titulo: "Cinemática", tri: "1º tri", topicos: [
-     { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1" },
+     { titulo: "Notação científica e ordem de grandeza", ref: "Vol. 1, cap. 1", aula: "aulas/1-serie/notacao-cientifica.html", atividade: "atividades/1-serie/notacao-cientifica-lista.pdf" },
      { titulo: "Referencial, repouso e movimento", ref: "Vol. 1, cap. 2" },
      { titulo: "Velocidade média", ref: "Vol. 1, cap. 2" },
      { titulo: "Movimento Uniforme", ref: "Vol. 1, cap. 3", aula: "aulas/1-serie/movimento-uniforme.html" },

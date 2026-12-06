@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notação científica e ordem de grandeza · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=3">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<!-- 1. CAPA -->
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Cinemática</p>
+  <h1>Notação<br>científica</h1>
+  <p class="lead">Como escrever o muito grande e o muito pequeno sem se perder nos zeros.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT301FISa/ES · EM13CNT204FISa/ES</p>
+ </div>
+</section>
+
+<!-- 2. PREVISÃO -->
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Quantas vezes o seu coração bate em 80 anos de vida?</h2>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Cerca de 3 mil</button>
+    <button class="opt"><b>B</b> Cerca de 3 milhões</button>
+    <button class="opt" data-correct><b>C</b> Cerca de 3 bilhões</button>
+    <button class="opt"><b>D</b> Cerca de 3 trilhões</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta no caderno. A resposta vem no fim da aula.</p>
+ </div>
+</section>
+
+<!-- 3. O PROBLEMA -->
+<section class="slide" aria-label="Números gigantes e minúsculos">
+ <div class="inner">
+  <p class="kicker">O problema</p>
+  <h2>A Física vai do gigante ao minúsculo</h2>
+  <div class="bignums">
+   <div class="card frag"><span>Distância da Terra ao Sol</span><span class="num">150 000 000 000 m</span></div>
+   <div class="card frag"><span>Espessura de um fio de cabelo</span><span class="num">0,0001 m</span></div>
+   <div class="card frag"><span>Massa de um elétron</span><span class="num">0,000 000 000 000 000 000 000 000 000 000 91 kg</span></div>
+  </div>
+  <p class="frag" style="margin-top:1em"><strong>Difícil de ler, fácil de errar um zero.</strong> Precisamos de um jeito mais curto e seguro de escrever esses números.</p>
+ </div>
+</section>
+
+<!-- 4. CONCEITO -->
+<section class="slide" aria-label="Conceito">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Notação científica</h2>
+  <div class="cols">
+   <div>
+    <p>Todo número pode ser escrito como <mark>um número entre 1 e 10</mark> multiplicado por uma potência de 10.</p>
+    <ul class="points">
+     <li class="frag">Vírgula andou para a <strong>esquerda</strong>: o expoente é <strong>positivo</strong> (número grande).</li>
+     <li class="frag">Vírgula andou para a <strong>direita</strong>: o expoente é <strong>negativo</strong> (número pequeno).</li>
+     <li class="frag">O expoente conta <strong>quantas casas</strong> a vírgula andou.</li>
+    </ul>
+   </div>
+   <div class="formula-card card">
+    <p class="label">Forma da notação científica</p>
+    <div class="formula">\(N = a \times 10^{n}\)</div>
+    <dl class="legend">
+     <div><dt>\(a\)</dt><dd>coeficiente, com \(1 \le a < 10\)</dd></div>
+     <div><dt>\(n\)</dt><dd>expoente, um número inteiro</dd></div>
+    </dl>
+    <p class="note">Exemplos: \(3{,}2 \times 10^{5}\) &nbsp; \(7 \times 10^{-3}\)</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 5. EXEMPLO: ESCREVENDO -->
+<section class="slide" aria-label="Exemplo resolvido: escrevendo em notação científica">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Andando com a vírgula</h2>
+  <div class="cols">
+   <ol class="steps">
+    <li class="frag card"><div><strong>Terra–Sol:</strong> <span class="m">\(150\,000\,000\,000\ \text{m}\)</span></div></li>
+    <li class="frag card"><div><strong>Vírgula 11 casas para a esquerda:</strong> <span class="m">\(1{,}5\)</span></div></li>
+    <li class="frag card final"><div><strong>Resultado:</strong> <span class="m">\(1{,}5 \times 10^{11}\ \text{m}\)</span></div></li>
+   </ol>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Fio de cabelo:</strong> <span class="m">\(0{,}0001\ \text{m}\)</span></div></li>
+    <li class="frag card"><div><strong>Vírgula 4 casas para a direita:</strong> <span class="m">\(1\)</span></div></li>
+    <li class="frag card final"><div><strong>Resultado:</strong> <span class="m">\(1 \times 10^{-4}\ \text{m}\)</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 6. MUITA GENTE PENSA QUE -->
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>\(10^{-3}\) é um número negativo.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>\(10^{-3} = 0{,}001\): é positivo e pequeno. O sinal do expoente diz se o número é <strong>grande ou pequeno</strong>, não se é negativo.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>\(45 \times 10^{3}\) já está em notação científica.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O coeficiente precisa ficar entre 1 e 10: \(45 \times 10^{3} = 4{,}5 \times 10^{4}\).</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 7. SIMULAÇÃO -->
+<section class="slide" aria-label="Simulação: do próton ao universo">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Do próton ao universo</h2>
+  <div class="scale-sim">
+   <div class="scale-card card">
+    <span class="obj" id="s-nome"></span>
+    <span class="val" id="s-valor"></span>
+    <span class="og" id="s-og"></span>
+    <span class="ratio" id="s-razao"></span>
+    <input type="range" id="in-obj" min="0" max="14" step="1" value="6" aria-label="Escolha o objeto">
+    <div class="btns"><button class="btn" id="b-menor">◀ Menor</button><button class="btn primary" id="b-maior">Maior ▶</button></div>
+   </div>
+   <canvas class="ruler card" id="ruler" aria-label="Régua de potências de 10 com os objetos"></canvas>
+  </div>
+ </div>
+</section>
+
+<!-- 8. OPERAÇÕES -->
+<section class="slide" aria-label="Operações">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Contas ficam mais fáceis</h2>
+  <div class="cols">
+   <div>
+    <p>Com potências de 10, multiplicar e dividir vira <mark>somar e subtrair expoentes</mark>.</p>
+    <ul class="points">
+     <li class="frag">Multiplica os coeficientes e <strong>soma</strong> os expoentes.</li>
+     <li class="frag">Divide os coeficientes e <strong>subtrai</strong> os expoentes.</li>
+     <li class="frag">No fim, ajuste o coeficiente para ficar entre 1 e 10.</li>
+    </ul>
+   </div>
+   <div class="formula-card card">
+    <p class="label">Regras das potências de 10</p>
+    <div class="formula" style="font-size:1.7em">\(10^{m} \times 10^{n} = 10^{m+n}\)</div>
+    <div class="formula" style="font-size:1.7em;margin-top:.3em">\(\dfrac{10^{m}}{10^{n}} = 10^{m-n}\)</div>
+    <p class="note frag">Exemplo: \((2 \times 10^{3}) \times (4 \times 10^{5}) = 8 \times 10^{8}\)</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 9. EXEMPLO: LUZ DO SOL -->
+<section class="slide" aria-label="Exemplo resolvido: luz do Sol">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Quanto tempo a luz do Sol leva?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>A luz viaja a <strong>\(3{,}0 \times 10^{8}\ \text{m/s}\)</strong> e o Sol está a <strong>\(1{,}5 \times 10^{11}\ \text{m}\)</strong> da Terra.</p>
+    <p><strong>Quanto tempo a luz do Sol leva para chegar aqui?</strong></p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Tempo = distância ÷ velocidade:</strong> <span class="m">\(t = d / v\)</span></div></li>
+    <li class="frag card"><div><strong>Substituir:</strong> <span class="m">\(t = \dfrac{1{,}5 \times 10^{11}}{3{,}0 \times 10^{8}} = 0{,}5 \times 10^{3}\ \text{s}\)</span></div></li>
+    <li class="frag card"><div><strong>Ajustar o coeficiente:</strong> <span class="m">\(t = 5{,}0 \times 10^{2}\ \text{s} = 500\ \text{s}\)</span></div></li>
+    <li class="frag card final"><div><strong>Resposta:</strong> cerca de 8 minutos. A luz que vemos agora saiu do Sol há 8 minutos.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 10. ORDEM DE GRANDEZA -->
+<section class="slide" aria-label="Ordem de grandeza">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Ordem de grandeza</h2>
+  <div class="cols">
+   <div>
+    <p>A ordem de grandeza é <mark>a potência de 10 mais próxima</mark> de um valor. Serve para estimar e comparar rapidamente.</p>
+    <ul class="points">
+     <li class="frag">Escreva o número em notação científica: \(a \times 10^{n}\).</li>
+     <li class="frag">Se \(a < 3{,}16\), a ordem de grandeza é \(10^{n}\).</li>
+     <li class="frag">Se \(a \ge 3{,}16\), arredonde para cima: \(10^{n+1}\).</li>
+    </ul>
+   </div>
+   <div class="formula-card card">
+    <p class="label">Por que 3,16?</p>
+    <div class="formula" style="font-size:1.8em">\(\sqrt{10} \approx 3{,}16\)</div>
+    <p class="note">É o ponto do meio entre \(10^{0}\) e \(10^{1}\) na escala de potências de 10.</p>
+    <p class="note frag">Pessoa: \(1{,}7\ \text{m} \to 10^{0}\ \text{m}\)<br>Terceira Ponte: \(3{,}3 \times 10^{3}\ \text{m} \to 10^{4}\ \text{m}\)</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 11. VOLTANDO À PREVISÃO -->
+<section class="slide" aria-label="Voltando à previsão">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Os batimentos de uma vida</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um coração em repouso bate cerca de <strong>70 vezes por minuto</strong>. Vamos estimar para <strong>80 anos</strong>.</p>
+    <p class="hint">Estimar é usar valores redondos e cuidar dos expoentes.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Por hora:</strong> <span class="m">\(70 \times 60 \approx 4 \times 10^{3}\)</span></div></li>
+    <li class="frag card"><div><strong>Por dia:</strong> <span class="m">\(4{,}2 \times 10^{3} \times 24 \approx 1 \times 10^{5}\)</span></div></li>
+    <li class="frag card"><div><strong>Por ano:</strong> <span class="m">\(1 \times 10^{5} \times 365 \approx 3{,}7 \times 10^{7}\)</span></div></li>
+    <li class="frag card final"><div><strong>Em 80 anos:</strong> <span class="m">\(3{,}7 \times 10^{7} \times 80 \approx 3 \times 10^{9}\)</span> Cerca de <strong>3 bilhões</strong>: alternativa C.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 12. PERGUNTA PARA A TURMA -->
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Qual é a ordem de grandeza da massa da Terra?</h2>
+  <p>A massa da Terra é de cerca de \(5{,}97 \times 10^{24}\ \text{kg}\).</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(10^{23}\ \text{kg}\)</button>
+    <button class="opt"><b>B</b> \(10^{24}\ \text{kg}\)</button>
+    <button class="opt" data-correct><b>C</b> \(10^{25}\ \text{kg}\)</button>
+    <button class="opt"><b>D</b> \(10^{26}\ \text{kg}\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> Como \(5{,}97 \ge 3{,}16\), arredondamos para cima: \(10^{24+1} = 10^{25}\ \text{kg}\). Quem marcou B esqueceu de comparar com 3,16.</div>
+  </div>
+ </div>
+</section>
+
+<!-- 13. SÍNTESE -->
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Escrever</h3><p>\(N = a \times 10^{n}\), com \(1 \le a < 10\). O expoente conta as casas que a vírgula andou.</p></div>
+   <div class="card"><h3>Calcular</h3><p>Multiplicar: soma os expoentes. Dividir: subtrai. Depois, ajuste o coeficiente.</p></div>
+   <div class="card"><h3>Estimar</h3><p>Ordem de grandeza: \(10^{n}\) se \(a < 3{,}16\), ou \(10^{n+1}\) se \(a \ge 3{,}16\).</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Notação científica</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=3"></script>
+<script src="../../assets/js/sims/potencias-de-10.js?v=3"></script>
+</body>
+</html>

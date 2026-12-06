@@ -162,3 +162,36 @@ nav.ui .count{font-weight:800}
 a.btn{display:inline-grid;place-items:center;text-decoration:none}
 .s-cover .skills{margin-top:.4em;font-size:.7em;color:#111;opacity:.8}
 .tag-kicker{margin-left:.4em}
+
+/* ===== TIPOS DE SLIDE NOVOS ===== */
+/* "Muita gente pensa que..." */
+.myth{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;align-items:stretch}
+.myth .card{padding:1em 1.2em}
+.myth .tagline{display:inline-block;font-weight:800;font-size:.75em;letter-spacing:.06em;text-transform:uppercase;
+  padding:.15em .6em;border-radius:6px;border:2px solid #111;margin-bottom:.5em}
+.myth .wrong .tagline{background:var(--bad);color:#fff}
+.myth .right .tagline{background:var(--ok);color:#fff}
+.myth .wrong{background:var(--bad-bg)}
+.myth .right{background:var(--ok-bg)}
+.myth .pair + .pair{margin-top:1em}
+/* previsão */
+.predict-note{font-size:.8em;color:var(--muted);margin-top:.4em}
+/* números escritos por extenso */
+.bignums{display:grid;gap:.7em;margin-top:.6em}
+.bignums .card{padding:.6em 1em;display:flex;justify-content:space-between;gap:1em;align-items:baseline;flex-wrap:wrap}
+.bignums .num{font-family:var(--font-title);font-size:1.15em;word-break:break-all}
+/* síntese */
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2em}
+.summary .card{padding:1em 1.1em}
+.summary h3{font-family:var(--font-title);text-transform:uppercase;font-size:.95em;margin:0 0 .4em}
+/* régua de potências de 10 */
+.scale-sim{display:grid;grid-template-columns:1fr 1.6fr;gap:1.2em;align-items:stretch}
+.scale-card{padding:1em 1.2em;display:flex;flex-direction:column;gap:.35em}
+.scale-card .obj{font-family:var(--font-title);text-transform:uppercase;font-size:1.5em;line-height:1.05}
+.scale-card .val{font-size:1.25em}
+.scale-card .og{font-size:.9em}
+.scale-card .ratio{font-size:.8em;color:var(--muted)}
+canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
+@media (max-width:860px), (orientation:portrait){
+  .myth,.summary,.scale-sim{grid-template-columns:1fr}
+}
