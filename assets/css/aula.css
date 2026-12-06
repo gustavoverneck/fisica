@@ -297,3 +297,8 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .checklist li{display:flex;gap:.8em;align-items:center;padding:.5em .9em;counter-increment:ck}
 .checklist li::before{content:counter(ck);flex:none;width:1.7em;height:1.7em;display:grid;place-items:center;font-weight:800;background:var(--accent2);color:#fff;border-radius:8px}
 @media (max-width:860px), (orientation:portrait){ .vf{grid-template-columns:1fr} }
+
+/* ===== PAINEL DE INSTRUMENTOS (simulações de viagem) ===== */
+.painel{display:flex;gap:.6em;flex-wrap:wrap}
+.painel div{flex:1;min-width:6em;background:#111;color:#c8ff3a;border-radius:10px;padding:.3em .6em;font-family:var(--font-title);text-align:center}
+.painel small{display:block;color:#fff4d6;font-family:var(--font-body);font-size:.55em;font-weight:700;text-transform:uppercase;letter-spacing:.06em}

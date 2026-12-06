@@ -19,6 +19,7 @@ Construídos uma vez, cada um atende a várias aulas.
 | Raios de luz | Espelhos e lentes com raios notáveis e imagem formada | Reflexão, espelhos, refração, lentes, visão | A fazer |
 | Campos e circuitos | Cargas com linhas de campo; circuitos com corrente animada | Eletrostática, eletrodinâmica, magnetismo, indução | A fazer |
 | Régua de potências de 10 | Objetos reais do próton ao universo | Notação científica, escalas da astronomia | Pronto (`potencias-de-10.js`) |
+| Viagem em trechos | Carro em dois trechos com parada, painel e gráfico s × t com a reta da média | Velocidade média, gráficos do MU | Pronto (`viagem.js`) |
 | Dois referenciais | Bola solta num ônibus vista da calçada e de dentro do ônibus | Referencial, trajetória, lançamento horizontal (introdução) | Pronto (`referencial.js`) |
 | Linha do tempo | Eventos clicáveis com ilustração | História da ciência, modelos planetários, cosmologia | Pronto (`linha-do-tempo.js`) |
 | Jogo verdadeiro ou falso | Rodadas de afirmações com explicação e critério de checagem | Fake news, concepções alternativas de qualquer tema (revisão) | Pronto (`jogo-vf.js`) |
@@ -40,7 +41,7 @@ O foco é descrever o movimento em quatro linguagens (cena, tabela, gráfico e e
 | --- | --- | --- | --- |
 | Notação científica e ordem de grandeza (**pronta**) | Estimar antes de calcular: batimentos do coração numa vida, luz do Sol | Errar o sinal do expoente; coeficiente fora de 1 a 10 | Régua de potências de 10 |
 | Referencial, repouso e movimento (**pronta**) | Aposta do passageiro; bola solta no ônibus vista de dois referenciais; ponto material; posição; deslocamento × distância | Movimento como propriedade do corpo; "parado de verdade"; confundir deslocamento com distância | Simulação de dois referenciais; rodovia com marcos; viagem de ida e volta |
-| Velocidade média | Viagem pela BR-101 com paradas: média não é "velocidade de sempre" | Fazer a média das velocidades; confundir distância percorrida com deslocamento | Pista 1D com cronômetro e trechos de velocidades diferentes |
+| Velocidade média (**pronta**) | Aposta "metade a 60, metade a 30"; regra do 3,6; viagem com parada; Usain Bolt × ônibus | Fazer a média das velocidades; ignorar o tempo parado; confundir velocímetro com média | Simulação da viagem com relógio, odômetro e gráfico s × t |
 | Movimento Uniforme (**pronta**) | Marcas a cada segundo mostram distâncias iguais em tempos iguais | Achar que velocidade constante precisa ser positiva; ler s = s0 + vt sem significado | Pista 1D com gráfico s × t sincronizado |
 | Encontro de móveis (sugerido) | Dois ônibus em sentidos opostos: onde e quando se cruzam | Igualar velocidades em vez de posições | Dois móveis na pista e duas retas no gráfico |
 | Aceleração e MUV | Carro saindo do sinal: marcas cada vez mais afastadas | Velocidade alta = aceleração alta; aceleração negativa sempre freia | Pista 1D com vetores de velocidade e aceleração |
