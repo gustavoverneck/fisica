@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilatação térmica · Física</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=23">
+</head>
+<body class="termologia">
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- Objetivo, duração e decisões de divisão: docs/ia/plano-termologia.md. Estimativa: 100 min; pausas não são obrigatórias. Constantes e limites declarados nos laboratórios e em docs/ia/fontes-termologia.md. -->
+<main class="deck"><section class="slide s-cover" aria-label="Capa"><div class="inner"><p class="kicker">Física · 2ª série · Termologia e Termodinâmica</p><h1>Dilatação<br>térmica</h1><p class="lead">Uma ponte precisa acomodar pequenas mudanças de tamanho.</p><p><strong>100 min estimados · 2 períodos</strong> · O professor ajusta as pausas.</p><div class="partes"><a class="btn" href="#2" onclick="deck.show(1);return false">Comprimento e modelo</a><a class="btn" href="#10" onclick="deck.show(9);return false">Área, volume e exceções</a></div><p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p><p class="skills">EM13CNT102FIS/ES · EM13CNT203FIS/ES (2ª Integral e Técnico · 2º tri)</p></div></section>
+<section class="slide " aria-label="Uma folga pode ser necessária"><div class="inner"><p class="kicker">Prever</p><h2>Uma folga pode ser necessária</h2><p>Duas barras iguais são montadas com uma pequena folga. Ao aquecer livremente, o que tende a ocorrer com essa folga?</p><div class="quiz"><div class="opts" role="group" aria-label="Alternativas"><button class="opt"><b>A</b>Aumenta sempre.</button><button class="opt" data-correct><b>B</b>Pode diminuir porque as barras se expandem.</button><button class="opt"><b>C</b>Os átomos ficam maiores.</button><button class="opt"><b>D</b>Nada muda em sólidos.</button></div><p class="predict-note">Vote e justifique antes de observar.</p></div></div></section>
+
+<section class="slide " aria-label="O que muda entre as partículas?"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>O que muda entre as partículas?</h2><p>Em muitos materiais, o aquecimento aumenta a separação média entre partículas, devido à forma das interações entre elas.</p><figure class="fig"><svg class="illus" viewBox="0 0 720 160" role="img" aria-label="T aumenta → Distância média → Dimensão aumenta"><rect x="10" y="30" width="210" height="85" rx="10" fill="#ff4f3a" stroke="#111" stroke-width="3"/><text x="115" y="80" text-anchor="middle" font-size="25"><tspan x="115" y="80">T aumenta</tspan></text><path d="M222 72h25l-9 -8m9 8l-9 8" fill="none" stroke="#111" stroke-width="4"/><rect x="250" y="30" width="210" height="85" rx="10" fill="#ffcc00" stroke="#111" stroke-width="3"/><text x="355" y="80" text-anchor="middle" font-size="25"><tspan x="355" y="66">Distância</tspan><tspan x="355" y="95">média</tspan></text><path d="M462 72h25l-9 -8m9 8l-9 8" fill="none" stroke="#111" stroke-width="4"/><rect x="490" y="30" width="210" height="85" rx="10" fill="#2d5bff" stroke="#111" stroke-width="3"/><text x="595" y="80" text-anchor="middle" font-size="25"><tspan x="595" y="66">Dimensão</tspan><tspan x="595" y="95">aumenta</tspan></text></svg></figure><p>Não é o tamanho de cada átomo que cresce. Existem materiais e faixas de temperatura com comportamento diferente.</p></div></section>
+
+<section class="slide " aria-label="Comprimento ligado à temperatura"><div class="inner"><p class="kicker">Observe · altere uma grandeza por vez</p><h2>Comprimento ligado à temperatura</h2><div data-termico="dilatacao" data-opcoes="{}"></div></div></section>
+
+<section class="slide " aria-label="A relação linear é uma aproximação"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>A relação linear é uma aproximação</h2><div class="formula-card card"><p class="label">Dilatação linear</p><div class="formula lab-formula">\(\Delta L=L_0\alpha\Delta T\)</div></div><p>L₀ e ΔL em m; α em K⁻¹; ΔT em K ou °C de variação. L = L₀ + ΔL. Use α aproximadamente constante no intervalo.</p></div></section>
+
+<section class="slide " aria-label="Quanto uma barra cresce?"><div class="inner"><p class="kicker">Exemplo resolvido</p><h2>Quanto uma barra cresce?</h2><div class="cols"><div class="problem card"><p>Uma barra de 2,0 m tem α = 12 × 10⁻⁶ K⁻¹. A temperatura aumenta 50 K.</p><p class="hint">Estime antes da conta. Avance para revelar os passos.</p></div><ol class="steps"><li class="frag card"><div>\(\Delta L=(2{,}0\ \text{m})(12\times10^{-6}\ \text{K}^{-1})(50\ \text{K})\).</div></li><li class="frag card"><div>\(\Delta L=0{,}0012\ \text{m}\).</div></li><li class="frag card"><div>\(\Delta L=1{,}2\ \text{mm}\); \(L=2{,}0012\ \text{m}\).</div></li><li class="frag card final"><div>Milímetros podem importar numa montagem que não permite deslocamento.</div></li></ol></div></div></section>
+
+<section class="slide " aria-label="Três fatores, três comparações"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Três fatores, três comparações</h2><table class="compare"><thead><tr><th>Mudar apenas…</th><th>Efeito no modelo</th></tr></thead><tbody><tr><td>L₀ dobra</td><td>ΔL dobra</td></tr><tr><td>ΔT dobra</td><td>ΔL dobra</td></tr><tr><td>α dobra</td><td>ΔL dobra</td></tr></tbody></table><p>Verifique no laboratório. A ampliação do desenho ajuda a enxergar a tendência; os valores numéricos não foram ampliados.</p></div></section>
+
+<section class="slide " aria-label="Dilatação impedida não desaparece"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Dilatação impedida não desaparece</h2><p>Se a peça não pode se expandir livremente, podem surgir tensões e deformações.</p><ul class="points"><li class="frag">Folgas e juntas acomodam mudanças dimensionais.</li><li class="frag">Não aplique a fórmula de expansão livre como se ela previsse sozinha a força em uma peça presa.</li></ul></div></section>
+
+<section class="slide " aria-label="Checagem de sentido"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Checagem de sentido</h2><p>A barra esfria 30 K, mantendo α > 0. Qual o sinal de ΔL?</p><div class="quiz"><div class="opts" role="group" aria-label="Alternativas"><button class="opt"><b>A</b>Positivo.</button><button class="opt"><b>B</b>Zero sempre.</button><button class="opt" data-correct><b>C</b>Negativo.</button><button class="opt"><b>D</b>Depende apenas da unidade de comprimento.</button></div><button class="btn primary reveal">Revelar resposta</button><div class="answer card frag"><strong>C.</strong> ΔT < 0 implica contração no modelo. L continua positivo; ΔL é a variação.</div></div></div></section>
+
+<section class="slide pausa" aria-label="Área, volume e cavidades"><div class="inner"><p class="kicker">Retomada e novo objetivo</p><h2>Área, volume e cavidades</h2><p><strong>Pausa sugerida · próximo período de 50 min.</strong></p><p>Use o modelo linear para compreender superfícies, volumes e furos.</p><div class="card esquema"><p><strong>Retome:</strong> Os átomos não crescem; a dimensão média do corpo pode mudar.</p></div><p>O professor pode continuar ou interromper aqui, conforme a turma.</p></div></section>
+
+<section class="slide " aria-label="Uma chapa e seu furo"><div class="inner"><p class="kicker">Observe · altere uma grandeza por vez</p><h2>Uma chapa e seu furo</h2><div data-termico="dilatacao" data-opcoes="{&quot;geometria&quot;: &quot;area&quot;}"></div></div></section>
+
+<section class="slide " aria-label="O furo também se dilata"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>O furo também se dilata</h2><div class="myth pair"><div class="card wrong"><span class="tagline">Muita gente pensa</span><p>“O material aquecido invade o furo e o fecha.”</p></div><div class="card right frag"><span class="tagline">Na verdade</span><p>Numa chapa homogênea aquecida uniformemente e livre para expandir, o furo aumenta como aumentaria um pedaço do mesmo material colocado ali.</p></div></div></div></section>
+
+<section class="slide " aria-label="Duas dimensões entram na área"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Duas dimensões entram na área</h2><div class="formula-card card"><p class="label">Dilatação superficial</p><div class="formula lab-formula">\(\Delta A=A_0\beta\Delta T\qquad\beta\approx2\alpha\)</div></div><p>A₀ e ΔA em m²; material isotrópico e pequenas deformações. O termo quadrático da expansão das dimensões foi desprezado.</p></div></section>
+
+<section class="slide " aria-label="Área de uma placa"><div class="inner"><p class="kicker">Exemplo resolvido</p><h2>Área de uma placa</h2><div class="cols"><div class="problem card"><p>A₀ = 1,0 m²; α = 10 × 10⁻⁶ K⁻¹; ΔT = 50 K.</p><p class="hint">Estime antes da conta. Avance para revelar os passos.</p></div><ol class="steps"><li class="frag card"><div>\(\beta\approx2\alpha=20\times10^{-6}\ \text{K}^{-1}\).</div></li><li class="frag card"><div>\(\Delta A=(1{,}0)(20\times10^{-6})(50)\ \text{m}^2\).</div></li><li class="frag card"><div>\(\Delta A=0{,}0010\ \text{m}^2\).</div></li><li class="frag card final"><div>Não use a fórmula linear com uma área sem ajustar o coeficiente e as unidades.</div></li></ol></div></div></section>
+
+<section class="slide " aria-label="Três dimensões mudam o volume"><div class="inner"><p class="kicker">Observe · altere uma grandeza por vez</p><h2>Três dimensões mudam o volume</h2><div data-termico="dilatacao" data-opcoes="{&quot;geometria&quot;: &quot;volume&quot;}"></div></div></section>
+
+<section class="slide " aria-label="Volume real e expansão aparente"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Volume real e expansão aparente</h2><div class="formula-card card"><p class="label">Dilatação volumétrica</p><div class="formula lab-formula">\(\Delta V=V_0\gamma\Delta T\qquad\gamma\approx3\alpha\)</div></div><p>Num líquido em um recipiente, ambos podem se expandir. Para pequenos efeitos, γaparente ≈ γlíquido − γrecipiente.</p><p>A leitura de transbordamento não mede automaticamente só a expansão do líquido.</p></div></section>
+
+<section class="slide " aria-label="A água tem uma exceção importante"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>A água tem uma exceção importante</h2><p>Perto da pressão atmosférica, a água líquida tem densidade máxima em torno de 4 °C.</p><ul class="points"><li class="frag">Ao aquecer de 0 °C a 4 °C, o volume diminui para a mesma massa.</li><li class="frag">Acima dessa faixa, a expansão usual volta a ocorrer.</li><li class="frag">Não aplique um único γ positivo a qualquer intervalo da água.</li></ul></div></section>
+
+<section class="slide " aria-label="Uma montagem que permite prever"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Uma montagem que permite prever</h2><p>Duas barras de mesmo L₀ e ΔT têm αA = 2αB. Qual comparação é correta?</p><div class="quiz"><div class="opts" role="group" aria-label="Alternativas"><button class="opt"><b>A</b>ΔLA = ΔLB.</button><button class="opt" data-correct><b>B</b>ΔLA = 2ΔLB.</button><button class="opt"><b>C</b>ΔLA = ΔLB/2.</button><button class="opt"><b>D</b>A precisa ter o dobro da massa.</button></div><button class="btn primary reveal">Revelar resposta</button><div class="answer card frag"><strong>B.</strong> A massa não aparece nessa relação; são importantes comprimento inicial, coeficiente e variação de temperatura.</div></div></div></section>
+
+<section class="slide " aria-label="Síntese e verificação"><div class="inner"><p class="kicker">Para o caderno</p><h2>Síntese e verificação</h2><div class="summary"><div class="card"><h3>Linear</h3><p>\(\Delta L=L_0\alpha\Delta T\).</p></div><div class="card"><h3>Geometria</h3><p>β ≈ 2α; γ ≈ 3α.</p></div><div class="card"><h3>Limites</h3><p>Material, intervalo e restrições importam.</p></div></div><p class="note">Saída: descreva o que acontece com um furo e diga as condições necessárias para essa previsão.</p></div></section>
+</main>
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Dilatação térmica</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=23"></script>
+<script src="../../assets/js/sims/termica-modelos.js?v=23"></script>
+<script src="../../assets/js/sims/termica.js?v=23"></script>
+</body>
+</html>

@@ -15,7 +15,7 @@ Cada aula parte de um fenômeno que a turma tenta prever, e só depois chega à 
 | 7. Pergunta conceitual | 5 min | Votação, conversa em duplas e nova votação (instrução por pares) | Pergunta para a turma |
 | 8. Síntese | 2 min | Uma frase e um desenho para o caderno | Síntese |
 
-Uma aula tem em geral de 8 a 13 slides. Não é preciso usar todas as etapas em toda aula: aulas de História da Ciência, por exemplo, trocam a simulação por uma linha do tempo e uma atividade em grupo.
+Um período de 50 min tem em geral de 8 a 13 slides; essa faixa é uma referência de planejamento, não um limite para o tópico inteiro. Não é preciso usar todas as etapas em toda aula: aulas de História da Ciência, por exemplo, trocam a simulação por uma linha do tempo e uma atividade em grupo.
 
 ## Princípios
 
@@ -43,3 +43,13 @@ Uma aula tem em geral de 8 a 13 slides. Não é preciso usar todas as etapas em 
 ## Avaliação e materiais
 
 Toda aula tem, no mínimo: lista de exercícios, gabarito com critérios e conteúdo de quadro. Veja `05-materiais.md`.
+
+## Um tópico pode exigir vários períodos
+
+50 min é a duração de um período, não a duração obrigatória de um conteúdo. Planeje o tempo real necessário para previsão, manipulação das representações, explicação, exemplos, discussão e prática. Use mais slides curtos em vez de condensar texto ou equações.
+
+- **Sequência longa com pausas:** adequada quando a mesma ideia continua sendo aprofundada; indique duração estimada e pontos de retomada, sem obrigar o professor a parar exatamente ali.
+- **Partes identificadas:** preferíveis quando mudam os objetivos, os pré-requisitos ou o tipo de representação (por exemplo, leis dos gases → transformações → trabalho; primeira lei → máquinas → refrigeradores → entropia).
+- O tópico pode continuar em um único HTML, com índice de partes e links internos. Isso preserva a entrada única no site e permite ao professor escolher a divisão.
+- Cada bloco deve ter objetivo, checagem de compreensão e síntese/retomada. O conteúdo de quadro deve caber em um quadro por bloco; o PDF pode ter várias páginas identificadas.
+- Em animações, a equação, os valores, o esquema e o gráfico devem responder aos mesmos controles. Diga o que é mantido constante, quais unidades são usadas e os limites do modelo. Ampliações gráficas e movimentos desacelerados precisam ser indicados.

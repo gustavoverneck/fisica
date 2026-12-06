@@ -13,7 +13,7 @@ Passo a passo para criar uma aula completa (slides + materiais) e publicar. Marq
 
 Escreva em poucas linhas:
 
-- [ ] Objetivo da aula (o que o aluno consegue fazer ao final).
+- [ ] Objetivos e duração estimada do tópico em períodos de 50 min; escolha justificada entre sequência longa com pausas e partes identificadas.
 - [ ] Fenômeno ou pergunta de abertura, de preferência com aposta da turma.
 - [ ] Duas concepções alternativas a enfrentar.
 - [ ] Simulação ou ilustração principal.
@@ -22,7 +22,7 @@ Escreva em poucas linhas:
 ## 3. Escrever os slides
 
 - [ ] `cp aulas/modelo-de-aula.html aulas/<serie>/<slug>.html` e ajuste os caminhos para `../../`.
-- [ ] Siga o roteiro de 50 minutos de `01-didatica.md` (8 a 13 slides).
+- [ ] Use o roteiro de `01-didatica.md` por período. Um tópico pode exceder 50 min e 13 slides; indique partes, duração, pausas e retomadas, mantendo um conceito por slide.
 - [ ] Use os componentes de `03-componentes.md`. Não invente classes CSS se já existe uma; se precisar de estilo novo e reutilizável, acrescente em `assets/css/aula.css`, na seção certa, com comentário.
 - [ ] Título da página (`<title>`), barra inferior (`.tag`) e capa com o nome do tema.
 - [ ] Todas as contas conferidas rodando o cálculo.
@@ -35,7 +35,7 @@ Escreva em poucas linhas:
 ## 5. Materiais
 
 - [ ] Crie `materiais/fontes/<slug_com_underline>.py` copiando um existente (`notacao_cientifica.py`).
-- [ ] 10 questões em ordem crescente (7 objetivas, 3 discursivas), gabarito com resolução e critérios, conteúdo de quadro e, se houver atividade em grupo, `FICHA`.
+- [ ] 10 questões em ordem crescente (7 objetivas, 3 discursivas), gabarito com resolução e critérios, conteúdo de quadro por bloco (campo opcional `QUADROS`) e, se houver atividade em grupo, `FICHA`.
 - [ ] `python3 ferramentas/gerar_materiais.py materiais/fontes/<arquivo>.py`
 - [ ] Abra os PDFs gerados e confira: cabeçalho, quebras de página e fórmulas.
 

@@ -363,3 +363,29 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
  .ceu-cena{height:240px}
  .ceu-registro{flex-direction:column;align-items:stretch;gap:0}
 }
+
+/* ===== TERMOLOGIA: REPRESENTAÇÕES LIGADAS E SEQUÊNCIAS LONGAS ===== */
+.termico{--th-quente:#ff4f3a;--th-frio:#2d5bff;--th-energia:#ffcc00;--th-fundo:#bfe3ff;display:grid;gap:.35em}
+.th-paineis{display:grid;grid-template-columns:1fr 1fr;gap:.8em}
+.th-cena,.th-grafico{height:clamp(180px,26vh,230px)}
+.th-leituras{display:flex;justify-content:space-around;gap:.3em .8em;flex-wrap:wrap;font-size:.85em}
+.th-controles{display:grid;grid-template-columns:repeat(3,1fr);gap:.7em}
+.th-controles label{font-size:.8em;display:flex;flex-direction:column}
+.th-controles output{font-weight:800;color:var(--accent)}
+.th-controles input{min-height:44px;height:44px}
+.th-formula{padding:.25em .6em;font-size:.95em;overflow-x:auto}
+.termico [hidden]{display:none!important}
+.th-nota{font-size:.65em;margin:0;line-height:1.25}
+.termico .btn{font-size:.75em;padding:.3em .7em;min-height:44px}
+.partes{display:flex;gap:.4em;flex-wrap:wrap;margin:.6em 0}
+.partes a{font-size:.65em}
+.pausa{background:var(--mark-bg)}
+.esquema{padding:.5em .8em}
+@media (max-width:860px), (orientation:portrait){
+ .th-paineis,.th-controles{grid-template-columns:1fr}
+ .th-cena,.th-grafico{height:230px}
+ .th-nota{font-size:.8em}
+}
+
+/* Fórmulas extensas mantêm acesso por toque em telas estreitas. */
+.termologia .formula-card{max-width:100%;overflow-x:auto}

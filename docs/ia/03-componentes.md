@@ -148,6 +148,14 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 | `jogo-vf.js` | Jogo de verdadeiro ou falso em rodadas; cada resposta acrescenta um critério à lista "Como checar" | `div.vf[data-vf]` + JSON `[{"afirmacao","verdade","explicacao","criterio"}]` |
 | `calendario-cosmico.js` | História do Universo comprimida em um ano, com zoom em 31 de dezembro | `div.cc[data-cc][data-idade]` + JSON `[{"nome","anos","texto"}]` |
 
+### Laboratórios térmicos
+
+Carregue `termica-modelos.js` e `termica.js` depois de `aula.js`. Um `<div data-termico="sensivel"></div>` cria esquema, gráfico, leituras e controles ligados ao mesmo estado. `data-opcoes='{"inicial":{"m":2},"equacao":false}'` define condições iniciais; dilatação aceita `"geometria":"area"` ou `"volume"`.
+
+Os 20 modelos e suas grandezas fixas estão em `TermicaModelos.configs`; equações são reveladas por botão. Animação, passo e reinício servem à comparação; a varredura de cinco segundos não é um tempo físico. O motor pausa ao sair do slide e ao ocultar a página. Veja as sete aulas de `aulas/2-serie/` e os [limites de cada modelo](fontes-termologia.md).
+
+Para sequências longas, use `.partes` na capa com links que chamem `deck.show(indice)`, e slides `.pausa` para retomadas. A contagem visual começa em 1 e o índice de `deck.show` em 0.
+
 ### Como escrever uma simulação nova
 
 1. Um arquivo em `assets/js/sims/<nome>.js`, com o código dentro de `(function(){ ... })();` e um comentário no topo listando os elementos que a página precisa.

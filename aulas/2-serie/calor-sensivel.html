@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calor sensível · Física</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=23">
+</head>
+<body class="termologia">
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- Objetivo, duração e decisões de divisão: docs/ia/plano-termologia.md. Estimativa: 100 min; pausas não são obrigatórias. Constantes e limites declarados nos laboratórios e em docs/ia/fontes-termologia.md. -->
+<main class="deck"><section class="slide s-cover" aria-label="Capa"><div class="inner"><p class="kicker">Física · 2ª série · Termologia e Termodinâmica</p><h1>Calor<br>sensível</h1><p class="lead">Mesma energia: por que materiais diferentes aquecem de modos diferentes?</p><p><strong>100 min estimados · 2 períodos</strong> · O professor ajusta as pausas.</p><div class="partes"><a class="btn" href="#2" onclick="deck.show(1);return false">Q, massa e temperatura</a><a class="btn" href="#10" onclick="deck.show(9);return false">Calorimetria</a></div><p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p><p class="skills">EM13CNT102FIS/ES · EM13CNT203FIS/ES (2ª Integral e Técnico · 2º tri)</p></div></section>
+<section class="slide " aria-label="Mesma energia, mesma temperatura?"><div class="inner"><p class="kicker">Prever</p><h2>Mesma energia, mesma temperatura?</h2><p>Massas iguais de areia e água recebem a mesma energia, sem perdas ou mudança de fase. Precisam ter a mesma variação de temperatura?</p><div class="quiz"><div class="opts" role="group" aria-label="Alternativas"><button class="opt"><b>A</b>Sim, energia igual impõe ΔT igual.</button><button class="opt" data-correct><b>B</b>Não: depende também do calor específico.</button><button class="opt"><b>C</b>Sim, porque a massa é igual.</button><button class="opt"><b>D</b>Não: água não recebe calor.</button></div><p class="predict-note">Vote e justifique antes de observar.</p></div></div></section>
+
+<section class="slide " aria-label="Calor é uma transferência"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Calor é uma transferência</h2><div class="myth pair"><div class="card wrong"><span class="tagline">Muita gente pensa</span><p>“O corpo guarda uma quantidade de calor.”</p></div><div class="card right frag"><span class="tagline">Na verdade</span><p>O corpo possui energia interna. Calor é energia transferida por diferença de temperatura; não é uma substância armazenada.</p></div></div></div></section>
+
+<section class="slide " aria-label="Energia, massa e temperatura"><div class="inner"><p class="kicker">Observe · altere uma grandeza por vez</p><h2>Energia, massa e temperatura</h2><div data-termico="sensivel" data-opcoes="{}"></div></div></section>
+
+<section class="slide " aria-label="Calor sensível muda a temperatura"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Calor sensível muda a temperatura</h2><div class="formula-card card"><p class="label">Sem mudança de fase, c constante</p><div class="formula lab-formula">\(Q=mc\Delta T\)</div></div><p>Q em J; m em kg; c em J/(kg·K); ΔT em K. Se usar g e cal, mantenha todas as unidades compatíveis.</p></div></section>
+
+<section class="slide " aria-label="Calor específico e capacidade térmica"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Calor específico e capacidade térmica</h2><div class="formula-card card"><p class="label">Duas grandezas diferentes</p><div class="formula lab-formula">\(C=mc\qquad Q=C\Delta T\)</div></div><p>c caracteriza o material no modelo; C depende também da massa. Unidade de C: J/K. Um objeto maior do mesmo material costuma ter maior C.</p></div></section>
+
+<section class="slide " aria-label="O dobro da massa exige o dobro de Q"><div class="inner"><p class="kicker">Observe · altere uma grandeza por vez</p><h2>O dobro da massa exige o dobro de Q</h2><div data-termico="sensivel" data-opcoes="{&quot;inicial&quot;: {&quot;m&quot;: 2, &quot;q&quot;: 42}}"></div></div></section>
+
+<section class="slide " aria-label="Aquecer meio quilograma de água"><div class="inner"><p class="kicker">Exemplo resolvido</p><h2>Aquecer meio quilograma de água</h2><div class="cols"><div class="problem card"><p>Adote c = 4200 J/(kg·K), m = 0,50 kg e Q = 84 kJ. Sem perdas nem mudança de fase.</p><p class="hint">Estime antes da conta. Avance para revelar os passos.</p></div><ol class="steps"><li class="frag card"><div>\(Q=84\,000\ \text{J}\).</div></li><li class="frag card"><div>\(\Delta T=Q/(mc)\).</div></li><li class="frag card"><div>\(\Delta T=84\,000/(0{,}50\cdot4200)=40\ \text{K}\).</div></li><li class="frag card final"><div>Se partiu de 20 °C, termina a 60 °C; 40 K é variação, não temperatura final.</div></li></ol></div></div></section>
+
+<section class="slide " aria-label="Checagem: compare as inclinações"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Checagem: compare as inclinações</h2><p>Num gráfico T × Q, com m e c constantes, o que significa uma reta mais inclinada?</p><div class="quiz"><div class="opts" role="group" aria-label="Alternativas"><button class="opt"><b>A</b>Maior mc.</button><button class="opt" data-correct><b>B</b>Menor mc.</button><button class="opt"><b>C</b>Maior temperatura inicial obrigatoriamente.</button><button class="opt"><b>D</b>Mudança de fase obrigatoriamente.</button></div><button class="btn primary reveal">Revelar resposta</button><div class="answer card frag"><strong>B.</strong> A inclinação é 1/(mc). Uma menor capacidade térmica produz maior variação de T para o mesmo Q.</div></div></div></section>
+
+<section class="slide pausa" aria-label="Trocas e calorimetria"><div class="inner"><p class="kicker">Retomada e novo objetivo</p><h2>Trocas e calorimetria</h2><p><strong>Pausa sugerida · próximo período de 50 min.</strong></p><p>Preveja a temperatura de equilíbrio usando conservação de energia.</p><div class="card esquema"><p><strong>Retome:</strong> Q = mcΔT; sinais diferentes representam energia recebida e cedida.</p></div><p>O professor pode continuar ou interromper aqui, conforme a turma.</p></div></section>
+
+<section class="slide " aria-label="O que um corpo perde, o outro recebe"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>O que um corpo perde, o outro recebe</h2><figure class="fig"><svg class="illus" viewBox="0 0 720 160" role="img" aria-label="Corpo quente → Energia transferida → Corpo frio"><rect x="10" y="30" width="210" height="85" rx="10" fill="#ff4f3a" stroke="#111" stroke-width="3"/><text x="115" y="80" text-anchor="middle" font-size="25"><tspan x="115" y="80">Corpo quente</tspan></text><path d="M222 72h25l-9 -8m9 8l-9 8" fill="none" stroke="#111" stroke-width="4"/><rect x="250" y="30" width="210" height="85" rx="10" fill="#ffcc00" stroke="#111" stroke-width="3"/><text x="355" y="80" text-anchor="middle" font-size="25"><tspan x="355" y="66">Energia</tspan><tspan x="355" y="95">transferida</tspan></text><path d="M462 72h25l-9 -8m9 8l-9 8" fill="none" stroke="#111" stroke-width="4"/><rect x="490" y="30" width="210" height="85" rx="10" fill="#2d5bff" stroke="#111" stroke-width="3"/><text x="595" y="80" text-anchor="middle" font-size="25"><tspan x="595" y="80">Corpo frio</tspan></text></svg></figure><div class="formula-card card"><p class="label">Sistema termicamente isolado</p><div class="formula lab-formula">\(\sum_i Q_i=0\)</div></div><p>Inclua todos os corpos que trocam energia, inclusive o recipiente quando sua capacidade térmica for relevante.</p></div></section>
+
+<section class="slide " aria-label="Equilíbrio com massas diferentes"><div class="inner"><p class="kicker">Observe · altere uma grandeza por vez</p><h2>Equilíbrio com massas diferentes</h2><div data-termico="equilibrio" data-opcoes="{&quot;inicial&quot;: {&quot;m&quot;: 2, &quot;a&quot;: 80, &quot;b&quot;: 20}}"></div></div></section>
+
+<section class="slide " aria-label="A temperatura final não é sempre a média"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>A temperatura final não é sempre a média</h2><div class="formula-card card"><p class="label">Duas massas, sem fase nem perdas</p><div class="formula lab-formula">\(\begin{aligned}Q_A&=m_Ac_A(T_f-T_A)\\Q_B&=m_Bc_B(T_f-T_B)\\Q_A+Q_B&=0\end{aligned}\)</div></div><p>A média simples só aparece quando as capacidades térmicas dos dois corpos são iguais.</p></div></section>
+
+<section class="slide " aria-label="Mistura de água num recipiente ideal"><div class="inner"><p class="kicker">Exemplo resolvido</p><h2>Mistura de água num recipiente ideal</h2><div class="cols"><div class="problem card"><p>Misture 0,20 kg de água a 80 °C com 0,30 kg a 20 °C. Mesmo c; recipiente e perdas desprezíveis.</p><p class="hint">Estime antes da conta. Avance para revelar os passos.</p></div><ol class="steps"><li class="frag card"><div>\(0{,}20(T_f-80)+0{,}30(T_f-20)=0\).</div></li><li class="frag card"><div>\(0{,}50T_f=16+6=22\).</div></li><li class="frag card"><div>\(T_f=44\ ^\circ\text{C}\).</div></li><li class="frag card final"><div>Está entre 20 °C e 80 °C e mais perto da temperatura da maior massa.</div></li></ol></div></div></section>
+
+<section class="slide " aria-label="O calorímetro também participa"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>O calorímetro também participa</h2><p>Se o recipiente tem capacidade térmica Ccal e começa a Tcal, inclua sua troca de energia.</p><div class="formula-card card"><p class="label">Recipiente com capacidade térmica</p><div class="formula lab-formula">\(Q_{cal}=C_{cal}(T_f-T_{cal})\)</div></div><p>Ignorar o recipiente é uma aproximação, não uma lei da calorimetria.</p></div></section>
+
+<section class="slide " aria-label="Sinais e unidades ajudam a revisar"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Sinais e unidades ajudam a revisar</h2><table class="compare"><thead><tr><th>Situação</th><th>Sinal de Q no corpo</th></tr></thead><tbody><tr><td>Recebe energia por diferença de T</td><td>Positivo</td></tr><tr><td>Cede energia por diferença de T</td><td>Negativo</td></tr><tr><td>Intervalo ΔT = 10 °C</td><td>Mesmo valor numérico de 10 K</td></tr></tbody></table><p>Adote 1 cal = 4,184 J quando houver conversão entre essas unidades.</p></div></section>
+
+<section class="slide " aria-label="Perdas para a sala mudam o balanço"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Perdas para a sala mudam o balanço</h2><div class="myth pair"><div class="card wrong"><span class="tagline">Muita gente pensa</span><p>“A soma dos Q de dois corpos é sempre zero.”</p></div><div class="card right frag"><span class="tagline">Na verdade</span><p>Ela é zero para o conjunto isolado que você escolheu. Se o ambiente participa, inclua a energia que atravessa a fronteira ou amplie o sistema.</p></div></div></div></section>
+
+<section class="slide " aria-label="Retome a areia e a água"><div class="inner"><p class="kicker">Explorar e explicar</p><h2>Retome a areia e a água</h2><p>Para a mesma massa e o mesmo Q, o material com c maior tem:</p><div class="quiz"><div class="opts" role="group" aria-label="Alternativas"><button class="opt"><b>A</b>ΔT maior.</button><button class="opt" data-correct><b>B</b>ΔT menor.</button><button class="opt"><b>C</b>Necessariamente T final igual.</button><button class="opt"><b>D</b>Massa menor.</button></div><button class="btn primary reveal">Revelar resposta</button><div class="answer card frag"><strong>B.</strong> ΔT = Q/(mc). É possível receber energia sem ter a maior variação de temperatura.</div></div></div></section>
+
+<section class="slide " aria-label="Síntese e verificação"><div class="inner"><p class="kicker">Para o caderno</p><h2>Síntese e verificação</h2><div class="summary"><div class="card"><h3>Transferência</h3><p>Calor não é estoque.</p></div><div class="card"><h3>Aquecimento</h3><p>\(Q=mc\Delta T\).</p></div><div class="card"><h3>Equilíbrio</h3><p>\(\sum Q_i=0\) no conjunto isolado.</p></div></div><p class="note">Saída: quando a média simples de temperaturas é válida? Cite uma situação em que não é.</p></div></section>
+</main>
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Calor sensível</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=23"></script>
+<script src="../../assets/js/sims/termica-modelos.js?v=23"></script>
+<script src="../../assets/js/sims/termica.js?v=23"></script>
+</body>
+</html>

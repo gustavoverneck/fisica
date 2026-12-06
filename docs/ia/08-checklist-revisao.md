@@ -11,6 +11,8 @@ Antes de dar uma aula por pronta, confira cada item.
 - [ ] Texto e questões originais (nada copiado de livros ou sites).
 
 ## Didática
+- [ ] Duração estimada realista; tópicos extensos com partes ou pausas e retomadas, sem limite artificial de 50 min/13 slides.
+- [ ] Equações, esquemas e gráficos ligados às mesmas grandezas; constantes, unidades e limites dos modelos indicados.
 - [ ] Abre com fenômeno ou pergunta, com previsão da turma.
 - [ ] A fórmula vem depois da ideia, com cada símbolo explicado.
 - [ ] Exemplo resolvido em passos curtos.

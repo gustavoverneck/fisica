@@ -9,12 +9,12 @@ Uso:
 Saída (em atividades/<SERIE>/):
   <SLUG>-lista.pdf          lista do aluno (sem gabarito)
   <SLUG>-gabarito.pdf       gabarito com resolução e critérios
-  <SLUG>-quadro.pdf         conteúdo de quadro (1 página)
+  <SLUG>-quadro.pdf         conteúdo de quadro (uma página por bloco)
   <SLUG>-ficha-grupos.pdf   ficha de atividade em grupo (só se FICHA existir)
 E em materiais/fontes/<SLUG>.md: tudo em Markdown editável (versão do professor).
 
 O arquivo-fonte define: SLUG, SERIE, TEMA, CODIGOS, Q (questões), QUADRO,
-e opcionalmente FICHA, FICHA_TITULO, FICHA_GABARITO (vai para o gabarito) e RODAPE.
+ou QUADROS (lista de pares título/texto), e opcionalmente FICHA, FICHA_TITULO, FICHA_GABARITO (vai para o gabarito) e RODAPE.
 Cada questão de Q é (enunciado, alternativas ou None, letra certa ou None, resolução).
 Requer: pip install playwright markdown && python3 -m playwright install chromium
 """
@@ -91,16 +91,28 @@ def html_gabarito(F):
         b.append(f'<h2>{F.FICHA_TITULO}: respostas esperadas</h2><div class="sol">{md2html(F.FICHA_GABARITO)}</div>')
     return ''.join(b)
 
+def blocos_quadro(F):
+    """Mantém fontes antigas e permite uma página de quadro por bloco."""
+    return getattr(F, 'QUADROS', None) or [(F.TEMA, F.QUADRO)]
+
+
 def html_quadro(F):
-    return (f'<h1>Conteúdo de quadro · {F.TEMA}</h1><div class="quadro">{md2html(F.QUADRO)}</div>'
-            f'<p class="rodape">{getattr(F, "RODAPE", "Cabe em um quadro.")}</p>')
+    return ''.join(
+        f'<section class="{("quebra" if i else "")}"><h1>Conteúdo de quadro · {titulo}</h1>'
+        f'<div class="quadro">{md2html(texto)}</div>'
+        f'<p class="rodape">{getattr(F, "RODAPE", "Um quadro por bloco.")}</p></section>'
+        for i, (titulo, texto) in enumerate(blocos_quadro(F)))
+
 
 def html_ficha(F):
     return cabecalho('Grupo') + f'<h1>{F.FICHA_TITULO} · {F.TEMA}</h1><div class="ficha">{md2html(F.FICHA)}</div>'
 
 def markdown_professor(F):
     cab = f"```\n{ESCOLA}\nDisciplina: Física  Turma: ________  Data: ___/___/____\nProfessor(a): {PROFESSOR}  Aluno(a): ________________________\n```"
-    out = [f'# Conteúdo de quadro · {F.TEMA}', F.QUADRO, '---', cab, '', f'# Lista de exercícios · {F.TEMA}', '', f'Habilidades: {F.CODIGOS}', '']
+    out = []
+    for titulo, texto in blocos_quadro(F):
+        out += [f'# Conteúdo de quadro · {titulo}', texto, '']
+    out += ['---', cab, '', f'# Lista de exercícios · {F.TEMA}', '', f'Habilidades: {F.CODIGOS}', '']
     for i, (enun, alts, resp, res) in enumerate(F.Q, 1):
         out += [f'**{i}.** {enun}', '']
         out += ([f'{L[k]}) {a}  ' for k, a in enumerate(alts)] + [''] if alts else ['_Espaço para a resolução._', ''])
@@ -140,4 +152,5 @@ def main():
     md.write_text(markdown_professor(F), encoding='utf-8'); print('ok', md.relative_to(RAIZ))
     print('\nLembre de listar os PDFs no tópico, em assets/data/conteudos.js (campo materiais).')
 
-main()
+if __name__ == '__main__':
+    main()
