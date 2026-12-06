@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/potencia_rendimento.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 45 min). Potência média (P = W/Δt = E/Δt, watt); potência útil, total e dissipada;
+rendimento (η = P_útil/P_total, sempre menor que 100%); transformação de energia mecânica em térmica
+(EM13CNT101FIS/ES, EM13CNT106FIS/ES, EM13CNT107FIS/ES, 1ª série · 2º tri). Motores elétricos e
+geradores em detalhe: 3ª série; usinas: próxima aula.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potência e rendimento · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=37">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Energia</p>
+  <h1>Potência e<br>rendimento</h1>
+  <p class="lead">Quão rápido e quão bem a energia é usada.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT101FIS/ES · EM13CNT106FIS/ES · EM13CNT107FIS/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Você sobe a escada da escola andando e, depois, correndo. O trabalho que seu corpo faz contra o peso é:</h2>
+  <p><span style="display:block;max-width:180px"><svg class="illus" viewBox="0 0 220 170" role="img" aria-label="Duas pessoas subindo a mesma escada, uma andando e outra correndo">
+ <path d="M10 160h40v-25h40v-25h40v-25h40v-25h40" fill="none" stroke="#111" stroke-width="5"/>
+ <g stroke="#111" stroke-width="3"><circle cx="40" cy="120" r="9" fill="#9fd4ff"/><path d="M40 129v18M40 147l-6 12M40 147l6 12" fill="none"/><circle cx="148" cy="44" r="9" fill="#ffb3a8"/><path d="M148 53l4 16M152 69l-10 12M152 69l12 6" fill="none"/></g>
+ <text x="56" y="120" font-size="13" font-weight="800">andando</text><text x="160" y="40" font-size="13" font-weight="800">correndo</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Maior correndo.</button>
+    <button class="opt"><b>B</b> Maior andando.</button>
+    <button class="opt" data-correct><b>C</b> Igual nos dois casos.</button>
+    <button class="opt"><b>D</b> Zero nos dois casos.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Potência">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Potência</h2>
+  <div class="cols">
+   <div>
+    <p>Potência mede a <mark>rapidez</mark> com que um trabalho é feito, ou com que a energia é transferida.</p>
+    <ul class="points">
+     <li class="frag">Mesmo trabalho em menos tempo: mais potência.</li>
+     <li class="frag">Unidade: <strong>watt (W)</strong> = joule por segundo. 1 kW = 1 000 W.</li>
+     <li class="frag">Uma lâmpada de 9 W transforma 9 J de energia elétrica a cada segundo.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Potência média</p>
+     <div class="formula">\(P = \dfrac{W}{\Delta t} = \dfrac{E}{\Delta t}\)</div>
+     <dl class="legend"><div><dt>\(W\) ou \(E\)</dt><dd>trabalho ou energia, em J</dd></div><div><dt>\(\Delta t\)</dt><dd>tempo, em s</dd></div><div><dt>\(P\)</dt><dd>potência, em W</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: potência e rendimento">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Subindo a escada e o fluxo de energia</h2>
+  <div class="sim-ep" data-potencia>
+   <canvas class="card cena" data-po-cena aria-label="Pessoa subindo a escada ou fluxo de energia de uma máquina"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-po-modo="escada">Escada</button><button class="btn" data-po-modo="fluxo">Rendimento</button></div>
+    <div class="po-escada">
+     <div class="ctrl"><label>Massa da pessoa <output data-po-o-m>60 kg</output></label><input type="range" min="40" max="100" step="10" value="60" data-po-m></div>
+     <div class="ctrl"><label>Tempo de subida <output data-po-o-t>30 s</output></label><input type="range" min="10" max="60" step="5" value="30" data-po-t></div>
+     <div class="btns"><button class="btn primary" data-po-play>▶ Subir</button></div>
+    </div>
+    <div class="po-fluxo" hidden>
+     <div class="ctrl"><label>Potência recebida <output data-po-o-pt>1000 W</output></label><input type="range" min="200" max="1000" step="100" value="1000" data-po-pt></div>
+     <div class="ctrl"><label>Rendimento <output data-po-o-eta>60%</output></label><input type="range" min="5" max="95" step="5" value="60" data-po-eta></div>
+    </div>
+    <p class="pista-leitura" data-po-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Rendimento">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Rendimento</h2>
+  <div class="cols">
+   <div>
+    <p>Nenhuma máquina aproveita toda a energia que recebe. Parte vira o que queremos (<strong>útil</strong>); parte se perde, quase sempre como <mark>calor</mark> (<strong>dissipada</strong>).</p>
+    <ul class="points">
+     <li class="frag">\(P_{total} = P_{útil} + P_{dissipada}\).</li>
+     <li class="frag">O rendimento é a fração útil. Fica sempre <strong>abaixo de 100%</strong>.</li>
+     <li class="frag">Atrito nas peças, aquecimento dos fios e do motor e ruído são formas de dissipação.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Rendimento</p>
+     <div class="formula">\(\eta = \dfrac{P_{útil}}{P_{total}}\)</div>
+     <dl class="legend"><div><dt>\(\eta\)</dt><dd>rendimento (sem unidade; × 100 para %)</dd></div></dl>
+     <p class="note frag">\(\eta = 0{,}75\) significa 75% aproveitado e 25% dissipado.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Mais potência é o mesmo que mais força.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Potência é energia por tempo (W). Um guindaste pequeno pode erguer a mesma carga que um grande, só que mais devagar.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Uma máquina muito boa pode ter rendimento acima de 100%.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Isso significaria criar energia do nada. A energia útil nunca supera a recebida.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: potência e rendimento">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>O motor do elevador</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um elevador de <strong>800 kg</strong> (com passageiros) sobe <strong>15 m</strong> em <strong>20 s</strong>, com velocidade constante. O motor consome <strong>8 000 W</strong> (\(g = 10\ \text{m/s}^2\)).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Trabalho útil:</strong> <span class='m'>\(W = m g h = 800 \cdot 10 \cdot 15 = 120\,000\ \text{J}\)</span></div></li>
+    <li class="frag card"><div><strong>Potência útil:</strong> <span class='m'>\(P_{útil} = 120\,000 / 20 = 6\,000\ \text{W}\)</span></div></li>
+    <li class="frag card"><div><strong>Rendimento:</strong> <span class='m'>\(\eta = 6\,000 / 8\,000 = 0{,}75 = 75\%\)</span></div></li>
+    <li class="frag card final"><div><strong>Dissipada:</strong> \(8\,000 - 6\,000 = 2\,000\ \text{W}\), principalmente calor.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Quanto se aproveita?</h2>
+  <p>Um motor recebe 500 W e dissipa 150 W como calor. Qual é o seu rendimento?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 30%</button>
+    <button class="opt" data-correct><b>B</b> 70%</button>
+    <button class="opt"><b>C</b> 150%</button>
+    <button class="opt"><b>D</b> 350%</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> \(P_{útil} = 500 - 150 = 350\ \text{W}\); \(\eta = 350/500 = 0{,}70 = 70\%\).</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O trabalho é o mesmo</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> Contra o peso, o trabalho é \(m g h\) nos dois casos: mesma pessoa, mesma altura. O que muda é o <strong>tempo</strong>.</p>
+    <p class="frag">Correndo, a potência é maior: por isso cansa mais rápido. Uma pessoa de 60 kg que sobe 12 m em 30 s desenvolve \(7\,200 / 30 = 240\ \text{W}\) contra o peso; em 10 s, <mark>720 W</mark>.</p>
+   </div><div style="max-width:210px"><svg class="illus" viewBox="0 0 220 170" role="img" aria-label="Duas pessoas subindo a mesma escada, uma andando e outra correndo">
+ <path d="M10 160h40v-25h40v-25h40v-25h40v-25h40" fill="none" stroke="#111" stroke-width="5"/>
+ <g stroke="#111" stroke-width="3"><circle cx="40" cy="120" r="9" fill="#9fd4ff"/><path d="M40 129v18M40 147l-6 12M40 147l6 12" fill="none"/><circle cx="148" cy="44" r="9" fill="#ffb3a8"/><path d="M148 53l4 16M152 69l-10 12M152 69l12 6" fill="none"/></g>
+ <text x="56" y="120" font-size="13" font-weight="800">andando</text><text x="160" y="40" font-size="13" font-weight="800">correndo</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Potência</h3><p>\(P = W/\Delta t = E/\Delta t\), em watts.</p></div>
+   <div class="card"><h3>Útil e dissipada</h3><p>\(P_{total} = P_{útil} + P_{dissipada}\).</p></div>
+   <div class="card"><h3>Rendimento</h3><p>\(\eta = P_{útil}/P_{total}\), sempre menor que 100%.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Potência e rendimento</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=37"></script>
+<script src="../../assets/js/sims/potencia.js?v=37"></script>
+</body>
+</html>

@@ -125,7 +125,10 @@ window.CONTEUDOS = [
        { titulo: "Parte 2 gabarito", url: "atividades/1-serie/impulso-colisoes-parte-2-gabarito.pdf" },
        { titulo: "Parte 2 lista", url: "atividades/1-serie/impulso-colisoes-parte-2-lista.pdf" },
        { titulo: "Parte 2 quadro", url: "atividades/1-serie/impulso-colisoes-parte-2-quadro.pdf" } ] },
-     { titulo: "Potência e rendimento", ref: "Vol. 1, cap. 14" },
+     { titulo: "Potência e rendimento", ref: "Vol. 1, cap. 14", aula: "aulas/1-serie/potencia-rendimento.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/potencia-rendimento-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/potencia-rendimento-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/potencia-rendimento-quadro.pdf" } ] },
      { titulo: "Matriz energética e usinas" } ]}
  ]},
  { serie: "2ª série", id: "2", unidades: [

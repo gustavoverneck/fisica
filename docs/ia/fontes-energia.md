@@ -26,3 +26,7 @@ Sem fatos históricos. `montanha.js`: massa 50 kg, g = 10 m/s², desaceleração
 ## Impulso, quantidade de movimento e colisões (partes 1 e 2)
 
 Sem fatos históricos. `impulso.js`: tempos de contato de 0,02 s (rígido) e 0,20 s (macio) são ilustrativos, declarados no slide; pulso de força modelado como meia senoide. `colisao.js`: colisão 1D com coeficiente de restituição e (0; 0,5; 1), trilho sem atrito. Airbag, capacete e zonas de deformação citados só qualitativamente.
+
+## Potência e rendimento
+
+Sem fatos históricos nem rendimentos de aparelhos reais (os exemplos usam valores hipotéticos declarados no enunciado). `potencia.js`: escada de 12 m, g = 10 m/s²; o fluxo usa larguras proporcionais às potências.
