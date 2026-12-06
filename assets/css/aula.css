@@ -422,3 +422,7 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .mola .pista-leitura span{color:#111}
 .mola .pista-leitura{display:flex;flex-wrap:wrap;gap:.1em .8em;font-size:.78em}
 @media (max-width:860px), (orientation:portrait){ .mola{grid-template-columns:1fr} }
+
+.forcas.com-graf canvas[data-f-cena]{height:clamp(180px,38vh,320px)}
+.forcas.com-graf canvas[data-f-graf]{height:clamp(110px,20vh,170px)}
+.forcas.com-graf .pista-leitura{flex-direction:row;flex-wrap:wrap;column-gap:.8em}

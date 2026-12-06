@@ -33,5 +33,9 @@ Sem fatos históricos na aula (a independência dos movimentos é apresentada se
 
 ## Peso, normal e força elástica
 
-- Gravidade na superfície da Lua ≈ 1,62 m/s² e de Marte ≈ 3,7 m/s² (NASA, fichas planetárias "Moon Fact Sheet" e "Mars Fact Sheet", nssdc.gsfc.nasa.gov). Nos slides: 1,6 e 3,7; Terra 10 (escolar; padrão 9,80665).
+- Gravidade na superfície da Lua ≈ 1,62 m/s² e de Marte ≈ 3,7 m/s² (média 3,73; NASA, fichas planetárias "Moon Fact Sheet" e "Mars Fact Sheet", nssdc.gsfc.nasa.gov). Nos slides: 1,6 e 3,7; Terra 10 (escolar; padrão 9,80665).
 - `mola.js`: molas de 10, 25 e 50 N/m; massas até 500 g; o gráfico só guarda pontos de equilíbrio.
+
+## Força de atrito
+
+Sem fatos históricos. Coeficientes são valores escolares ilustrativos (μe = 0,4 e μc = 0,3 na simulação; μc = 0,7 para pneu em asfalto seco na lista, ordem de grandeza usual). A menção ao ABS é qualitativa: roda sem travar usa atrito estático, maior que o cinético.

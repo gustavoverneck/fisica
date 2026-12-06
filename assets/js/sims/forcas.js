@@ -59,7 +59,7 @@ document.querySelectorAll('[data-forcas]').forEach(root=>{
     ctx.textAlign='right'; ctx.textBaseline='middle'; [mue*N,muc*N].forEach(a=>{ ctx.fillText(fmt(a),L-4,Y(a)); ctx.strokeStyle=css('--sim-grid'); ctx.beginPath(); ctx.moveTo(L,Y(a)); ctx.lineTo(w-6,Y(a)); ctx.stroke(); });
     ctx.fillStyle='#111'; pts.forEach(p=>{ ctx.beginPath(); ctx.arc(X(p[0]),Y(p[1]),4.5,0,7); ctx.fill(); }); }
   function loop(ts){ if(last===null) last=ts; const dt=Math.min(.05,(ts-last)/1000); last=ts; for(let i=0;i<4;i++) passo(dt/4); draw(); requestAnimationFrame(loop); }
-  function marca(){ if(!gf||!atr||F<0) return; const fr=forcas(); const p=[F,Math.abs(fr.fat)]; pts=pts.filter(z=>z[0]!==F); pts.push(p); }
+  function marca(){ if(!gf||!atr||F<0) return; const fr=forcas(); const p=[F,Math.abs(fr.fat)]; if(!pts.some(z=>z[0]===p[0]&&Math.abs(z[1]-p[1])<1e-6)) pts.push(p); }
   q('F').oninput=()=>{ F=+q('F').value; q('o-F').textContent=F+' N'; marca(); };
   q('m').oninput=()=>{ m=+q('m').value; q('o-m').textContent=m+' kg'; pts=[]; };
   q('atrito').onclick=()=>{ atr=!atr; q('atrito').classList.toggle('primary',atr); pts=[]; };

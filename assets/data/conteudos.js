@@ -95,7 +95,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/peso-normal-elastica-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/peso-normal-elastica-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/peso-normal-elastica-quadro.pdf" } ] },
-     { titulo: "Força de atrito", ref: "Vol. 1, cap. 12" },
+     { titulo: "Força de atrito", ref: "Vol. 1, cap. 12", aula: "aulas/1-serie/forca-atrito.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/forca-atrito-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/forca-atrito-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/forca-atrito-quadro.pdf" } ] },
      { titulo: "Aplicações: blocos, polias e Máquina de Atwood", ref: "Vol. 1, cap. 11" } ]},
    { titulo: "Energia", tri: "2º tri", topicos: [
      { titulo: "Trabalho de uma força", ref: "Vol. 1, cap. 14" },
