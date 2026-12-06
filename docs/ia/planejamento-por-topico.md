@@ -8,8 +8,8 @@ Construídos uma vez, cada um atende a várias aulas.
 
 | Motor | O que mostra | Aulas que atende | Estado |
 | --- | --- | --- | --- |
-| Pista 1D | Móveis numa reta, marcas a cada segundo, vetores de velocidade e aceleração | Referencial, velocidade média, MU, MUV, encontro de móveis, queda livre | Versão inicial (`mu-pista.js`) |
-| Gráficos ligados | s × t, v × t e a × t sincronizados com o movimento, com área e inclinação | Gráficos do MU e MUV, trabalho, energia | Versão inicial (s × t em `mu-pista.js`) |
+| Pista 1D | Móveis numa reta, marcas a cada segundo, vetores de velocidade e aceleração | Referencial, velocidade média, MU, MUV, encontro de móveis, queda livre | MU (`mu-pista.js`) e aceleração constante (`movimento-1d.js`) |
+| Gráficos ligados | s × t, v × t e a × t sincronizados com o movimento, com área e inclinação | Gráficos do MU e MUV, trabalho, energia | s × t em `mu-pista.js`; v × t em `movimento-1d.js`; área e a × t a fazer |
 | Trajetória 2D | Lançamentos e MCU com rastro e decomposição de vetores | Vetores, lançamentos, movimento circular, órbitas | A fazer |
 | Corpo livre | Bloco, rampa, polia e mola com as forças e a resultante | Leis de Newton, atrito, Atwood, plano inclinado | A fazer |
 | Barras de energia | Cinética, potencial e térmica em barras que mudam com o movimento | Energia, conservação, colisões, rendimento | A fazer |
@@ -44,7 +44,7 @@ O foco é descrever o movimento em quatro linguagens (cena, tabela, gráfico e e
 | Velocidade média (**pronta**) | Aposta "metade a 60, metade a 30"; regra do 3,6; viagem com parada; Usain Bolt × ônibus | Fazer a média das velocidades; ignorar o tempo parado; confundir velocímetro com média | Simulação da viagem com relógio, odômetro e gráfico s × t |
 | Movimento Uniforme (**pronta**) | Marcas a cada segundo mostram distâncias iguais em tempos iguais | Achar que velocidade constante precisa ser positiva; ler s = s0 + vt sem significado | Pista 1D com gráfico s × t sincronizado |
 | Encontro de móveis (sugerido) | Dois ônibus em sentidos opostos: onde e quando se cruzam | Igualar velocidades em vez de posições | Dois móveis na pista e duas retas no gráfico |
-| Aceleração e MUV | Carro saindo do sinal: marcas cada vez mais afastadas | Velocidade alta = aceleração alta; aceleração negativa sempre freia | Pista 1D com vetores de velocidade e aceleração |
+| Aceleração e MUV (**pronta**) | Carro saindo do sinal: marcas cada vez mais afastadas | Velocidade alta = aceleração alta; aceleração negativa sempre freia | Pista 1D com vetores de velocidade e aceleração |
 | Queda livre e lançamento vertical | Bola pesada e leve caem juntas? No vácuo, sim | Corpo mais pesado cai mais rápido; velocidade zero no topo = aceleração zero | Queda com e sem ar lado a lado; foto estroboscópica simulada |
 | Gráficos do MU e do MUV | Ler histórias em gráficos e desenhar o gráfico de uma história | Ver o gráfico como a trajetória; confundir inclinação com altura | Gráficos ligados; área = deslocamento |
 | Vetores | Barco atravessando um rio com correnteza | Somar módulos como números | Setas arrastáveis, paralelogramo e decomposição |
