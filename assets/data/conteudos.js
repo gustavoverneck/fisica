@@ -116,7 +116,15 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/conservacao-energia-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/conservacao-energia-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/conservacao-energia-quadro.pdf" } ] },
-     { titulo: "Impulso, quantidade de movimento e colisões", ref: "Vol. 1, cap. 16" },
+     { titulo: "Impulso, quantidade de movimento e colisões", ref: "Vol. 1, cap. 16", aulas: [
+       { titulo: "Parte 1: Impulso e quantidade de movimento", url: "aulas/1-serie/impulso-colisoes-parte-1.html" },
+       { titulo: "Parte 2: Quantidade de movimento e colisões", url: "aulas/1-serie/impulso-colisoes-parte-2.html" } ], materiais: [
+       { titulo: "Parte 1 gabarito", url: "atividades/1-serie/impulso-colisoes-parte-1-gabarito.pdf" },
+       { titulo: "Parte 1 lista", url: "atividades/1-serie/impulso-colisoes-parte-1-lista.pdf" },
+       { titulo: "Parte 1 quadro", url: "atividades/1-serie/impulso-colisoes-parte-1-quadro.pdf" },
+       { titulo: "Parte 2 gabarito", url: "atividades/1-serie/impulso-colisoes-parte-2-gabarito.pdf" },
+       { titulo: "Parte 2 lista", url: "atividades/1-serie/impulso-colisoes-parte-2-lista.pdf" },
+       { titulo: "Parte 2 quadro", url: "atividades/1-serie/impulso-colisoes-parte-2-quadro.pdf" } ] },
      { titulo: "Potência e rendimento", ref: "Vol. 1, cap. 14" },
      { titulo: "Matriz energética e usinas" } ]}
  ]},

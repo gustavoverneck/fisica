@@ -22,3 +22,7 @@ Sem fatos históricos. Na simulação de frenagem, a desaceleração de 7 m/s² 
 ## Conservação da energia mecânica
 
 Sem fatos históricos. `montanha.js`: massa 50 kg, g = 10 m/s², desaceleração de atrito constante de 0,8 m/s² (ilustrativa, não medida), câmera lenta 2×. Sem atrito, a velocidade é recalculada pela energia a cada passo para não acumular erro numérico.
+
+## Impulso, quantidade de movimento e colisões (partes 1 e 2)
+
+Sem fatos históricos. `impulso.js`: tempos de contato de 0,02 s (rígido) e 0,20 s (macio) são ilustrativos, declarados no slide; pulso de força modelado como meia senoide. `colisao.js`: colisão 1D com coeficiente de restituição e (0; 0,5; 1), trilho sem atrito. Airbag, capacete e zonas de deformação citados só qualitativamente.

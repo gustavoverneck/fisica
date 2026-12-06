@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/impulso_colisoes_parte_1.py
+  (edite a fonte e monte de novo).
+  Cobertura: Parte 1 de 2 (1 período). Quantidade de movimento (Q = m·v, vetor), impulso (I = F·Δt) e teorema do
+impulso (I = ΔQ); área do gráfico F × t; segurança (airbag, capacete) (EM13CNT101FIS/ES, EM13CNT205FISa/ES,
+EM13CNT301FISa/ES). Arquivos separados porque a Parte 2 muda de objetivo (conservação de Q e colisões).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impulso e quantidade de movimento · Parte 1 · Física 1ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=36">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 1ª série · Energia</p>
+  <h1>Impulso e quantidade<br>de movimento</h1>
+  <p class="lead">Parte 1: mais tempo, menos força.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT101FIS/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Numa batida, o airbag protege o motorista porque:</h2>
+  <p><span style="display:block;max-width:190px"><svg class="illus" viewBox="0 0 230 160" role="img" aria-label="Motorista e airbag inflado na frente do volante">
+ <rect x="10" y="20" width="210" height="120" rx="14" fill="#9fd4ff" stroke="#111" stroke-width="4"/>
+ <circle cx="70" cy="64" r="16" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M70 80v34M70 92l30 6" stroke="#111" stroke-width="5"/>
+ <ellipse cx="128" cy="74" rx="26" ry="32" fill="#fff" stroke="#111" stroke-width="4"/><path d="M160 84l20 18" stroke="#111" stroke-width="6"/><circle cx="186" cy="108" r="12" fill="none" stroke="#111" stroke-width="5"/>
+ <text x="104" y="136" font-size="14" font-weight="800">airbag</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Diminui a velocidade do carro antes da batida.</button>
+    <button class="opt" data-correct><b>B</b> Faz a parada durar mais, e a força fica menor.</button>
+    <button class="opt"><b>C</b> Faz o motorista não perder velocidade.</button>
+    <button class="opt"><b>D</b> Empurra o motorista para trás com mais força.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Quantidade de movimento">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Quantidade de movimento</h2>
+  <div class="cols">
+   <div>
+    <p>A <mark>quantidade de movimento</mark> (ou momento linear) mede "quanto movimento" um corpo tem: junta massa e velocidade.</p>
+    <ul class="points">
+     <li class="frag">É um <strong>vetor</strong>: tem a direção e o sentido da velocidade.</li>
+     <li class="frag">Um caminhão lento pode ter a mesma \(Q\) que um carro rápido.</li>
+     <li class="frag">Não confunda com energia cinética: \(Q\) depende de \(v\), a energia de \(v^2\).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Quantidade de movimento</p>
+     <div class="formula">\(\vec Q = m \cdot \vec v\)</div>
+     <dl class="legend"><div><dt>\(m\)</dt><dd>massa, em kg</dd></div><div><dt>\(\vec v\)</dt><dd>velocidade, em m/s</dd></div><div><dt>\(Q\)</dt><dd>em kg·m/s</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Impulso">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Impulso</h2>
+  <div class="cols">
+   <div>
+    <p>Para mudar a quantidade de movimento, é preciso uma força agindo <mark>durante um tempo</mark>: o impulso.</p>
+    <ul class="points">
+     <li class="frag">O impulso tem a direção e o sentido da força.</li>
+     <li class="frag">No gráfico \(F \times t\), o impulso é a <strong>área</strong>.</li>
+     <li class="frag"><strong>Teorema do impulso:</strong> o impulso da resultante é igual à variação da quantidade de movimento.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Impulso e teorema do impulso</p>
+     <div class="formula">\(\vec I = \vec F \cdot \Delta t = \Delta \vec Q\)</div>
+     <dl class="legend"><div><dt>\(F\)</dt><dd>força (média), em N</dd></div><div><dt>\(\Delta t\)</dt><dd>tempo de ação, em s</dd></div><div><dt>\(I\)</dt><dd>em N·s = kg·m/s</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: impulso e tempo de contato">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Muro ou barreira macia?</h2>
+  <div class="sim-ep" data-impulso>
+   <canvas class="card cena" data-i-cena aria-label="Carrinho batendo num muro rígido ou numa barreira macia"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-i-tipo="duro">Muro rígido</button><button class="btn" data-i-tipo="macio">Barreira macia</button><button class="btn primary" data-i-bate>Bater</button></div>
+    <div class="ctrl"><label>Massa <output data-i-o-m>60 kg</output></label><input type="range" min="20" max="100" step="10" value="60" data-i-m></div>
+    <div class="ctrl"><label>Velocidade <output data-i-o-v>10 m/s</output></label><input type="range" min="2" max="20" step="2" value="10" data-i-v></div>
+    <p class="pista-leitura" data-i-leitura></p>
+    <canvas class="card graf" data-i-graf aria-label="Gráfico força por tempo dos dois choques"></canvas>
+    <p class="hint">Bata nos dois e compare. Tempos de contato ilustrativos: 0,02 s e 0,20 s.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>O airbag diminui o impulso da batida.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O impulso é o mesmo: a pessoa tem de perder a mesma \(Q\). O airbag <strong>aumenta o tempo</strong>, e a <strong>força</strong> diminui.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Quantidade de movimento e energia cinética são a mesma coisa.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>\(Q = mv\) é vetor, em kg·m/s; \(E_c = mv^2/2\) é escalar, em J. Dobrar \(v\) dobra \(Q\) e quadruplica \(E_c\).</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: teorema do impulso">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>O chute</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma bola de <strong>0,40 kg</strong>, parada, é chutada e sai a <strong>25 m/s</strong>. O pé fica em contato com ela por <strong>0,010 s</strong>.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Variação de Q:</strong> <span class='m'>\(\Delta Q = 0{,}40 \cdot 25 - 0 = 10\ \text{kg·m/s}\)</span></div></li>
+    <li class="frag card"><div><strong>Impulso:</strong> \(I = \Delta Q = 10\ \text{N·s}\)</div></li>
+    <li class="frag card final"><div><strong>Força média:</strong> <span class='m'>\(F = \dfrac{I}{\Delta t} = \dfrac{10}{0{,}010} = 1\,000\ \text{N}\)</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>O ovo e a almofada</h2>
+  <p>Um ovo de 0,060 kg cai e chega a 4,0 m/s. No piso, para em 0,005 s; numa almofada, em 0,10 s. Quantas vezes a força média na almofada é menor?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 2 vezes</button>
+    <button class="opt"><b>B</b> 4 vezes</button>
+    <button class="opt" data-correct><b>C</b> 20 vezes</button>
+    <button class="opt"><b>D</b> Não muda</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> \(\Delta Q = 0{,}060 \cdot 4{,}0 = 0{,}24\ \text{kg·m/s}\) nos dois casos. Piso: \(0{,}24/0{,}005 = 48\ \text{N}\). Almofada: \(0{,}24/0{,}10 = 2{,}4\ \text{N}\). O tempo é 20 vezes maior; a força, 20 vezes menor.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Mais tempo, menos força</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> O motorista precisa parar de qualquer jeito: \(\Delta Q\) é o mesmo. O airbag estica o tempo da parada, e como \(F = \Delta Q / \Delta t\), a força média cai.</p>
+    <p class="frag">A mesma ideia está no capacete, na espuma do tênis, nas zonas de deformação do carro e em dobrar os joelhos ao pular.</p>
+   </div><div style="max-width:220px"><svg class="illus" viewBox="0 0 230 160" role="img" aria-label="Motorista e airbag inflado na frente do volante">
+ <rect x="10" y="20" width="210" height="120" rx="14" fill="#9fd4ff" stroke="#111" stroke-width="4"/>
+ <circle cx="70" cy="64" r="16" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M70 80v34M70 92l30 6" stroke="#111" stroke-width="5"/>
+ <ellipse cx="128" cy="74" rx="26" ry="32" fill="#fff" stroke="#111" stroke-width="4"/><path d="M160 84l20 18" stroke="#111" stroke-width="6"/><circle cx="186" cy="108" r="12" fill="none" stroke="#111" stroke-width="5"/>
+ <text x="104" y="136" font-size="14" font-weight="800">airbag</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Quantidade de movimento</h3><p>\(\vec Q = m \vec v\), vetor, em kg·m/s.</p></div>
+   <div class="card"><h3>Impulso</h3><p>\(\vec I = \vec F \Delta t\) = área do gráfico \(F \times t\).</p></div>
+   <div class="card"><h3>Teorema</h3><p>\(\vec I = \Delta \vec Q\): mais tempo de contato, menos força.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 1ª série · Impulso e quantidade de movimento · Parte 1</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=36"></script>
+<script src="../../assets/js/sims/impulso.js?v=36"></script>
+</body>
+</html>
