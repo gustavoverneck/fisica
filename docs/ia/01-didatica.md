@@ -15,13 +15,13 @@ Cada aula parte de um fenômeno que a turma tenta prever, e só depois chega à 
 | 7. Pergunta conceitual | 5 min | Votação, conversa em duplas e nova votação (instrução por pares) | Pergunta para a turma |
 | 8. Síntese | 2 min | Uma frase e um desenho para o caderno | Síntese |
 
-Uma aula tem em geral de 8 a 13 slides. Não é preciso usar todas as etapas em toda aula: aulas de História da Ciência, por exemplo, trocam a simulação por uma linha do tempo e uma atividade em grupo.
+Um período de 50 min tem em geral de 8 a 13 slides; essa faixa é uma referência de planejamento, não um limite para o tópico inteiro. Não é preciso usar todas as etapas em toda aula: aulas de História da Ciência, por exemplo, trocam a simulação por uma linha do tempo e uma atividade em grupo.
 
 ## Dimensionar: uma aula ou mais?
 
-Antes de escrever, e de novo antes de publicar, confira se o tema **cabe** em 50 minutos e se está **completo**.
+Antes de escrever, e de novo antes de publicar, estime quantos períodos o tema exige e confira se está **completo**.
 
-**Está longo demais se** qualquer um destes for verdade:
+**Pode exigir mais de um período se** qualquer um destes for verdade:
 
 - a soma dos tempos abaixo passa de 50 minutos;
 - tem mais de 13 slides;
@@ -38,13 +38,13 @@ Antes de escrever, e de novo antes de publicar, confira se o tema **cabe** em 50
 | Atividade em grupo | 15 min |
 | Síntese | 2 min |
 
-`ferramentas/testar_aula.py` mostra uma estimativa de duração: entre 51 e 60 minutos é aviso (corte um slide ou confira); acima de 60 minutos, ou mais de 14 slides, o teste reprova e a aula deve ser dividida.
+`ferramentas/testar_aula.py` mostra uma estimativa de duração: entre 51 e 60 minutos é aviso (corte um slide ou confira); acima de 60 minutos, ou mais de 14 slides, o teste exige planejamento explícito de vários períodos, partes ou pausas. Em HTML único, declare `data-duracao-min="100" data-periodos="2"` em `.deck`, com índice `.partes` e slides `.pausa` entre blocos. A estimativa por tipo de slide é uma referência automática, não uma medida do tempo real da turma.
 
 **Está completo se** cobre todos os objetos de conhecimento do currículo para o tópico (`06-curriculo.md`) e tudo o que está na linha do tópico em `planejamento-por-topico.md`. O que ficar de fora precisa ter destino: outra aula (diga qual) ou os materiais. Anote a cobertura num comentário no topo do HTML da aula.
 
-**Quando dividir:** cada parte é uma aula completa de 50 minutos, com previsão, síntese e pergunta própria. A parte 2 abre retomando a parte 1 em um slide. Use os arquivos `<slug>-parte-1.html`, `<slug>-parte-2.html`; os materiais (lista, gabarito, quadro) podem ser únicos para o tópico, com a lista cobrindo as partes em ordem. `ferramentas/registrar_topico.py` reconhece as partes sozinho.
+**Quando dividir:** cada parte deve ter objetivos e retomada, com previsão, síntese e pergunta própria. A parte 2 abre retomando a parte 1 em um slide. Use os arquivos `<slug>-parte-1.html`, `<slug>-parte-2.html` ou mantenha um HTML com índice, pausas e duração explícita; os materiais (lista, gabarito, quadro) podem ser únicos para o tópico, com a lista cobrindo as partes em ordem. `ferramentas/registrar_topico.py` reconhece as partes sozinho.
 
-**Quando juntar:** se um tópico rende menos de 25 minutos, junte com o seguinte numa mesma aula, desde que continue cabendo.
+**Quando juntar:** um tema curto pode ser combinado com outro bloco da mesma sequência; alterar a ordem ou reunir entradas diferentes do site continua dependendo de autorização do professor.
 
 ## Princípios
 
@@ -72,3 +72,13 @@ Antes de escrever, e de novo antes de publicar, confira se o tema **cabe** em 50
 ## Avaliação e materiais
 
 Toda aula tem, no mínimo: lista de exercícios, gabarito com critérios e conteúdo de quadro. Veja `05-materiais.md`.
+
+## Um tópico pode exigir vários períodos
+
+50 min é a duração de um período, não a duração obrigatória de um conteúdo. Planeje o tempo real necessário para previsão, manipulação das representações, explicação, exemplos, discussão e prática. Use mais slides curtos em vez de condensar texto ou equações.
+
+- **Sequência longa com pausas:** adequada quando a mesma ideia continua sendo aprofundada; indique duração estimada e pontos de retomada, sem obrigar o professor a parar exatamente ali.
+- **Partes identificadas:** preferíveis quando mudam os objetivos, os pré-requisitos ou o tipo de representação (por exemplo, leis dos gases → transformações → trabalho; primeira lei → máquinas → refrigeradores → entropia).
+- O tópico pode continuar em um único HTML, com índice de partes e links internos. Isso preserva a entrada única no site e permite ao professor escolher a divisão.
+- Cada bloco deve ter objetivo, checagem de compreensão e síntese/retomada. O conteúdo de quadro deve caber em um quadro por bloco; o PDF pode ter várias páginas identificadas.
+- Em animações, a equação, os valores, o esquema e o gráfico devem responder aos mesmos controles. Diga o que é mantido constante, quais unidades são usadas e os limites do modelo. Ampliações gráficas e movimentos desacelerados precisam ser indicados.

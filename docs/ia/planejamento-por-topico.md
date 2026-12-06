@@ -2,6 +2,8 @@
 
 Como ensinar cada conteúdo: abordagem, erros comuns que a aula deve enfrentar e a visualização ou interação principal. Use esta página na etapa de planejamento de cada aula (`04-pipeline-aula.md`). A ordem dos tópicos é a de `assets/data/conteudos.js`.
 
+A unidade de Termologia e Termodinâmica está implementada em sete sequências. Veja o [planejamento com duração, partes e limites](plano-termologia.md) e as [fontes de conferência](fontes-termologia.md).
+
 ## Motores de simulação reutilizáveis
 
 Construídos uma vez, cada um atende a várias aulas.
@@ -14,7 +16,7 @@ Construídos uma vez, cada um atende a várias aulas.
 | Corpo livre | Bloco, rampa, polia e mola com as forças e a resultante | Leis de Newton, atrito, Atwood, plano inclinado | Feito: `forcas.js`, `acao-reacao.js`, `mola.js`, `atwood.js`; plano inclinado a fazer |
 | Barras de energia | Cinética, potencial e térmica em barras que mudam com o movimento | Energia, conservação, colisões, rendimento | A fazer |
 | Órbitas | Corpos sob gravidade, áreas varridas, velocidade orbital | Kepler, gravitação, satélites, marés | Modelo circular cinemático para movimento relativo em `retrogrado.js`; dinâmica gravitacional a fazer |
-| Partículas | Agitação térmica, pressão, mudança de fase, trocas de calor | Temperatura, calor, gases, Termodinâmica | A fazer |
+| Partículas e laboratórios térmicos | Cenas, valores, gráficos e equações ligados; partículas esquemáticas | Todos os sete tópicos de Termologia e Termodinâmica | `termica-modelos.js` e `termica.js`: 20 modelos |
 | Ondas | Corda e superfície com frequência, amplitude e superposição | Ondas, fenômenos ondulatórios, acústica | Pressão × tempo e áudio em `som-gerador.js`; frentes móveis em `doppler.js`; corda/superfície a fazer |
 | Raios de luz | Espelhos e lentes com raios notáveis e imagem formada | Reflexão, espelhos, refração, lentes, visão | A fazer |
 | Campos e circuitos | Cargas com linhas de campo; circuitos com corrente animada | Eletrostática, eletrodinâmica, magnetismo, indução | A fazer |

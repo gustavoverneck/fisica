@@ -12,7 +12,7 @@ Fonte: Orientações Curriculares ES 2026 (SEDU-ES). Use **somente** os códigos
 | 2LCH | Integral | 2ª | 1 |
 | 3EFF | Integral | 3ª | 1 (+ 1 de Práticas Experimentais) |
 
-Aula de 50 minutos. Recurso garantido: quadro. Projetor e celulares são opcionais: toda aula precisa de um roteiro de quadro.
+Cada período tem 50 minutos; um tópico pode ocupar vários períodos e ter partes ou pausas sugeridas. Recurso garantido: quadro. Projetor e celulares são opcionais: toda aula precisa de um roteiro de quadro.
 
 ## Ordem dos conteúdos no site
 

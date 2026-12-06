@@ -26,7 +26,7 @@ A turma fica em branco porque o mesmo material serve a várias turmas da série.
 | --- | --- | --- |
 | Lista de exercícios | Tema, códigos e 10 questões em ordem crescente (7 objetivas com 5 alternativas, 3 discursivas com espaço para resposta) | `<slug>-lista.pdf` |
 | Gabarito | Resposta e resolução de todas as questões; critérios de correção das discursivas, com peso de cada parte | `<slug>-gabarito.pdf` |
-| Conteúdo de quadro | Título, definições, fórmulas, esquema em texto e um exemplo rápido. **Cabe em um quadro** (1 página) | `<slug>-quadro.pdf` |
+| Conteúdo de quadro | Título, definições, fórmulas, esquema em texto e um exemplo rápido. **Cabe em um quadro por bloco** (1 página por bloco; temas extensos podem ter várias páginas identificadas) | `<slug>-quadro.pdf` |
 | Ficha de atividade em grupo | Instruções, perguntas com espaço e cartões para recortar | `<slug>-ficha-grupos.pdf` |
 
 Outros modelos, quando o professor pedir:
@@ -84,3 +84,7 @@ materiais: [
   { titulo: "Conteúdo de quadro", url: "atividades/1-serie/velocidade-media-quadro.pdf" }
 ]
 ```
+
+## Quadros para temas extensos
+
+Além do campo tradicional `QUADRO`, pode-se definir `QUADROS = [("Parte 1 · título", r"..."), ...]`. O gerador cria uma página por bloco, com cabeçalho e borda próprios, no mesmo PDF de quadro. Cada página precisa caber num quadro e estar ligada a uma pausa/parte da aula. A versão Markdown preserva todos os blocos. Mantenha no mínimo 10 questões por tópico, distribuídas pelos objetivos de suas partes; inclua exemplos e checagens em cada bloco da aula.

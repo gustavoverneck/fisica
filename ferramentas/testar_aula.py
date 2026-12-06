@@ -48,9 +48,23 @@ async def testar(pw, arq, fotos):
         tex = await pg.evaluate("document.querySelectorAll('.katex-error').length")
         if nome == 'projetor':
             minutos = await pg.evaluate(DURACAO)
-            if minutos > 60 or n > 14:
-                aviso = '  <-- LONGA DEMAIS: divida em partes (docs/ia/01-didatica.md, "Dimensionar")'
-                falhas.append(f'duração estimada {minutos} min')
+            plano = await pg.evaluate("""(()=>{
+              const d=document.querySelector('.deck');
+              const total=Number(d?.dataset.duracaoMin),periodos=Number(d?.dataset.periodos);
+              const links=[...document.querySelectorAll('.partes a')];
+              const slides=[...document.querySelectorAll('.slide')];
+              const destinos=links.map(a=>Number((a.getAttribute('href')||'').slice(1)));
+              const partesValidas=destinos.length>=periodos && new Set(destinos).size===destinos.length
+                && destinos.every(i=>Number.isInteger(i)&&i>=1&&i<=slides.length);
+              return {total,periodos,valido:Number.isInteger(periodos)&&periodos>=2
+                && total>50&&total<=50*periodos&&partesValidas
+                && slides.filter(s=>s.classList.contains('pausa')).length>=periodos-1};
+            })()""")
+            if (minutos > 60 or n > 14) and not plano['valido']:
+                aviso = '  <-- PLANEJAR: divida ou declare períodos, duração e pausas/partes na sequência longa'
+                falhas.append(f'duração estimada {minutos} min sem planejamento de vários períodos')
+            elif plano['valido']:
+                aviso = f"  | planejada: {plano['total']} min em {plano['periodos']} períodos; professor ajusta pausas"
             elif minutos > 50 or n > 13:
                 aviso = '  <-- no limite: confira se cabe ou corte um slide'
             else:

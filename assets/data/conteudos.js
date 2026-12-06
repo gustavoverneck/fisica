@@ -128,13 +128,34 @@ window.CONTEUDOS = [
      { titulo: "Matéria e energia escura" },
      { titulo: "Modelos cosmológicos" } ]},
    { titulo: "Termologia e Termodinâmica", tri: "2º tri", topicos: [
-     { titulo: "Temperatura e escalas termométricas", ref: "Vol. 2, caps. 1 e 2" },
-     { titulo: "Dilatação térmica", ref: "Vol. 2, cap. 3" },
-     { titulo: "Calor sensível", ref: "Vol. 2, cap. 4" },
-     { titulo: "Calor latente e mudanças de fase", ref: "Vol. 2, cap. 5" },
-     { titulo: "Propagação do calor", ref: "Vol. 2, cap. 7" },
-     { titulo: "Estudo dos gases", ref: "Vol. 2, cap. 8" },
-     { titulo: "Leis da Termodinâmica, máquinas térmicas e entropia", ref: "Vol. 2, cap. 9" } ]},
+     { titulo: "Temperatura e escalas termométricas", ref: "Vol. 2, caps. 1 e 2", aula: "aulas/2-serie/temperatura-escalas.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/temperatura-escalas-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/temperatura-escalas-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/temperatura-escalas-quadro.pdf" } ] },
+     { titulo: "Dilatação térmica", ref: "Vol. 2, cap. 3", aula: "aulas/2-serie/dilatacao-termica.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/dilatacao-termica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/dilatacao-termica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/dilatacao-termica-quadro.pdf" } ] },
+     { titulo: "Calor sensível", ref: "Vol. 2, cap. 4", aula: "aulas/2-serie/calor-sensivel.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/calor-sensivel-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/calor-sensivel-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/calor-sensivel-quadro.pdf" } ] },
+     { titulo: "Calor latente e mudanças de fase", ref: "Vol. 2, cap. 5", aula: "aulas/2-serie/calor-latente-fases.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/calor-latente-fases-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/calor-latente-fases-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/calor-latente-fases-quadro.pdf" } ] },
+     { titulo: "Propagação do calor", ref: "Vol. 2, cap. 7", aula: "aulas/2-serie/propagacao-calor.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/propagacao-calor-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/propagacao-calor-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/propagacao-calor-quadro.pdf" } ] },
+     { titulo: "Estudo dos gases", ref: "Vol. 2, cap. 8", aula: "aulas/2-serie/estudo-gases.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/estudo-gases-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/estudo-gases-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/estudo-gases-quadro.pdf" } ] },
+     { titulo: "Leis da Termodinâmica, máquinas térmicas e entropia", ref: "Vol. 2, cap. 9", aula: "aulas/2-serie/termodinamica.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/termodinamica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/termodinamica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/termodinamica-quadro.pdf" } ] } ]},
    { titulo: "Ondas e Óptica", tri: "3º tri", topicos: [
      { titulo: "Elementos e classificação das ondas", ref: "Vol. 2, cap. 17" },
      { titulo: "Fenômenos ondulatórios", ref: "Vol. 2, caps. 17 e 18" },

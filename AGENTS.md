@@ -53,13 +53,17 @@ docs/ia/                      guias detalhados (leia conforme a tarefa)
 Siga as etapas em ordem. O detalhe de cada uma está em `docs/ia/04-pipeline-aula.md`.
 
 1. **Localizar o tema:** ache o tópico em `assets/data/conteudos.js` e a abordagem planejada em `docs/ia/planejamento-por-topico.md`. Pegue os códigos de habilidade em `docs/ia/06-curriculo.md` (nunca invente códigos).
-2. **Planejar e dimensionar:** objetivo, fenômeno de abertura, concepções alternativas a enfrentar e a simulação ou ilustração principal. Confira se cabe em 50 minutos e se cobre o currículo; se não couber, divida em partes (`docs/ia/01-didatica.md`, seção "Dimensionar").
-3. **Escrever os slides:** descreva a aula em `aulas/fontes/<slug>.py` e rode `python3 ferramentas/montar_aula.py aulas/fontes/<slug>.py` (ou copie `aulas/modelo-de-aula.html` e escreva o HTML à mão). Siga o roteiro de 50 minutos e use os componentes de `docs/ia/03-componentes.md`.
+2. **Planejar e dimensionar:** objetivo, fenômeno de abertura, concepções alternativas a enfrentar e a simulação ou ilustração principal. Estime quantos períodos de 50 minutos são necessários e confira a cobertura do currículo; escolha partes ou uma sequência longa com pausas (`docs/ia/01-didatica.md`, seção "Dimensionar").
+3. **Escrever os slides:** descreva a aula em `aulas/fontes/<slug>.py` e rode `python3 ferramentas/montar_aula.py aulas/fontes/<slug>.py` (ou copie `aulas/modelo-de-aula.html` e escreva o HTML à mão). Use o roteiro por período e indique a duração total, as partes e as pausas; use os componentes de `docs/ia/03-componentes.md`.
 4. **Ilustrar:** desenhe as figuras em SVG no estilo do site (`docs/ia/02-identidade-visual.md`).
 5. **Produzir os materiais:** lista de exercícios, gabarito, conteúdo de quadro e, se houver atividade em grupo, a ficha (`docs/ia/05-materiais.md`).
-6. **Testar:** `python3 ferramentas/testar_aula.py aulas/<serie>/<slug>.html --fotos /tmp/fotos` e olhe as capturas. Só siga com "RESULTADO: tudo certo" e com duração estimada de até 50 minutos.
+6. **Testar:** `python3 ferramentas/testar_aula.py aulas/<serie>/<slug>.html --fotos /tmp/fotos` e olhe as capturas. Só siga com "RESULTADO: tudo certo" e com duração total planejada e indicada.
 7. **Revisar:** passe pela lista de `docs/ia/08-checklist-revisao.md` e registre as fontes de verificação em `docs/ia/fontes-<unidade>.md`.
 8. **Publicar:** `python3 ferramentas/registrar_topico.py "<tópico>" <slug> <serie>`, depois `python3 ferramentas/atualizar_versao.py` e o commit (`docs/ia/07-publicacao.md`).
+
+## Duração e extensão dos temas
+
+Um tópico não precisa caber em um único período de 50 minutos. Estime o tempo para observar, discutir, formalizar e praticar; não corte conceitos ou reduza a fonte para atingir uma quantidade fixa de slides. Escolha entre uma sequência mais longa com pausas sugeridas e partes explicitamente identificadas quando houver objetivos ou pré-requisitos distintos. A decisão deve aparecer na capa, no planejamento e no material de quadro. O professor decide o ritmo e onde interromper. Cada slide continua obrigado a caber no projetor. Veja `01-didatica.md` e `04-pipeline-aula.md`.
 
 ## Guias detalhados
 

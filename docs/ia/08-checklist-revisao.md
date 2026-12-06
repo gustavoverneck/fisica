@@ -11,7 +11,8 @@ Antes de dar uma aula por pronta, confira cada item.
 - [ ] Texto e questões originais (nada copiado de livros ou sites).
 
 ## Didática
-- [ ] Cabe em 50 minutos (duração estimada pelo teste) e tem no máximo duas ideias novas com fórmula; se não, foi dividida em partes.
+- [ ] Duração estimada realista e explícita; temas extensos com partes ou pausas e retomadas, sem limite artificial de 50 min/13 slides.
+- [ ] Equações, esquemas e gráficos ligados às mesmas grandezas; constantes, unidades e limites dos modelos indicados.
 - [ ] Cobre os objetos do currículo do tópico, ou diz para onde foi o que ficou de fora (comentário no topo do HTML).
 - [ ] Abre com fenômeno ou pergunta, com previsão da turma.
 - [ ] A fórmula vem depois da ideia, com cada símbolo explicado.
