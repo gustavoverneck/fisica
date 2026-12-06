@@ -53,7 +53,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/1-serie/velocidade-media-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/velocidade-media-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/1-serie/velocidade-media-quadro.pdf" } ] },
-     { titulo: "Movimento Uniforme", ref: "Vol. 1, cap. 3", aula: "aulas/1-serie/movimento-uniforme.html" },
+     { titulo: "Movimento Uniforme", ref: "Vol. 1, cap. 3", aula: "aulas/1-serie/movimento-uniforme.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/1-serie/movimento-uniforme-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/1-serie/movimento-uniforme-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/1-serie/movimento-uniforme-quadro.pdf" } ] },
      { titulo: "Aceleração e Movimento Uniformemente Variado", ref: "Vol. 1, cap. 4" },
      { titulo: "Queda livre e lançamento vertical", ref: "Vol. 1, cap. 5" },
      { titulo: "Gráficos do MU e do MUV", ref: "Vol. 1, cap. 6" },

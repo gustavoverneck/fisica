@@ -60,14 +60,14 @@
     ctx.fillStyle=css('--sim-road'); ctx.fillRect(px-10,roadY,w-2*px+20,roadH);
     // régua
     ctx.strokeStyle=muted;ctx.fillStyle=muted;ctx.lineWidth=2;
-    const fs=Math.max(11,Math.min(18,w/55)); ctx.font=`600 ${fs}px ${font}`;ctx.textAlign='center';ctx.textBaseline='top';
+    const fs=Math.max(14,Math.min(24,w/40)); ctx.font=`600 ${fs}px ${font}`;ctx.textAlign='center';ctx.textBaseline='top';
     for(let s=0;s<=XMAX;s+=10){ctx.beginPath();ctx.moveTo(X(s),roadY+roadH);ctx.lineTo(X(s),roadY+roadH+8);ctx.stroke();
       if(w>420||s%20===0) ctx.fillText(s+' m',X(s),roadY+roadH+11);}
     // marcas de cada segundo (estroboscópio)
     ctx.textBaseline='bottom';
     marks.forEach((m,i)=>{
       ctx.fillStyle=css('--sim-mark');ctx.beginPath();ctx.arc(X(m.s),roadY-10,Math.max(4,fs*.33),0,7);ctx.fill();
-      if(Math.abs(v)*(w-2*px)/XMAX>fs*2.2||i===0){ctx.fillStyle=ink;ctx.fillText(m.t+' s',X(m.s),roadY-18);}
+      if(Math.abs(v)*(w-2*px)/XMAX>fs*2.2||i===0){ctx.fillStyle=ink;ctx.fillText(m.t+' s',X(m.s),fs+4);}
     });
     // carrinho
     const s=s0+v*t, cw=Math.max(34,Math.min(70,w*.07)), ch=cw*.45, cx=X(s), cy=roadY+roadH*.5-ch*.55;
@@ -89,7 +89,7 @@
     const {ctx,w,h}=G; if(!ctx) return;
     const font=css('--font-body'), ink=css('--sim-text'), muted=css('--sim-muted'), grid=css('--sim-grid');
     ctx.clearRect(0,0,w,h);
-    const fs=Math.max(11,Math.min(17,w/40));
+    const fs=Math.max(14,Math.min(24,w/22));
     const L=fs*3.4, R=14, Tp=fs*1.4, B=fs*2.6, pw=w-L-R, ph=h-Tp-B;
     const X=t=>L+pw*t/TMAX, Y=s=>Tp+ph*(1-s/XMAX);
     ctx.font=`600 ${fs}px ${font}`;ctx.lineWidth=1;
@@ -102,7 +102,7 @@
     ctx.fillStyle=ink;ctx.textAlign='right';ctx.textBaseline='bottom';ctx.fillText('t (s)',L+pw,Tp+ph+B-2);
     ctx.textAlign='left';ctx.textBaseline='top';ctx.fillText('s (m)',L+6,2);
     // trajetória
-    ctx.strokeStyle=css('--sim-line');ctx.lineWidth=4;ctx.lineJoin='round';ctx.beginPath();
+    ctx.strokeStyle=css('--accent');ctx.lineWidth=4;ctx.lineJoin='round';ctx.beginPath();
     path.forEach((p,i)=>i?ctx.lineTo(X(p.t),Y(p.s)):ctx.moveTo(X(p.t),Y(p.s)));ctx.stroke();
     ctx.fillStyle=css('--sim-mark');
     marks.forEach(m=>{ctx.beginPath();ctx.arc(X(m.t),Y(m.s),4,0,7);ctx.fill();});
