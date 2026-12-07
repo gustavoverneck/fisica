@@ -35,8 +35,7 @@ SLIDES = [
 
  conceito("A aceleração da gravidade",
           "Sem a resistência do ar, todos os corpos caem com a <mark>mesma aceleração</mark>, não importa a massa.",
-          ["É a <strong>aceleração da gravidade</strong>: perto da superfície da Terra, cerca de \\(9{,}8\\ \\text{m/s}^2\\). Nas contas, usamos \\(10\\ \\text{m/s}^2\\).",
-           "A cada segundo de queda, a velocidade aumenta cerca de <strong>10 m/s</strong>.",
+          ["Perto da Terra: cerca de \\(9{,}8\\ \\text{m/s}^2\\); nas contas, \\(10\\ \\text{m/s}^2\\): a velocidade cresce cerca de <strong>10 m/s a cada segundo</strong>.",
            "Em 1971, na Lua, sem ar, um astronauta da Apollo 15 soltou um martelo e uma pena: chegaram juntos ao chão."],
           formula=("Aceleração na queda livre", r"\(a = g \approx 10\ \text{m/s}^2\)", [(r"\(g\)", "aceleração da gravidade, sempre para baixo")],
                    "Queda livre é um MUV: as fórmulas que você já conhece valem com \\(a = g\\).")),
@@ -91,3 +90,7 @@ SLIDES = [
           ("Equações", r"MUV com \(a = -g\): \(v = v_0 - g t\) e \(h = h_0 + v_0 t - \frac{g t^2}{2}\)."),
           ("Ponto mais alto", r"\(v = 0\), mas \(a = g\). Altura máxima: \(\frac{v_0^2}{2g}\).")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"A aceleração da gravidade": (FIG["gravidade"], "p")})

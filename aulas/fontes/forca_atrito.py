@@ -46,9 +46,8 @@ SLIDES = [
  conceito("Estático e cinético",
           "Parado: atrito <strong>estático</strong>, que se ajusta até um limite. Deslizando: atrito <strong>cinético</strong>, um pouco menor.",
           [r"Estático: \(0 \le F_{at} \le \mu_e N\).",
-           r"Cinético: \(F_{at} = \mu_c N\), com \(\mu_c < \mu_e\).",
-           r"\(\mu\) não tem unidade e depende dos materiais."],
-          formula=("Atrito máximo e cinético", r"\(F_{at,máx} = \mu_e N \qquad F_{at,c} = \mu_c N\)", [(r"\(\mu_e, \mu_c\)", "coeficientes estático e cinético"), (r"\(N\)", "força normal, em N")],
+           r"Cinético: \(F_{at} = \mu_c N\), com \(\mu_c < \mu_e\)."],
+          formula=("Atrito máximo e cinético", r"\(F_{at,máx} = \mu_e N \qquad F_{at,c} = \mu_c N\)", [(r"\(\mu_e, \mu_c\)", "coeficientes (sem unidade; dependem dos materiais)"), (r"\(N\)", "força normal, em N")],
                    "No chão horizontal, sem outras forças verticais: \\(N = P = m g\\).")),
 
  mitos([("O atrito só atrapalha.",
@@ -78,3 +77,7 @@ SLIDES = [
           ("Estático", r"Ajusta-se de 0 até \(\mu_e N\). Corpo parado."),
           ("Cinético", r"\(\mu_c N\), menor que o estático máximo. Corpo deslizando.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Estático e cinético": (FIG["atrito_grafico"], "pp")})

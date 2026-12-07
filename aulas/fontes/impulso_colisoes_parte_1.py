@@ -76,3 +76,7 @@ SLIDES = [
           ("Impulso", r"\(\vec I = \vec F \Delta t\) = área do gráfico \(F \times t\)."),
           ("Teorema", r"\(\vec I = \Delta \vec Q\): mais tempo de contato, menos força.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Quantidade de movimento": (FIG["qm"], "p"), "Impulso": FIG["impulso"]})

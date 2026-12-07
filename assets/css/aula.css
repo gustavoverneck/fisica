@@ -495,4 +495,11 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 
 /* ===== FIGURA PEQUENA acima do cartão da fórmula (montar_aula: conceito(..., figura=...)) ===== */
 .fig-mini{display:flex;justify-content:center;margin-bottom:.5em}
-.fig-mini svg{width:100%;max-width:340px;height:auto;max-height:min(24vh,170px)}
+.fig-mini svg{width:100%;max-width:300px;height:auto;max-height:min(17vh,125px)}
+.fig-mini + .formula-card{padding-top:.5em;padding-bottom:.5em}
+
+/* Figura no fim da coluna de texto (montar_aula: figuras(...) em slide com fórmula) */
+.fig-esq{margin-top:.5em}
+.fig-esq svg{display:block;width:auto;max-width:100%;height:min(30vh,210px)}
+.fig-esq.p svg{height:min(24vh,170px)}
+.fig-esq.pp svg{height:min(18vh,130px)}

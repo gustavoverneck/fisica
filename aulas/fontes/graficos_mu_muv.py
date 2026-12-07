@@ -84,3 +84,7 @@ SLIDES = [
           ("v × t", r"Inclinação = aceleração. Área = deslocamento \(\Delta s\)."),
           ("Cuidado", "Gráfico não é trajetória. No s × t, altura é posição, não velocidade.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Velocidade × tempo: inclinação e área": FIG["vt_area"]})

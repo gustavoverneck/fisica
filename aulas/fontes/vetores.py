@@ -86,3 +86,7 @@ SLIDES = [
           ("Soma", r"Ponta à cauda. Mesmo sentido: soma. Opostos: subtrai. Perpendiculares: \(R^2 = A^2 + B^2\)."),
           ("Decomposição", r"\(A_x = A\cos\theta\), \(A_y = A\operatorname{sen}\theta\).")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Como somar vetores": FIG["soma_vetores"]})

@@ -74,3 +74,7 @@ SLIDES = [
           ("Com atrito", "A mecânica diminui; aparece energia térmica. A total se conserva."),
           ("Na queda", r"\(v = \sqrt{2 g h}\): não depende da massa.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Energia mecânica": (FIG["emec"], "p")})

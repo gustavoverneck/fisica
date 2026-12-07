@@ -35,8 +35,7 @@ SLIDES = [
 
  conceito("Velocidade média vetorial",
           "Até agora usamos a velocidade média <strong>escalar</strong>: distância percorrida ÷ tempo. A vetorial usa o <mark>deslocamento</mark>: a seta do ponto de partida ao ponto de chegada.",
-          ["Numa reta, sem voltar, as duas dão o mesmo valor.",
-           "Numa curva, o deslocamento é menor que o caminho.",
+          ["Numa reta, sem voltar, dão o mesmo valor; numa curva, o deslocamento é menor que o caminho.",
            "Numa volta completa, o deslocamento é <strong>zero</strong>: a velocidade média vetorial também."],
           formula=("Velocidade média vetorial", r"\(\vec v_m = \dfrac{\Delta \vec r}{\Delta t}\)", [(r"\(\Delta \vec r\)", "deslocamento (vetor), em m"), (r"\(\Delta t\)", "intervalo de tempo, em s")],
                    "A direção e o sentido de \\(\\vec v_m\\) são os do deslocamento.")),
@@ -77,3 +76,7 @@ SLIDES = [
           ("Velocidade", "Sempre tangente à trajetória."),
           ("Aceleração", r"Muda o módulo ou a direção. Na curva: \(a_{cp} = v^2/R\), para o centro.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Velocidade média vetorial": (FIG["vm_vetorial"], "p")})

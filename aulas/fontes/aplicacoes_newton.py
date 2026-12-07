@@ -81,3 +81,7 @@ SLIDES = [
           ("Fio ideal", "Mesma tração nas pontas e mesma aceleração nos corpos ligados."),
           ("Atwood", r"\(a = (m_2 - m_1) g / (m_1 + m_2)\). Massas iguais: \(a = 0\).")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Máquina de Atwood": FIG["atwood"]})

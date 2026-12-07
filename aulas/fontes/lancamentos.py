@@ -41,7 +41,7 @@ SLIDES = [
           "Sem resistência do ar, o movimento da bola pode ser separado em <mark>dois movimentos independentes</mark>:",
           ["<strong>Horizontal</strong>: nada empurra nem freia a bola para o lado. É um <strong>MU</strong>.",
            "<strong>Vertical</strong>: só a gravidade age. É uma <strong>queda livre</strong> (ou um lançamento vertical).",
-           "Os dois acontecem ao mesmo tempo, com o <strong>mesmo relógio</strong>: é o tempo de queda que manda no tempo de voo."],
+           "<strong>Mesmo relógio</strong>: o tempo de queda define o tempo de voo."],
           formula=("Lançamento horizontal", r"\(x = v_0\, t \qquad y = \dfrac{g\, t^2}{2}\)", [(r"\(x\)", "distância na horizontal, em m"), (r"\(y\)", "quanto caiu, em m")],
                    "Use \\(g = 10\\ \\text{m/s}^2\\).")),
 
@@ -87,3 +87,7 @@ SLIDES = [
           ("Horizontal", r"\(x = v_0 t\), \(y = g t^2/2\). Tempo de voo depende só da altura."),
           ("Oblíquo", r"\(v_x = v_0\cos\theta\) constante; \(v_y = v_0\operatorname{sen}\theta\) muda. Mesmo nível: alcance máximo a 45°.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Um movimento vira dois": (FIG["independencia"], "pp")})

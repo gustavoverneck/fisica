@@ -125,3 +125,7 @@ SLIDES = [
           ("Matrizes", "Energética: todas as fontes. Elétrica: só eletricidade. Brasil: ~49% e ~87% renováveis (2025)."),
           ("Escolhas", "Toda fonte tem impactos; avaliar ambiente, pessoas e custos, e economizar.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Renováveis e não renováveis": FIG["renovaveis"], "Matriz energética × matriz elétrica": FIG["matrizes"], "Toda escolha tem custos": FIG["custos"]})

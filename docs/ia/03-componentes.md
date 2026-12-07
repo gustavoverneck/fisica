@@ -182,3 +182,9 @@ Para sequências longas, prefira `montar_aula.py` com `PERIODOS`, `DURACAO_MIN`,
 6. Prefira motores reutilizáveis (pista 1D, gráficos, trajetória 2D, corpo livre, barras de energia, órbitas, partículas, ondas, raios de luz, campos e circuitos). A lista com as aulas atendidas por cada um está em `planejamento-por-topico.md`.
 
 Layout comum das simulações de energia: `.sim-ep` (cena `canvas.cena` + painel; gráfico opcional `canvas.graf`). Gráfico de barras estático em HTML: `.barras` com `.linha`, `.barra` (`--cor`) e `.val`.
+
+### Figuras nos slides montados por `montar_aula.py`
+
+No fim da fonte da aula: `from figuras_1serie import FIG` e `SLIDES = figuras(SLIDES, {"rótulo do slide": FIG["chave"]})`.
+- Slide sem fórmula: a figura ocupa a coluna da direita.
+- Slide com fórmula: a figura vai para o fim da coluna de texto (`.fig-esq`, até 30vh). Se o slide não couber, use `(FIG["x"], "p")` (24vh) ou `"pp"` (18vh); `"m"` põe uma miniatura acima da fórmula. Antes de encolher demais, prefira enxugar o texto sem perder conceito.

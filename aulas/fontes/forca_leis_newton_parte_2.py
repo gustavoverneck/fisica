@@ -87,3 +87,7 @@ SLIDES = [
           ("Corpos diferentes", "Ação e reação não se anulam: agem em corpos diferentes."),
           ("Com a 2ª lei", "Mesma força, menos massa: mais aceleração.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"3ª lei: ação e reação": (FIG["terceira_lei"], "p")})

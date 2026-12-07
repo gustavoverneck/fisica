@@ -190,10 +190,18 @@ def figuras(slides, mapa):
     saida = []
     for sl in slides:
         for rot, svg in mapa.items():
+            tam = ''
+            if isinstance(svg, tuple):   # (svg, 'p') = figura menor; (svg, 'm') = pequena, acima da fórmula
+                svg, tam = svg[0], ' ' + svg[1]
             if f'aria-label="{rot}"' not in sl:
                 continue
-            if '<div class="formula-card' in sl:
+            if tam == ' m' and '<div class="formula-card' in sl:
                 sl = sl.replace('<div class="formula-card', f'<div class="fig-mini">{svg}</div>\n    <div class="formula-card', 1)
+            elif '<div class="formula-card' in sl:
+                # com fórmula: a figura vai para o fim da coluna de texto (mais espaço que acima da fórmula)
+                i = sl.index('<div class="cols"')
+                j = sl.index('\n   </div>', i)
+                sl = sl[:j] + f'\n    <div class="fig-esq{tam}">{svg}</div>' + sl[j:]
             elif '   <div>\n    \n   </div>' in sl:
                 sl = sl.replace('   <div>\n    \n   </div>', f'   <div>\n    {svg}\n   </div>', 1)
         saida.append(sl)
@@ -263,6 +271,7 @@ if __name__ == '__main__':
     if len(sys.argv) < 2: print(__doc__); sys.exit(1)
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
     for arq in sys.argv[1:]:
+        sys.path.insert(0, str(pathlib.Path(arq).resolve().parent))   # permite importar figuras_*.py da pasta da fonte
         spec = importlib.util.spec_from_file_location('fonte_aula', arq)
         F = importlib.util.module_from_spec(spec); spec.loader.exec_module(F)
         montar(F)

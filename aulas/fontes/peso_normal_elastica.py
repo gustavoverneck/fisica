@@ -92,3 +92,7 @@ SLIDES = [
           ("Normal", "Força do apoio, perpendicular à superfície. Não é a reação do peso."),
           ("Elástica", r"\(F_{el} = k \cdot x\). Gráfico F × x: reta pela origem.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Peso não é massa": FIG["peso_massa"], "Força elástica: a lei de Hooke": (FIG["hooke"], "p")})

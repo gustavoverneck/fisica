@@ -80,3 +80,7 @@ SLIDES = [
           ("Sinal", "Motor (+), resistente (−) ou nulo (força perpendicular)."),
           ("Gráfico", r"No gráfico \(F_x \times d\), a área é o trabalho.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Trabalho, em Física": FIG["trabalho"]})

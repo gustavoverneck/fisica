@@ -42,9 +42,8 @@ SLIDES = [
           texto='<span style="display:block;max-width:200px">' + CARRINHOS + '</span>'),
 
  conceito("Conservação da quantidade de movimento",
-          "Num <mark>sistema isolado</mark> (forças externas desprezíveis durante a interação), a quantidade de movimento <strong>total</strong> não muda.",
+          "Num <mark>sistema isolado</mark> (forças externas desprezíveis durante a interação), a quantidade de movimento <strong>total</strong> não muda. Vale para batidas, empurrões e explosões.",
           ["Por quê? Pela 3ª lei, A e B trocam forças iguais e opostas pelo mesmo tempo: os impulsos se cancelam na soma.",
-           "Vale para batidas, empurrões e explosões.",
            "Cuidado: é uma soma de <strong>vetores</strong>; velocidades para a esquerda entram com sinal negativo."],
           formula=("Sistema isolado", r"\(\vec Q_{antes} = \vec Q_{depois}\)", [(r"\(m_A v_A + m_B v_B\)", r"\(= m_A v_A' + m_B v_B'\)")])),
 
@@ -84,3 +83,7 @@ SLIDES = [
           ("Colisões", "Q sempre se conserva. Ec: só na elástica."),
           ("Grudam", "Perfeitamente inelástica: seguem juntos; maior perda de energia cinética.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Conservação da quantidade de movimento": (FIG["conservacao_q"], "pp")})

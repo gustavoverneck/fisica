@@ -81,3 +81,7 @@ SLIDES = [
           ("1ª lei", "Resultante zero: parado fica parado; em movimento segue em MU."),
           ("2ª lei", r"\(F_R = m \cdot a\). A aceleração tem o sentido da resultante.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"2ª lei: o princípio fundamental": FIG["segunda_lei"]})

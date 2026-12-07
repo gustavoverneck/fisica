@@ -143,3 +143,7 @@ SLIDES = [
           ("Gravitacional", r"\(E_{pg} = m g h\), a partir de um nível de referência."),
           ("Elástica", r"\(E_{pel} = k x^2/2\), a área do gráfico \(F \times x\).")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Energia cinética": FIG["ec_v2"], "Teorema da energia cinética": (FIG["tec"], "p"), "Energia potencial gravitacional": FIG["epg"], "Energia potencial elástica": FIG["epel"]})

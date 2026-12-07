@@ -83,3 +83,7 @@ SLIDES = [
           ("Útil e dissipada", r"\(P_{total} = P_{útil} + P_{dissipada}\)."),
           ("Rendimento", r"\(\eta = P_{útil}/P_{total}\), sempre menor que 100%.")]),
 ]
+
+# Figuras (aulas/fontes/figuras_1serie.py)
+from figuras_1serie import FIG
+SLIDES = figuras(SLIDES, {"Potência": FIG["potencia"], "Rendimento": (FIG["rendimento"], "p")})
