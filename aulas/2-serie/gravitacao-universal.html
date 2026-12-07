@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/gravitacao_universal.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 48 min). Lei da Gravitação Universal (F = G·m₁·m₂/d²; publicada por Newton em 1687),
+dependência com o inverso do quadrado, constante G (medida possibilitada pelo experimento de Cavendish, 1798),
+órbita como queda contínua (canhão de Newton), g = GM/R² e g com a altitude; "no espaço não há gravidade".
+EM13CNT201FIS/ES, EM13CNT204, EM13CNT209FIS/ES (2ª série · 1º tri). Pré-requisitos: Kepler; Leis de Newton; MCU.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lei da Gravitação Universal · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=47">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Gravitação</p>
+  <h1>Lei da Gravitação<br>Universal</h1>
+  <p class="lead">A mesma força derruba a maçã e segura a Lua.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT201FIS/ES · EM13CNT204 · EM13CNT209FIS/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Na estação espacial, a 400 km de altura, os astronautas flutuam. Ali, a gravidade da Terra é:</h2>
+  <p><span style="display:block;max-width:230px"><svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Astronauta flutuando dentro de uma estação espacial em órbita, com a Terra embaixo"><rect x="2" y="2" width="296" height="196" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><circle cx="30" cy="24" r="2" fill="#fff"/><circle cx="120" cy="18" r="1.6" fill="#fff"/><circle cx="260" cy="30" r="2" fill="#fff"/><circle cx="200" cy="60" r="1.6" fill="#fff"/><path d="M2 168 Q150 130 298 168V184a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#2d5bff" stroke="#111" stroke-width="3.5"/><path d="M40 150 Q90 136 120 150 Q90 160 40 150z" fill="#7ccf6a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 52h180v64H60z" fill="#ddd" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M20 70h40v28H20zM240 70h40v28h-40z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M28 70v28M36 70v28M44 70v28M52 70v28M248 70v28M256 70v28M264 70v28M272 70v28" stroke="#9fd4ff" stroke-width="2"/><path d="M74 62h152v44H74z" fill="#fff8e6" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><g transform="rotate(-25 150 84)"><path d="M147.48 100.68 L141.6 118.32 l-3.36 0" fill="none" stroke="#111" stroke-width="12.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M147.48 100.68 L141.6 118.32 l-3.36 0" fill="none" stroke="#2d5bff" stroke-width="5.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M152.52 100.68 L158.4 118.32 l3.36 0" fill="none" stroke="#111" stroke-width="12.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M152.52 100.68 L158.4 118.32 l3.36 0" fill="none" stroke="#2d5bff" stroke-width="5.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M140.76 102.36000000000001 C139.08 87.24000000000001 144.12 79.68 150 79.68 C156.72 79.68 160.92 87.24000000000001 159.24 102.36000000000001Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M143.28 83.88000000000001 Q134.45999999999998 78.84 130.68 75.48" fill="none" stroke="#111" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M143.28 83.88000000000001 Q134.45999999999998 78.84 130.68 75.48" fill="none" stroke="#8d5524" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M156.72 83.88000000000001 Q165.54000000000002 77.83200000000001 169.32 73.80000000000001" fill="none" stroke="#111" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M156.72 83.88000000000001 Q165.54000000000002 77.83200000000001 169.32 73.80000000000001" fill="none" stroke="#8d5524" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="73.80000000000001" r="5.04" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="145.968" cy="70.272" r="3.6" fill="#111"/><circle cx="150.0" cy="68.25600000000001" r="3.6" fill="#111"/><circle cx="154.032" cy="70.272" r="3.6" fill="#111"/></g><text x="150" y="186" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">≈ 400 km de altura</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Zero.</button>
+    <button class="opt" data-correct><b>B</b> Quase a mesma daqui (cerca de 90%).</button>
+    <button class="opt"><b>C</b> Cerca de metade.</button>
+    <button class="opt"><b>D</b> Maior que aqui.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: gravitação universal">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Toda massa atrai toda massa</h2>
+  <div class="cols">
+   <div>
+    <p>Newton propôs, em 1687, que a força que faz a maçã cair é a mesma que mantém a Lua em órbita: a <mark>atração gravitacional</mark>, que age entre quaisquer dois corpos com massa.</p>
+    <ul class="points">
+     <li class="frag">Proporcional ao produto das massas.</li>
+     <li class="frag">Inversamente proporcional ao <strong>quadrado da distância</strong> entre os centros.</li>
+     <li class="frag">As duas forças formam um par de ação e reação: iguais e opostas.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Gravitação universal</p>
+     <div class="formula">\(F = G\,\dfrac{m_1 \cdot m_2}{d^2}\)</div>
+     <dl class="legend"><div><dt>\(G\)</dt><dd>\(6{,}67 \times 10^{-11}\ \text{N·m}^2/\text{kg}^2\)</dd></div><div><dt>\(d\)</dt><dd>distância entre os centros, em m</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: inverso do quadrado">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O inverso do quadrado</h2>
+  <div class="cols">
+   <div>
+    <p>Afastar os corpos enfraquece a força rapidamente:</p>
+    <ul class="points">
+     <li class="frag">Distância dobrada: força 4 vezes menor. Triplicada: 9 vezes menor.</li>
+     <li class="frag">\(G\) é minúsculo: a atração entre objetos do dia a dia é imperceptível. Só massas enormes, como planetas, produzem forças grandes.</li>
+     <li class="frag">Em 1798, Cavendish mediu no laboratório a atração entre esferas de chumbo; desse tipo de medida se obtém \(G\).</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 300 120" role="img" aria-label="Duas massas se atraem com forças iguais e opostas, ao longo da linha que une os centros"><circle cx="60" cy="60" r="34" fill="#9fd4ff" stroke="#111" stroke-width="4"/><circle cx="240" cy="60" r="22" fill="#ffb3a8" stroke="#111" stroke-width="4"/><path d="M94.0 60.0L136.0 60.0" stroke="#111" stroke-width="5" fill="none"/><path d="M150.0 60.0L136.0 52.3L136.0 67.7z" fill="#111"/><path d="M218.0 60.0L176.0 60.0" stroke="#111" stroke-width="5" fill="none"/><path d="M162.0 60.0L176.0 67.7L176.0 52.3z" fill="#111"/><text x="60" y="66" font-size="16" font-weight="800" fill="#111" text-anchor="middle">m₁</text><text x="240" y="66" font-size="15" font-weight="800" fill="#111" text-anchor="middle">m₂</text><path d="M60 104H240M60 98v12M240 98v12" stroke="#2d5bff" stroke-width="2.5"/><text x="150" y="100" font-size="15" font-weight="800" fill="#2d5bff" text-anchor="middle">d</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: o canhão de Newton">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>O canhão de Newton</h2>
+  <div class="sim-ep" data-canhao>
+   <canvas class="card cena" style="height:clamp(260px,56vh,420px)" data-cn-cena aria-label="Terra com um canhão numa montanha disparando projéteis com velocidades diferentes"></canvas>
+   <div>
+    <div class="ctrl"><label>Velocidade do disparo <output data-cn-o-v>5 km/s</output></label><input type="range" min="3" max="11" step="0.5" value="5" data-cn-v></div>
+    <div class="btns"><button class="btn primary" data-cn-fogo>Disparar</button><button class="btn" data-cn-limpa>Limpar</button></div>
+    <p class="pista-leitura" data-cn-leitura></p>
+    <p class="hint">Sem ar. Experimente 5; 7,5; 10 e 11 km/s.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="A Lua está caindo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A Lua está caindo</h2>
+  <div class="cols">
+   <div>
+    <p>Lançado com pouca velocidade, o projétil cai perto. Mais rápido, cai mais longe. Rápido o bastante, ele <mark>cai em volta</mark> da Terra sem nunca chegar ao chão: é uma órbita.</p>
+    <ul class="points">
+     <li class="frag">A Lua e os satélites estão em queda livre contínua: a gravidade é a força centrípeta.</li>
+     <li class="frag">Na superfície, a mesma lei dá o peso: \(g = G M/R^2 \approx 9{,}8\ \text{m/s}^2\).</li>
+     <li class="frag">Subindo, \(g\) diminui devagar: a 400 km, ainda vale cerca de 8,7 m/s².</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Gravidade na superfície</p>
+     <div class="formula">\(g = \dfrac{G\,M}{R^2}\)</div>
+     <dl class="legend"><div><dt>\(M\)</dt><dd>massa do planeta, em kg</dd></div><div><dt>\(R\)</dt><dd>raio do planeta, em m</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>No espaço não há gravidade.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A gravidade da Terra alcança a Lua, a 384 mil km. Astronautas flutuam porque estão <strong>caindo junto</strong> com a estação.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Só a Terra atrai; os objetos não atraem nada.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Toda massa atrai toda massa. Você também puxa a Terra, com a mesma força que ela puxa você.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: gravitação universal">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Duas pessoas e a Terra</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Duas pessoas de <strong>60 kg</strong> estão a <strong>1,0 m</strong> uma da outra. Compare a atração entre elas com o peso de cada uma (\(g = 10\ \text{m/s}^2\)).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Entre as pessoas:</strong> <span class='m'>\(F = 6{,}67 \times 10^{-11} \cdot \dfrac{60 \cdot 60}{1{,}0^2} \approx 2{,}4 \times 10^{-7}\ \text{N}\)</span></div></li>
+    <li class="frag card"><div><strong>Peso:</strong> \(P = 60 \cdot 10 = 600\ \text{N}\)</div></li>
+    <li class="frag card final"><div><strong>Comparação:</strong> o peso é cerca de \(2{,}5 \times 10^{9}\) vezes maior: a Terra tem massa gigantesca.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Mais longe</h2>
+  <p>Se a distância entre dois corpos triplicar, a força gravitacional entre eles fica:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 3 vezes maior.</button>
+    <button class="opt"><b>B</b> 3 vezes menor.</button>
+    <button class="opt" data-correct><b>C</b> 9 vezes menor.</button>
+    <button class="opt"><b>D</b> igual.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> \(F \propto 1/d^2\): \(3^2 = 9\). A força fica 9 vezes menor.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A gravidade continua lá</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> A 400 km, \(g = GM/(R + h)^2 \approx 8{,}7\ \text{m/s}^2\), cerca de 89% do valor na superfície.</p>
+    <p class="frag">Os astronautas flutuam porque eles e a estação estão em <mark>queda livre</mark> em volta da Terra, como no canhão de Newton: caem juntos, então nada os empurra contra o piso.</p>
+   </div><div style="max-width:260px"><svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Astronauta flutuando dentro de uma estação espacial em órbita, com a Terra embaixo"><rect x="2" y="2" width="296" height="196" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><circle cx="30" cy="24" r="2" fill="#fff"/><circle cx="120" cy="18" r="1.6" fill="#fff"/><circle cx="260" cy="30" r="2" fill="#fff"/><circle cx="200" cy="60" r="1.6" fill="#fff"/><path d="M2 168 Q150 130 298 168V184a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#2d5bff" stroke="#111" stroke-width="3.5"/><path d="M40 150 Q90 136 120 150 Q90 160 40 150z" fill="#7ccf6a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 52h180v64H60z" fill="#ddd" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M20 70h40v28H20zM240 70h40v28h-40z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M28 70v28M36 70v28M44 70v28M52 70v28M248 70v28M256 70v28M264 70v28M272 70v28" stroke="#9fd4ff" stroke-width="2"/><path d="M74 62h152v44H74z" fill="#fff8e6" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><g transform="rotate(-25 150 84)"><path d="M147.48 100.68 L141.6 118.32 l-3.36 0" fill="none" stroke="#111" stroke-width="12.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M147.48 100.68 L141.6 118.32 l-3.36 0" fill="none" stroke="#2d5bff" stroke-width="5.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M152.52 100.68 L158.4 118.32 l3.36 0" fill="none" stroke="#111" stroke-width="12.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M152.52 100.68 L158.4 118.32 l3.36 0" fill="none" stroke="#2d5bff" stroke-width="5.46" stroke-linecap="round" stroke-linejoin="round"/><path d="M140.76 102.36000000000001 C139.08 87.24000000000001 144.12 79.68 150 79.68 C156.72 79.68 160.92 87.24000000000001 159.24 102.36000000000001Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M143.28 83.88000000000001 Q134.45999999999998 78.84 130.68 75.48" fill="none" stroke="#111" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M143.28 83.88000000000001 Q134.45999999999998 78.84 130.68 75.48" fill="none" stroke="#8d5524" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M156.72 83.88000000000001 Q165.54000000000002 77.83200000000001 169.32 73.80000000000001" fill="none" stroke="#111" stroke-width="11.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M156.72 83.88000000000001 Q165.54000000000002 77.83200000000001 169.32 73.80000000000001" fill="none" stroke="#8d5524" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="73.80000000000001" r="5.04" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="145.968" cy="70.272" r="3.6" fill="#111"/><circle cx="150.0" cy="68.25600000000001" r="3.6" fill="#111"/><circle cx="154.032" cy="70.272" r="3.6" fill="#111"/></g><text x="150" y="186" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">≈ 400 km de altura</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Lei</h3><p>\(F = G m_1 m_2/d^2\): toda massa atrai toda massa.</p></div>
+   <div class="card"><h3>Inverso do quadrado</h3><p>Distância dobrada, força 4 vezes menor.</p></div>
+   <div class="card"><h3>Órbita</h3><p>Queda contínua; na superfície, \(g = GM/R^2\).</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Lei da Gravitação Universal</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=47"></script>
+<script src="../../assets/js/sims/canhao.js?v=47"></script>
+</body>
+</html>

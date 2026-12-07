@@ -149,7 +149,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/leis-kepler-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/leis-kepler-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/leis-kepler-quadro.pdf" } ] },
-     { titulo: "Lei da Gravitação Universal", ref: "Vol. 1, cap. 17" },
+     { titulo: "Lei da Gravitação Universal", ref: "Vol. 1, cap. 17", aula: "aulas/2-serie/gravitacao-universal.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/gravitacao-universal-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/gravitacao-universal-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/gravitacao-universal-quadro.pdf" } ] },
      { titulo: "Satélites, órbitas e velocidade de escape", ref: "Vol. 1, cap. 17" },
      { titulo: "Sistema Solar, eclipses e marés" } ]},
    { titulo: "Astronomia e Cosmologia", tri: "1º tri", topicos: [

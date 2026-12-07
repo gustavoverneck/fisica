@@ -275,3 +275,18 @@ FIG['observador_marte'] = svg('0 0 300 200', 'Pessoa anota noite após noite a p
     + pessoa(110, 172, PELES[2], AM, AZ, 'coque', braco_d=(40, -6), esc=1)
     + forma('M142 100h34v26h-34z', '#fff') + '<path d="M148 108h22M148 116h16" stroke="#111" stroke-width="2"/>'
     + folha(260, 172, -60, '#11a36a', .7) + txt(250, 70, 'Marte', '#ff4f3a', 12, anc='middle'))
+
+FIG['estacao'] = svg('0 0 300 200', 'Astronauta flutuando dentro de uma estação espacial em órbita, com a Terra embaixo',
+    '<rect x="2" y="2" width="296" height="196" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(30, 24, 2), (120, 18, 1.6), (260, 30, 2), (200, 60, 1.6)], '#fff')
+    + '<path d="M2 168 Q150 130 298 168V184a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#2d5bff" stroke="#111" stroke-width="3.5"/>'
+    + forma('M40 150 Q90 136 120 150 Q90 160 40 150z', '#7ccf6a')
+    + forma('M60 52h180v64H60z', '#ddd') + forma('M20 70h40v28H20zM240 70h40v28h-40z', '#2d5bff') + '<path d="M28 70v28M36 70v28M44 70v28M52 70v28M248 70v28M256 70v28M264 70v28M272 70v28" stroke="#9fd4ff" stroke-width="2"/>'
+    + forma('M74 62h152v44H74z', '#fff8e6')
+    + '<g transform="rotate(-25 150 84)">' + pessoa(150, 120, PELES[3], '#ff4f3a', AZ, 'crespo', braco_e=(-30, -20), braco_d=(30, -24), passo=20, esc=.42) + '</g>'
+    + txt(150, 186, '≈ 400 km de altura', '#fff', 12, anc='middle'))
+
+FIG['duas_massas'] = svg('0 0 300 120', 'Duas massas se atraem com forças iguais e opostas, ao longo da linha que une os centros',
+    '<circle cx="60" cy="60" r="34" fill="#9fd4ff" stroke="#111" stroke-width="4"/><circle cx="240" cy="60" r="22" fill="#ffb3a8" stroke="#111" stroke-width="4"/>'
+    + seta(94, 60, 150, 60, PR, 5) + seta(218, 60, 162, 60, PR, 5) + txt(60, 66, 'm₁', tam=16, anc='middle') + txt(240, 66, 'm₂', tam=15, anc='middle')
+    + '<path d="M60 104H240M60 98v12M240 98v12" stroke="#2d5bff" stroke-width="2.5"/>' + txt(150, 100, 'd', AZ, 15, anc='middle'))
