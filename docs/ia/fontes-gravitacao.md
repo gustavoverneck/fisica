@@ -16,3 +16,9 @@ Formato: 1 HTML, 2 períodos com pausa (MCU; força centrípeta). Sem fatos hist
 - G = 6,674 30 × 10⁻¹¹ N·m²/kg² (CODATA 2018, NIST); na aula, 6,67 × 10⁻¹¹.
 - g a 400 km: GM/(R+h)² com GM = 3,986 × 10¹⁴ m³/s² e R = 6 371 km → 8,69 m/s² (cálculo próprio). Marte: massa 0,107 e raio 0,532 em relação à Terra; g = 3,7 m/s² (NASA Mars Fact Sheet).
 - `canhao.js`: montanha de 600 km (exagerada), sem ar; velocidade circular ≈ 7,56 km/s e de escape ≈ 10,7 km/s nessa altura (cálculo próprio).
+
+## Satélites, órbitas e velocidade de escape
+
+- GPS: altitude ≈ 20 200 km, duas voltas por dia (gps.gov, Space Segment); período 11 h 58 min = meio dia sideral (National Research Council, 1995).
+- Geoestacionário: 35 786 km de altitude, período de 1 dia sideral (23 h 56 min); estação espacial ≈ 400 km, período ≈ 92 min; Lua ≈ 384 000 km. Velocidades e períodos da tabela calculados com GM = 3,986 × 10¹⁴ m³/s² e R = 6 371 km.
+- Velocidade de escape: Terra 11,2 km/s (NASA Earth Fact Sheet: 11,19 km/s); Lua 2,4 km/s (NASA Moon Fact Sheet: 2,38 km/s).

@@ -21,7 +21,7 @@ SIM = r'''<div class="sim-ep" data-kepler>
    </div>
   </div>'''
 
-TABELA = r'''<table class="tab" style="font-size:.75em;margin-top:.4em">
+TABELA = r'''<table class="compare" style="font-size:.75em;margin-top:.4em">
  <thead><tr><th>Planeta</th><th>a (UA)</th><th>T (anos)</th><th>T²/a³</th></tr></thead>
  <tbody><tr><td>Mercúrio</td><td>0,387</td><td>0,241</td><td>1,00</td></tr><tr><td>Vênus</td><td>0,723</td><td>0,615</td><td>1,00</td></tr>
  <tr><td>Terra</td><td>1,000</td><td>1,000</td><td>1,00</td></tr><tr><td>Marte</td><td>1,524</td><td>1,881</td><td>1,00</td></tr>

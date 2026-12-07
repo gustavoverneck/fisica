@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/satelites.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 48 min). Velocidade orbital (gravidade como força centrípeta, v = √(GM/r), sem depender da
+massa do satélite), relação altitude × velocidade × período, satélites reais (estação espacial ≈ 400 km; GPS ≈ 20 200 km,
+2 voltas por dia; geoestacionário ≈ 35 786 km, 1 volta por dia sideral) e velocidade de escape (≈ 11,2 km/s).
+EM13CNT204, EM13CNT209FIS/ES, EM13CNT302 (2ª série · 1º tri). Pré-requisito: Gravitação universal.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satélites, órbitas e velocidade de escape · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=48">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Gravitação</p>
+  <h1>Satélites, órbitas e<br>velocidade de escape</h1>
+  <p class="lead">Do GPS à TV por antena: física em órbita.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204 · EM13CNT209FIS/ES · EM13CNT302</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Dois satélites na mesma altura, um de 100 kg e outro de 5 000 kg. Qual precisa de mais velocidade?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 170" role="img" aria-label="Dois satélites de tamanhos diferentes na mesma órbita em volta da Terra"><rect x="2" y="2" width="296" height="166" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><circle cx="30" cy="24" r="2" fill="#fff"/><circle cx="140" cy="20" r="1.6" fill="#fff"/><circle cx="270" cy="40" r="2" fill="#fff"/><circle cx="200" cy="30" r="1.6" fill="#fff"/><circle cx="150" cy="210" r="110" fill="#2d5bff" stroke="#111" stroke-width="4"/><path d="M90 130q30-14 60 0q-20 16-60 0z" fill="#7ccf6a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="150" cy="210" r="160" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 6"/><path d="M60 78h18v14H60z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M44 82h14v6H44zM80 82h14v6H80z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M210 60h40v28h-40z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M176 68h32v12h-32zM252 68h32v12h-32z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="69" y="112" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">100 kg</text><text x="230" y="108" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">5 000 kg</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> O de 5 000 kg.</button>
+    <button class="opt"><b>B</b> O de 100 kg.</button>
+    <button class="opt" data-correct><b>C</b> Os dois precisam da mesma velocidade.</button>
+    <button class="opt"><b>D</b> Depende do formato.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Velocidade para ficar em órbita">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Velocidade para ficar em órbita</h2>
+  <div class="cols">
+   <div>
+    <p>Numa órbita circular, a <mark>gravidade faz o papel de força centrípeta</mark>:</p>
+    <ul class="points">
+     <li class="frag">\(G\dfrac{M m}{r^2} = \dfrac{m v^2}{r}\): a massa \(m\) do satélite aparece dos dois lados e se cancela.</li>
+     <li class="frag">Mais perto da Terra, a gravidade é mais forte e a velocidade precisa ser maior.</li>
+     <li class="frag">Não é preciso motor ligado: como no canhão de Newton, o satélite cai o tempo todo em volta da Terra.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Velocidade orbital</p>
+     <div class="formula">\(v = \sqrt{\dfrac{G M}{r}}\)</div>
+     <dl class="legend"><div><dt>\(M\)</dt><dd>massa da Terra</dd></div><div><dt>\(r\)</dt><dd>raio da órbita = R + altitude</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: altitude, velocidade e período">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Escolha a altitude</h2>
+  <div class="sim-ep" data-orbita>
+   <canvas class="card cena" style="height:clamp(260px,56vh,420px)" data-or-cena aria-label="Terra e um satélite em órbita circular, em escala"></canvas>
+   <div>
+    <div class="ctrl"><label>Altitude <output data-or-o-h>400 km</output></label><input type="range" min="0" max="100" step="1" value="20" data-or-h></div>
+    <div class="btns"><button class="btn" data-or-pre="400">Estação espacial</button><button class="btn" data-or-pre="20200">GPS</button><button class="btn" data-or-pre="35786">Geoestacionário</button></div>
+    <p class="pista-leitura" data-or-leitura></p>
+    <p class="hint">Animação acelerada: cada volta dura 6 s na tela, qualquer que seja o período.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Tabela: satélites reais">
+ <div class="inner">
+  <p class="kicker">Satélites reais</p>
+  <h2>Quanto mais alto, mais devagar</h2>
+  <div class="cols"><div><table class="compare" style="font-size:.78em">
+ <thead><tr><th>Satélite</th><th>Altitude</th><th>Velocidade</th><th>Período</th></tr></thead>
+ <tbody><tr><td>Estação espacial</td><td>≈ 400 km</td><td>7,7 km/s</td><td>≈ 92 min</td></tr>
+ <tr><td>GPS</td><td>≈ 20 200 km</td><td>3,9 km/s</td><td>≈ 12 h</td></tr>
+ <tr><td>Geoestacionário</td><td>≈ 35 786 km</td><td>3,1 km/s</td><td>23 h 56 min</td></tr>
+ <tr><td>Lua</td><td>≈ 384 000 km</td><td>1,0 km/s</td><td>≈ 27 dias</td></tr></tbody></table><p class="hint" style="margin-top:.3em">Valores aproximados; fontes no material do professor.</p></div><div>
+   <p>Subindo, a velocidade diminui e o caminho aumenta: o <strong>período cresce</strong> (3ª lei de Kepler).</p>
+   <p class="frag">A <mark>23 h 56 min</mark>, o satélite acompanha a rotação da Terra. Sobre o equador, ele parece parado no céu: é o <strong>geoestacionário</strong>, usado em TV por antena e meteorologia.</p></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Os astronautas flutuam porque lá não há gravidade.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A 400 km, a gravidade é cerca de 89% da daqui. Eles flutuam porque estão em <strong>queda livre</strong> junto com a estação.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Satélite precisa de motor ligado para não cair.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Uma vez em órbita, ele segue sozinho. Os motores só corrigem pequenos desvios, como o freio causado por restos de atmosfera.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Velocidade de escape">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Velocidade de escape</h2>
+  <div class="cols">
+   <div>
+    <p>Com velocidade suficiente, um objeto lançado da superfície <mark>não volta mais</mark>: sua energia cinética vence toda a energia potencial gravitacional.</p>
+    <ul class="points">
+     <li class="frag">Para a Terra, sem contar o ar: cerca de 11,2 km/s.</li>
+     <li class="frag">Também não depende da massa do objeto.</li>
+     <li class="frag">É \(\sqrt{2}\) vezes a velocidade de órbita rasante (cerca de 7,9 km/s).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Velocidade de escape</p>
+     <div class="formula">\(v_{esc} = \sqrt{\dfrac{2\,G M}{R}}\)</div>
+     <dl class="legend"><div><dt>\(R\)</dt><dd>raio do planeta</dd></div><div><dt>\(v_{esc}\)</dt><dd>≈ 11,2 km/s na Terra</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: órbita da estação espacial">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A volta da estação espacial</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>A estação espacial orbita a cerca de <strong>400 km</strong> de altitude: \(r \approx 6{,}77 \times 10^{6}\ \text{m}\). Use \(GM = 3{,}99 \times 10^{14}\ \text{m}^3/\text{s}^2\).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Velocidade:</strong> <span class='m'>\(v = \sqrt{\dfrac{3{,}99 \times 10^{14}}{6{,}77 \times 10^{6}}} \approx 7{,}7 \times 10^{3}\ \text{m/s}\)</span></div></li>
+    <li class="frag card"><div><strong>Período:</strong> <span class='m'>\(T = \dfrac{2\pi r}{v} \approx \dfrac{4{,}25 \times 10^{7}}{7{,}7 \times 10^{3}} \approx 5{,}5 \times 10^{3}\ \text{s} \approx 92\ \text{min}\)</span></div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> cerca de 16 voltas por dia: 16 \"amanheceres\" para os astronautas.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Parado no céu</h2>
+  <p>Por que a antena parabólica de TV fica sempre apontada para o mesmo ponto do céu?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Porque o satélite está parado no espaço.</button>
+    <button class="opt" data-correct><b>B</b> Porque o satélite gira junto com a Terra, uma volta por dia, sobre o equador.</button>
+    <button class="opt"><b>C</b> Porque o satélite está muito perto.</button>
+    <button class="opt"><b>D</b> Porque o sinal faz curva.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O satélite geoestacionário se move a cerca de 3,1 km/s, mas com o mesmo período de rotação da Terra: visto daqui, parece parado.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A mesma velocidade</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> Em \(v = \sqrt{GM/r}\) não aparece a massa do satélite. Mais massa significa mais força da gravidade, mas também mais inércia: os efeitos se compensam.</p>
+    <p class="frag">É a mesma razão pela qual, sem ar, uma bola leve e uma pesada caem juntas.</p>
+   </div><div style="max-width:260px"><svg class="illus" viewBox="0 0 300 200" role="img" aria-label="Casa com antena parabólica apontada sempre para o mesmo ponto do céu, onde está um satélite geoestacionário"><rect x="2" y="2" width="296" height="196" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="40" cy="30" r="3" fill="#111"/><circle cx="54" cy="22" r="2" fill="#111"/><path d="M2 170H298V184a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/><path d="M40 120h90v50H40z" fill="#ffb3a8" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M30 122l55-40 55 40z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M74 140h22v30H74z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M48 132h18v14H48zM104 132h18v14h-18z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M120 92q14-18 30-6l-18 20z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M132 98l6 10" stroke="#111" stroke-width="3"/><path d="M146 82L238 34" stroke="#111" stroke-width="2" stroke-dasharray="6 6"/><path d="M232 24h16v14h-16z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M216 28h14v6h-14zM250 28h14v6h-14z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M195.5 137.5 L191.0 169.0 l-6.0 0" fill="none" stroke="#111" stroke-width="16.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M195.5 137.5 L191.0 169.0 l-6.0 0" fill="none" stroke="#2d5bff" stroke-width="9.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M204.5 137.5 L209.0 169.0 l6.0 0" fill="none" stroke="#111" stroke-width="16.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M204.5 137.5 L209.0 169.0 l6.0 0" fill="none" stroke="#2d5bff" stroke-width="9.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M183.5 140.5 C180.5 113.5 189.5 100.0 200 100.0 C212.0 100.0 219.5 113.5 216.5 140.5Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M188.0 107.5 Q173.75 121.0 168.5 130.0" fill="none" stroke="#111" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M188.0 107.5 Q173.75 121.0 168.5 130.0" fill="none" stroke="#5a3825" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 107.5 Q224.0 89.5 227.0 77.5" fill="none" stroke="#111" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M212.0 107.5 Q224.0 89.5 227.0 77.5" fill="none" stroke="#5a3825" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="200" cy="89.5" r="9.0" fill="#5a3825" stroke="#111" stroke-width="3.5"/><path d="M191.0 88.5 q0 -11.700000000000001 9.0 -11.700000000000001 q9.0 0 9.0 11.700000000000001 q-3.6 -5.3999999999999995 -9.0 -5.3999999999999995 q-5.3999999999999995 0 -9.0 5.3999999999999995z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><g transform="translate(272 172) rotate(-70) scale(0.7)"><path d="M0 0 C14 -30 40 -30 46 -46 C40 -10 26 4 0 0z" fill="#11a36a" stroke="#111" stroke-width="3"/><path d="M0 0 L34 -32" stroke="#111" stroke-width="2.5"/></g><text x="240" y="58" font-size="11" font-weight="700" fill="#333" text-anchor="middle">sempre no mesmo lugar</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Órbita</h3><p>Gravidade = centrípeta: \(v = \sqrt{GM/r}\), sem depender da massa do satélite.</p></div>
+   <div class="card"><h3>Altitude</h3><p>Mais alto: mais devagar e período maior. Geoestacionário: 1 volta por dia.</p></div>
+   <div class="card"><h3>Escape</h3><p>\(v_{esc} = \sqrt{2GM/R} \approx 11{,}2\ \text{km/s}\) na Terra.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Satélites, órbitas e velocidade de escape</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=48"></script>
+<script src="../../assets/js/sims/orbita.js?v=48"></script>
+</body>
+</html>

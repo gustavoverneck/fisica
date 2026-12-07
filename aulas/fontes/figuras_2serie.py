@@ -290,3 +290,22 @@ FIG['duas_massas'] = svg('0 0 300 120', 'Duas massas se atraem com forças iguai
     '<circle cx="60" cy="60" r="34" fill="#9fd4ff" stroke="#111" stroke-width="4"/><circle cx="240" cy="60" r="22" fill="#ffb3a8" stroke="#111" stroke-width="4"/>'
     + seta(94, 60, 150, 60, PR, 5) + seta(218, 60, 162, 60, PR, 5) + txt(60, 66, 'm₁', tam=16, anc='middle') + txt(240, 66, 'm₂', tam=15, anc='middle')
     + '<path d="M60 104H240M60 98v12M240 98v12" stroke="#2d5bff" stroke-width="2.5"/>' + txt(150, 100, 'd', AZ, 15, anc='middle'))
+
+FIG['antena_tv'] = svg('0 0 300 200', 'Casa com antena parabólica apontada sempre para o mesmo ponto do céu, onde está um satélite geoestacionário',
+    '<rect x="2" y="2" width="296" height="196" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(40, 30, 3), (54, 22, 2)]) + '<path d="M2 170H298V184a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/>'
+    + forma('M40 120h90v50H40z', '#ffb3a8') + forma('M30 122l55-40 55 40z', VM) + forma('M74 140h22v30H74z', '#8a5a2b') + forma('M48 132h18v14H48zM104 132h18v14h-18z', '#9fd4ff')
+    + forma('M120 92q14-18 30-6l-18 20z', '#fff') + '<path d="M132 98l6 10" stroke="#111" stroke-width="3"/>'
+    + '<path d="M146 82L238 34" stroke="#111" stroke-width="2" stroke-dasharray="6 6"/>'
+    + forma('M232 24h16v14h-16z', AM) + forma('M216 28h14v6h-14zM250 28h14v6h-14z', '#2d5bff')
+    + pessoa(200, 172, PELES[4], '#11a36a', AZ, 'curto', braco_d=(20, -40), esc=.75) + folha(272, 172, -70, '#11a36a', .7)
+    + txt(240, 58, 'sempre no mesmo lugar', '#333', 11, 700, 'middle'))
+
+FIG['dois_satelites'] = svg('0 0 300 170', 'Dois satélites de tamanhos diferentes na mesma órbita em volta da Terra',
+    '<rect x="2" y="2" width="296" height="166" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(30, 24, 2), (140, 20, 1.6), (270, 40, 2), (200, 30, 1.6)], '#fff')
+    + '<circle cx="150" cy="210" r="110" fill="#2d5bff" stroke="#111" stroke-width="4"/>' + forma('M90 130q30-14 60 0q-20 16-60 0z', '#7ccf6a')
+    + '<circle cx="150" cy="210" r="160" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 6"/>'
+    + forma('M60 78h18v14H60z', AM) + forma('M44 82h14v6H44zM80 82h14v6H80z', '#9fd4ff')
+    + forma('M210 60h40v28h-40z', AM) + forma('M176 68h32v12h-32zM252 68h32v12h-32z', '#9fd4ff')
+    + txt(69, 112, '100 kg', '#fff', 12, anc='middle') + txt(230, 108, '5 000 kg', '#fff', 12, anc='middle'))

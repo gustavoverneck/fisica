@@ -153,7 +153,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/gravitacao-universal-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/gravitacao-universal-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/gravitacao-universal-quadro.pdf" } ] },
-     { titulo: "Satélites, órbitas e velocidade de escape", ref: "Vol. 1, cap. 17" },
+     { titulo: "Satélites, órbitas e velocidade de escape", ref: "Vol. 1, cap. 17", aula: "aulas/2-serie/satelites.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/satelites-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/satelites-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/satelites-quadro.pdf" } ] },
      { titulo: "Sistema Solar, eclipses e marés" } ]},
    { titulo: "Astronomia e Cosmologia", tri: "1º tri", topicos: [
      { titulo: "Evolução estelar" },
