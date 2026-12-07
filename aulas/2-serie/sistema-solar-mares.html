@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/sistema_solar_mares.py
+  (edite a fonte e monte de novo).
+  Cobertura: Sequência de 2 períodos com pausa (a mesma geometria Sol–Terra–Lua explica fases, eclipses e marés).
+Bloco 1: Sistema Solar em escala; fases da Lua (metade sempre iluminada; não é a sombra da Terra; vista do hemisfério sul);
+eclipses solar e lunar; inclinação de cerca de 5° da órbita lunar (eclipses não todo mês).
+Bloco 2: marés: atração diferencial da Lua, dois bojos, duas marés altas por cerca de 24 h 50 min; sizígia e quadratura;
+efeito do Sol cerca de metade do da Lua (NOAA). EM13CNT204, EM13CNT209FIS/ES, EM13CNT302 (2ª série · 1º tri).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema Solar, eclipses e marés · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=49">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck" data-duracao-min="95" data-periodos="2">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Gravitação</p>
+  <h1>Sistema Solar,<br>eclipses e marés</h1>
+  <p class="lead">Sol, Terra e Lua em movimento.</p>
+  <p><strong>95 min estimados · 2 períodos</strong> · O professor ajusta as pausas.</p>
+  <div class="partes"><a class="btn" href="#2" onclick="deck.show(1);return false">Sistema Solar, fases e eclipses</a><a class="btn" href="#11" onclick="deck.show(10);return false">Marés</a></div>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204 · EM13CNT209FIS/ES · EM13CNT302</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Por que a Lua muda de forma ao longo do mês?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa observando a Lua crescente no céu da cidade ao entardecer"><rect x="2" y="2" width="296" height="186" rx="18" fill="#2d3561" stroke="#111" stroke-width="4"/><circle cx="40" cy="30" r="2" fill="#fff"/><circle cx="120" cy="22" r="1.6" fill="#fff"/><circle cx="250" cy="40" r="2" fill="#fff"/><circle cx="190" cy="60" r="1.6" fill="#fff"/><circle cx="200" cy="54" r="22" fill="#333"/><path d="M200 32a22 22 0 0 0 0 44a14 22 0 0 1 0-44z" fill="#fff6c8"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555"/><path d="M20 150v-50h34v50z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M240 150v-70h40v70z" fill="#ffb3a8" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 150v-30h26v30z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M144.9 112.9 L139.8 148.6 l-6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M144.9 112.9 L139.8 148.6 l-6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M155.1 112.9 L160.2 148.6 l6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M155.1 112.9 L160.2 148.6 l6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M131.3 116.30000000000001 C127.9 85.7 138.1 70.4 150 70.4 C163.6 70.4 172.1 85.7 168.7 116.30000000000001Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M136.4 78.9 Q120.25000000000001 94.2 114.30000000000001 104.4" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M136.4 78.9 Q120.25000000000001 94.2 114.30000000000001 104.4" fill="none" stroke="#e0ac69" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.6 78.9 Q181.45 58.50000000000001 189.1 44.900000000000006" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.6 78.9 Q181.45 58.50000000000001 189.1 44.900000000000006" fill="none" stroke="#e0ac69" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="137.76" y="47.28000000000001" width="24.479999999999997" height="29.58" rx="11.22" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="150" cy="58.50000000000001" r="10.2" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><path d="M139.8 57.50000000000001 q0 -13.26 10.2 -13.26 q10.2 0 10.2 13.26 q-4.08 -6.119999999999999 -10.2 -6.119999999999999 q-6.119999999999999 0 -10.2 6.119999999999999z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A sombra da Terra cobre parte dela.</button>
+    <button class="opt" data-correct><b>B</b> Vemos partes diferentes da sua metade iluminada pelo Sol.</button>
+    <button class="opt"><b>C</b> Nuvens a escondem.</button>
+    <button class="opt"><b>D</b> Ela muda de tamanho.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: Sistema Solar em escala">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O Sistema Solar em escala</h2>
+  <div class="cols">
+   <div>
+    <p>O Sol concentra mais de 99% da massa do Sistema Solar. Os oito planetas giram em torno dele, quase no mesmo plano.</p>
+    <ul class="points">
+     <li class="frag">Se o Sol fosse uma bola de <strong>1 m</strong>, a Terra seria uma bolinha de <strong>9 mm</strong> a <strong>107 m</strong> de distância.</li>
+     <li class="frag">Nessa escala, a Lua teria 2,5 mm e ficaria a 28 cm da Terra.</li>
+     <li class="frag">Os desenhos dos livros (e as nossas simulações) nunca estão em escala: não caberiam na página.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 320 110" role="img" aria-label="Sistema Solar em escala: se o Sol fosse uma bola de 1 metro, a Terra teria 9 milímetros e estaria a 107 metros"><circle cx="40" cy="55" r="36" fill="#ffd23f" stroke="#111" stroke-width="3"/><circle cx="290" cy="55" r="2.5" fill="#2d5bff"/><path d="M80 55H284" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/><text x="40" y="104" font-size="12" font-weight="800" fill="#111" text-anchor="middle">Sol: 1 m</text><text x="314" y="80" font-size="12" font-weight="800" fill="#2d5bff" text-anchor="end">Terra: 9 mm</text><text x="182" y="46" font-size="13" font-weight="800" fill="#111" text-anchor="middle">107 m</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="As fases da Lua">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>As fases da Lua</h2>
+  <div class="cols">
+   <div>
+    <p>A Lua não tem luz própria. O Sol ilumina sempre <mark>metade</mark> dela. Conforme ela gira em volta da Terra, vemos uma parte maior ou menor dessa metade.</p>
+    <ul class="points">
+     <li class="frag"><strong>Nova</strong>: a Lua está entre a Terra e o Sol; a face iluminada está de costas para nós.</li>
+     <li class="frag"><strong>Cheia</strong>: a Terra está entre o Sol e a Lua (quase alinhados); vemos toda a face iluminada.</li>
+     <li class="frag">Um ciclo de fases dura cerca de <strong>29,5 dias</strong>.</li>
+     <li class="frag">No hemisfério sul, a Lua crescente aparece como um "C".</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: fases da Lua e eclipses">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Fases e eclipses</h2>
+  <div class="sim-ep" data-lua>
+   <canvas class="card cena" style="height:clamp(280px,58vh,440px)" data-lu-cena aria-label="Sol, Terra e Lua vistos de cima, com a fase da Lua vista do Brasil e a vista de lado"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-lu-play>❚❚ Pausar</button><button class="btn" data-lu-passo>Avançar uma fase</button></div>
+    <div class="ctrl"><label>Direção da linha dos nós <output data-lu-o-no>0°</output></label><input type="range" min="0" max="180" step="15" value="0" data-lu-no></div>
+    <p class="pista-leitura" data-lu-leitura></p>
+    <p class="hint">A linha dos nós muda de direção ao longo do ano. Gire-a até a Lua nova ou cheia cruzar o plano: aí há eclipse. Distâncias fora de escala.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: eclipses">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Eclipses</h2>
+  <div class="cols">
+   <div>
+    <p>Um eclipse acontece quando Sol, Terra e Lua ficam <mark>alinhados</mark> e uma sombra cai sobre o outro corpo.</p>
+    <ul class="points">
+     <li class="frag"><strong>Eclipse solar</strong>: a Lua (nova) passa entre o Sol e a Terra; a sombra da Lua cai sobre uma faixa da Terra.</li>
+     <li class="frag"><strong>Eclipse lunar</strong>: a Terra fica entre o Sol e a Lua (cheia); a Lua entra na sombra da Terra e fica avermelhada.</li>
+     <li class="frag">A órbita da Lua é inclinada cerca de 5°: na maioria dos meses, a Lua nova ou cheia passa acima ou abaixo do alinhamento.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 210 140" role="img" aria-label="Eclipse solar: a Lua entre o Sol e a Terra; eclipse lunar: a Terra entre o Sol e a Lua"><circle cx="20" cy="40" r="16" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="110" cy="40" r="5" fill="#ccc" stroke="#111" stroke-width="2"/><circle cx="180" cy="40" r="13" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><path d="M115 36L172 32L172 48L115 44z" fill="#000" opacity=".5"/><text x="100" y="14" font-size="12" font-weight="800" fill="#111" text-anchor="middle">eclipse solar (Lua nova)</text><circle cx="20" cy="110" r="16" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="110" cy="110" r="13" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><circle cx="180" cy="110" r="5" fill="#a33" stroke="#111" stroke-width="2"/><path d="M123 100L190 104L190 116L123 120z" fill="#000" opacity=".5"/><text x="100" y="86" font-size="12" font-weight="800" fill="#111" text-anchor="middle">eclipse lunar (Lua cheia)</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>As fases da Lua são causadas pela sombra da Terra.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>As fases vêm do <strong>ângulo</strong> de onde vemos a metade iluminada. A sombra da Terra só aparece no eclipse lunar, e só na Lua cheia.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Se a Lua gira em volta da Terra todo mês, deveria haver eclipse todo mês.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Por causa da inclinação de cerca de 5°, só há eclipse quando a Lua nova ou cheia coincide com a passagem dela pelo plano da órbita da Terra.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Qual fase?</h2>
+  <p>Um eclipse lunar só pode acontecer em qual fase da Lua?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Nova.</button>
+    <button class="opt"><b>B</b> Quarto crescente.</button>
+    <button class="opt" data-correct><b>C</b> Cheia.</button>
+    <button class="opt"><b>D</b> Quarto minguante.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> No eclipse lunar, a Terra fica entre o Sol e a Lua: é justamente a configuração da Lua cheia.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta do bloco 1">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Vemos partes da metade iluminada</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> O Sol sempre ilumina metade da Lua. Ao longo do mês, a Lua muda de posição em volta da Terra, e vemos uma parte maior ou menor dessa metade.</p>
+    <p class="frag">Se fosse a sombra da Terra, a Lua minguante teria a borda da sombra curva para o lado errado, e as fases só ocorreriam na Lua cheia. Experimente com uma bola e uma lanterna.</p>
+   </div><div style="max-width:250px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa observando a Lua crescente no céu da cidade ao entardecer"><rect x="2" y="2" width="296" height="186" rx="18" fill="#2d3561" stroke="#111" stroke-width="4"/><circle cx="40" cy="30" r="2" fill="#fff"/><circle cx="120" cy="22" r="1.6" fill="#fff"/><circle cx="250" cy="40" r="2" fill="#fff"/><circle cx="190" cy="60" r="1.6" fill="#fff"/><circle cx="200" cy="54" r="22" fill="#333"/><path d="M200 32a22 22 0 0 0 0 44a14 22 0 0 1 0-44z" fill="#fff6c8"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555"/><path d="M20 150v-50h34v50z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M240 150v-70h40v70z" fill="#ffb3a8" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 150v-30h26v30z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M144.9 112.9 L139.8 148.6 l-6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M144.9 112.9 L139.8 148.6 l-6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M155.1 112.9 L160.2 148.6 l6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M155.1 112.9 L160.2 148.6 l6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M131.3 116.30000000000001 C127.9 85.7 138.1 70.4 150 70.4 C163.6 70.4 172.1 85.7 168.7 116.30000000000001Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M136.4 78.9 Q120.25000000000001 94.2 114.30000000000001 104.4" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M136.4 78.9 Q120.25000000000001 94.2 114.30000000000001 104.4" fill="none" stroke="#e0ac69" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.6 78.9 Q181.45 58.50000000000001 189.1 44.900000000000006" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.6 78.9 Q181.45 58.50000000000001 189.1 44.900000000000006" fill="none" stroke="#e0ac69" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="137.76" y="47.28000000000001" width="24.479999999999997" height="29.58" rx="11.22" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="150" cy="58.50000000000001" r="10.2" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><path d="M139.8 57.50000000000001 q0 -13.26 10.2 -13.26 q10.2 0 10.2 13.26 q-4.08 -6.119999999999999 -10.2 -6.119999999999999 q-6.119999999999999 0 -10.2 6.119999999999999z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>Fechando o bloco 1</h2>
+  <div class="summary">
+   <div class="card"><h3>Fases</h3><p>Vemos partes diferentes da metade da Lua iluminada pelo Sol; ciclo de 29,5 dias.</p></div>
+   <div class="card"><h3>Eclipses</h3><p>Solar na Lua nova; lunar na Lua cheia; nem todo mês, pela inclinação de 5°.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide pausa" aria-label="Marés">
+ <div class="inner">
+  <p class="kicker">Retomada e novo objetivo</p>
+  <h2>Marés</h2>
+  <p><strong>Pausa sugerida · próximo período de 50 min.</strong></p>
+  <p>Objetivo: explicar por que há duas marés altas por dia e por que elas são maiores na Lua nova e na cheia.</p>
+  <div class="card esquema" style="padding:.8em 1.1em"><p><strong>Retome:</strong> Lua nova e cheia: Sol, Terra e Lua quase alinhados. Gravidade diminui com a distância (inverso do quadrado).</p></div>
+  <p class="hint">O professor pode continuar ou interromper aqui, conforme a turma.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Numa praia comum, quantas marés altas ocorrem, em média, por dia?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Praia com a maré alta cobrindo a areia e a marca da maré baixa nas pedras"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="60" cy="40" r="14" fill="#ddd" stroke="#111" stroke-width="3"/><path d="M2 120 L298 150V172a16 16 0 0 1-16 16H18a16 16 0 0 1-16-16z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/><path d="M2 104H170L298 120V60H2z" fill="none"/><path d="M2 100 Q80 92 160 102 L298 112 V 2 H2z" fill="none"/><path d="M2 96H298V112L180 118L2 114z" fill="#2d5bff" opacity=".85" stroke="#111" stroke-width="3"/><path d="M230 116c0-20 30-24 40-8 6 10 0 18-6 20z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M232 126h34" stroke="#11a36a" stroke-width="4"/><path d="M105.8 117.80000000000001 L101.6 147.2 l-5.6 0" fill="none" stroke="#111" stroke-width="16.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M105.8 117.80000000000001 L101.6 147.2 l-5.6 0" fill="none" stroke="#2d5bff" stroke-width="9.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.2 117.80000000000001 L118.4 147.2 l5.6 0" fill="none" stroke="#111" stroke-width="16.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.2 117.80000000000001 L118.4 147.2 l5.6 0" fill="none" stroke="#2d5bff" stroke-width="9.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.6 120.60000000000001 C91.8 95.4 100.2 82.80000000000001 110 82.80000000000001 C121.2 82.80000000000001 128.2 95.4 125.4 120.60000000000001Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M98.8 89.80000000000001 Q85.5 102.4 80.6 110.80000000000001" fill="none" stroke="#111" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.8 89.80000000000001 Q85.5 102.4 80.6 110.80000000000001" fill="none" stroke="#8d5524" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M121.2 89.80000000000001 Q134.5 78.88000000000001 139.4 71.60000000000001" fill="none" stroke="#111" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M121.2 89.80000000000001 Q134.5 78.88000000000001 139.4 71.60000000000001" fill="none" stroke="#8d5524" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="73.00000000000001" r="8.399999999999999" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M101.6 72.00000000000001 q0 -10.919999999999998 8.399999999999999 -10.919999999999998 q8.399999999999999 0 8.399999999999999 10.919999999999998 q-3.3599999999999994 -5.039999999999999 -8.399999999999999 -5.039999999999999 q-5.039999999999999 0 -8.399999999999999 5.039999999999999z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="250" y="160" font-size="11" font-weight="800" fill="#11a36a" text-anchor="middle">marca da maré</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Uma, quando a Lua está no céu.</button>
+    <button class="opt" data-correct><b>B</b> Duas.</button>
+    <button class="opt"><b>C</b> Quatro.</button>
+    <button class="opt"><b>D</b> Nenhuma: maré só existe na Lua cheia.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Por que existem marés?">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Por que existem marés?</h2>
+  <div class="cols">
+   <div>
+    <p>A Lua atrai toda a Terra, mas a atração <mark>diminui com a distância</mark>: o oceano do lado da Lua é puxado mais que o centro da Terra, e o centro mais que o oceano do lado oposto.</p>
+    <ul class="points">
+     <li class="frag">Resultado: <strong>dois bojos</strong> de água, um voltado para a Lua e outro do lado oposto.</li>
+     <li class="frag">A Terra gira por baixo desses bojos: cada lugar passa por <strong>duas marés altas e duas baixas</strong> a cada cerca de <strong>24 h 50 min</strong>.</li>
+     <li class="frag">Os 50 min a mais vêm do movimento da Lua na órbita: por isso a maré atrasa um pouco a cada dia.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: marés">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Os bojos de água</h2>
+  <div class="sim-ep" data-mares>
+   <canvas class="card cena" style="height:clamp(220px,44vh,360px)" data-ma-cena aria-label="Terra com os dois bojos de água das marés, a Lua e o Sol"></canvas>
+   <div>
+    <div class="ctrl"><label>Ângulo entre Lua e Sol <output data-ma-o-lua>0°</output></label><input type="range" min="0" max="180" step="15" value="0" data-ma-lua></div>
+    <div class="btns"><button class="btn primary" data-ma-play>❚❚ Pausar</button></div>
+    <p class="pista-leitura" data-ma-leitura></p>
+    <canvas class="card graf" data-ma-graf aria-label="Nível da água na cidade ao longo de dois dias"></canvas>
+    <p class="hint">Bojos exagerados e fora de escala. 0° ou 180°: Lua nova ou cheia. 90°: quartos.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Sizígia e quadratura">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Sizígia e quadratura</h2>
+  <div class="cols">
+   <div>
+    <p>O Sol também produz marés, com efeito de cerca de <mark>metade</mark> do efeito da Lua (o Sol é muito mais massivo, mas está muito mais longe).</p>
+    <ul class="points">
+     <li class="frag"><strong>Sizígia</strong> (Lua nova ou cheia): Sol e Lua alinhados, efeitos somados: marés de <strong>maior amplitude</strong> (marés vivas).</li>
+     <li class="frag"><strong>Quadratura</strong> (quartos crescente e minguante): efeitos em ângulo reto: marés de <strong>menor amplitude</strong> (marés mortas).</li>
+     <li class="frag">A forma do litoral e do fundo do mar muda muito a altura real da maré em cada lugar.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A maré alta só acontece do lado da Terra virado para a Lua.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Há maré alta também do lado <strong>oposto</strong>: ali a água é menos puxada que o centro da Terra e "fica para trás".</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>A Lua só influencia as marés na Lua cheia.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A Lua causa marés todos os dias. Na cheia e na nova, o Sol soma o seu efeito e a amplitude fica maior.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: horários das marés">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Prevendo a próxima maré</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Numa praia, a maré alta de hoje foi às <strong>6h00</strong>. Use o intervalo médio de <strong>12 h 25 min</strong> entre marés altas.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Próxima maré alta:</strong> 6h00 + 12 h 25 min = <strong>18h25</strong></div></li>
+    <li class="frag card"><div><strong>A seguinte:</strong> 18h25 + 12 h 25 min = <strong>6h50</strong> de amanhã</div></li>
+    <li class="frag card"><div><strong>Maré baixa entre elas:</strong> cerca de 6 h 12 min depois de cada alta: por volta de 12h12</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> a cada dia, as marés chegam cerca de 50 min mais tarde.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Pescaria na lua cheia</h2>
+  <p>Pescadores dizem que, na Lua cheia, a maré "enche e seca mais". Isso faz sentido?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Não: a Lua cheia não influencia as marés.</button>
+    <button class="opt" data-correct><b>B</b> Sim: Sol e Lua alinhados somam seus efeitos.</button>
+    <button class="opt"><b>C</b> Sim: a Lua cheia fica mais perto da Terra.</button>
+    <button class="opt"><b>D</b> Não: isso só vale na Lua nova.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Na Lua cheia e na nova, os efeitos se somam (sizígia): marés vivas.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta do bloco 2">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Duas marés altas por dia</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Há dois bojos de água, um de cada lado da Terra. Girando por baixo deles, cada praia passa por duas marés altas a cada cerca de 24 h 50 min.</p>
+    <p class="frag">Em alguns lugares, a forma da costa faz a maré ser diferente (até uma por dia), mas na maior parte do litoral brasileiro são duas.</p>
+   </div><div style="max-width:250px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Praia com a maré alta cobrindo a areia e a marca da maré baixa nas pedras"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="60" cy="40" r="14" fill="#ddd" stroke="#111" stroke-width="3"/><path d="M2 120 L298 150V172a16 16 0 0 1-16 16H18a16 16 0 0 1-16-16z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/><path d="M2 104H170L298 120V60H2z" fill="none"/><path d="M2 100 Q80 92 160 102 L298 112 V 2 H2z" fill="none"/><path d="M2 96H298V112L180 118L2 114z" fill="#2d5bff" opacity=".85" stroke="#111" stroke-width="3"/><path d="M230 116c0-20 30-24 40-8 6 10 0 18-6 20z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M232 126h34" stroke="#11a36a" stroke-width="4"/><path d="M105.8 117.80000000000001 L101.6 147.2 l-5.6 0" fill="none" stroke="#111" stroke-width="16.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M105.8 117.80000000000001 L101.6 147.2 l-5.6 0" fill="none" stroke="#2d5bff" stroke-width="9.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.2 117.80000000000001 L118.4 147.2 l5.6 0" fill="none" stroke="#111" stroke-width="16.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.2 117.80000000000001 L118.4 147.2 l5.6 0" fill="none" stroke="#2d5bff" stroke-width="9.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.6 120.60000000000001 C91.8 95.4 100.2 82.80000000000001 110 82.80000000000001 C121.2 82.80000000000001 128.2 95.4 125.4 120.60000000000001Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M98.8 89.80000000000001 Q85.5 102.4 80.6 110.80000000000001" fill="none" stroke="#111" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.8 89.80000000000001 Q85.5 102.4 80.6 110.80000000000001" fill="none" stroke="#8d5524" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M121.2 89.80000000000001 Q134.5 78.88000000000001 139.4 71.60000000000001" fill="none" stroke="#111" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M121.2 89.80000000000001 Q134.5 78.88000000000001 139.4 71.60000000000001" fill="none" stroke="#8d5524" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="73.00000000000001" r="8.399999999999999" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M101.6 72.00000000000001 q0 -10.919999999999998 8.399999999999999 -10.919999999999998 q8.399999999999999 0 8.399999999999999 10.919999999999998 q-3.3599999999999994 -5.039999999999999 -8.399999999999999 -5.039999999999999 q-5.039999999999999 0 -8.399999999999999 5.039999999999999z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="250" y="160" font-size="11" font-weight="800" fill="#11a36a" text-anchor="middle">marca da maré</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Fases e eclipses</h3><p>Metade da Lua sempre iluminada; eclipses só com alinhamento no plano.</p></div>
+   <div class="card"><h3>Marés</h3><p>Atração diferencial da Lua: dois bojos, duas marés altas por dia.</p></div>
+   <div class="card"><h3>Sizígia</h3><p>Lua nova ou cheia: Sol e Lua somam efeitos, marés maiores.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Sistema Solar, eclipses e marés</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=49"></script>
+<script src="../../assets/js/sims/lua.js?v=49"></script>
+<script src="../../assets/js/sims/mares.js?v=49"></script>
+</body>
+</html>

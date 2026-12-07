@@ -157,7 +157,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/satelites-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/satelites-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/satelites-quadro.pdf" } ] },
-     { titulo: "Sistema Solar, eclipses e marés" } ]},
+     { titulo: "Sistema Solar, eclipses e marés", aula: "aulas/2-serie/sistema-solar-mares.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/sistema-solar-mares-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/sistema-solar-mares-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/sistema-solar-mares-quadro.pdf" } ] } ]},
    { titulo: "Astronomia e Cosmologia", tri: "1º tri", topicos: [
      { titulo: "Evolução estelar" },
      { titulo: "Fusão e fissão nuclear", ref: "Vol. 3, cap. 20" },

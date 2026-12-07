@@ -309,3 +309,31 @@ FIG['dois_satelites'] = svg('0 0 300 170', 'Dois satélites de tamanhos diferent
     + forma('M60 78h18v14H60z', AM) + forma('M44 82h14v6H44zM80 82h14v6H80z', '#9fd4ff')
     + forma('M210 60h40v28h-40z', AM) + forma('M176 68h32v12h-32zM252 68h32v12h-32z', '#9fd4ff')
     + txt(69, 112, '100 kg', '#fff', 12, anc='middle') + txt(230, 108, '5 000 kg', '#fff', 12, anc='middle'))
+
+FIG['lua_fases_banner'] = svg('0 0 300 190', 'Pessoa observando a Lua crescente no céu da cidade ao entardecer',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#2d3561" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(40, 30, 2), (120, 22, 1.6), (250, 40, 2), (190, 60, 1.6)], '#fff')
+    + '<circle cx="200" cy="54" r="22" fill="#333"/><path d="M200 32a22 22 0 0 0 0 44a14 22 0 0 1 0-44z" fill="#fff6c8"/>'
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555"/>'
+    + forma('M20 150v-50h34v50z', '#9fd4ff') + forma('M240 150v-70h40v70z', '#ffb3a8') + forma('M60 150v-30h26v30z', '#ffd23f')
+    + pessoa(150, 152, PELES[1], VD, AZ, 'longo', braco_d=(30, -40), esc=.85))
+
+FIG['escala_sol'] = svg('0 0 320 110', 'Sistema Solar em escala: se o Sol fosse uma bola de 1 metro, a Terra teria 9 milímetros e estaria a 107 metros',
+    '<circle cx="40" cy="55" r="36" fill="#ffd23f" stroke="#111" stroke-width="3"/>' + '<circle cx="290" cy="55" r="2.5" fill="#2d5bff"/>'
+    + '<path d="M80 55H284" stroke="#999" stroke-width="2" stroke-dasharray="6 6"/>'
+    + txt(40, 104, 'Sol: 1 m', tam=12, anc='middle') + txt(314, 80, 'Terra: 9 mm', AZ, 12, anc='end') + txt(182, 46, '107 m', tam=13, anc='middle'))
+
+FIG['eclipses'] = svg('0 0 210 140', 'Eclipse solar: a Lua entre o Sol e a Terra; eclipse lunar: a Terra entre o Sol e a Lua',
+    '<circle cx="20" cy="40" r="16" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="110" cy="40" r="5" fill="#ccc" stroke="#111" stroke-width="2"/><circle cx="180" cy="40" r="13" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
+    + '<path d="M115 36L172 32L172 48L115 44z" fill="#000" opacity=".5"/>' + txt(100, 14, 'eclipse solar (Lua nova)', tam=12, anc='middle')
+    + '<circle cx="20" cy="110" r="16" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="110" cy="110" r="13" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><circle cx="180" cy="110" r="5" fill="#a33" stroke="#111" stroke-width="2"/>'
+    + '<path d="M123 100L190 104L190 116L123 120z" fill="#000" opacity=".5"/>' + txt(100, 86, 'eclipse lunar (Lua cheia)', tam=12, anc='middle'))
+
+FIG['praia_mare'] = svg('0 0 300 190', 'Praia com a maré alta cobrindo a areia e a marca da maré baixa nas pedras',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="60" cy="40" r="14" fill="#ddd" stroke="#111" stroke-width="3"/>'
+    + '<path d="M2 120 L298 150V172a16 16 0 0 1-16 16H18a16 16 0 0 1-16-16z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/>'
+    + '<path d="M2 104H170L298 120V60H2z" fill="none"/><path d="M2 100 Q80 92 160 102 L298 112 V 2 H2z" fill="none"/>'
+    + '<path d="M2 96H298V112L180 118L2 114z" fill="#2d5bff" opacity=".85" stroke="#111" stroke-width="3"/>'
+    + forma('M230 116c0-20 30-24 40-8 6 10 0 18-6 20z', '#999') + '<path d="M232 126h34" stroke="#11a36a" stroke-width="4"/>'
+    + pessoa(110, 150, PELES[3], VM, AZ, 'curto', braco_d=(26, -26), esc=.7) + txt(250, 160, 'marca da maré', '#11a36a', 11, anc='middle'))
