@@ -31,7 +31,7 @@ Q = [
   "B", "A 400 km a gravidade ainda é cerca de 89% da superfície."),
  ("Um satélite está em órbita circular a $r = 7{,}0 \\times 10^6$ m do centro da Terra ($GM = 4{,}0 \\times 10^{14}$ m³/s², $\\pi \\approx 3{,}14$).\n\na) Calcule sua velocidade.\n\nb) Calcule seu período, em minutos.",
   None, None,
-  "a) $v = \\sqrt{4{,}0 \\times 10^{14} / 7{,}0 \\times 10^6} \\approx 7{,}6 \\times 10^3$ m/s.\n\nb) $T = 2\\pi r / v \\approx 4{,}4 \\times 10^7 / 7{,}6 \\times 10^3 \\approx 5{,}8 \\times 10^3$ s $\\approx 96$ min.\n\n**Critérios:** a) 50%; b) 50%."),
+  "a) $v = \\sqrt{4{,}0 \\times 10^{14} / 7{,}0 \\times 10^6} \\approx 7{,}6 \\times 10^3$ m/s.\n\nb) $T = 2\\pi r / v \\approx 4{,}4 \\times 10^7 / 7{,}6 \\times 10^3 \\approx 5{,}8 \\times 10^3$ s $\\approx 97$ min.\n\n**Critérios:** a) 50%; b) 50%."),
  ("Explique por que um satélite não precisa manter o motor ligado para continuar em órbita, usando as ideias de inércia e de queda livre.",
   None, None,
   "Por inércia, o satélite tende a seguir em linha reta com a velocidade que tem. A gravidade o puxa continuamente para a Terra, curvando a trajetória (queda livre). Com a velocidade certa, essa queda o mantém em volta da Terra sem motor; motores só corrigem pequenos desvios.\n\n**Critérios:** inércia (40%); gravidade como centrípeta/queda (60%)."),

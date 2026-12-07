@@ -122,7 +122,7 @@ _Espaço para a resolução._
 
 **8.** a) $v = \sqrt{4{,}0 \times 10^{14} / 7{,}0 \times 10^6} \approx 7{,}6 \times 10^3$ m/s.
 
-b) $T = 2\pi r / v \approx 4{,}4 \times 10^7 / 7{,}6 \times 10^3 \approx 5{,}8 \times 10^3$ s $\approx 96$ min.
+b) $T = 2\pi r / v \approx 4{,}4 \times 10^7 / 7{,}6 \times 10^3 \approx 5{,}8 \times 10^3$ s $\approx 97$ min.
 
 **Critérios:** a) 50%; b) 50%.
 
