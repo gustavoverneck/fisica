@@ -503,3 +503,11 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .fig-esq svg{display:block;width:auto;max-width:100%;height:min(30vh,210px)}
 .fig-esq.p svg{height:min(24vh,170px)}
 .fig-esq.pp svg{height:min(18vh,130px)}
+/* Figuras inseridas em aulas escritas à mão (ferramentas/inserir_figura.py) */
+.cols.fig-lado{grid-template-columns:1.25fr 1fr;align-items:center}
+.fig-dir svg{width:100%;height:auto;max-height:min(52vh,380px)}
+.fig-card{display:flex;justify-content:center;margin-bottom:.3em}
+.fig-card svg{height:min(16vh,110px);width:auto;max-width:100%}
+.fig-dir.p svg{max-height:min(36vh,260px)}
+.fig-card svg{height:min(12vh,84px)}
+.cols.fig-lado.larga{grid-template-columns:1.8fr 1fr}

@@ -184,3 +184,95 @@ FIG['custos'] = svg('0 0 300 200', 'Balança: de um lado o ambiente (árvore e �
     + ''.join(forma(f'M{200 + i * 10} {118 - j * 7}h22v6h-22z', '#ffd23f') for i, j in [(0, 0), (1, 0), (2, 0), (.5, 1), (1.5, 1), (1, 2)])
     + pessoa(34, 168, PELES[0], VM, AZ, 'longo', braco_e=(-10, 30), braco_d=(24, -22), esc=.72)
     + txt(84, 160, 'ambiente', tam=12, anc='middle') + txt(216, 156, 'custo', tam=12, anc='middle'))
+
+# ---------- Aulas escritas à mão: notação, HFC, referencial, velocidade, MU, MUV ----------
+FIG['nc_passos'] = svg('0 0 300 120', 'O número 300 000 000 vira 3,0 × 10⁸: a vírgula anda 8 casas',
+    txt(150, 78, '3 0 0 0 0 0 0 0 0', tam=26, anc='middle')
+    + ''.join(f'<path d="M{70 + i * 21} 50 q10 -22 21 0" fill="none" stroke="#2d5bff" stroke-width="3"/>' for i in range(8))
+    + txt(150, 22, '8 casas', AZ, 14, anc='middle') + txt(150, 112, '= 3,0 × 10⁸', VM, 20, anc='middle'))
+FIG['nc_soma'] = svg('0 0 300 120', 'Na multiplicação, somam-se os expoentes: 10³ × 10⁵ = 10⁸',
+    txt(150, 70, '10³ × 10⁵ = 10⁸', tam=30, anc='middle')
+    + '<path d="M84 32 q66 -26 128 0" fill="none" stroke="#11a36a" stroke-width="3.5"/>' + txt(150, 18, '3 + 5 = 8', VD, 15, anc='middle')
+    + txt(150, 106, 'divisão: subtrai os expoentes', '#555', 13, 700, 'middle'))
+FIG['og_escala'] = svg('0 0 320 150', 'Régua de potências de 10 com formiga, pessoa, prédio e montanha',
+    '<path d="M20 110H300" stroke="#111" stroke-width="4"/>'
+    + ''.join(f'<path d="M{20 + i * 70} 104v12" stroke="#111" stroke-width="3"/>' + txt(20 + i * 70, 136, f'10<tspan dy="-7" font-size="11">{e}</tspan>', tam=15, anc='middle') for i, e in enumerate(['−3', '0', '2', '4', '']) if e)
+    + forma('M14 98a6 4 0 1 0 12 0a6 4 0 1 0 -12 0z', '#8a5a2b')
+    + pessoa(90, 104, PELES[2], VM, AZ, 'curto', esc=.5)
+    + forma('M150 104V40h22v64z', '#9fd4ff') + '<path d="M155 50h4M163 50h4M155 62h4M163 62h4M155 74h4M163 74h4" stroke="#111" stroke-width="3"/>'
+    + forma('M196 104l34-74 16 24 12-14 32 64z', '#c9b79c') + forma('M224 44l6-14 7 11-5 6z', '#fff')
+    + txt(20, 24, 'tamanhos na escala de potências de 10', '#555', 12, 700))
+FIG['revisao'] = svg('0 0 300 200', 'Duas pesquisadoras conferem um gráfico com lupa e marcam um ponto para revisar',
+    '<rect x="2" y="2" width="296" height="196" rx="18" fill="#dff5d8" stroke="#111" stroke-width="4"/>'
+    + folha(30, 190, -40, '#11a36a', .8) + bolinhas([(250, 24, 4), (264, 34, 3)])
+    + forma('M110 40h90v70h-90z', '#fff') + '<path d="M120 96l18-14 14 8 16-22 22-6" fill="none" stroke="#2d5bff" stroke-width="3.5"/>'
+    + '<circle cx="168" cy="68" r="12" fill="none" stroke="#ff4f3a" stroke-width="4"/>'
+    + pessoa(62, 190, PELES[3], AM, AZ, 'crespo', braco_d=(40, -40), esc=1)
+    + pessoa(246, 190, PELES[1], '#9fd4ff', '#555', 'coque', braco_e=(-34, -44), esc=1)
+    + '<circle cx="204" cy="66" r="14" fill="#bfe3ff" stroke="#111" stroke-width="4"/><path d="M214 76l12 12" stroke="#111" stroke-width="6" stroke-linecap="round"/>')
+FIG['terra_lua'] = svg('0 0 320 120', 'Terra e Lua em escala de distância: a Terra vista da Lua é pequena e a muralha seria invisível',
+    '<rect x="2" y="2" width="316" height="116" rx="14" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(60, 20, 1.6), (120, 96, 1.6), (200, 30, 1.6), (250, 90, 1.6)], '#fff')
+    + '<circle cx="40" cy="60" r="16" fill="#2d5bff" stroke="#111" stroke-width="3"/><path d="M30 54q8 -6 14 2q-6 6-14-2z" fill="#7ccf6a"/>'
+    + '<circle cx="290" cy="60" r="5" fill="#ccc" stroke="#111" stroke-width="2"/>'
+    + '<path d="M60 60H280" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/>' + txt(170, 50, '3,84 × 10⁸ m', '#fff', 14, anc='middle')
+    + txt(170, 100, 'muralha: 6 m de largura', '#ffd23f', 12, 700, 'middle'))
+FIG['celular'] = svg('0 0 240 220', 'Pessoa pensando antes de compartilhar uma mensagem no celular',
+    '<rect x="2" y="2" width="236" height="216" rx="18" fill="#fff2b8" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(24, 26, 4), (36, 18, 3)]) + folha(206, 212, -70, '#7ccf6a', .8)
+    + pessoa(96, 206, PELES[4], VM, '#555', 'bone', braco_d=(30, -34), esc=1.15)
+    + forma('M136 70h28v48h-28z', '#111') + '<rect x="140" y="76" width="20" height="34" fill="#9fd4ff"/>'
+    + forma('M150 24h70v34h-46l-10 10v-10h-14z', '#fff') + txt(185, 46, 'é real?', tam=14, anc='middle'))
+FIG['onibus'] = svg('0 0 300 170', 'Passageiro sentado num ônibus em movimento e uma pessoa parada na calçada observando',
+    '<rect x="2" y="2" width="296" height="166" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    '<path d="M2 136H298" stroke="#111" stroke-width="4"/><path d="M2 136H298v16a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#999"/>'
+    + forma('M20 70h170q14 0 14 14v44H20z', AM) + forma('M32 80h40v26H32zM82 80h40v26H82zM132 80h40v26h-40z', '#9fd4ff')
+    + '<circle cx="104" cy="90" r="7" fill="#8d5524" stroke="#111" stroke-width="2.5"/><path d="M98 104q6-8 12 0" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
+    + '<circle cx="54" cy="134" r="12" fill="#111"/><circle cx="160" cy="134" r="12" fill="#111"/>'
+    + seta(120, 50, 180, 50, VM, 5) + txt(150, 42, 'ônibus', VM, 12, anc='middle')
+    + pessoa(252, 136, PELES[0], VD, AZ, 'longo', esc=.75)
+    + txt(104, 64, '?', tam=18, anc='middle'))
+FIG['trem_bola'] = svg('0 0 300 170', 'Bola solta num trem em movimento: para o passageiro cai em linha reta, para quem está fora descreve uma curva',
+    '<path d="M10 150H290" stroke="#111" stroke-width="4"/>'
+    + forma('M20 50h120v90H20z', '#ffb3a8') + forma('M160 50h120v90H160z', '#ffb3a8')
+    + '<path d="M80 60V130" stroke="#2d5bff" stroke-width="4" stroke-dasharray="7 5"/><circle cx="80" cy="60" r="7" fill="#ffd23f" stroke="#111" stroke-width="2.5"/>'
+    + '<path d="M180 60 Q240 64 260 130" fill="none" stroke="#2d5bff" stroke-width="4" stroke-dasharray="7 5"/><circle cx="180" cy="60" r="7" fill="#ffd23f" stroke="#111" stroke-width="2.5"/>'
+    + txt(80, 38, 'quem está no trem', tam=12, anc='middle') + txt(220, 38, 'quem está fora', tam=12, anc='middle') + seta(170, 164, 230, 164, VM, 3))
+FIG['ponto_mapa'] = svg('0 0 200 110', 'No mapa da viagem, o carro é só um ponto',
+    '<rect x="4" y="4" width="192" height="102" rx="10" fill="#dff5d8" stroke="#111" stroke-width="3"/>'
+    '<path d="M20 90 C60 30 120 100 180 24" fill="none" stroke="#999" stroke-width="6"/>' + '<circle cx="104" cy="66" r="7" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/>')
+FIG['corpo_garagem'] = svg('0 0 200 110', 'Na garagem, o tamanho do carro importa',
+    '<rect x="4" y="4" width="192" height="102" rx="10" fill="#eee" stroke="#111" stroke-width="3"/>'
+    '<path d="M30 96V30h140v66" fill="none" stroke="#111" stroke-width="4"/>' + carro(52, 58, AM, 1.8)
+    + '<path d="M44 52v-10M154 52v-10M44 47h110" stroke="#2d5bff" stroke-width="2.5"/>')
+FIG['viagem'] = svg('0 0 300 150', 'Estrada de 120 km: 60 km a 60 km/h e 60 km a 30 km/h',
+    '<path d="M10 100H290" stroke="#555" stroke-width="24"/><path d="M10 100H290" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/>'
+    + '<path d="M150 80v40" stroke="#111" stroke-width="4"/>' + carro(26, 66, AM)
+    + txt(80, 140, '60 km a 60 km/h', VM, 13, anc='middle') + txt(220, 140, '60 km a 30 km/h', VM, 13, anc='middle')
+    + txt(150, 40, 'v média = ?', tam=20, anc='middle'))
+FIG['kmh_ms'] = svg('0 0 300 110', 'Para passar de km/h para m/s, divida por 3,6; para voltar, multiplique',
+    '<rect x="14" y="30" width="96" height="50" rx="10" fill="#fff" stroke="#111" stroke-width="4"/><rect x="190" y="30" width="96" height="50" rx="10" fill="#fff" stroke="#111" stroke-width="4"/>'
+    + txt(62, 62, 'km/h', tam=20, anc='middle') + txt(238, 62, 'm/s', tam=20, anc='middle')
+    + seta(118, 44, 182, 44, VM, 4) + seta(182, 68, 118, 68, AZ, 4) + txt(150, 34, '÷ 3,6', VM, 14, anc='middle') + txt(150, 96, '× 3,6', AZ, 14, anc='middle'))
+FIG['mu_volta'] = svg('0 0 300 130', 'Carrinho em 40 m numa pista com sentido positivo para a direita, andando para a esquerda',
+    '<path d="M10 90H290" stroke="#111" stroke-width="4"/>'
+    + ''.join(f'<path d="M{30 + i * 50} 84v12" stroke="#111" stroke-width="3"/>' + txt(30 + i * 50, 116, f'{i * 10} m', tam=12, anc='middle') for i in range(6))
+    + carro(206, 64, AM) + seta(200, 50, 130, 50, VM, 5) + txt(166, 40, '5 m a cada s', VM, 12, anc='middle')
+    + seta(220, 20, 280, 20, AZ, 3) + txt(250, 14, '+', AZ, 14, anc='middle'))
+FIG['mu_marcas'] = svg('0 0 300 120', 'Movimento uniforme: posições a cada segundo igualmente espaçadas',
+    '<path d="M10 84H290" stroke="#555" stroke-width="20"/>'
+    + ''.join(f'<rect x="{14 + i * 60}" y="62" width="30" height="14" rx="4" fill="#ffd23f" stroke="#111" stroke-width="2.5" opacity="{.4 + .15 * i:.2f}"/>' + txt(29 + i * 60, 52, f'{i} s', tam=12, anc='middle') for i in range(5))
+    + ''.join(seta(46 + i * 60, 110, 72 + i * 60, 110, AZ, 3) for i in range(4)) + txt(150, 30, 'distâncias iguais em tempos iguais', AZ, 13, anc='middle'))
+FIG['mu_s0'] = svg('0 0 300 110', 'Função horária: começa em s₀ e anda v metros a cada segundo',
+    '<path d="M10 70H290" stroke="#111" stroke-width="4"/>' + '<path d="M60 62v16" stroke="#111" stroke-width="3"/>' + txt(60, 98, 's₀', AZ, 16, anc='middle')
+    + carro(50, 44, AM) + seta(112, 34, 182, 34, VM, 5) + txt(150, 24, 'v · t', VM, 15, anc='middle')
+    + '<path d="M60 86H210" stroke="#2d5bff" stroke-width="3"/>' + '<path d="M210 62v16" stroke="#111" stroke-width="3"/>' + txt(220, 98, 's = s₀ + v·t', AZ, 14))
+FIG['muv_previsao'] = svg('0 0 300 120', 'Carro parado no início da rua e uma câmera que tira uma foto a cada segundo',
+    '<path d="M10 90H290" stroke="#555" stroke-width="20"/>' + carro(18, 66, AM)
+    + forma('M220 20h40v28h-40z', '#555') + '<circle cx="240" cy="34" r="8" fill="#9fd4ff" stroke="#111" stroke-width="3"/>' + forma('M228 14h12v6h-12z', '#555')
+    + txt(240, 66, '1 foto/s', tam=12, anc='middle') + txt(150, 50, '? ? ?', '#555', 20, anc='middle'))
+FIG['torricelli'] = svg('0 0 300 130', 'Carro acelera de v₀ para v num trecho Δs, sem precisar saber o tempo',
+    '<path d="M10 90H290" stroke="#555" stroke-width="20"/>' + carro(20, 66, AM) + carro(220, 66, AM)
+    + seta(76, 56, 106, 56, VM, 4) + seta(276, 56, 296, 56, VM, 4) + txt(90, 48, 'v₀', VM, 14) + txt(280, 48, 'v', VM, 14)
+    + seta(40, 116, 240, 116, AZ, 3) + txt(140, 112, 'Δs', AZ, 14, anc='middle')
+    + '<circle cx="150" cy="30" r="14" fill="#fff" stroke="#111" stroke-width="3"/><path d="M150 22v8l6 4" stroke="#111" stroke-width="2.5" fill="none"/><path d="M136 16l28 28" stroke="#ff4f3a" stroke-width="4"/>')
