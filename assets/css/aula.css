@@ -492,3 +492,7 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .troca-fig .fig-a{max-height:min(46vh,340px);width:auto;max-width:100%}
 .troca-fig .fig-b{position:absolute;inset:0;display:grid;place-items:center;background:var(--bg)}
 .troca-fig .fig-b svg{width:100%;height:auto;max-height:100%}
+
+/* ===== FIGURA PEQUENA acima do cartão da fórmula (montar_aula: conceito(..., figura=...)) ===== */
+.fig-mini{display:flex;justify-content:center;margin-bottom:.5em}
+.fig-mini svg{width:100%;max-width:340px;height:auto;max-height:min(24vh,170px)}

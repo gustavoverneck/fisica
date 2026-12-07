@@ -56,8 +56,9 @@ def previsao(titulo, opcoes, correta, texto='', icone='', nota='Anote sua aposta
  </div>
 </section>'''
 
-def conceito(titulo, texto, pontos=(), formula=None, direita='', kicker='Conceito', rotulo=None, colunas=''):
-    """formula = (rótulo, latex, [(símbolo, descrição)], nota) ; direita = HTML livre da coluna direita."""
+def conceito(titulo, texto, pontos=(), formula=None, direita='', kicker='Conceito', rotulo=None, colunas='', figura=''):
+    """formula = (rótulo, latex, [(símbolo, descrição)], nota) ; direita = HTML livre da coluna direita;
+    figura = SVG pequeno mostrado acima do cartão da fórmula (classe fig-mini)."""
     pts = ''.join(f'\n     <li class="frag">{p}</li>' for p in pontos)
     ul = f'\n    <ul class="points">{pts}\n    </ul>' if pontos else ''
     if formula:
@@ -65,7 +66,8 @@ def conceito(titulo, texto, pontos=(), formula=None, direita='', kicker='Conceit
         lg = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in (leg or []))
         dl = f'\n     <dl class="legend">{lg}</dl>' if lg else ''
         nt = f'\n     <p class="note frag">{nota}</p>' if nota else ''
-        direita = f'''<div class="formula-card card">
+        fig = f'<div class="fig-mini">{figura}</div>\n    ' if figura else ''
+        direita = fig + f'''<div class="formula-card card">
      <p class="label">{rot}</p>
      <div class="formula">{tex}</div>{dl}{nt}
     </div>'''
@@ -180,6 +182,22 @@ def versao_atual():
         m = re.search(r'aula\.css\?v=(\d+)', a.read_text(encoding='utf-8'))
         if m: return m.group(1)
     return '1'
+
+def figuras(slides, mapa):
+    """Põe figuras em slides já montados. mapa = {aria-label do slide: svg}.
+    Se o slide tem cartão de fórmula, a figura entra acima dele (classe fig-mini);
+    se a coluna da direita está vazia, a figura ocupa essa coluna."""
+    saida = []
+    for sl in slides:
+        for rot, svg in mapa.items():
+            if f'aria-label="{rot}"' not in sl:
+                continue
+            if '<div class="formula-card' in sl:
+                sl = sl.replace('<div class="formula-card', f'<div class="fig-mini">{svg}</div>\n    <div class="formula-card', 1)
+            elif '   <div>\n    \n   </div>' in sl:
+                sl = sl.replace('   <div>\n    \n   </div>', f'   <div>\n    {svg}\n   </div>', 1)
+        saida.append(sl)
+    return saida
 
 def montar(F):
     v = versao_atual()

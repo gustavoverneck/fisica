@@ -57,6 +57,22 @@ Para objetos e situações (cartões da linha do tempo, perguntas, listas). Mode
 
 Regras: formas simples e reconhecíveis, contorno preto de 4 px, no máximo 3 ou 4 cores, nenhum texto dentro do ícone (o arquivo é carregado como `<img>` e não usa as fontes do site). Na página, use `<img class="icon-hero">` (grande, à direita do título) ou `<img class="icon-sm">` (pequeno, ao lado de um texto).
 
+### Cenas com pessoas: estilo Memphis adaptado ao pôster
+
+Quando a figura tem pessoas, use uma versão do estilo "Corporate Memphis" ajustada ao visual do site:
+
+- **Proporções:** cabeça pequena, tronco grande e arredondado, braços e pernas longos e grossos.
+- **Contorno:** preto (#111) em tudo, como no resto do site. Membros são um traço grosso colorido com contorno preto (`membro()`).
+- **Cores:** chapadas, da paleta; sem degradê nem sombra.
+- **Rosto:** mínimo (no máximo olhos ou óculos); a expressão vem da pose.
+- **Fundo:** formas decorativas soltas (folhas, bolinhas, blobs), sem poluir.
+- **Diversidade:** tons de pele variados (`PELES`), cabelos e roupas diferentes; mulheres e homens em papéis variados.
+- **Pessoas reais:** nunca retratar (regra 5). Personalidades e casos reais entram em texto, com fonte; a figura mostra objetos ou pessoas genéricas.
+
+Peças prontas em `ferramentas/figuras.py`: `pessoa()`, `membro()`, `forma()`, `cab()`, `folha()`, `bolinhas()`, além de `seta()`, `txt()`, `bloco()` e `carro()` para diagramas. Exemplo de cena completa: `ferramentas/desenhos/cientistas.py`.
+
+Diagramas de Física (setas, gráficos, blocos) continuam simples e claros: o estilo Memphis vale para as pessoas e a decoração, nunca às custas da leitura da física.
+
 ### Figuras com texto (SVG dentro do HTML)
 
 Para esquemas com rótulos, medidas e setas (o ônibus na rodovia, a luz do Sol até a Terra, Plutão em escala). Ficam dentro da própria aula, com `class="illus"`, para usar as fontes do site:
