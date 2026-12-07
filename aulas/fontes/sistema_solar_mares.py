@@ -15,23 +15,22 @@ efeito do Sol cerca de metade do da Lua (NOAA). EM13CNT204, EM13CNT209FIS/ES, EM
 SCRIPTS = ["lua.js", "mares.js"]
 
 SIM_LUA = r'''<div class="sim-ep" data-lua>
-   <canvas class="card cena" style="height:clamp(280px,58vh,440px)" data-lu-cena aria-label="Sol, Terra e Lua vistos de cima, com a fase da Lua vista do Brasil e a vista de lado"></canvas>
+   <canvas class="card cena" style="height:clamp(300px,60vh,460px)" data-lu-cena aria-label="Sol, Terra e Lua vistos de cima e de lado, com a fase da Lua vista do Brasil"></canvas>
    <div>
     <div class="btns"><button class="btn primary" data-lu-play>❚❚ Pausar</button><button class="btn" data-lu-passo>Avançar uma fase</button></div>
-    <div class="ctrl"><label>Direção da linha dos nós <output data-lu-o-no>0°</output></label><input type="range" min="0" max="180" step="15" value="0" data-lu-no></div>
     <p class="pista-leitura" data-lu-leitura></p>
-    <p class="hint">A linha dos nós muda de direção ao longo do ano. Gire-a até a Lua nova ou cheia cruzar o plano: aí há eclipse. Distâncias fora de escala.</p>
+    <p class="hint">O Sol ilumina sempre metade da Lua. Observe: na Lua nova e na cheia, quase sempre ela passa acima ou abaixo da sombra. Deixe girar alguns meses até aparecer um eclipse.</p>
    </div>
   </div>'''
 
 SIM_MARES = r'''<div class="sim-ep" data-mares>
-   <canvas class="card cena" style="height:clamp(220px,44vh,360px)" data-ma-cena aria-label="Terra com os dois bojos de água das marés, a Lua e o Sol"></canvas>
+   <canvas class="card cena" style="height:clamp(280px,56vh,430px)" data-ma-cena aria-label="Terra com os dois bojos de água das marés, a Lua e o Sol"></canvas>
    <div>
-    <div class="ctrl"><label>Ângulo entre Lua e Sol <output data-ma-o-lua>0°</output></label><input type="range" min="0" max="180" step="15" value="0" data-ma-lua></div>
+    <div class="ctrl"><label>Posição da Lua: <output data-ma-o-lua>Lua nova</output></label><input type="range" min="0" max="180" step="15" value="0" data-ma-lua></div>
     <div class="btns"><button class="btn primary" data-ma-play>❚❚ Pausar</button></div>
     <p class="pista-leitura" data-ma-leitura></p>
     <canvas class="card graf" data-ma-graf aria-label="Nível da água na cidade ao longo de dois dias"></canvas>
-    <p class="hint">Bojos exagerados e fora de escala. 0° ou 180°: Lua nova ou cheia. 90°: quartos.</p>
+    <p class="hint">A Terra gira e leva a cidade por baixo dos dois bojos: duas marés altas e duas baixas por dia. Mova a Lua e compare o tamanho da maré. Bojos exagerados, fora de escala.</p>
    </div>
   </div>'''
 
