@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/movimento_circular.py
+  (edite a fonte e monte de novo).
+  Cobertura: Sequência de 2 períodos com pausa (a mesma ideia se aprofunda: do movimento em círculo à força que o mantém).
+Bloco 1: MCU: período, frequência (Hz, rpm), velocidade linear e angular (v = 2πR/T, ω = 2π/T, v = ωR),
+aceleração centrípeta (revisão da 1ª série). Bloco 2: força centrípeta como resultante (F = m·v²/R), quem faz
+esse papel (atrito, tração, normal, gravidade), a "força centrífuga" como interpretação equivocada, saída pela tangente.
+EM13CNT204 e EM13CNT201FIS/ES (2ª série · 1º tri, Gravitação). Abre a unidade: prepara Kepler e a gravitação universal.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movimento circular e força centrípeta · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=45">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck" data-duracao-min="95" data-periodos="2">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Gravitação</p>
+  <h1>Movimento circular<br>e força centrípeta</h1>
+  <p class="lead">O que mantém algo girando em círculo?</p>
+  <p><strong>95 min estimados · 2 períodos</strong> · O professor ajusta as pausas.</p>
+  <div class="partes"><a class="btn" href="#2" onclick="deck.show(1);return false">Movimento circular uniforme</a><a class="btn" href="#11" onclick="deck.show(10);return false">Força centrípeta</a></div>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT204 · EM13CNT201FIS/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Duas cabines da roda-gigante dão a volta no mesmo tempo. Qual anda mais rápido?</h2>
+  <p><span style="display:block;max-width:160px"><svg class="illus" viewBox="0 0 260 220" role="img" aria-label="Roda-gigante com uma cabine na borda e outra perto do centro, dando uma volta no mesmo tempo"><rect x="2" y="2" width="256" height="216" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 196H258" stroke="#111" stroke-width="4"/><path d="M130 100L90 196M130 100L170 196" stroke="#111" stroke-width="5"/><circle cx="130" cy="100" r="80" fill="none" stroke="#111" stroke-width="4"/><circle cx="130" cy="100" r="36" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="6 5"/><path d="M130 100L210 100" stroke="#999" stroke-width="2"/><path d="M130 100L187 157" stroke="#999" stroke-width="2"/><path d="M130 100L130 180" stroke="#999" stroke-width="2"/><path d="M130 100L73 157" stroke="#999" stroke-width="2"/><path d="M130 100L50 100" stroke="#999" stroke-width="2"/><path d="M130 100L73 43" stroke="#999" stroke-width="2"/><path d="M130 100L130 20" stroke="#999" stroke-width="2"/><path d="M130 100L187 43" stroke="#999" stroke-width="2"/><path d="M196 52h26v20h-26z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M150 84h22v16h-22z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="130" cy="100" r="7" fill="#111"/><text x="209" y="44" font-size="12" font-weight="800" fill="#ff4f3a" text-anchor="middle">borda</text><text x="161" y="116" font-size="11" font-weight="800" fill="#2d5bff" text-anchor="middle">perto</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt" data-correct><b>A</b> A da borda.</button>
+    <button class="opt"><b>B</b> A de perto do centro.</button>
+    <button class="opt"><b>C</b> As duas iguais.</button>
+    <button class="opt"><b>D</b> Depende do peso das pessoas.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Período e frequência">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Período e frequência</h2>
+  <div class="cols">
+   <div>
+    <p>Num <mark>movimento circular uniforme</mark> (MCU), o corpo dá voltas iguais em tempos iguais.</p>
+    <ul class="points">
+     <li class="frag"><strong>Período</strong> \(T\): tempo de uma volta, em segundos.</li>
+     <li class="frag"><strong>Frequência</strong> \(f\): voltas por segundo, em hertz (Hz). Também se usa rpm: rotações por minuto.</li>
+     <li class="frag">Um é o inverso do outro: 2 voltas por segundo → cada volta leva 0,5 s.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Período e frequência</p>
+     <div class="formula">\(f = \dfrac{1}{T}\)</div>
+     <dl class="legend"><div><dt>\(T\)</dt><dd>período, em s</dd></div><div><dt>\(f\)</dt><dd>frequência, em Hz</dd></div><div><dt>rpm</dt><dd>÷ 60 para obter Hz</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: pedra girando no fio">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Girando uma pedra no fio</h2>
+  <div class="sim-ep" data-fio>
+   <canvas class="card cena" style="height:clamp(240px,52vh,400px)" data-fi-cena aria-label="Pedra presa num fio girando, vista de cima, com setas de velocidade e força"></canvas>
+   <div>
+    <div class="ctrl"><label>Raio <output data-fi-o-r>1 m</output></label><input type="range" min="0.5" max="1.5" step="0.25" value="1" data-fi-r></div>
+    <div class="ctrl"><label>Frequência <output data-fi-o-f>1 Hz</output></label><input type="range" min="0.5" max="3" step="0.5" value="1" data-fi-f></div>
+    <div class="ctrl"><label>Massa <output data-fi-o-m>0,5 kg</output></label><input type="range" min="0.1" max="1" step="0.1" value="0.5" data-fi-m></div>
+    <div class="btns"><button class="btn primary" data-fi-cortar>✂ Cortar o fio</button><button class="btn" data-fi-reset>↺</button><button class="btn" data-fi-rastro>Rastro</button></div>
+    <p class="pista-leitura" data-fi-leitura></p>
+    <p class="hint">Câmera lenta: 4 vezes mais devagar.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Velocidade linear e angular">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Velocidade linear e angular</h2>
+  <div class="cols">
+   <div>
+    <p>Numa volta, o corpo percorre a circunferência \(2\pi R\) e gira um ângulo de \(2\pi\) radianos (360°).</p>
+    <ul class="points">
+     <li class="frag"><strong>Velocidade linear</strong> \(v\): distância por tempo, tangente à trajetória.</li>
+     <li class="frag"><strong>Velocidade angular</strong> \(\omega\): ângulo por tempo, em rad/s. É a mesma para todos os pontos de um corpo que gira junto.</li>
+     <li class="frag">Mais longe do centro, maior \(v\) para o mesmo \(\omega\).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Velocidades no MCU</p>
+     <div class="formula">\(v = \dfrac{2\pi R}{T} = \omega R\)</div>
+     <dl class="legend"><div><dt>\(R\)</dt><dd>raio, em m</dd></div><div><dt>\(\omega\)</dt><dd>\(= 2\pi/T\), em rad/s</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>No MCU a velocidade é constante, então não há aceleração.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O <strong>módulo</strong> é constante, mas a <strong>direção</strong> muda: há aceleração centrípeta, \(a_{cp} = v^2/R\).</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Pontos de uma roda que giram juntos têm a mesma velocidade.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Têm o mesmo \(\omega\) e o mesmo período. A velocidade linear \(v = \omega R\) é maior na borda.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: MCU da roda">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A roda da bicicleta</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>A roda de uma bicicleta tem raio de <strong>0,35 m</strong> e dá <strong>2 voltas por segundo</strong>.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Frequência e período:</strong> \(f = 2\ \text{Hz}\); \(T = 1/2 = 0{,}5\ \text{s}\)</div></li>
+    <li class="frag card"><div><strong>Velocidade angular:</strong> <span class='m'>\(\omega = 2\pi f = 4\pi \approx 12{,}6\ \text{rad/s}\)</span></div></li>
+    <li class="frag card"><div><strong>Velocidade da borda:</strong> <span class='m'>\(v = \omega R \approx 12{,}6 \cdot 0{,}35 \approx 4{,}4\ \text{m/s}\)</span></div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> cerca de 16 km/h: a bicicleta anda com essa velocidade.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>O ventilador</h2>
+  <p>As pás de um ventilador giram a 1 200 rpm. Qual é o período de uma volta?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(1\,200\ \text{s}\)</button>
+    <button class="opt"><b>B</b> \(20\ \text{s}\)</button>
+    <button class="opt" data-correct><b>C</b> \(0{,}05\ \text{s}\)</button>
+    <button class="opt"><b>D</b> \(0{,}5\ \text{s}\)</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> \(1\,200\ \text{rpm} = 1\,200/60 = 20\ \text{Hz}\). Então \(T = 1/20 = 0{,}05\ \text{s}\): vinte voltas a cada segundo.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta do bloco 1">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A cabine da borda é mais rápida</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: A.</strong> As duas têm o mesmo período e o mesmo \(\omega\). Mas a da borda percorre uma circunferência maior no mesmo tempo: \(v = \omega R\) é maior.</p>
+    <p class="frag">O mesmo vale para a Terra: quem está no equador gira a cerca de 1 670 km/h; perto dos polos, bem menos.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 260 220" role="img" aria-label="Roda-gigante com uma cabine na borda e outra perto do centro, dando uma volta no mesmo tempo"><rect x="2" y="2" width="256" height="216" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 196H258" stroke="#111" stroke-width="4"/><path d="M130 100L90 196M130 100L170 196" stroke="#111" stroke-width="5"/><circle cx="130" cy="100" r="80" fill="none" stroke="#111" stroke-width="4"/><circle cx="130" cy="100" r="36" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="6 5"/><path d="M130 100L210 100" stroke="#999" stroke-width="2"/><path d="M130 100L187 157" stroke="#999" stroke-width="2"/><path d="M130 100L130 180" stroke="#999" stroke-width="2"/><path d="M130 100L73 157" stroke="#999" stroke-width="2"/><path d="M130 100L50 100" stroke="#999" stroke-width="2"/><path d="M130 100L73 43" stroke="#999" stroke-width="2"/><path d="M130 100L130 20" stroke="#999" stroke-width="2"/><path d="M130 100L187 43" stroke="#999" stroke-width="2"/><path d="M196 52h26v20h-26z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M150 84h22v16h-22z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="130" cy="100" r="7" fill="#111"/><text x="209" y="44" font-size="12" font-weight="800" fill="#ff4f3a" text-anchor="middle">borda</text><text x="161" y="116" font-size="11" font-weight="800" fill="#2d5bff" text-anchor="middle">perto</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>Fechando o bloco 1</h2>
+  <div class="summary">
+   <div class="card"><h3>MCU</h3><p>\(f = 1/T\); \(v = 2\pi R/T\); \(\omega = 2\pi/T\); \(v = \omega R\).</p></div>
+   <div class="card"><h3>Aceleração</h3><p>Sempre para o centro: \(a_{cp} = v^2/R\).</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide pausa" aria-label="Força centrípeta">
+ <div class="inner">
+  <p class="kicker">Retomada e novo objetivo</p>
+  <h2>Força centrípeta</h2>
+  <p><strong>Pausa sugerida · próximo período de 50 min.</strong></p>
+  <p>Objetivo: identificar qual força mantém o corpo em círculo e calcular a força centrípeta.</p>
+  <div class="card esquema" style="padding:.8em 1.1em"><p><strong>Retome:</strong> \(v = 2\pi R/T\), \(a_{cp} = v^2/R\) e a 2ª lei: \(F_R = m a\).</p></div>
+  <p class="hint">O professor pode continuar ou interromper aqui, conforme a turma.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Você gira uma pedra presa num barbante e ele arrebenta. Para onde a pedra vai?</h2>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Para fora, na direção do barbante.</button>
+    <button class="opt" data-correct><b>B</b> Em linha reta, pela tangente.</button>
+    <button class="opt"><b>C</b> Para o centro.</button>
+    <button class="opt"><b>D</b> Continua girando um pouco.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Força centrípeta">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Força centrípeta</h2>
+  <div class="cols">
+   <div>
+    <p>Para fazer a curva, o corpo precisa de uma força <mark>resultante apontando para o centro</mark>. É a força centrípeta.</p>
+    <ul class="points">
+     <li class="frag">Não é uma força nova: é o nome do papel que alguma força (ou soma de forças) faz.</li>
+     <li class="frag">Pela 2ª lei: \(F_R = m \cdot a_{cp}\).</li>
+     <li class="frag">Sem ela, o corpo segue em linha reta, pela tangente (1ª lei).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Força centrípeta</p>
+     <div class="formula">\(F_{cp} = \dfrac{m \cdot v^2}{R}\)</div>
+     <dl class="legend"><div><dt>\(m\)</dt><dd>massa, em kg</dd></div><div><dt>\(v\)</dt><dd>velocidade, em m/s</dd></div><div><dt>\(R\)</dt><dd>raio da curva, em m</dd></div></dl>
+     <p class="note frag">Dobrar a velocidade quadruplica a força necessária.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: quem faz o papel de centrípeta">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Quem faz o papel de centrípeta?</h2>
+  <div class="cols">
+   <div>
+    <p>Em cada situação, procure a força que aponta para o centro:</p>
+    <ul class="points">
+     <li class="frag"><strong>Carro na curva:</strong> o atrito dos pneus com o chão.</li>
+     <li class="frag"><strong>Pedra no fio:</strong> a tração do fio.</li>
+     <li class="frag"><strong>Lua em volta da Terra:</strong> a atração gravitacional.</li>
+     <li class="frag"><strong>Roupa na máquina de lavar:</strong> a força normal do tambor; a água escapa pelos furos, sem força que a segure.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 320 130" role="img" aria-label="Quem faz o papel de força centrípeta: o atrito na curva, o fio na pedra e a gravidade na Lua"><path d="M20 110 A70 70 0 0 1 90 40" fill="none" stroke="#555" stroke-width="16"/><rect x="66" y="58" width="37.8" height="15.399999999999999" rx="5" fill="#ffd23f" stroke="#111" stroke-width="3.5"/><circle cx="74.4" cy="73.4" r="4.199999999999999" fill="#111"/><circle cx="95.4" cy="73.4" r="4.199999999999999" fill="#111"/><path d="M80.0 70.0L60.2 88.4" stroke="#111" stroke-width="4" fill="none"/><path d="M52.0 96.0L64.4 92.9L56.0 83.9z" fill="#111"/><text x="56" y="124" font-size="12" font-weight="800" fill="#111" text-anchor="middle">atrito</text><circle cx="160" cy="70" r="34" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/><circle cx="160" cy="70" r="4" fill="#111"/><path d="M160 70L188 52" stroke="#8a5a2b" stroke-width="3"/><circle cx="188" cy="52" r="7" fill="#999" stroke="#111" stroke-width="2.5"/><text x="160" y="124" font-size="12" font-weight="800" fill="#111" text-anchor="middle">tração do fio</text><circle cx="262" cy="70" r="40" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/><circle cx="262" cy="70" r="13" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><circle cx="296" cy="48" r="7" fill="#ccc" stroke="#111" stroke-width="2.5"/><path d="M290.0 52.0L282.8 57.1" stroke="#111" stroke-width="3" fill="none"/><path d="M276.0 62.0L285.5 60.9L280.2 53.4z" fill="#111"/><text x="262" y="124" font-size="12" font-weight="800" fill="#111" text-anchor="middle">gravidade</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Existe uma força centrífuga que empurra o corpo para fora.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>No referencial do chão, não há força para fora. O corpo <strong>tende a seguir reto</strong> (inércia); quem curva é a força para o centro.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>A força centrípeta deve ser desenhada como mais uma força no corpo.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela é a <strong>resultante</strong> das forças reais (atrito, tração, normal, peso). Não some de novo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: força centrípeta">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>O carro na curva</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um carro de <strong>1 000 kg</strong> faz uma curva plana de raio <strong>50 m</strong> a <strong>10 m/s</strong> (36 km/h).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Força centrípeta:</strong> <span class='m'>\(F_{cp} = \dfrac{1\,000 \cdot 10^2}{50} = 2\,000\ \text{N}\)</span></div></li>
+    <li class="frag card"><div><strong>Quem faz:</strong> o atrito entre pneus e asfalto: precisa chegar a 2 000 N.</div></li>
+    <li class="frag card final"><div><strong>A 20 m/s:</strong> \(F_{cp} = 8\,000\ \text{N}\): quatro vezes mais. Se o atrito não alcança, o carro sai pela tangente.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Mais rápido na curva</h2>
+  <p>Na mesma curva, o carro passa a andar com o triplo da velocidade. A força centrípeta necessária fica:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> o triplo.</button>
+    <button class="opt"><b>B</b> seis vezes maior.</button>
+    <button class="opt" data-correct><b>C</b> nove vezes maior.</button>
+    <button class="opt"><b>D</b> igual.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> \(F_{cp}\) depende de \(v^2\): \(3^2 = 9\). Por isso as placas limitam a velocidade nas curvas.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta do bloco 2">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A pedra sai pela tangente</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Sem o fio, não há mais força para o centro. Pela 1ª lei, a pedra segue em linha reta com a velocidade que tinha, tangente ao círculo.</p>
+    <p class="frag">Faíscas de um esmeril e água saindo de uma roda molhada mostram o mesmo: saem <mark>pela tangente</mark>.</p>
+   </div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>MCU</h3><p>\(f = 1/T\), \(v = \omega R\), \(a_{cp} = v^2/R\).</p></div>
+   <div class="card"><h3>Centrípeta</h3><p>Resultante para o centro: \(F_{cp} = m v^2/R\).</p></div>
+   <div class="card"><h3>Sem ela</h3><p>O corpo segue pela tangente. Não existe força centrífuga no referencial do chão.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Movimento circular e força centrípeta</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=45"></script>
+<script src="../../assets/js/sims/fio.js?v=45"></script>
+</body>
+</html>

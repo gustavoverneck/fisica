@@ -4,6 +4,7 @@ Diagramas com contorno #111; pessoas no estilo Memphis-pôster (ferramentas/figu
 Cores: quente #ff4f3a, frio #2d5bff, energia #ffd23f.
 """
 from figuras import *
+import math
 
 Q, F = '#ff4f3a', '#2d5bff'   # quente, frio
 FIG = {}
@@ -234,3 +235,19 @@ FIG['expansao_livre'] = svg('0 0 300 140', 'Expansão livre: gás num lado da ca
     + '<rect x="172" y="20" width="120" height="90" fill="#fff" stroke="#111" stroke-width="5"/><path d="M232 20v14M232 96v14" stroke="#111" stroke-width="5"/>'
     + particulas(176, 24, 112, 82, 10, '#ffb3a8', .6, 12, 5)
     + txt(70, 132, 'antes', tam=12, anc='middle') + txt(232, 132, 'depois: Q = 0, W = 0', tam=12, anc='middle'))
+
+# ---------- Gravitação ----------
+FIG['roda_gigante'] = svg('0 0 260 220', 'Roda-gigante com uma cabine na borda e outra perto do centro, dando uma volta no mesmo tempo',
+    '<rect x="2" y="2" width="256" height="216" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 196H258" stroke="#111" stroke-width="4"/><path d="M130 100L90 196M130 100L170 196" stroke="#111" stroke-width="5"/>'
+    + '<circle cx="130" cy="100" r="80" fill="none" stroke="#111" stroke-width="4"/><circle cx="130" cy="100" r="36" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="6 5"/>'
+    + ''.join(f'<path d="M130 100L{130 + 80 * math.cos(a):.0f} {100 + 80 * math.sin(a):.0f}" stroke="#999" stroke-width="2"/>' for a in [i * math.pi / 4 for i in range(8)])
+    + forma('M196 52h26v20h-26z', VM) + forma('M150 84h22v16h-22z', AZ) + '<circle cx="130" cy="100" r="7" fill="#111"/>'
+    + txt(209, 44, 'borda', VM, 12, anc='middle') + txt(161, 116, 'perto', AZ, 11, anc='middle'))
+
+FIG['quem_faz_fcp'] = svg('0 0 320 130', 'Quem faz o papel de força centrípeta: o atrito na curva, o fio na pedra e a gravidade na Lua',
+    '<path d="M20 110 A70 70 0 0 1 90 40" fill="none" stroke="#555" stroke-width="16"/>' + carro(66, 58, AM, .7) + seta(80, 70, 52, 96, PR, 4) + txt(56, 124, 'atrito', tam=12, anc='middle')
+    + '<circle cx="160" cy="70" r="34" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/><circle cx="160" cy="70" r="4" fill="#111"/>'
+    + '<path d="M160 70L188 52" stroke="#8a5a2b" stroke-width="3"/><circle cx="188" cy="52" r="7" fill="#999" stroke="#111" stroke-width="2.5"/>' + txt(160, 124, 'tração do fio', tam=12, anc='middle')
+    + '<circle cx="262" cy="70" r="40" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/><circle cx="262" cy="70" r="13" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
+    + '<circle cx="296" cy="48" r="7" fill="#ccc" stroke="#111" stroke-width="2.5"/>' + seta(290, 52, 276, 62, PR, 3) + txt(262, 124, 'gravidade', tam=12, anc='middle'))

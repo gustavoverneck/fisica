@@ -141,7 +141,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/modelos-planetarios-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/modelos-planetarios-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/modelos-planetarios-quadro.pdf" } ] },
-     { titulo: "Movimento circular e força centrípeta", ref: "Vol. 1, caps. 10 e 13" },
+     { titulo: "Movimento circular e força centrípeta", ref: "Vol. 1, caps. 10 e 13", aula: "aulas/2-serie/movimento-circular.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/movimento-circular-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/movimento-circular-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/movimento-circular-quadro.pdf" } ] },
      { titulo: "Leis de Kepler", ref: "Vol. 1, cap. 17" },
      { titulo: "Lei da Gravitação Universal", ref: "Vol. 1, cap. 17" },
      { titulo: "Satélites, órbitas e velocidade de escape", ref: "Vol. 1, cap. 17" },
