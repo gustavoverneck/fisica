@@ -251,3 +251,27 @@ FIG['quem_faz_fcp'] = svg('0 0 320 130', 'Quem faz o papel de força centrípeta
     + '<path d="M160 70L188 52" stroke="#8a5a2b" stroke-width="3"/><circle cx="188" cy="52" r="7" fill="#999" stroke="#111" stroke-width="2.5"/>' + txt(160, 124, 'tração do fio', tam=12, anc='middle')
     + '<circle cx="262" cy="70" r="40" fill="none" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/><circle cx="262" cy="70" r="13" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
     + '<circle cx="296" cy="48" r="7" fill="#ccc" stroke="#111" stroke-width="2.5"/>' + seta(290, 52, 276, 62, PR, 3) + txt(262, 124, 'gravidade', tam=12, anc='middle'))
+
+FIG['orbita_terra'] = svg('0 0 300 150', 'Órbita da Terra quase circular: no início de janeiro a Terra está um pouco mais perto do Sol, e mesmo assim é inverno no hemisfério norte',
+    '<ellipse cx="150" cy="75" rx="120" ry="62" fill="none" stroke="#111" stroke-width="2.5" stroke-dasharray="6 5"/>'
+    + '<circle cx="152" cy="75" r="16" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + '<circle cx="30" cy="75" r="11" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><path d="M24 60L36 90" stroke="#111" stroke-width="2.5"/>'
+    + '<circle cx="270" cy="75" r="11" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><path d="M264 60L276 90" stroke="#111" stroke-width="2.5"/>'
+    + txt(30, 110, 'janeiro', tam=12, anc='middle') + txt(270, 110, 'julho', tam=12, anc='middle')
+    + txt(150, 140, 'o eixo inclinado faz as estações', VM, 12, anc='middle'))
+
+FIG['elipse'] = svg('0 0 300 150', 'Elipse com o Sol num dos focos: o periélio é o ponto mais próximo e o afélio o mais distante',
+    '<ellipse cx="150" cy="75" rx="120" ry="58" fill="none" stroke="#111" stroke-width="3"/>'
+    + '<circle cx="80" cy="75" r="12" fill="#ffd23f" stroke="#111" stroke-width="3"/><circle cx="220" cy="75" r="4" fill="#999"/>'
+    + '<circle cx="30" cy="75" r="6" fill="#2d5bff"/><circle cx="270" cy="75" r="6" fill="#2d5bff"/>'
+    + txt(34, 58, 'periélio', AZ, 12, anc='middle') + txt(266, 58, 'afélio', AZ, 12, anc='middle') + txt(80, 112, 'Sol no foco', tam=12, anc='middle') + txt(220, 64, 'outro foco', '#777', 11, anc='middle'))
+
+FIG['observador_marte'] = svg('0 0 300 200', 'Pessoa anota noite após noite a posição de Marte no céu, com um instrumento de medir ângulos',
+    '<rect x="2" y="2" width="296" height="196" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(30, 24, 2), (80, 40, 1.6), (200, 22, 2), (250, 50, 1.6), (130, 30, 1.6), (270, 90, 2)], '#fff')
+    + ''.join(f'<circle cx="{150 + 26 * i}" cy="{70 - 14 * math.sin(i * .9)}" r="{3 if i < 4 else 6}" fill="#ff4f3a" stroke="#111" stroke-width="1.5"/>' for i in range(5))
+    + '<path d="M2 170H298V184a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#2d3561"/>'
+    + forma('M190 170l20-46 6 2-18 44z', '#c9b79c') + forma('M196 120a26 26 0 0 1 40 22h-40z', '#ffd23f')
+    + pessoa(110, 172, PELES[2], AM, AZ, 'coque', braco_d=(40, -6), esc=1)
+    + forma('M142 100h34v26h-34z', '#fff') + '<path d="M148 108h22M148 116h16" stroke="#111" stroke-width="2"/>'
+    + folha(260, 172, -60, '#11a36a', .7) + txt(250, 70, 'Marte', '#ff4f3a', 12, anc='middle'))
