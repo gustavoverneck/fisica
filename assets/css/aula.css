@@ -486,3 +486,9 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .barras .barra{height:1.1em;border:2px solid #111;background:var(--cor,#ffd23f)}
 .barras .val{font-weight:800;text-align:right}
 .barras h3{margin:.2em 0;font-size:1.1em}
+
+/* ===== TROCA DE FIGURA: a segunda (.fig-b.frag) aparece por cima da primeira ===== */
+.troca-fig{position:relative;display:grid;place-items:center;min-height:min(46vh,340px)}
+.troca-fig .fig-a{max-height:min(46vh,340px);width:auto;max-width:100%}
+.troca-fig .fig-b{position:absolute;inset:0;display:grid;place-items:center;background:var(--bg)}
+.troca-fig .fig-b svg{width:100%;height:auto;max-height:100%}
