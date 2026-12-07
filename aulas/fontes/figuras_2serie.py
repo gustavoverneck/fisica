@@ -1,0 +1,236 @@
+"""
+Figuras SVG da 2ª série (Termologia, Termodinâmica, Modelos planetários), no estilo do site.
+Diagramas com contorno #111; pessoas no estilo Memphis-pôster (ferramentas/figuras.py).
+Cores: quente #ff4f3a, frio #2d5bff, energia #ffd23f.
+"""
+from figuras import *
+
+Q, F = '#ff4f3a', '#2d5bff'   # quente, frio
+FIG = {}
+
+
+def termometro(x, y, nivel, cor=Q, alt=90):
+    return (f'<rect x="{x - 7}" y="{y}" width="14" height="{alt}" rx="7" fill="#fff" stroke="#111" stroke-width="3"/>'
+            f'<rect x="{x - 3}" y="{y + alt - nivel}" width="6" height="{nivel}" fill="{cor}"/>'
+            f'<circle cx="{x}" cy="{y + alt + 8}" r="11" fill="{cor}" stroke="#111" stroke-width="3"/>')
+
+
+def particulas(x, y, w, h, n, cor, desordem=0.0, seed=1, r=6):
+    import random
+    rnd = random.Random(seed)
+    out = ''
+    cols = max(1, int((n * w / h) ** .5))
+    lin = max(1, (n + cols - 1) // cols)
+    k = 0
+    for i in range(lin):
+        for j in range(cols):
+            if k >= n:
+                break
+            px = x + (j + .5) * w / cols + rnd.uniform(-1, 1) * desordem * w / cols
+            py = y + (i + .5) * h / lin + rnd.uniform(-1, 1) * desordem * h / lin
+            out += f'<circle cx="{px:.0f}" cy="{py:.0f}" r="{r}" fill="{cor}" stroke="#111" stroke-width="2"/>'
+            k += 1
+    return out
+
+
+# ---------- Temperatura e escalas ----------
+FIG['metal_madeira'] = svg('0 0 300 190', 'Mão sobre um banco com parte de metal e parte de madeira, tudo à mesma temperatura da sala',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + forma('M30 110h120v22H30z', '#c9b79c') + '<path d="M44 116h90M44 124h70" stroke="#8a5a2b" stroke-width="2.5"/>'
+    + forma('M150 110h120v22H150z', '#ccc') + '<path d="M160 114l20 14M200 114l20 14" stroke="#fff" stroke-width="3"/>'
+    + '<path d="M50 132v40M250 132v40M150 132v40" stroke="#111" stroke-width="6"/>'
+    + membro('M70 50 C80 74 86 90 90 104', PELES[2], 12) + membro('M230 50 C220 74 214 90 210 104', PELES[2], 12)
+    + txt(90, 34, 'madeira', tam=13, anc='middle') + txt(210, 34, 'metal', tam=13, anc='middle')
+    + termometro(150, 20, 40, '#ffd23f', 56) + txt(172, 70, '25 °C', tam=12, anc='start'))
+
+FIG['copo_piscina'] = svg('0 0 300 170', 'Um copo e uma piscina com água à mesma temperatura: a piscina tem muito mais energia interna',
+    forma('M30 60h50l-6 80H36z', '#bfe3ff') + '<path d="M33 84h44" stroke="#2d5bff" stroke-width="3"/>'
+    + forma('M110 90h180v60H110z', '#bfe3ff') + '<path d="M110 100h180" stroke="#2d5bff" stroke-width="3"/>'
+    + termometro(56, 6, 30, '#ffd23f', 40) + termometro(140, 28, 30, '#ffd23f', 40)
+    + txt(56, 160, 'copo', tam=12, anc='middle') + txt(200, 166, 'piscina', tam=12, anc='middle')
+    + txt(220, 14, 'mesma temperatura', tam=13, anc='middle'))
+
+FIG['equilibrio'] = svg('0 0 300 150', 'Bloco quente e bloco frio em contato: energia passa do quente para o frio até as temperaturas se igualarem',
+    bloco(40, 40, 90, 70, Q) + bloco(170, 40, 90, 70, F) + seta(110, 75, 190, 75, AM, 7)
+    + txt(85, 132, 'quente', Q, 14, anc='middle') + txt(215, 132, 'frio', F, 14, anc='middle') + txt(150, 30, 'energia', '#b38f00', 13, anc='middle'))
+
+FIG['tres_escalas'] = svg('0 0 300 190', 'O mesmo estado lido em três termômetros: 100 °C, 212 °F e 373 K',
+    ''.join(termometro(x, 20, 100, Q, 120) for x in (60, 150, 240))
+    + ''.join(f'<path d="M{x - 7} 40h-10M{x - 7} 120h-10" stroke="#111" stroke-width="3"/>' for x in (60, 150, 240))
+    + txt(40, 44, '100', tam=12, anc='end') + txt(40, 124, '0', tam=12, anc='end')
+    + txt(130, 44, '212', tam=12, anc='end') + txt(130, 124, '32', tam=12, anc='end')
+    + txt(220, 44, '373', tam=12, anc='end') + txt(220, 124, '273', tam=12, anc='end')
+    + txt(60, 180, '°C', tam=15, anc='middle') + txt(150, 180, '°F', tam=15, anc='middle') + txt(240, 180, 'K', tam=15, anc='middle')
+    + '<path d="M10 40H290M10 120H290" stroke="#999" stroke-width="1.5" stroke-dasharray="5 5"/>')
+
+# ---------- Dilatação ----------
+FIG['trilho_folga'] = svg('0 0 300 140', 'Trilhos com uma folga entre as barras: no calor eles se dilatam e a folga diminui',
+    '<rect x="2" y="2" width="296" height="136" rx="16" fill="#fff2b8" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="262" cy="34" r="16" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + ''.join(f'<rect x="{x}" y="96" width="14" height="30" fill="#8a5a2b" stroke="#111" stroke-width="2"/>' for x in range(20, 290, 40))
+    + forma('M10 84h132v12H10z', '#999') + forma('M152 84h138v12H152z', '#999')
+    + seta(147, 62, 147, 80, '#111', 3) + txt(147, 56, 'folga', tam=12, anc='middle'))
+
+FIG['chapa_furo'] = svg('0 0 300 150', 'Chapa com furo antes e depois de aquecer: a chapa e o furo aumentam juntos',
+    '<path d="M20 30h100v90H20z" fill="#ccc" stroke="#111" stroke-width="3.5"/><circle cx="70" cy="75" r="20" fill="#fff8e6" stroke="#111" stroke-width="3"/>'
+    + '<path d="M170 22h116v106H170z" fill="#ffb3a8" stroke="#111" stroke-width="3.5"/><circle cx="228" cy="75" r="24" fill="#fff8e6" stroke="#111" stroke-width="3"/>'
+    + seta(126, 75, 162, 75, Q, 5) + txt(70, 142, 'fria', F, 13, anc='middle') + txt(228, 146, 'aquecida', Q, 13, anc='middle'))
+
+FIG['lago_4c'] = svg('0 0 300 170', 'Lago no inverno: gelo na superfície e água a 4 °C no fundo, onde os peixes ficam',
+    '<path d="M10 40H290V150a14 14 0 0 1-14 14H24a14 14 0 0 1-14-14z" fill="#bfe3ff" stroke="#111" stroke-width="4"/>'
+    + forma('M10 40H290v16H10z', '#fff') + '<path d="M10 120H290V150a14 14 0 0 1-14 14H24a14 14 0 0 1-14-14z" fill="#2d5bff" opacity=".45"/>'
+    + txt(150, 34, 'gelo: 0 °C', tam=13, anc='middle') + txt(260, 84, '1 a 3 °C', F, 12, anc='end') + txt(260, 146, '4 °C', '#fff', 14, anc='end')
+    + forma('M60 140c14-10 30-10 40 0-10 10-26 10-40 0zM100 140l12-8v16z', AM) + forma('M150 132c10-8 22-8 30 0-8 8-20 8-30 0zM180 132l10-6v12z', '#ff4f3a'))
+
+# ---------- Propagação de calor ----------
+FIG['garrafa'] = svg('0 0 200 220', 'Corte de uma garrafa térmica: paredes duplas com vácuo, superfícies espelhadas e tampa',
+    forma('M60 40h80v160q0 12-12 12H72q-12 0-12-12z', '#ccc') + forma('M72 52h56v144H72z', '#fff8e6')
+    + '<path d="M66 46h68v158H66z" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="5 5"/>'
+    + forma('M74 60h52v134H74z', Q) + forma('M64 18h72v24H64z', '#555')
+    + seta(192, 124, 146, 124, '#111', 3) + txt(196, 114, 'vácuo', tam=12, anc='end')
+    + seta(192, 164, 136, 164, '#111', 3) + txt(196, 154, 'espelho', tam=12, anc='end')
+    + txt(100, 14, 'tampa', tam=12, anc='middle'))
+
+FIG['tres_mecanismos'] = svg('0 0 300 200', 'Panela no fogo: condução pelo cabo, convecção na água e radiação do fogo',
+    '<rect x="2" y="2" width="296" height="196" rx="18" fill="#fff8e6" stroke="#111" stroke-width="4"/>'
+    + forma('M70 80h120v70q0 14-14 14H84q-14 0-14-14z', '#999') + forma('M78 92h104v56H78z', '#bfe3ff')
+    + '<path d="M100 140 q-14 -22 0 -40 M100 100 q20 -6 40 0 M140 100 q14 18 0 40 M140 140 q-20 6 -40 0" fill="none" stroke="#2d5bff" stroke-width="3.5"/>'
+    + '<path d="M190 96h70" stroke="#111" stroke-width="10" stroke-linecap="round"/><path d="M190 96h70" stroke="#ff4f3a" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>'
+    + forma('M100 196c-10-12 0-24 6-30 2 10 10 12 8 22 8-6 6-16 4-22 14 10 16 22 8 30z', '#ff4f3a') + forma('M140 196c-8-10 0-20 6-26 2 8 10 10 6 18z', '#ffd23f')
+    + '<path d="M60 176l-22 -10M60 186h-26M200 176l22 -10" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/>'
+    + txt(226, 82, 'condução', tam=12, anc='middle') + txt(130, 74, 'convecção', F, 12, anc='middle') + txt(38, 158, 'radiação', '#b38f00', 12, anc='middle'))
+
+FIG['conveccao_sala'] = svg('0 0 300 180', 'Sala com aquecedor no chão: o ar quente sobe, esfria no alto e desce do outro lado',
+    '<rect x="10" y="10" width="280" height="160" fill="#fff" stroke="#111" stroke-width="4"/>'
+    + forma('M30 140h50v30H30z', '#ff4f3a') + '<path d="M36 148h38M36 156h38" stroke="#111" stroke-width="2"/>'
+    + '<path d="M55 130 C50 60 120 30 200 34 C260 40 270 90 262 140 C240 160 140 162 90 150" fill="none" stroke="#ff4f3a" stroke-width="4" stroke-dasharray="9 6"/>'
+    + seta(250, 120, 258, 142, F, 4) + seta(60, 100, 58, 76, Q, 4) + txt(150, 60, 'ar quente sobe', Q, 12, anc='middle') + txt(190, 140, 'ar frio desce', F, 12, anc='middle'))
+
+# ---------- Calor sensível ----------
+FIG['areia_agua'] = svg('0 0 300 190', 'Praia ao meio-dia: a areia está muito quente e a água do mar mais fresca, com o mesmo sol',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="150" cy="36" r="20" fill="#ffd23f" stroke="#111" stroke-width="3.5"/>'
+    + '<path d="M2 120H150V188H18a16 16 0 0 1-16-16z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/>'
+    + '<path d="M150 120H298V172a16 16 0 0 1-16 16H150z" fill="#2d5bff" stroke="#111" stroke-width="3.5"/>'
+    + '<path d="M170 140q10-6 20 0t20 0M220 160q10-6 20 0t20 0" stroke="#fff" stroke-width="3" fill="none"/>'
+    + pessoa(70, 122, PELES[3], VM, AZ, 'crespo', braco_e=(-26, -30), braco_d=(26, -30), passo=18, esc=.7)
+    + txt(40, 176, 'areia: quente!', Q, 13) + txt(224, 112, 'água: fresca', F, 13, anc='middle'))
+
+FIG['duas_panelas'] = svg('0 0 300 150', 'Mesma chama, duas panelas: uma com pouca água esquenta rápido, outra com muita água esquenta devagar',
+    forma('M30 50h90v60q0 10-10 10H40q-10 0-10-10z', '#999') + forma('M38 92h74v22H38z', '#bfe3ff')
+    + forma('M180 40h100v70q0 10-10 10h-80q-10 0-10-10z', '#999') + forma('M188 56h84v58h-84z', '#bfe3ff')
+    + forma('M60 146c-6-8 0-16 4-20 2 6 8 8 6 14 6-4 4-10 2-14 10 6 10 14 6 20z', Q) + forma('M220 146c-6-8 0-16 4-20 2 6 8 8 6 14 6-4 4-10 2-14 10 6 10 14 6 20z', Q)
+    + txt(75, 36, 'pouca água', tam=12, anc='middle') + txt(230, 30, 'muita água', tam=12, anc='middle'))
+
+FIG['mistura'] = svg('0 0 300 150', 'Água quente e água fria misturadas num recipiente: a temperatura final fica entre as duas',
+    forma('M20 40h60l-6 70H26z', '#ffb3a8') + forma('M100 40h60l-6 70h-48z', '#bfe3ff') + seta(170, 75, 200, 75, '#111', 4)
+    + forma('M210 30h80l-8 90h-64z', '#d9c7f2')
+    + txt(50, 130, 'quente', Q, 12, anc='middle') + txt(130, 130, 'fria', F, 12, anc='middle') + txt(250, 138, 'entre as duas', tam=12, anc='middle'))
+
+# ---------- Calor latente ----------
+FIG['gelo_patamar'] = svg('0 0 300 170', 'Gelo derretendo na panela: recebe energia, mas o termômetro fica em 0 °C',
+    forma('M60 70h140v70q0 12-12 12H72q-12 0-12-12z', '#999') + forma('M68 100h124v42H68z', '#bfe3ff')
+    + forma('M86 90h26v24H86z', '#fff') + forma('M122 94h24v22h-24z', '#fff') + forma('M154 88h22v24h-22z', '#fff')
+    + termometro(232, 30, 40, F, 80) + txt(256, 76, '0 °C', F, 14)
+    + forma('M110 166c-8-10 0-20 6-26 2 8 10 10 6 18 6-4 4-12 2-16 12 8 12 18 6 24z', Q) + forma('M150 166c-8-10 0-20 6-26 2 8 10 10 6 18z', AM))
+
+FIG['estados'] = svg('0 0 300 130', 'Partículas no sólido, no líquido e no gás: cada vez mais livres e afastadas',
+    '<rect x="10" y="20" width="80" height="80" fill="#fff" stroke="#111" stroke-width="3"/>' + particulas(14, 24, 72, 72, 16, '#9fd4ff', 0, 1, 7)
+    + '<rect x="110" y="20" width="80" height="80" fill="#fff" stroke="#111" stroke-width="3"/>' + particulas(114, 44, 72, 52, 14, '#9fd4ff', .5, 2, 7)
+    + '<rect x="210" y="20" width="80" height="80" fill="#fff" stroke="#111" stroke-width="3"/>' + particulas(220, 30, 60, 60, 6, '#9fd4ff', .5, 3, 7)
+    + txt(50, 120, 'sólido', tam=13, anc='middle') + txt(150, 120, 'líquido', tam=13, anc='middle') + txt(250, 120, 'gás', tam=13, anc='middle'))
+
+FIG['pressao_ebulicao'] = svg('0 0 300 170', 'Na montanha a água ferve abaixo de 100 °C; na panela de pressão, acima',
+    forma('M10 160l80-130 80 130z', '#c9b79c') + forma('M70 62l20-32 20 32-10-6-10 8-10-8z', '#fff')
+    + forma('M74 118h32v20H74z', '#999') + '<path d="M80 114q4-8 0-14M92 114q4-8 0-14" stroke="#999" stroke-width="2.5" fill="none"/>'
+    + txt(90, 154, '≈ 90 °C', '#fff', 12, anc='middle')
+    + forma('M200 90h80v60q0 10-10 10h-60q-10 0-10-10z', '#999') + forma('M196 80h88v12h-88z', '#555') + forma('M234 64h12v16h-12z', '#ff4f3a')
+    + txt(240, 126, '≈ 120 °C', '#fff', 12, anc='middle') + txt(240, 50, 'panela de pressão', tam=11, anc='middle'))
+
+FIG['evaporar_ferver'] = svg('0 0 300 160', 'Roupa secando no varal (evaporação, a qualquer temperatura) e água fervendo na panela (bolhas por dentro)',
+    '<path d="M20 40H140" stroke="#111" stroke-width="3"/>' + forma('M36 40h34v50H36z', '#ff4f3a') + forma('M86 40h40v40H86z', '#9fd4ff')
+    + '<path d="M50 100q-4-8 0-14M100 92q-4-8 0-14" stroke="#2d5bff" stroke-width="2.5" fill="none"/>'
+    + forma('M180 70h100v60q0 10-10 10h-80q-10 0-10-10z', '#999') + forma('M188 84h84v48h-84z', '#bfe3ff')
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="#2d5bff" stroke-width="2"/>' for x, y, r in [(204, 120, 5), (226, 106, 6), (248, 122, 4), (260, 98, 5), (214, 94, 4)])
+    + txt(80, 140, 'evaporar', tam=13, anc='middle') + txt(230, 156, 'ferver', tam=13, anc='middle'))
+
+# ---------- Gases ----------
+FIG['balao_sol'] = svg('0 0 300 170', 'Balão de festa ao sol e o mesmo balão no freezer: aquecido, o ar dentro ocupa mais volume',
+    '<circle cx="34" cy="34" r="16" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + forma('M90 100c-30 0-40-30-40-46 0-24 20-40 40-40s40 16 40 40c0 16-10 46-40 46z', '#ff4f3a') + '<path d="M90 100v50" stroke="#111" stroke-width="2"/>'
+    + forma('M190 40h96v120h-96z', '#dfefff') + forma('M238 118c-20 0-26-18-26-28 0-14 12-24 26-24s26 10 26 24c0 10-6 28-26 28z', '#ff4f3a')
+    + txt(90, 166, 'ao sol', Q, 13, anc='middle') + txt(238, 34, 'no freezer', F, 13, anc='middle'))
+
+FIG['pistao'] = svg('0 0 240 200', 'Cilindro com pistão: o gás tem pressão p, volume V, temperatura T e quantidade n',
+    '<path d="M40 30V180H200V30" fill="none" stroke="#111" stroke-width="5"/>'
+    + forma('M44 70h152v16H44z', '#555') + '<path d="M120 70V20" stroke="#111" stroke-width="6"/>' + forma('M100 12h40v10h-40z', '#555')
+    + particulas(50, 92, 140, 84, 12, '#9fd4ff', .6, 4, 6)
+    + txt(120, 196, 'p, V, T e n', tam=14, anc='middle'))
+
+FIG['pressao_choques'] = svg('0 0 260 170', 'Partículas do gás batem nas paredes do recipiente: os choques produzem a pressão',
+    '<rect x="20" y="20" width="160" height="130" fill="#fff" stroke="#111" stroke-width="5"/>'
+    + particulas(26, 26, 148, 118, 10, '#9fd4ff', .7, 6, 7)
+    + seta(150, 60, 176, 52, VM, 3) + seta(60, 120, 26, 136, VM, 3) + seta(120, 40, 132, 24, VM, 3)
+    + '<path d="M180 52l10-6M180 60l12 0M180 68l10 6" stroke="#111" stroke-width="2.5"/>' + txt(220, 64, 'choque', tam=12, anc='middle'))
+
+FIG['tres_caminhos'] = svg('0 0 300 150', 'Três transformações: isotérmica (T constante), isobárica (p constante) e isocórica (V constante)',
+    ''.join(
+        f'<path d="M{x} 30V120H{x + 70}V30" fill="none" stroke="#111" stroke-width="4"/>' + forma(f'M{x + 4} {y}h62v10h-62z', '#555')
+        + particulas(x + 6, y + 14, 58, 120 - y - 18, 6, '#9fd4ff', .5, x, 5) + txt(x + 35, 142, rot, tam=12, anc='middle')
+        for x, y, rot in [(10, 70, 'T constante'), (115, 52, 'p constante'), (220, 64, 'V constante')])
+    )
+
+# ---------- Termodinâmica ----------
+FIG['gas_q_w'] = svg('0 0 260 200', 'Gás num cilindro recebe calor Q por baixo e empurra o pistão, realizando trabalho W',
+    '<path d="M50 30V160H200V30" fill="none" stroke="#111" stroke-width="5"/>' + forma('M54 66h142v14H54z', '#555')
+    + particulas(58, 86, 134, 70, 10, '#ffb3a8', .6, 9, 6)
+    + seta(125, 196, 125, 166, Q, 6) + txt(140, 194, 'Q', Q, 16) + seta(125, 60, 125, 18, '#111', 5) + txt(140, 30, 'W', tam=16))
+
+FIG['primeira_lei'] = svg('0 0 300 150', 'Primeira lei: o calor que entra vira trabalho que sai mais aumento da energia interna',
+    forma('M110 40h80v70h-80z', '#ffd23f') + txt(150, 80, 'ΔU', tam=18, anc='middle')
+    + seta(20, 75, 106, 75, Q, 7) + txt(54, 64, 'Q', Q, 16, anc='middle') + seta(194, 75, 280, 75, '#111', 7) + txt(238, 64, 'W', tam=16, anc='middle')
+    + txt(150, 140, 'Q = W + ΔU', tam=16, anc='middle'))
+
+FIG['maquina'] = svg('0 0 240 220', 'Máquina térmica: recebe calor da fonte quente, realiza trabalho e rejeita calor para a fonte fria',
+    forma('M40 10h160v36H40z', Q) + txt(120, 34, 'fonte quente', '#fff', 13, anc='middle')
+    + '<circle cx="120" cy="110" r="28" fill="#ccc" stroke="#111" stroke-width="4"/>' + txt(120, 116, 'máq.', tam=13, anc='middle')
+    + forma('M40 174h160v36H40z', F) + txt(120, 198, 'fonte fria', '#fff', 13, anc='middle')
+    + '<path d="M120 46v30" stroke="#111" stroke-width="10"/><path d="M120 138v24" stroke="#111" stroke-width="6"/>' + seta(120, 146, 120, 172, '#111', 6) + seta(120, 50, 120, 82, '#111', 10)
+    + seta(148, 110, 220, 110, '#111', 7) + txt(30, 70, 'Q quente', Q, 12) + txt(30, 160, 'Q fria', F, 12) + txt(222, 100, 'W', tam=16, anc='end'))
+
+FIG['geladeira'] = svg('0 0 240 220', 'Refrigerador: com trabalho W, retira calor de dentro (frio) e joga calor maior para a cozinha (quente)',
+    forma('M40 10h160v36H40z', Q) + txt(120, 34, 'cozinha', '#fff', 13, anc='middle')
+    + '<circle cx="120" cy="110" r="28" fill="#ccc" stroke="#111" stroke-width="4"/>' + txt(120, 116, 'refrig.', tam=12, anc='middle')
+    + forma('M40 174h160v36H40z', F) + txt(120, 198, 'interior', '#fff', 13, anc='middle')
+    + seta(120, 172, 120, 140, '#111', 6) + seta(120, 82, 120, 50, '#111', 10)
+    + seta(220, 110, 150, 110, '#111', 7) + txt(30, 70, 'Q quente', Q, 12) + txt(30, 160, 'Q fria', F, 12) + txt(222, 100, 'W', tam=16, anc='end'))
+
+FIG['entropia'] = svg('0 0 300 140', 'Calor Q passa do corpo quente para o frio: o quente perde Q/Tq de entropia e o frio ganha Q/Tf, que é maior',
+    bloco(20, 30, 90, 70, Q) + bloco(190, 30, 90, 70, F) + seta(116, 65, 184, 65, AM, 7) + txt(150, 54, 'Q', '#b38f00', 15, anc='middle')
+    + txt(65, 124, '− Q/T quente', Q, 13, anc='middle') + txt(235, 124, '+ Q/T fria', F, 13, anc='middle'))
+
+# ---------- Modelos planetários ----------
+FIG['tres_modelos'] = svg('0 0 300 130', 'Três modelos: geocêntrico (Terra no centro), heliocêntrico (Sol no centro) e o de Tycho (Sol gira em torno da Terra e os planetas em torno do Sol)',
+    ''.join(f'<circle cx="{cx}" cy="60" r="{r}" fill="none" stroke="#999" stroke-width="2"/>' for cx, r in [(50, 22), (50, 40), (150, 22), (150, 40)])
+    + '<circle cx="50" cy="60" r="8" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><circle cx="50" cy="20" r="7" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="72" cy="60" r="4" fill="#ff4f3a"/>'
+    + '<circle cx="150" cy="60" r="9" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="150" cy="20" r="6" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><circle cx="172" cy="60" r="4" fill="#ff4f3a"/>'
+    + '<circle cx="250" cy="60" r="34" fill="none" stroke="#999" stroke-width="2"/><circle cx="250" cy="60" r="7" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
+    + '<circle cx="250" cy="26" r="8" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="250" cy="26" r="16" fill="none" stroke="#ff4f3a" stroke-width="2"/>'
+    + txt(50, 120, 'Terra no centro', tam=11, anc='middle') + txt(150, 120, 'Sol no centro', tam=11, anc='middle') + txt(250, 120, 'modelo de Tycho', tam=11, anc='middle'))
+
+FIG['telescopio_jupiter'] = svg('0 0 300 150', 'Telescópio apontado para Júpiter e suas luas, e as fases de Vênus',
+    '<rect x="2" y="2" width="296" height="146" rx="16" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + forma('M30 120l70-50 8 12-70 50z', '#fff') + '<path d="M60 112l-10 30M60 112l14 30" stroke="#ddd" stroke-width="3"/>'
+    + '<circle cx="180" cy="50" r="14" fill="#e0ac69" stroke="#111" stroke-width="2.5"/>' + bolinhas([(150, 50, 3), (206, 50, 3), (220, 50, 3), (232, 50, 3)], '#fff')
+    + ''.join(f'<circle cx="{x}" cy="112" r="10" fill="#1b1f3b" stroke="#fff" stroke-width="2"/>' for x in (150, 186, 222, 258))
+    + '<path d="M150 102a10 10 0 0 1 0 20z" fill="#fff"/><circle cx="186" cy="112" r="10" fill="none"/><path d="M186 102a10 10 0 0 1 0 20a5 10 0 0 0 0-20z" fill="#fff"/>'
+    + '<circle cx="222" cy="112" r="10" fill="#fff"/><path d="M258 102a10 10 0 0 0 0 20a5 10 0 0 1 0-20z" fill="#fff"/>'
+    + txt(190, 30, 'Júpiter e luas', '#fff', 12, anc='middle') + txt(204, 140, 'fases de Vênus', '#fff', 12, anc='middle'))
+
+FIG['expansao_livre'] = svg('0 0 300 140', 'Expansão livre: gás num lado da caixa isolada, divisória retirada, gás ocupa os dois lados sem trocar calor nem realizar trabalho',
+    '<rect x="10" y="20" width="120" height="90" fill="#fff" stroke="#111" stroke-width="5"/><path d="M70 20v90" stroke="#111" stroke-width="5"/>'
+    + particulas(14, 24, 52, 82, 10, '#ffb3a8', .3, 11, 5)
+    + seta(140, 65, 166, 65, '#111', 4)
+    + '<rect x="172" y="20" width="120" height="90" fill="#fff" stroke="#111" stroke-width="5"/><path d="M232 20v14M232 96v14" stroke="#111" stroke-width="5"/>'
+    + particulas(176, 24, 112, 82, 10, '#ffb3a8', .6, 12, 5)
+    + txt(70, 132, 'antes', tam=12, anc='middle') + txt(232, 132, 'depois: Q = 0, W = 0', tam=12, anc='middle'))
