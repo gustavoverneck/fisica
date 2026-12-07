@@ -188,3 +188,7 @@ Layout comum das simulações de energia: `.sim-ep` (cena `canvas.cena` + painel
 No fim da fonte da aula: `from figuras_1serie import FIG` e `SLIDES = figuras(SLIDES, {"rótulo do slide": FIG["chave"]})`.
 - Slide sem fórmula: a figura ocupa a coluna da direita.
 - Slide com fórmula: a figura vai para o fim da coluna de texto (`.fig-esq`, até 30vh). Se o slide não couber, use `(FIG["x"], "p")` (24vh) ou `"pp"` (18vh); `"m"` põe uma miniatura acima da fórmula. Antes de encolher demais, prefira enxugar o texto sem perder conceito.
+
+### Figuras em aulas escritas à mão
+
+`ferramentas/inserir_figura.py` põe um SVG num slide pelo `aria-label` (modos `esq`, `lado`, `cartoes`). Para várias aulas de uma vez, escreva um plano como `ferramentas/desenhos/plano_2serie.py` e rode `python3 ferramentas/desenhos/ilustrar.py <plano>`: ele parte do HTML registrado no git, insere e reduz a figura até o slide caber no projetor (ou desiste e avisa). Não ponha figura em slide que já tem simulação (`data-termico`, `data-som`…). Figuras de cada série: `aulas/fontes/figuras_1serie.py`, `figuras_2serie.py`, `figuras_3serie.py`.

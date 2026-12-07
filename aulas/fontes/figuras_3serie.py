@@ -1,0 +1,86 @@
+"""
+Figuras SVG da 3ª série (Ondulatória e som), no estilo do site.
+Diagramas com contorno #111; pessoas no estilo Memphis-pôster (ferramentas/figuras.py).
+"""
+import math
+from figuras import *
+
+FIG = {}
+
+
+def onda(x0, y0, larg, amp, ciclos, cor=AZ, lw=4, forma_onda='seno'):
+    pts = []
+    for i in range(241):
+        t = i / 240
+        fase = 2 * math.pi * ciclos * t
+        if forma_onda == 'seno':
+            v = math.sin(fase)
+        else:   # timbre: soma de harmônicos
+            v = .65 * math.sin(fase) + .3 * math.sin(2 * fase + .6) + .2 * math.sin(3 * fase)
+        pts.append(f'{x0 + larg * t:.1f},{y0 - amp * v:.1f}')
+    return f'<polyline points="{" ".join(pts)}" fill="none" stroke="{cor}" stroke-width="{lw}" stroke-linejoin="round"/>'
+
+
+def caixa_som(x, y, esc=1):
+    return (forma(f'M{x} {y}h{30 * esc}v{50 * esc}h{-30 * esc}z', '#555')
+            + f'<circle cx="{x + 15 * esc}" cy="{y + 32 * esc}" r="{10 * esc}" fill="#ccc" stroke="#111" stroke-width="3"/>'
+            + f'<circle cx="{x + 15 * esc}" cy="{y + 12 * esc}" r="{5 * esc}" fill="#ccc" stroke="#111" stroke-width="2.5"/>')
+
+
+FIG['volume_altura'] = svg('0 0 300 150', 'Duas ondas sonoras com a mesma frequência: uma com amplitude pequena (som fraco) e outra com amplitude grande (som forte)',
+    caixa_som(10, 20) + onda(60, 45, 230, 10, 4) + caixa_som(10, 92) + onda(60, 117, 230, 26, 4)
+    + txt(296, 22, 'fraco', AZ, 12, anc='end') + txt(296, 148, 'forte · mesma nota', AZ, 12, anc='end'))
+
+FIG['grave_agudo'] = svg('0 0 300 150', 'Som grave com poucas oscilações por segundo e som agudo com muitas oscilações, mesma amplitude',
+    onda(20, 40, 270, 22, 2.5, VM) + onda(20, 112, 270, 22, 8, AZ)
+    + txt(20, 12, 'grave: frequência baixa', VM, 12, anc='start') + txt(20, 146, 'agudo: frequência alta', AZ, 12, anc='start'))
+
+FIG['timbre'] = svg('0 0 300 150', 'A mesma nota em dois instrumentos: mesma frequência, formas de onda diferentes',
+    onda(80, 40, 210, 22, 3, AZ) + onda(80, 112, 210, 26, 3, VM, forma_onda='timbre')
+    + txt(40, 46, 'flauta', AZ, 13, anc='middle') + txt(40, 118, 'violão', VM, 13, anc='middle') + txt(186, 146, 'mesma frequência, formas diferentes', '#333', 11, 700, 'middle'))
+
+FIG['duracao'] = svg('0 0 300 120', 'Um som curto e um som longo, como uma palma e uma nota sustentada',
+    onda(20, 40, 50, 20, 3) + '<path d="M70 40H290" stroke="#ccc" stroke-width="3"/>' + onda(20, 84, 260, 18, 14, VM)
+    + txt(20, 12, 'curto', AZ, 12, anc='start') + txt(290, 118, 'longo', VM, 12, anc='end'))
+
+FIG['lambda'] = svg('0 0 300 150', 'Onda com o comprimento de onda marcado entre duas cristas e a amplitude marcada',
+    '<path d="M10 75H290" stroke="#ccc" stroke-width="2" stroke-dasharray="5 5"/>' + onda(10, 75, 280, 40, 2.5)
+    + seta(38, 22, 150, 22, PR, 3) + seta(150, 22, 38, 22, PR, 3) + txt(94, 16, 'λ', tam=18, anc='middle')
+    + seta(262, 75, 262, 37, VD, 3) + txt(270, 58, 'A', VD, 15, anc='start'))
+
+FIG['sirene'] = svg('0 0 300 150', 'Ambulância com a sirene ligada passando por uma pessoa na calçada',
+    '<path d="M2 120H298" stroke="#111" stroke-width="4"/><path d="M2 120H298v28H2z" fill="#999"/>'
+    + forma('M100 74h92q14 0 18 14v28h-110z', '#fff') + forma('M100 74h40v42h-40z', '#fff') + '<path d="M120 84v20M110 94h20" stroke="#ff4f3a" stroke-width="5"/>'
+    + forma('M150 62h18v12h-18z', '#ff4f3a') + '<circle cx="124" cy="120" r="10" fill="#111"/><circle cx="186" cy="120" r="10" fill="#111"/>'
+    + ''.join(f'<path d="M{176 + r} {68 - r * .6} a{r} {r} 0 0 1 0 {r * 1.2}" fill="none" stroke="#2d5bff" stroke-width="2.5"/>' for r in (16, 28, 40))
+    + seta(130, 52, 190, 52, VM, 4) + pessoa(266, 120, PELES[1], VD, AZ, 'coque', esc=.7))
+
+FIG['eco'] = svg('0 0 300 150', 'Pessoa grita diante de um paredão: o som vai até a parede e volta como eco',
+    forma('M250 10h46v130h-46z', '#c9b79c') + '<path d="M2 140H298" stroke="#111" stroke-width="4"/>'
+    + pessoa(50, 140, PELES[3], AM, AZ, 'curto', braco_e=(-10, -20), braco_d=(18, -12), esc=.85)
+    + seta(80, 70, 240, 70, AZ, 4) + seta(240, 92, 80, 92, AZ, 4, True)
+    + txt(160, 62, 'vai', AZ, 12, anc='middle') + txt(160, 112, 'volta (eco)', AZ, 12, anc='middle'))
+
+FIG['reverberacao'] = svg('0 0 300 150', 'Sala vazia: o som bate em várias paredes e chega ao ouvinte por muitos caminhos, um pouco atrasado',
+    '<rect x="10" y="10" width="280" height="130" fill="#fff" stroke="#111" stroke-width="5"/>'
+    + '<circle cx="50" cy="100" r="8" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><circle cx="250" cy="100" r="8" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
+    + seta(58, 100, 242, 100, PR, 3) + '<path d="M58 96L150 16L242 96" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="6 5"/>'
+    + '<path d="M58 104L120 136L190 14L242 104" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="6 5"/>'
+    + txt(50, 126, 'fala', tam=11, anc='middle') + txt(250, 126, 'ouvinte', tam=11, anc='middle'))
+
+FIG['batimentos'] = svg('0 0 300 160', 'Duas ondas de frequências próximas e a soma delas, que fica forte e fraca alternadamente',
+    onda(10, 30, 280, 14, 10, AZ, 2.5) + onda(10, 66, 280, 14, 11, VM, 2.5)
+    + '<polyline points="' + ' '.join(f'{10 + 280 * i / 400:.1f},{120 - 14 * (math.sin(2 * math.pi * 10 * i / 400) + math.sin(2 * math.pi * 11 * i / 400)):.1f}' for i in range(401)) + '" fill="none" stroke="#111" stroke-width="2.5"/>'
+    + txt(296, 156, 'soma: forte, fraco, forte…', tam=11, anc='end'))
+
+FIG['ressonancia'] = svg('0 0 300 150', 'Criança no balanço: empurrões no ritmo certo fazem a oscilação crescer',
+    '<path d="M40 10H260" stroke="#555" stroke-width="8"/><path d="M150 10L120 100M150 10L180 100" stroke="#111" stroke-width="3"/>'
+    + forma('M112 100h76v8h-76z', '#8a5a2b') + pessoa(150, 100, PELES[2], VM, AZ, 'crespo', braco_e=(-14, -36), braco_d=(14, -36), passo=10, esc=.6)
+    + '<path d="M70 60 a90 90 0 0 0 160 0" fill="none" stroke="#11a36a" stroke-width="3" stroke-dasharray="7 5"/>'
+    + txt(150, 140, 'no ritmo certo, a amplitude cresce', VD, 12, anc='middle'))
+
+FIG['doppler_frentes'] = svg('0 0 300 150', 'Fonte sonora se movendo para a direita: as frentes de onda ficam mais juntas à frente e mais afastadas atrás',
+    ''.join(f'<circle cx="{120 + 14 * i}" cy="75" r="{70 - 16 * i}" fill="none" stroke="#2d5bff" stroke-width="2.5"/>' for i in range(4))
+    + '<circle cx="178" cy="75" r="8" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/>' + seta(190, 75, 222, 75, VM, 4)
+    + pessoa(282, 140, PELES[0], VD, AZ, 'curto', esc=.45) + pessoa(20, 140, PELES[4], AM, AZ, 'coque', esc=.45)
+    + txt(250, 20, 'mais agudo', AZ, 12, anc='middle') + txt(50, 20, 'mais grave', AZ, 12, anc='middle'))
