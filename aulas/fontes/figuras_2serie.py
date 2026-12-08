@@ -667,3 +667,21 @@ FIG['lentes_tipos'] = svg('0 0 300 160', 'Lente convergente de bordas finas e le
     + '<path d="M205 20h20q-12 60 0 120h-20q12-60 0-120z" fill="#9fd4ff" stroke="#111" stroke-width="3"/>'
     + ''.join(seta(160, y, 210, y, '#ffb000', 2.5) + seta(220, y, 290, 80 + (y - 80) * 2.2, '#ffb000', 2.5) + f'<path d="M220 {y}L180 80" stroke="#ffb000" stroke-width="1.5" stroke-dasharray="5 4"/>' for y in (50, 110))
     + '<circle cx="180" cy="80" r="4" fill="#111"/>' + txt(180, 100, 'F', tam=12, anc='middle') + txt(220, 156, 'divergente (bordas grossas)', tam=11, anc='middle'))
+
+# ---------- Olho humano ----------
+FIG['quadro_lousa'] = svg('0 0 300 190', 'Estudante no fundo da sala apertando os olhos para ler o quadro, com o celular nítido na mão',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/>'
+    + forma('M150 24h136v70H150z', '#3a6b3f') + '<path d="M162 44h60M162 60h90M162 76h40" stroke="#fff" stroke-width="5" opacity=".45" stroke-linecap="round"/>'
+    + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/>'
+    + forma('M24 128h96v10H24z', '#8d5524')
+    + pessoa(72, 162, PELES[3], AM, AZ, 'crespo', esc=.78, braco_d=(30, -16)) + forma('M100 104h12v20h-12z', '#111')
+    + txt(225, 120, '?', PR, 22, anc='middle'))
+
+FIG['olho_partes'] = svg('0 0 330 170', 'Partes do olho: córnea, pupila, cristalino, retina e nervo óptico; a imagem na retina é invertida',
+    '<ellipse cx="160" cy="85" rx="90" ry="72" fill="#fff" stroke="#111" stroke-width="3"/>'
+    + '<path d="M70 60q-14 25 0 50" fill="none" stroke="#2d5bff" stroke-width="5"/>'
+    + '<ellipse cx="92" cy="85" rx="10" ry="30" fill="#9fd4ff" stroke="#111" stroke-width="2.5"/>'
+    + '<path d="M210 30q50 55 0 110" fill="none" stroke="#ff4f3a" stroke-width="6"/>' + '<path d="M248 92l40 10" stroke="#ffd23f" stroke-width="8"/>'
+    + '<path d="M76 66h6M76 104h6" stroke="#111" stroke-width="5"/>'
+    + txt(56, 40, 'córnea', AZ, 12, anc='middle') + txt(92, 132, 'cristalino', tam=12, anc='middle') + txt(232, 22, 'retina', VM, 12, anc='middle')
+    + txt(262, 128, 'nervo óptico', tam=11, anc='middle') + txt(150, 90, 'pupila: abertura', '#777', 10, anc='middle'))

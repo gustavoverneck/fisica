@@ -163,6 +163,24 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 | `potencia.js` | Escada (trabalho × potência) e fluxo de energia com rendimento | `[data-potencia]` com `data-po-*`, blocos `.po-escada` e `.po-fluxo`; modelo em `aulas/1-serie/potencia-rendimento.html` |
 | `cadeia-energia.js` | Cadeia de transformações de cada tipo de usina, passo a passo, com selo renovável e impactos | `[data-cadeia]` com botões `data-u`, `data-cad-*`; modelo em `aulas/1-serie/matriz-energetica.html` |
 | `calendario-cosmico.js` | História do Universo comprimida em um ano, com zoom em 31 de dezembro | `div.cc[data-cc][data-idade]` + JSON `[{"nome","anos","texto"}]` |
+| `fio.js` | Pedra presa a um fio em MCU; corte o fio e veja a saída pela tangente | `[data-fio]`; modelo em `aulas/2-serie/movimento-circular.html` |
+| `kepler.js` | Órbita elíptica com áreas iguais em tempos iguais e tabela T²/a³ | `[data-kepler]`; modelo em `aulas/2-serie/leis-kepler.html` |
+| `canhao.js` | Canhão de Newton: velocidade de lançamento, queda, órbita ou escape | `[data-canhao]`; modelo em `aulas/2-serie/gravitacao-universal.html` |
+| `orbita.js` | Satélite em órbita circular em escala; altitude, velocidade e período | `[data-orbita]` com `data-or-*`; modelo em `aulas/2-serie/satelites.html` |
+| `lua.js` | Fases da Lua (vista de cima e do Brasil) e eclipses (vista de lado, inclinação de 5°) | `[data-lua]` com `data-lu-*`; modelo em `aulas/2-serie/sistema-solar-mares.html` |
+| `mares.js` | Bojos de maré, posição da Lua e do Sol, nível da água numa cidade | `[data-mares]` com `data-ma-*`; mesma aula |
+| `hr.js` | Diagrama H-R: caminho da estrela conforme a massa inicial | `[data-hr]` com `data-hr-m`; modelo em `aulas/2-serie/evolucao-estelar.html` |
+| `nucleo.js` | `[data-fusao]` (temperatura e fusão) e `[data-fissao]` (reação em cadeia e barras de controle) | filhos `data-fu-*` e `data-fi-*`; modelo em `aulas/2-serie/fusao-fissao.html` |
+| `rotacao.js` | Curva de rotação de galáxia: prevista (só matéria visível) × observada | `[data-rotacao]` com `data-ro-*`; modelo em `aulas/2-serie/materia-energia-escura.html` |
+| `expansao.js` | Espaço que se expande, vista a partir da galáxia escolhida; gráfico v × d | `[data-expansao]` com `data-ex-*`; modelo em `aulas/2-serie/modelos-cosmologicos.html` |
+| `corda.js` | Onda numa corda: transversal/longitudinal, f, A, meio, régua de λ, conta marcada | `[data-corda]` com `data-co-*`; modelo em `aulas/2-serie/elementos-ondas.html` |
+| `cuba.js` | Cuba de ondas: difração em fenda e interferência de duas fontes | `[data-cuba]` com `data-cu-*`; modelo em `aulas/2-serie/fenomenos-ondulatorios.html` |
+| `espectro.js` | Espectro eletromagnético com cursor, λ, uso, ionizante ou não, visível ampliado | `[data-espectro]` com `data-es-*`; modelo em `aulas/2-serie/espectro-eletromagnetico.html` |
+| `luzcor.js` | `[data-sombra]` (sombra e penumbra) e `[data-cores]` (luzes RGB sobre objetos) | filhos `data-so-*` e `data-cr-*`; modelo em `aulas/2-serie/luz-sombra-cor.html` |
+| `espelho.js` | Espelho plano de lado: posição da imagem e espelho mínimo para o corpo inteiro | `[data-espelho]` com `data-ep-*`; modelo em `aulas/2-serie/espelhos-planos.html` |
+| `bancada.js` | Banco óptico: espelhos côncavo/convexo e lentes convergente/divergente, raios notáveis, Gauss | `[data-bancada]` com botões `data-bc-tipo`; modelos em `espelhos-esfericos.html` e `lentes-esfericas.html` |
+| `snell.js` | Raio entre dois meios, ângulos, ângulo limite e reflexão total | `[data-snell]` com `data-sn-*`; modelo em `aulas/2-serie/refracao-snell.html` |
+| `olho.js` | Olho com acomodação, miopia, hipermetropia, vista cansada e óculos | `[data-olho]` com `data-ol-*`; modelo em `aulas/2-serie/olho-defeitos-visao.html` |
 
 ### Laboratórios térmicos
 

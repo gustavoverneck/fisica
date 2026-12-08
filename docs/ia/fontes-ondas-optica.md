@@ -61,3 +61,10 @@
 - Contas (rodadas): f = 5, p = 4 → p' = −20, A = 5; f = 20, p = 30 → p' = 60, A = −2; f = −25, p = 50 → p' = −16,7, A = 0,33; V = ±2 di → f = ±0,5 m.
 - Simulação: mesma bancada.js dos espelhos (tipos convergente e divergente).
 - Duração: 1 período (cerca de 52 min).
+
+## O olho humano e os defeitos da visão
+
+- Conteúdo clássico (olho como lente convergente, acomodação, ponto próximo de referência de 25 cm, miopia, hipermetropia, presbiopia, astigmatismo, correção por vergência). Texto sem orientação médica individual; recomenda procurar profissional de saúde ocular.
+- Modelo da simulação: olho reduzido de lente única a 17 mm da retina (≈ 58,8 di relaxado); amplitude de acomodação de 4 di (normal) e 1 di (vista cansada); defeitos de ±2 di; óculos −2, +2 e +3 di. Erro de foco desenhado 8 vezes maior. Conferido por cálculo: cada óculos leva o foco à retina no caso em que deve corrigir.
+- Contas (rodadas): PR 50 cm → −2,0 di; PR 40 cm → −2,5 di; +2,5 di → f = 0,40 m.
+- Duração: 1 período (cerca de 48 min).

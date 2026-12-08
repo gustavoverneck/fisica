@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/olho_defeitos_visao.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). O olho como sistema óptico (córnea e cristalino convergentes, pupila, retina; imagem real e
+invertida), acomodação, ponto remoto e ponto próximo (cerca de 25 cm, valor convencional), miopia, hipermetropia, presbiopia
+e astigmatismo, lentes corretivas e cálculo do grau da miopia (V = −1/PR). Texto sem orientação médica individual.
+EM13CNT205FISc/ES, EM13CNT308 (2ª série · 3º tri, Óptica). Fecha a unidade. Pré-requisito: Lentes esféricas.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O olho humano e os defeitos da visão · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=63">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Óptica</p>
+  <h1>O olho humano e<br>os defeitos da visão</h1>
+  <p class="lead">Por que o míope vê bem de perto?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT205FISc/ES · EM13CNT308</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Quem tem miopia, sem óculos, enxerga bem…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Estudante no fundo da sala apertando os olhos para ler o quadro, com o celular nítido na mão"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M150 24h136v70H150z" fill="#3a6b3f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M162 44h60M162 60h90M162 76h40" stroke="#fff" stroke-width="5" opacity=".45" stroke-linecap="round"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M24 128h96v10H24z" fill="#8d5524" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M67.32 126.12 L62.64 158.88 l-6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M67.32 126.12 L62.64 158.88 l-6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M76.68 126.12 L81.36 158.88 l6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M76.68 126.12 L81.36 158.88 l6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M54.84 129.24 C51.72 101.16000000000001 61.08 87.12 72 87.12 C84.48 87.12 92.28 101.16000000000001 89.16 129.24Z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M59.519999999999996 94.92 Q44.699999999999996 108.96000000000001 39.239999999999995 118.32000000000001" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M59.519999999999996 94.92 Q44.699999999999996 108.96000000000001 39.239999999999995 118.32000000000001" fill="none" stroke="#8d5524" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.48 94.92 Q100.86000000000001 87.432 107.88000000000001 82.44" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.48 94.92 Q100.86000000000001 87.432 107.88000000000001 82.44" fill="none" stroke="#8d5524" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="76.2" r="9.36" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="64.512" cy="69.648" r="6.7" fill="#111"/><circle cx="72.0" cy="65.904" r="6.7" fill="#111"/><circle cx="79.488" cy="69.648" r="6.7" fill="#111"/><path d="M100 104h12v20h-12z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="225" y="120" font-size="22" font-weight="800" fill="#111" text-anchor="middle">?</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> de longe.</button>
+    <button class="opt" data-correct><b>B</b> de perto.</button>
+    <button class="opt"><b>C</b> de longe e de perto.</button>
+    <button class="opt"><b>D</b> nem de longe nem de perto.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: o olho">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O olho é uma câmera</h2>
+  <div class="cols">
+   <div>
+    <p>A <mark>córnea</mark> e o <mark>cristalino</mark> formam uma lente convergente que projeta na <mark>retina</mark> uma imagem real, menor e invertida. O cérebro a desvira.</p>
+    <ul class="points">
+     <li class="frag">A <strong>pupila</strong> controla a entrada de luz, como o diafragma da câmera.</li>
+     <li class="frag"><strong>Acomodação</strong>: músculos mudam a curvatura do cristalino para focar perto ou longe.</li>
+     <li class="frag">Olho normal: ponto remoto no infinito; ponto próximo a cerca de 25 cm (valor de referência para adultos jovens).</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 330 170" role="img" aria-label="Partes do olho: córnea, pupila, cristalino, retina e nervo óptico; a imagem na retina é invertida"><ellipse cx="160" cy="85" rx="90" ry="72" fill="#fff" stroke="#111" stroke-width="3"/><path d="M70 60q-14 25 0 50" fill="none" stroke="#2d5bff" stroke-width="5"/><ellipse cx="92" cy="85" rx="10" ry="30" fill="#9fd4ff" stroke="#111" stroke-width="2.5"/><path d="M210 30q50 55 0 110" fill="none" stroke="#ff4f3a" stroke-width="6"/><path d="M248 92l40 10" stroke="#ffd23f" stroke-width="8"/><path d="M76 66h6M76 104h6" stroke="#111" stroke-width="5"/><text x="56" y="40" font-size="12" font-weight="800" fill="#2d5bff" text-anchor="middle">córnea</text><text x="92" y="132" font-size="12" font-weight="800" fill="#111" text-anchor="middle">cristalino</text><text x="232" y="22" font-size="12" font-weight="800" fill="#ff4f3a" text-anchor="middle">retina</text><text x="262" y="128" font-size="11" font-weight="800" fill="#111" text-anchor="middle">nervo óptico</text><text x="150" y="90" font-size="10" font-weight="800" fill="#777" text-anchor="middle">pupila: abertura</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: olho e defeitos da visão">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Dentro do olho</h2>
+  <div class="sim-ep" data-olho>
+   <canvas class="card cena" style="height:clamp(250px,52vh,400px)" data-ol-cena aria-label="Olho visto de lado com cristalino, retina e raios de luz"></canvas>
+   <div>
+    <div class="btns"><button class="btn" data-ol-tipo="normal">Normal</button><button class="btn" data-ol-tipo="miope">Míope</button><button class="btn" data-ol-tipo="hiper">Hipermétrope</button><button class="btn" data-ol-tipo="presbi">Vista cansada</button></div>
+    <div class="btns"><button class="btn" data-ol-dist="6">Objeto longe</button><button class="btn" data-ol-dist="0.25">Objeto perto</button><button class="btn" data-ol-oculos>Pôr os óculos</button></div>
+    <p class="pista-leitura" data-ol-leitura></p>
+    <p class="hint">Modelo simplificado, fora de escala, com o erro de foco exagerado. O cristalino engorda quando o olho acomoda.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Tabela: defeitos da visão">
+ <div class="inner">
+  <p class="kicker">Os defeitos</p>
+  <h2>Defeitos da visão e como corrigir</h2>
+  <table class="compare" style="font-size:.78em">
+ <thead><tr><th>Defeito</th><th>O que acontece</th><th>Vê mal</th><th>Correção</th></tr></thead>
+ <tbody><tr><td><strong>Miopia</strong></td><td>olho converge demais (ou é mais longo): foco antes da retina</td><td>de longe</td><td>lente divergente (−)</td></tr>
+ <tr><td><strong>Hipermetropia</strong></td><td>olho converge de menos (ou é mais curto): foco depois da retina</td><td>de perto</td><td>lente convergente (+)</td></tr>
+ <tr><td><strong>Presbiopia</strong> (vista cansada)</td><td>com a idade, o cristalino perde a capacidade de acomodar</td><td>de perto</td><td>lente convergente para ler</td></tr>
+ <tr><td><strong>Astigmatismo</strong></td><td>córnea com curvaturas diferentes: imagem distorcida</td><td>de longe e de perto</td><td>lente cilíndrica</td></tr></tbody></table>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: grau da miopia">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>O grau da miopia</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma pessoa míope só enxerga nitidamente até 50 cm (seu ponto remoto). Qual lente ela deve usar?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Objetivo:</strong> a lente deve formar, de um objeto no infinito, uma imagem virtual a 50 cm</div></li>
+    <li class="frag card"><div><strong>Foco:</strong> então \(f = -50\) cm \(= -0{,}50\) m (lente divergente)</div></li>
+    <li class="frag card"><div><strong>Vergência:</strong> \(V = 1/f = 1/(-0{,}50) = -2{,}0\) di</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> óculos de <strong>−2 graus</strong>.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: cuidados">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Cuidados com a visão</h2>
+  <div class="cols">
+   <div>
+    <p>Alguns fatos para levar para casa:</p>
+    <ul class="points">
+     <li class="frag">Óculos não "fortalecem" nem "enfraquecem" o olho: só desviam a luz para a imagem cair na retina.</li>
+     <li class="frag">Dificuldade para ler o quadro, dor de cabeça ou olhos apertados merecem consulta com profissional de saúde ocular.</li>
+     <li class="frag">A receita mostra o grau em dioptrias: negativo para miopia, positivo para hipermetropia e presbiopia.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Usar óculos deixa o olho "preguiçoso" ou o fortalece.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A lente só muda o caminho da luz. Não treina nem enfraquece o olho.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Míope enxerga mal de perto.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O míope enxerga <strong>bem de perto</strong> e mal de longe: o olho dele converge demais.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Receita</h2>
+  <p>Uma receita indica +1,5 di para leitura em uma pessoa de 50 anos. O mais provável é:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> miopia, com lente divergente.</button>
+    <button class="opt" data-correct><b>B</b> presbiopia, com lente convergente.</button>
+    <button class="opt"><b>C</b> astigmatismo, com lente divergente.</button>
+    <button class="opt"><b>D</b> visão normal.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Vergência positiva = lente convergente. Para leitura numa pessoa mais velha, é típico da presbiopia (vista cansada).</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O míope vê bem de perto</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> O olho míope converge demais: a luz que vem de longe foca antes da retina. Objetos perto mandam raios mais abertos, que o olho consegue focar.</p>
+    <p class="frag">A lente divergente "abre" um pouco os raios de longe, e o foco volta para a retina.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Estudante no fundo da sala apertando os olhos para ler o quadro, com o celular nítido na mão"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M150 24h136v70H150z" fill="#3a6b3f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M162 44h60M162 60h90M162 76h40" stroke="#fff" stroke-width="5" opacity=".45" stroke-linecap="round"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M24 128h96v10H24z" fill="#8d5524" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M67.32 126.12 L62.64 158.88 l-6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M67.32 126.12 L62.64 158.88 l-6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M76.68 126.12 L81.36 158.88 l6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M76.68 126.12 L81.36 158.88 l6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M54.84 129.24 C51.72 101.16000000000001 61.08 87.12 72 87.12 C84.48 87.12 92.28 101.16000000000001 89.16 129.24Z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M59.519999999999996 94.92 Q44.699999999999996 108.96000000000001 39.239999999999995 118.32000000000001" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M59.519999999999996 94.92 Q44.699999999999996 108.96000000000001 39.239999999999995 118.32000000000001" fill="none" stroke="#8d5524" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.48 94.92 Q100.86000000000001 87.432 107.88000000000001 82.44" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.48 94.92 Q100.86000000000001 87.432 107.88000000000001 82.44" fill="none" stroke="#8d5524" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><circle cx="72" cy="76.2" r="9.36" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="64.512" cy="69.648" r="6.7" fill="#111"/><circle cx="72.0" cy="65.904" r="6.7" fill="#111"/><circle cx="79.488" cy="69.648" r="6.7" fill="#111"/><path d="M100 104h12v20h-12z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="225" y="120" font-size="22" font-weight="800" fill="#111" text-anchor="middle">?</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Olho</h3><p>Lente convergente: imagem real e invertida na retina.</p></div>
+   <div class="card"><h3>Acomodação</h3><p>O cristalino muda para focar perto e longe.</p></div>
+   <div class="card"><h3>Defeitos</h3><p>Miopia (−), hipermetropia (+), presbiopia (+ para ler), astigmatismo (cilíndrica).</p></div>
+   <div class="card"><h3>Grau</h3><p>V = 1/f; míope: V = −1/PR.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · O olho humano e os defeitos da visão</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=63"></script>
+<script src="../../assets/js/sims/olho.js?v=63"></script>
+</body>
+</html>

@@ -240,7 +240,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/lentes-esfericas-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/lentes-esfericas-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/lentes-esfericas-quadro.pdf" } ] },
-     { titulo: "O olho humano e os defeitos da visão", ref: "Vol. 2, cap. 15" } ]}
+     { titulo: "O olho humano e os defeitos da visão", ref: "Vol. 2, cap. 15", aula: "aulas/2-serie/olho-defeitos-visao.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/olho-defeitos-visao-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/olho-defeitos-visao-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/olho-defeitos-visao-quadro.pdf" } ] } ]}
  ]},
  { serie: "3ª série", id: "3", unidades: [
    { titulo: "Acústica", tri: "1º tri", topicos: [
