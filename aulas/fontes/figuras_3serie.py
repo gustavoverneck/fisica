@@ -164,3 +164,13 @@ FIG['conta_luz'] = svg('0 0 300 190', 'Pessoa lendo a conta de luz, com o consum
     + forma('M160 100h90v30h-90z', AM) + txt(205, 121, '180 kWh', tam=16, anc='middle') + '<path d="M162 146h50" stroke="#bbb" stroke-width="5" stroke-linecap="round"/>'
     + '<path d="M2 166H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/>'
     + pessoa(90, 168, PELES[2], AZ, '#555', 'curto', esc=.8, braco_d=(56, -40)))
+
+FIG['casa_lampadas'] = svg('0 0 300 190', 'Casa vista em corte com três cômodos: duas lâmpadas acesas e uma queimada',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + forma('M40 60L150 14L260 60z', VM) + forma('M50 60h200v110H50z', '#fff3c4')
+    + '<path d="M116 60v110M184 60v110" stroke="#111" stroke-width="3"/>'
+    + ''.join(f'<path d="M{x} 60v14" stroke="#111" stroke-width="2"/><circle cx="{x}" cy="82" r="9" fill="{c}" stroke="#111" stroke-width="2.5"/>' for x, c in [(83, AM), (150, '#999'), (217, AM)])
+    + ''.join(seta(x + 12 * math.cos(a), 82 + 12 * math.sin(a), x + 22 * math.cos(a), 82 + 22 * math.sin(a), '#ff9f43', 2) for x in (83, 217) for a in (0.5, 1.6, 2.6))
+    + '<path d="M144 76l12 12M156 76l-12 12" stroke="#ff4f3a" stroke-width="3"/>'
+    + '<path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a"/>'
+    + pessoa(150, 170, PELES[1], AZ, '#555', 'curto', esc=.55, braco_d=(16, -24)))

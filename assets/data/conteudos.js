@@ -289,7 +289,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/potencia-energia-eletrica-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/potencia-energia-eletrica-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/potencia-energia-eletrica-quadro.pdf" } ] },
-     { titulo: "Circuitos em série, paralelo e misto", ref: "Vol. 3, cap. 7" },
+     { titulo: "Circuitos em série, paralelo e misto", ref: "Vol. 3, cap. 7", aula: "aulas/3-serie/circuitos-serie-paralelo.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/circuitos-serie-paralelo-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/circuitos-serie-paralelo-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/circuitos-serie-paralelo-quadro.pdf" } ] },
      { titulo: "Pilhas, baterias e geradores elétricos", ref: "Vol. 3, cap. 9" },
      { titulo: "Matriz energética do ES e do Brasil" } ]},
    { titulo: "Magnetismo", tri: "3º tri", topicos: [

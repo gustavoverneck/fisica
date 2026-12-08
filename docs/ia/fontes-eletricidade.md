@@ -59,3 +59,9 @@
 - Etiqueta Nacional de Conservação de Energia (Inmetro) e selo Procel: descritos de forma geral.
 - Contas (rodadas): 41,25 kWh; 25 A; 43,3 A; 1,5 kWh; 88 kWh; R$ 70,40; 76,5 kWh.
 - Duração: 1 período (cerca de 47 min).
+
+## Circuitos em série, paralelo e misto
+
+- Conteúdo clássico de associação de resistores. Simulação com lâmpadas tratadas como resistores ôhmicos de 10 Ω (simplificação declarada).
+- Contas (rodadas): Rp = 2 Ω; i = 2,0 A; 8 V e 4 V; 0,67 e 1,33 A; 10 Ω; 4 Ω e 1,5 A; 1,2 A e 3,6 A.
+- Duração: 1 período (cerca de 48 min).

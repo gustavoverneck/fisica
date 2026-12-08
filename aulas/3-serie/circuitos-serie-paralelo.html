@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/circuitos_serie_paralelo.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). Associação em série (mesma corrente, tensões se somam, Req = ΣR), em paralelo (mesma tensão,
+correntes se somam, 1/Req = Σ1/R), mista; lâmpada queimada em cada caso; instalação de casa em paralelo, sobrecarga em benjamins,
+curto-circuito e disjuntor. EM13CNT103FIS/ES, EM13CNT107 (3ª série · 2º tri). Pré-requisitos: Lei de Ohm e Potência elétrica.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circuitos em série, paralelo e misto · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=72">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrodinâmica</p>
+  <h1>Circuitos em série,<br>paralelo e misto</h1>
+  <p class="lead">Por que as lâmpadas de casa não apagam juntas?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES · EM13CNT107</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Em casa, quando uma lâmpada queima, as outras continuam acesas. Elas estão ligadas…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Casa vista em corte com três cômodos: duas lâmpadas acesas e uma queimada"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M40 60L150 14L260 60z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M50 60h200v110H50z" fill="#fff3c4" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M116 60v110M184 60v110" stroke="#111" stroke-width="3"/><path d="M83 60v14" stroke="#111" stroke-width="2"/><circle cx="83" cy="82" r="9" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><path d="M150 60v14" stroke="#111" stroke-width="2"/><circle cx="150" cy="82" r="9" fill="#999" stroke="#111" stroke-width="2.5"/><path d="M217 60v14" stroke="#111" stroke-width="2"/><circle cx="217" cy="82" r="9" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><path d="M93.5 87.8L97.4 89.9" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M102.3 92.5L98.9 87.2L95.9 92.6z" fill="#ff9f43"/><path d="M82.6 94.0L82.5 98.4" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M82.4 104.0L85.6 98.5L79.4 98.3z" fill="#ff9f43"/><path d="M72.7 88.2L68.9 90.5" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M64.1 93.3L70.5 93.1L67.4 87.8z" fill="#ff9f43"/><path d="M227.5 87.8L231.4 89.9" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M236.3 92.5L232.9 87.2L229.9 92.6z" fill="#ff9f43"/><path d="M216.6 94.0L216.5 98.4" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M216.4 104.0L219.6 98.5L213.4 98.3z" fill="#ff9f43"/><path d="M206.7 88.2L202.9 90.5" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M198.1 93.3L204.5 93.1L201.4 87.8z" fill="#ff9f43"/><path d="M144 76l12 12M156 76l-12 12" stroke="#ff4f3a" stroke-width="3"/><path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a"/><path d="M146.7 144.7 L143.4 167.8 l-4.4 0" fill="none" stroke="#111" stroke-width="14.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M146.7 144.7 L143.4 167.8 l-4.4 0" fill="none" stroke="#555" stroke-width="7.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M153.3 144.7 L156.6 167.8 l4.4 0" fill="none" stroke="#111" stroke-width="14.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M153.3 144.7 L156.6 167.8 l4.4 0" fill="none" stroke="#555" stroke-width="7.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M137.9 146.89999999999998 C135.7 127.1 142.3 117.19999999999999 150 117.19999999999999 C158.8 117.19999999999999 164.3 127.1 162.1 146.89999999999998Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M141.2 122.69999999999999 Q130.74999999999997 132.6 126.89999999999999 139.2" fill="none" stroke="#111" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M141.2 122.69999999999999 Q130.74999999999997 132.6 126.89999999999999 139.2" fill="none" stroke="#e0ac69" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M158.8 122.69999999999999 Q166.50000000000003 114.77999999999999 167.60000000000002 109.49999999999999" fill="none" stroke="#111" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M158.8 122.69999999999999 Q166.50000000000003 114.77999999999999 167.60000000000002 109.49999999999999" fill="none" stroke="#e0ac69" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="109.49999999999999" r="6.6000000000000005" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><path d="M143.4 108.49999999999999 q0 -8.580000000000002 6.6000000000000005 -8.580000000000002 q6.6000000000000005 0 6.6000000000000005 8.580000000000002 q-2.6400000000000006 -3.96 -6.6000000000000005 -3.96 q-3.96 0 -6.6000000000000005 3.96z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> em série.</button>
+    <button class="opt" data-correct><b>B</b> em paralelo.</button>
+    <button class="opt"><b>C</b> sem fios.</button>
+    <button class="opt"><b>D</b> só ao disjuntor.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: série">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Associação em série</h2>
+  <div class="cols">
+   <div>
+    <p>Os componentes ficam um depois do outro, num <mark>único caminho</mark>.</p>
+    <ul class="points">
+     <li class="frag">A <strong>mesma corrente</strong> passa por todos.</li>
+     <li class="frag">A tensão da fonte se <strong>divide</strong> entre eles: \(U = U_1 + U_2 + \dots\)</li>
+     <li class="frag">Se um componente queima (abre), o circuito todo para.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Resistência equivalente em série</p>
+     <div class="formula">\(R_{eq} = R_1 + R_2 + \dots\)</div>
+     <dl class="legend"><div><dt>\(R_{eq}\)</dt><dd>maior que cada uma</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: paralelo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Associação em paralelo</h2>
+  <div class="cols">
+   <div>
+    <p>Os componentes ficam lado a lado, cada um num <mark>caminho próprio</mark> entre os mesmos dois pontos.</p>
+    <ul class="points">
+     <li class="frag">Todos ficam com a <strong>mesma tensão</strong>.</li>
+     <li class="frag">A corrente total se <strong>divide</strong> entre os ramos: \(i = i_1 + i_2 + \dots\)</li>
+     <li class="frag">Se um ramo abre, os outros continuam funcionando.</li>
+     <li class="frag">Dois resistores: \(R_{eq} = \dfrac{R_1 R_2}{R_1 + R_2}\) (produto pela soma).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Resistência equivalente em paralelo</p>
+     <div class="formula">\(\dfrac{1}{R_{eq}} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dots\)</div>
+     <dl class="legend"><div><dt>\(R_{eq}\)</dt><dd>menor que a menor delas</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: circuitos">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Três lâmpadas</h2>
+  <div class="sim-ep" data-circuito>
+   <canvas class="card cena" style="height:clamp(250px,54vh,420px);touch-action:none" data-ci-cena aria-label="Circuito com bateria e três lâmpadas em série, paralelo ou misto"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-ci-tipo="serie">Série</button><button class="btn" data-ci-tipo="paralelo">Paralelo</button><button class="btn" data-ci-tipo="misto">Misto</button></div>
+    <div class="ctrl"><label>Tensão da bateria <output data-ci-o-u></output></label><input type="range" min="3" max="12" step="3" value="12" data-ci-u></div>
+    <p class="pista-leitura" data-ci-leitura></p>
+    <p class="hint">Lâmpadas iguais, tratadas como resistores de 10 Ω. O brilho mostra a potência.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: circuito misto">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Circuito misto</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um resistor de 4 Ω está em série com um par em paralelo de 6 Ω e 3 Ω. A bateria tem 12 V. Encontre as correntes.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Paralelo:</strong> \(R_p = \dfrac{6\cdot3}{6+3} = 2\ \Omega\)</div></li>
+    <li class="frag card"><div><strong>Total:</strong> \(R_{eq} = 4 + 2 = 6\ \Omega\); \(i = 12/6 = 2{,}0\) A</div></li>
+    <li class="frag card"><div><strong>Tensões:</strong> no de 4 Ω: \(4\cdot2 = 8\) V; no paralelo: \(2\cdot2 = 4\) V</div></li>
+    <li class="frag card final"><div><strong>Ramos:</strong> \(i_6 = 4/6 \approx 0{,}67\) A; \(i_3 = 4/3 \approx 1{,}33\) A (soma: 2,0 A).</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: instalação de casa">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Na sua casa</h2>
+  <div class="cols">
+   <div>
+    <p>As tomadas e lâmpadas de uma casa estão em <mark>paralelo</mark>: cada aparelho recebe a tensão da rede e funciona sozinho.</p>
+    <ul class="points">
+     <li class="frag">Cada aparelho ligado acrescenta um ramo: a <strong>corrente total</strong> aumenta.</li>
+     <li class="frag">Muitos aparelhos num benjamim ("T") podem passar do limite da tomada e dos fios: sobrecarga e aquecimento.</li>
+     <li class="frag"><strong>Curto-circuito</strong>: caminho de resistência quase nula; a corrente dispara. O disjuntor desliga.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Em série, a primeira lâmpada brilha mais, porque a corrente "chega" nela antes.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A corrente é a mesma em todo o caminho: lâmpadas iguais em série brilham igual.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Ligar mais aparelhos em paralelo diminui a corrente total.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Cada ramo novo é mais um caminho: a resistência equivalente cai e a corrente total <strong>aumenta</strong>.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Três em paralelo</h2>
+  <p>Três resistores de 30 Ω são ligados em paralelo. A resistência equivalente é:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 90 Ω</button>
+    <button class="opt"><b>B</b> 30 Ω</button>
+    <button class="opt" data-correct><b>C</b> 10 Ω</button>
+    <button class="opt"><b>D</b> 3 Ω</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> Iguais em paralelo: R/n = 30/3 = 10 Ω.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Ligação em paralelo</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Em paralelo, cada lâmpada tem seu próprio caminho até a rede. Se uma queima, os outros caminhos continuam fechados.</p>
+    <p class="frag">Pisca-piscas antigos eram em série: uma lâmpada queimada apagava o fio inteiro.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Casa vista em corte com três cômodos: duas lâmpadas acesas e uma queimada"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M40 60L150 14L260 60z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M50 60h200v110H50z" fill="#fff3c4" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M116 60v110M184 60v110" stroke="#111" stroke-width="3"/><path d="M83 60v14" stroke="#111" stroke-width="2"/><circle cx="83" cy="82" r="9" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><path d="M150 60v14" stroke="#111" stroke-width="2"/><circle cx="150" cy="82" r="9" fill="#999" stroke="#111" stroke-width="2.5"/><path d="M217 60v14" stroke="#111" stroke-width="2"/><circle cx="217" cy="82" r="9" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><path d="M93.5 87.8L97.4 89.9" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M102.3 92.5L98.9 87.2L95.9 92.6z" fill="#ff9f43"/><path d="M82.6 94.0L82.5 98.4" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M82.4 104.0L85.6 98.5L79.4 98.3z" fill="#ff9f43"/><path d="M72.7 88.2L68.9 90.5" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M64.1 93.3L70.5 93.1L67.4 87.8z" fill="#ff9f43"/><path d="M227.5 87.8L231.4 89.9" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M236.3 92.5L232.9 87.2L229.9 92.6z" fill="#ff9f43"/><path d="M216.6 94.0L216.5 98.4" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M216.4 104.0L219.6 98.5L213.4 98.3z" fill="#ff9f43"/><path d="M206.7 88.2L202.9 90.5" stroke="#ff9f43" stroke-width="2" fill="none"/><path d="M198.1 93.3L204.5 93.1L201.4 87.8z" fill="#ff9f43"/><path d="M144 76l12 12M156 76l-12 12" stroke="#ff4f3a" stroke-width="3"/><path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a"/><path d="M146.7 144.7 L143.4 167.8 l-4.4 0" fill="none" stroke="#111" stroke-width="14.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M146.7 144.7 L143.4 167.8 l-4.4 0" fill="none" stroke="#555" stroke-width="7.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M153.3 144.7 L156.6 167.8 l4.4 0" fill="none" stroke="#111" stroke-width="14.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M153.3 144.7 L156.6 167.8 l4.4 0" fill="none" stroke="#555" stroke-width="7.15" stroke-linecap="round" stroke-linejoin="round"/><path d="M137.9 146.89999999999998 C135.7 127.1 142.3 117.19999999999999 150 117.19999999999999 C158.8 117.19999999999999 164.3 127.1 162.1 146.89999999999998Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M141.2 122.69999999999999 Q130.74999999999997 132.6 126.89999999999999 139.2" fill="none" stroke="#111" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M141.2 122.69999999999999 Q130.74999999999997 132.6 126.89999999999999 139.2" fill="none" stroke="#e0ac69" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M158.8 122.69999999999999 Q166.50000000000003 114.77999999999999 167.60000000000002 109.49999999999999" fill="none" stroke="#111" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M158.8 122.69999999999999 Q166.50000000000003 114.77999999999999 167.60000000000002 109.49999999999999" fill="none" stroke="#e0ac69" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="109.49999999999999" r="6.6000000000000005" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><path d="M143.4 108.49999999999999 q0 -8.580000000000002 6.6000000000000005 -8.580000000000002 q6.6000000000000005 0 6.6000000000000005 8.580000000000002 q-2.6400000000000006 -3.96 -6.6000000000000005 -3.96 q-3.96 0 -6.6000000000000005 3.96z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Série</h3><p>Mesma corrente; tensões somam; Req = ΣR.</p></div>
+   <div class="card"><h3>Paralelo</h3><p>Mesma tensão; correntes somam; 1/Req = Σ1/R.</p></div>
+   <div class="card"><h3>Misto</h3><p>Resolva por partes: primeiro o paralelo.</p></div>
+   <div class="card"><h3>Casa</h3><p>Paralelo; cuidado com sobrecarga e curto.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Circuitos em série, paralelo e misto</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=72"></script>
+<script src="../../assets/js/sims/circuito.js?v=72"></script>
+</body>
+</html>
