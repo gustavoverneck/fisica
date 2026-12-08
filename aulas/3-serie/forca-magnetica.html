@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/forca_magnetica.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). Força magnética sobre carga em movimento (F = |q|vB sen θ, perpendicular a v e a B; regra da mão
+direita espalmada), carga parada ou paralela ao campo não sofre força, movimento circular (r = mv/|q|B), força sobre fio com corrente
+(F = BiL sen θ), motor elétrico e alto-falante. EM13CNT103FIS/ES, EM13CNT107 (3ª série · 3º tri). Pré-requisito: Campo de correntes.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Força magnética · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=77">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Magnetismo</p>
+  <h1>Força<br>magnética</h1>
+  <p class="lead">Do alto-falante ao motor elétrico.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES · EM13CNT107</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma carga parada entre os polos de um ímã forte sente força magnética?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Caixa de som aberta mostrando o ímã, a bobina e o cone que vibra"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/><path d="M60 50h80l40-30v150l-40-30H60z" fill="#ddd" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 70h50v50H60z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="85" y="100" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">ímã</text><path d="M112 72v46" stroke="#c68642" stroke-width="4"/><path d="M118 72v46" stroke="#c68642" stroke-width="4"/><path d="M124 72v46" stroke="#c68642" stroke-width="4"/><path d="M130 72v46" stroke="#c68642" stroke-width="4"/><path d="M200 60q12 35 0 70" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M218 60q12 35 0 70" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M236 60q12 35 0 70" fill="none" stroke="#2d5bff" stroke-width="3"/><text x="150" y="180" font-size="11" font-weight="800" fill="#111" text-anchor="middle">corrente na bobina + ímã = força que vibra o cone</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Sim, para o polo norte.</button>
+    <button class="opt"><b>B</b> Sim, para o polo sul.</button>
+    <button class="opt" data-correct><b>C</b> Não: só cargas em movimento sentem.</button>
+    <button class="opt"><b>D</b> Sim, ela é repelida pelos dois.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: força na carga">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Força sobre uma carga em movimento</h2>
+  <div class="cols">
+   <div>
+    <p>Uma carga que se move num campo magnético sofre uma força <mark>perpendicular</mark> à velocidade e ao campo.</p>
+    <ul class="points">
+     <li class="frag">Carga parada ou paralela ao campo: força zero.</li>
+     <li class="frag"><strong>Mão direita espalmada</strong>: polegar = velocidade, dedos = campo, palma = força (carga +). Carga −: sentido oposto.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Força magnética na carga</p>
+     <div class="formula">\(F = |q|\,v\,B\,\text{sen}\,\theta\)</div>
+     <dl class="legend"><div><dt>\(\theta\)</dt><dd>ângulo entre v e B</dd></div><div><dt>\(B\)</dt><dd>tesla (T)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: força magnética">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Carga no campo magnético</h2>
+  <div class="sim-ep" data-forcamag>
+   <canvas class="card cena" style="height:clamp(250px,52vh,410px)" data-fm-cena aria-label="Carga entrando num campo magnético e fazendo uma curva"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-fm-q="1">Carga +</button><button class="btn" data-fm-q="-1">Carga −</button><button class="btn" data-fm-b>Inverter campo</button><button class="btn" data-fm-lanca>Lançar a carga</button></div>
+    <div class="ctrl"><label>Velocidade: <output data-fm-o-v></output></label><input type="range" min="0" max="6" step="1" value="3" data-fm-v></div>
+    <div class="ctrl"><label>Campo: <output data-fm-o-bb></output></label><input type="range" min="0" max="5" step="1" value="2" data-fm-bb></div>
+    <p class="pista-leitura" data-fm-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: movimento circular">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Movimento circular</h2>
+  <div class="cols">
+   <div>
+    <p>Como a força é sempre perpendicular à velocidade, ela não muda a rapidez, só a direção: a carga faz um <mark>círculo</mark>.</p>
+    <ul class="points">
+     <li class="frag">A força magnética faz o papel de força centrípeta: \(|q|vB = mv^2/r\).</li>
+     <li class="frag">Raio: \(r = \dfrac{mv}{|q|B}\): mais rápido, círculo maior; campo mais forte, círculo menor.</li>
+     <li class="frag">É assim que o campo da Terra desvia partículas do Sol e que aceleradores de partículas guiam feixes.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: força magnética">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Próton e fio</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>(a) Um próton (\(m = 1{,}67\times10^{-27}\) kg) entra a \(1{,}0\times10^6\) m/s, perpendicular a um campo de 0,10 T. Calcule F e r. (b) Um fio de 20 cm com 2,0 A, perpendicular a um campo de 0,50 T: qual a força?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>(a) Força:</strong> \(F = 1{,}6\times10^{-19}\cdot10^6\cdot0{,}10 = 1{,}6\times10^{-14}\) N</div></li>
+    <li class="frag card"><div><strong>(a) Raio:</strong> \(r = \dfrac{1{,}67\times10^{-27}\cdot10^6}{1{,}6\times10^{-19}\cdot0{,}10} \approx 0{,}10\) m</div></li>
+    <li class="frag card"><div><strong>(b) Fio:</strong> \(F = B\,i\,L = 0{,}50\cdot2{,}0\cdot0{,}20 = 0{,}20\) N</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> num fio, muitas cargas somam suas forças: a força aparece no fio inteiro.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: motor e alto-falante">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Força sobre fios: motores e alto-falantes</h2>
+  <div class="cols">
+   <div>
+    <p>Num fio com corrente dentro de um campo magnético, a força é \(F = B\,i\,L\,\text{sen}\,\theta\).</p>
+    <ul class="points">
+     <li class="frag"><strong>Motor elétrico</strong>: uma espira com corrente entre ímãs sofre forças opostas nos dois lados e gira.</li>
+     <li class="frag"><strong>Alto-falante</strong>: a corrente do som varia na bobina presa ao cone; a força muda junto e o cone vibra.</li>
+     <li class="frag">Liquidificadores, ventiladores, carros elétricos e discos rígidos usam essa força.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A força magnética aponta na direção do campo, como a elétrica.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela é <strong>perpendicular</strong> ao campo e à velocidade.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Um ímã atrai qualquer carga elétrica.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Carga parada não sente força magnética. Só cargas em movimento (correntes) sentem.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Paralelo ao campo</h2>
+  <p>Um elétron se move exatamente na mesma direção das linhas de um campo magnético uniforme. A força magnética sobre ele é:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> máxima.</button>
+    <button class="opt" data-correct><b>B</b> zero.</button>
+    <button class="opt"><b>C</b> metade da máxima.</button>
+    <button class="opt"><b>D</b> para trás.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> F = |q|vB sen θ com θ = 0°: sen 0° = 0.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Carga parada: sem força magnética</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> A força magnética depende da velocidade: com \(v = 0\), \(F = 0\). Só se a carga se mover (atravessando as linhas de campo) aparece a força.</p>
+    <p class="frag">É por isso que o alto-falante só funciona com corrente: são as cargas em movimento na bobina que sentem a força.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Caixa de som aberta mostrando o ímã, a bobina e o cone que vibra"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/><path d="M60 50h80l40-30v150l-40-30H60z" fill="#ddd" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 70h50v50H60z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="85" y="100" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">ímã</text><path d="M112 72v46" stroke="#c68642" stroke-width="4"/><path d="M118 72v46" stroke="#c68642" stroke-width="4"/><path d="M124 72v46" stroke="#c68642" stroke-width="4"/><path d="M130 72v46" stroke="#c68642" stroke-width="4"/><path d="M200 60q12 35 0 70" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M218 60q12 35 0 70" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M236 60q12 35 0 70" fill="none" stroke="#2d5bff" stroke-width="3"/><text x="150" y="180" font-size="11" font-weight="800" fill="#111" text-anchor="middle">corrente na bobina + ímã = força que vibra o cone</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Carga</h3><p>F = |q|vB sen θ; perpendicular a v e B.</p></div>
+   <div class="card"><h3>Sem força</h3><p>Carga parada ou paralela ao campo.</p></div>
+   <div class="card"><h3>Círculo</h3><p>r = mv/(|q|B).</p></div>
+   <div class="card"><h3>Fio</h3><p>F = BiL sen θ: motores e alto-falantes.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Força magnética</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=77"></script>
+<script src="../../assets/js/sims/forcamag.js?v=77"></script>
+</body>
+</html>

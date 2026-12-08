@@ -216,3 +216,10 @@ FIG['eletroima'] = svg('0 0 300 190', 'Guindaste de ferro-velho com eletroímã 
     + forma('M170 90h52v18h-52z', '#555') + ''.join(f'<path d="M{174+8*k} 90v18" stroke="#c68642" stroke-width="3"/>' for k in range(6))
     + forma('M176 112l10 8l-6 10l12-2l8 8l4-10l10 2l-4-12z', '#999') + forma('M60 160l20-14l24 6l10 8z', '#999') + forma('M230 160l10-18l26 4l8 14z', '#999')
     + pessoa(130, 162, PELES[2], VM, AZ, 'bone', esc=.7, braco_d=(28, -30)))
+
+FIG['alto_falante'] = svg('0 0 300 190', 'Caixa de som aberta mostrando o ímã, a bobina e o cone que vibra',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/>'
+    + forma('M60 50h80l40-30v150l-40-30H60z', '#ddd') + forma('M60 70h50v50H60z', VM) + txt(85, 100, 'ímã', '#fff', 12, anc='middle')
+    + ''.join(f'<path d="M{112+6*k} 72v46" stroke="#c68642" stroke-width="4"/>' for k in range(4))
+    + ''.join(f'<path d="M{200+18*k} 60q12 35 0 70" fill="none" stroke="{AZ}" stroke-width="3"/>' for k in range(3))
+    + txt(150, 180, 'corrente na bobina + ímã = força que vibra o cone', tam=11, anc='middle'))

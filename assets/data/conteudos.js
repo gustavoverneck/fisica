@@ -310,7 +310,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/campo-magnetico-correntes-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/campo-magnetico-correntes-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/campo-magnetico-correntes-quadro.pdf" } ] },
-     { titulo: "Força magnética", ref: "Vol. 3, cap. 14" },
+     { titulo: "Força magnética", ref: "Vol. 3, cap. 14", aula: "aulas/3-serie/forca-magnetica.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/forca-magnetica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/forca-magnetica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/forca-magnetica-quadro.pdf" } ] },
      { titulo: "Indução eletromagnética e Lei de Lenz", ref: "Vol. 3, cap. 15" },
      { titulo: "Geradores, transformadores e corrente alternada", ref: "Vol. 3, caps. 15 e 16" } ]}
  ]}

@@ -94,3 +94,10 @@
 - Campo da Terra: "algumas dezenas de microtesla" (no Brasil, cerca de 20 a 30 µT); a simulação usa 2,5 × 10⁻⁵ T.
 - Contas (rodadas): 4,0 × 10⁻⁵ T; 5,0 × 10⁻³ T; 4,0 × 10⁻⁵ T a 10 cm com 20 A; 7,5 × 10⁻³ T.
 - Duração: 1 período (cerca de 52 min).
+
+## Força magnética
+
+- Fórmulas clássicas (F = |q|vB sen θ, r = mv/|q|B, F = BiL sen θ). Massa do próton 1,67 × 10⁻²⁷ kg; carga elementar 1,6 × 10⁻¹⁹ C (arredondada).
+- Contas (rodadas): 1,6 × 10⁻¹⁴ N e r ≈ 0,10 m; 0,20 N; 1,6 × 10⁻¹³ N; 0,20 N.
+- Simulação em escala ilustrativa (raio relativo, não em metros).
+- Duração: 1 período (cerca de 48 min).
