@@ -181,6 +181,22 @@ Veja `02-identidade-visual.md`: ícones (`icon-hero`, `icon-sm`) e figuras com t
 | `bancada.js` | Banco óptico: espelhos côncavo/convexo e lentes convergente/divergente, raios notáveis, Gauss | `[data-bancada]` com botões `data-bc-tipo`; modelos em `espelhos-esfericos.html` e `lentes-esfericas.html` |
 | `snell.js` | Raio entre dois meios, ângulos, ângulo limite e reflexão total | `[data-snell]` com `data-sn-*`; modelo em `aulas/2-serie/refracao-snell.html` |
 | `olho.js` | Olho com acomodação, miopia, hipermetropia, vista cansada e óculos | `[data-olho]` com `data-ol-*`; modelo em `aulas/2-serie/olho-defeitos-visao.html` |
+| `carga.js` | Condutor e isolante recebendo carga extra (espalha ou fica no lugar) | `[data-...]`; modelo em `aulas/3-serie/carga-condutores-isolantes.html` |
+| `eletrizacao.js` | Eletrização por atrito, contato e indução, passo a passo | `[data-...]`; modelo em `aulas/3-serie/processos-eletrizacao.html` |
+| `coulomb.js` | Duas cargas com sinais e distância ajustáveis; setas da força | `[data-...]`; modelo em `aulas/3-serie/lei-coulomb.html` |
+| `campo.js` | Linhas de campo de cargas e placas; carga de prova com valor de E | `[data-...]`; modelo em `aulas/3-serie/campo-eletrico.html` |
+| `potencial.js` | Mapa de potencial e equipotenciais | `[data-...]`; modelo em `aulas/3-serie/potencial-descargas-atmosfericas.html` |
+| `corrente.js` | Elétrons andando no fio; sentido real e convencional | `[data-...]`; modelo em `aulas/3-serie/corrente-eletrica.html` |
+| `ohm.js` | Resistor com tensão ajustável e gráfico U × i | `[data-...]`; modelo em `aulas/3-serie/resistores-lei-ohm.html` |
+| `consumo.js` | Calculadora de consumo de aparelhos (kWh e custo ilustrativo) | `[data-...]`; modelo em `aulas/3-serie/potencia-energia-eletrica.html` |
+| `circuito.js` | Lâmpadas em série, paralelo e misto | `[data-...]`; modelo em `aulas/3-serie/circuitos-serie-paralelo.html` |
+| `gerador.js` | Gerador real com resistência interna e voltímetro em paralelo | `[data-...]`; modelo em `aulas/3-serie/pilhas-baterias-geradores.html` |
+| `matriz-es.js` | Matriz elétrica do ES e do Brasil (dados ARSP e EPE) | `[data-...]`; modelo em `aulas/3-serie/matriz-energetica-es-brasil.html` |
+| `ima.js` | Ímã com bússolas em volta e linhas de campo | `[data-...]`; modelo em `aulas/3-serie/imas-bussola-campo-terra.html` |
+| `oersted.js` | Bússolas em volta de fio reto e solenoide com corrente ajustável | `[data-...]`; modelo em `aulas/3-serie/campo-magnetico-correntes.html` |
+| `forcamag.js` | Carga em campo magnético fazendo círculo (sinal da carga e do campo) | `[data-...]`; modelo em `aulas/3-serie/forca-magnetica.html` |
+| `inducao.js` | Ímã arrastável numa bobina com galvanômetro e polo induzido (Lenz) | `[data-...]`; modelo em `aulas/3-serie/inducao-lei-lenz.html` |
+| `transformador.js` | Gerador com senoide e transformador com voltas ajustáveis (CA e pilha) | `[data-...]`; modelo em `aulas/3-serie/geradores-transformadores-ca.html` |
 
 ### Laboratórios térmicos
 
