@@ -87,3 +87,10 @@
 - Conteúdo clássico (polos inseparáveis, ferromagnetismo, linhas de campo, bússola, campo terrestre gerado no núcleo externo líquido, deslocamento dos polos magnéticos, auroras). Sem números específicos de deslocamento.
 - Simulação ima.js: campo desenhado com "cargas magnéticas" nas pontas (modelo de desenho; o texto deixa claro que polos isolados não existem).
 - Duração: 1 período (cerca de 45 min).
+
+## Campo magnético de correntes
+
+- Oersted, 1820: fato histórico clássico. μ₀ = 4π × 10⁻⁷ T·m/A (valor clássico; o valor medido atual difere só na 10ª casa).
+- Campo da Terra: "algumas dezenas de microtesla" (no Brasil, cerca de 20 a 30 µT); a simulação usa 2,5 × 10⁻⁵ T.
+- Contas (rodadas): 4,0 × 10⁻⁵ T; 5,0 × 10⁻³ T; 4,0 × 10⁻⁵ T a 10 cm com 20 A; 7,5 × 10⁻³ T.
+- Duração: 1 período (cerca de 52 min).

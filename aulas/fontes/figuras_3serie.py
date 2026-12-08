@@ -208,3 +208,11 @@ FIG['terra_ima'] = svg('0 0 240 200', 'A Terra como um grande ímã: o polo sul 
     + ''.join(f'<path d="M120 40C{120+k} {40-k*.5} {120+k} {160+k*.5} 120 160" fill="none" stroke="#999" stroke-width="1.5"/><path d="M120 40C{120-k} {40-k*.5} {120-k} {160+k*.5} 120 160" fill="none" stroke="#999" stroke-width="1.5"/>' for k in (80, 110))
     + forma('M112 70h16v24h-16z', AZ) + forma('M112 94h16v24h-16z', VM) + txt(120, 88, 'S', '#fff', 11, anc='middle') + txt(120, 112, 'N', '#fff', 11, anc='middle')
     + txt(120, 26, 'norte geográfico', tam=11, anc='middle') + txt(120, 184, 'sul geográfico', tam=11, anc='middle'))
+
+FIG['eletroima'] = svg('0 0 300 190', 'Guindaste de ferro-velho com eletroímã levantando sucata',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#8d5524" stroke="#111" stroke-width="3.5"/>'
+    + forma('M30 160v-110h18v110z', AM) + forma('M30 50l180-20v14l-180 20z', AM) + '<path d="M196 40v50" stroke="#111" stroke-width="3"/>'
+    + forma('M170 90h52v18h-52z', '#555') + ''.join(f'<path d="M{174+8*k} 90v18" stroke="#c68642" stroke-width="3"/>' for k in range(6))
+    + forma('M176 112l10 8l-6 10l12-2l8 8l4-10l10 2l-4-12z', '#999') + forma('M60 160l20-14l24 6l10 8z', '#999') + forma('M230 160l10-18l26 4l8 14z', '#999')
+    + pessoa(130, 162, PELES[2], VM, AZ, 'bone', esc=.7, braco_d=(28, -30)))

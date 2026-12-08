@@ -306,7 +306,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/imas-bussola-campo-terra-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/imas-bussola-campo-terra-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/imas-bussola-campo-terra-quadro.pdf" } ] },
-     { titulo: "Campo magnético de correntes: Oersted, espira e solenoide", ref: "Vol. 3, cap. 13" },
+     { titulo: "Campo magnético de correntes: Oersted, espira e solenoide", ref: "Vol. 3, cap. 13", aula: "aulas/3-serie/campo-magnetico-correntes.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/campo-magnetico-correntes-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/campo-magnetico-correntes-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/campo-magnetico-correntes-quadro.pdf" } ] },
      { titulo: "Força magnética", ref: "Vol. 3, cap. 14" },
      { titulo: "Indução eletromagnética e Lei de Lenz", ref: "Vol. 3, cap. 15" },
      { titulo: "Geradores, transformadores e corrente alternada", ref: "Vol. 3, caps. 15 e 16" } ]}
