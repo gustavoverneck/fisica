@@ -535,3 +535,43 @@ FIG['elementos_onda'] = svg('0 0 320 170', 'Elementos de uma onda: comprimento d
     + '<path d="M40 26H160M40 20v12M160 20v12" stroke="#11a36a" stroke-width="3"/>' + txt(100, 18, 'comprimento de onda λ', VD, 12, anc='middle')
     + '<path d="M280 90V40" stroke="#b8860b" stroke-width="3"/>' + txt(286, 70, 'A', '#b8860b', 15)
     + txt(40, 30 + 26, 'crista', tam=11, anc='middle') + txt(100, 160, 'vale', tam=11, anc='middle') + txt(312, 104, 'equilíbrio', '#777', 10, anc='end'))
+
+# ---------- Fenômenos ondulatórios ----------
+def _caixa_som(x, y):
+    return (forma(f'M{x} {y}h34v56h-34z', '#555') + f'<circle cx="{x+17}" cy="{y+18}" r="9" fill="#999" stroke="#111" stroke-width="2"/>'
+            + f'<circle cx="{x+17}" cy="{y+40}" r="6" fill="#999" stroke="#111" stroke-width="2"/>')
+
+FIG['alto_falantes'] = svg('0 0 300 190', 'Sala com duas caixas de som tocando a mesma nota e uma pessoa andando entre elas',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#ffe7d6" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/>'
+    + _caixa_som(24, 94) + _caixa_som(242, 94)
+    + ''.join(f'<path d="M{64+12*i} {108-6*i}q10 14 0 28" fill="none" stroke="{AZ}" stroke-width="3"/>' for i in range(3))
+    + ''.join(f'<path d="M{236-12*i} {108-6*i}q-10 14 0 28" fill="none" stroke="{VM}" stroke-width="3"/>' for i in range(3))
+    + pessoa(150, 152, PELES[0], AM, AZ, 'crespo', braco_e=(-24, -30), braco_d=(24, -30), esc=.72)
+    + txt(150, 24, '?', PR, 22, anc='middle'))
+
+FIG['reflexao_onda'] = svg('0 0 240 170', 'Reflexão: a onda bate na parede e volta com o mesmo ângulo',
+    '<rect x="200" y="10" width="20" height="150" fill="#999" stroke="#111" stroke-width="3"/>'
+    + '<path d="M196 85H40" stroke="#777" stroke-width="2" stroke-dasharray="5 4"/>'
+    + seta(40, 20, 196, 82, AZ, 4) + seta(196, 88, 40, 150, VM, 4)
+    + txt(120, 38, 'incidente', AZ, 12, anc='middle') + txt(110, 150, 'refletida', VM, 12, anc='middle')
+    + txt(160, 76, 'i', tam=13) + txt(160, 104, 'r', tam=13) + txt(28, 90, 'normal', '#777', 10))
+
+FIG['refracao_praia'] = svg('0 0 260 170', 'Refração: ao passar para a água rasa, a onda fica mais lenta, as cristas ficam mais próximas e a direção muda',
+    '<path d="M0 0H260V80H0z" fill="#2d5bff" opacity=".85"/><path d="M0 80H260V170H0z" fill="#9fd4ff"/>'
+    + ''.join(f'<path d="M{20+40*i} 6L{60+40*i} 78" stroke="#fff" stroke-width="4"/>' for i in range(6))
+    + ''.join(f'<path d="M{40+22*i} 82L{50+22*i} 166" stroke="#111" stroke-width="3"/>' for i in range(9))
+    + '<rect x="4" y="4" width="150" height="20" rx="6" fill="#111"/>' + txt(10, 18, 'água funda: mais rápida', '#fff', 12) + '<rect x="4" y="144" width="110" height="20" rx="6" fill="#fff"/>' + txt(10, 158, 'rasa: mais lenta', PR, 12)
+    + '<path d="M0 80H260" stroke="#111" stroke-width="3"/>')
+
+def _pulso(x0, y0, larg, alt, cor):
+    return f'<path d="M{x0-larg*1.6} {y0}Q{x0} {y0-2*alt} {x0+larg*1.6} {y0}" fill="none" stroke="{cor}" stroke-width="4"/>'
+
+FIG['interferencia'] = svg('0 0 300 200', 'Interferência: dois pulsos para cima se somam; um para cima e outro para baixo se anulam; depois cada um segue',
+    txt(6, 16, 'construtiva', VD, 13) + '<path d="M6 60H294" stroke="#999" stroke-width="2"/>'
+    + _pulso(50, 60, 18, 18, AZ) + seta(80, 40, 104, 40, AZ, 2.5) + _pulso(250, 60, 18, 18, VM) + seta(220, 40, 196, 40, VM, 2.5)
+    + _pulso(150, 60, 18, 36, VD) + txt(150, 82, 'somam', VD, 11, anc='middle')
+    + txt(6, 112, 'destrutiva', VM, 13) + '<path d="M6 156H294" stroke="#999" stroke-width="2"/>'
+    + _pulso(50, 156, 18, 18, AZ) + _pulso(250, 156, 18, -18, VM)
+    + '<path d="M120 156H180" stroke="#111" stroke-width="4"/>' + txt(150, 146, 'anulam no encontro', '#111', 11, anc='middle')
+    + txt(150, 194, 'e depois cada pulso segue seu caminho', '#555', 11, anc='middle'))
