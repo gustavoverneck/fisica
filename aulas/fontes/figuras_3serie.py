@@ -223,3 +223,10 @@ FIG['alto_falante'] = svg('0 0 300 190', 'Caixa de som aberta mostrando o ímã,
     + ''.join(f'<path d="M{112+6*k} 72v46" stroke="#c68642" stroke-width="4"/>' for k in range(4))
     + ''.join(f'<path d="M{200+18*k} 60q12 35 0 70" fill="none" stroke="{AZ}" stroke-width="3"/>' for k in range(3))
     + txt(150, 180, 'corrente na bobina + ímã = força que vibra o cone', tam=11, anc='middle'))
+
+FIG['cano_ima'] = svg('0 0 300 190', 'Ímã caindo devagar dentro de um cano de alumínio, comparado com um ímã caindo livre',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#fff4d6" stroke="#111" stroke-width="4"/>'
+    + forma('M150 20h40v150h-40z', '#cfd8dc') + forma('M160 70h20v24h-20z', VM) + txt(170, 87, 'N', '#fff', 12, anc='middle')
+    + seta(205, 70, 205, 92, VD, 3) + txt(232, 84, 'devagar', tam=12)
+    + forma('M70 40h20v24H70z', VM) + txt(80, 57, 'N', '#fff', 12, anc='middle') + seta(80, 70, 80, 150, VM, 3) + txt(80, 172, 'rápido (fora)', tam=12, anc='middle')
+    + txt(170, 185, 'cano de alumínio', tam=11, anc='middle'))

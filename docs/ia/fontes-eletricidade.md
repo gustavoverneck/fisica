@@ -101,3 +101,10 @@
 - Contas (rodadas): 1,6 × 10⁻¹⁴ N e r ≈ 0,10 m; 0,20 N; 1,6 × 10⁻¹³ N; 0,20 N.
 - Simulação em escala ilustrativa (raio relativo, não em metros).
 - Duração: 1 período (cerca de 48 min).
+
+## Indução eletromagnética e Lei de Lenz
+
+- Faraday, 1831 (fato histórico clássico); Lenz, 1834 (não citado na aula).
+- Contas (rodadas): 3,0 × 10⁻⁴ Wb; 0,60 V; 6,0 V.
+- Simulação: fluxo no eixo modelado como o de um dipolo; galvanômetro em escala relativa.
+- Duração: 1 período (cerca de 52 min).

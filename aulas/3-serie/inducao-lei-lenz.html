@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/inducao_lei_lenz.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). Fluxo magnético (Φ = BA cos θ), indução (Faraday, 1831): só há corrente quando o fluxo varia;
+fem média ε = −N ΔΦ/Δt; Lei de Lenz (a corrente se opõe à variação); exemplos: ímã no cano de alumínio, freio magnético, carregador por
+indução. EM13CNT103FIS/ES, EM13CNT107, EM13CNT309FIS/ES (3ª série · 3º tri). Pré-requisitos: Campo de correntes e Força magnética.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indução eletromagnética e Lei de Lenz · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=78">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Magnetismo</p>
+  <h1>Indução<br>eletromagnética</h1>
+  <p class="lead">Fluxo que muda gera corrente: Faraday e Lenz.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT309FIS/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Um ímã cai dentro de um cano de alumínio (que não é atraído por ímãs). Ele cai:</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Ímã caindo devagar dentro de um cano de alumínio, comparado com um ímã caindo livre"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff4d6" stroke="#111" stroke-width="4"/><path d="M150 20h40v150h-40z" fill="#cfd8dc" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M160 70h20v24h-20z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="170" y="87" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">N</text><path d="M205.0 70.0L205.0 83.6" stroke="#11a36a" stroke-width="3" fill="none"/><path d="M205.0 92.0L209.6 83.6L200.4 83.6z" fill="#11a36a"/><text x="232" y="84" font-size="12" font-weight="800" fill="#111" text-anchor="start">devagar</text><path d="M70 40h20v24H70z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="80" y="57" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">N</text><path d="M80.0 70.0L80.0 141.6" stroke="#ff4f3a" stroke-width="3" fill="none"/><path d="M80.0 150.0L84.6 141.6L75.4 141.6z" fill="#ff4f3a"/><text x="80" y="172" font-size="12" font-weight="800" fill="#111" text-anchor="middle">rápido (fora)</text><text x="170" y="185" font-size="11" font-weight="800" fill="#111" text-anchor="middle">cano de alumínio</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> como fora do cano.</button>
+    <button class="opt" data-correct><b>B</b> bem mais devagar.</button>
+    <button class="opt"><b>C</b> mais rápido.</button>
+    <button class="opt"><b>D</b> e fica grudado.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: fluxo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Fluxo magnético</h2>
+  <div class="cols">
+   <div>
+    <p>O fluxo mede <mark>quantas linhas de campo atravessam</mark> uma superfície, como uma espira.</p>
+    <ul class="points">
+     <li class="frag">Aumenta com o campo mais forte e com a área maior.</li>
+     <li class="frag">Depende do ângulo: máximo com a espira de frente para o campo, zero com ela de lado.</li>
+     <li class="frag">Unidade: weber (Wb) = T·m².</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Fluxo</p>
+     <div class="formula">\(\Phi = B\,A\,\cos\theta\)</div>
+     <dl class="legend"><div><dt>\(\theta\)</dt><dd>ângulo entre B e a reta perpendicular à espira</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: Faraday">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A descoberta de Faraday</h2>
+  <div class="cols">
+   <div>
+    <p>Em 1831, Faraday mostrou: aparece corrente numa bobina <mark>quando o fluxo através dela varia</mark>.</p>
+    <ul class="points">
+     <li class="frag">Ímã aproximando ou afastando, bobina girando, corrente ligando ou desligando: o fluxo varia.</li>
+     <li class="frag">Ímã parado dentro da bobina: o fluxo não varia, <strong>sem corrente</strong>.</li>
+     <li class="frag">Mudança mais rápida e mais voltas: tensão maior.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Lei de Faraday (fem média)</p>
+     <div class="formula">\(\varepsilon = -N\,\dfrac{\Delta\Phi}{\Delta t}\)</div>
+     <dl class="legend"><div><dt>\(N\)</dt><dd>número de voltas</dd></div><div><dt>\(\varepsilon\)</dt><dd>volt (V)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: indução">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Ímã e bobina</h2>
+  <div class="sim-ep" data-inducao>
+   <canvas class="card cena" style="height:clamp(250px,52vh,410px)" data-in-cena aria-label="Ímã que pode ser arrastado perto de uma bobina ligada a um galvanômetro"></canvas>
+   <div>
+    <div class="btns"><button class="btn" data-in-auto>Vai e vem</button><button class="btn" data-in-parar>Parar</button></div>
+    <div class="ctrl"><label>Voltas da bobina: <output data-in-o-n></output></label><input type="range" min="50" max="400" step="50" value="200" data-in-n></div>
+    <p class="pista-leitura" data-in-leitura></p>
+    <p class="hint">Arraste o ímã para dentro e para fora da bobina. Depois deixe-o parado dentro dela.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: Lenz">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Lei de Lenz</h2>
+  <div class="cols">
+   <div>
+    <p>A corrente induzida tem o sentido que <mark>se opõe à variação</mark> que a criou. O sinal negativo da Lei de Faraday indica isso.</p>
+    <ul class="points">
+     <li class="frag">Aproximar o N do ímã: a bobina cria um N na face próxima e repele o ímã.</li>
+     <li class="frag">Afastar: a bobina cria um S e puxa o ímã de volta.</li>
+     <li class="frag">É a conservação da energia: para gerar corrente, alguém precisa fazer trabalho.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: Faraday">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Tensão induzida</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma bobina de 200 voltas tem área de 15 cm². Um ímã leva o campo dentro dela de 0 a 0,20 T em 0,10 s. Qual a tensão média induzida?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Fluxo final:</strong> \(\Phi = 0{,}20\cdot15\times10^{-4} = 3{,}0\times10^{-4}\) Wb</div></li>
+    <li class="frag card"><div><strong>Variação:</strong> \(\Delta\Phi = 3{,}0\times10^{-4}\) Wb em \(0{,}10\) s</div></li>
+    <li class="frag card"><div><strong>Faraday:</strong> \(|\varepsilon| = 200\cdot\dfrac{3{,}0\times10^{-4}}{0{,}10} = 0{,}60\) V</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> fazendo o mesmo em 0,05 s, a tensão dobra: 1,2 V.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: aplicações">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Indução no dia a dia</h2>
+  <div class="cols">
+   <div>
+    <p>Quase toda a energia elétrica que usamos vem da indução.</p>
+    <ul class="points">
+     <li class="frag"><strong>Usinas</strong>: turbinas giram bobinas entre ímãs (ou ímãs dentro de bobinas).</li>
+     <li class="frag"><strong>Carregador por indução</strong> e fogão de indução: corrente variável numa bobina induz corrente em outra peça.</li>
+     <li class="frag"><strong>Freio magnético</strong> de trens e montanhas-russas: correntes induzidas no metal freiam sem atrito.</li>
+     <li class="frag">Leitores de cartão por aproximação e detectores de metal.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Um ímã parado dentro da bobina gera corrente.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Só a <strong>variação</strong> do fluxo gera corrente. Parado, o ponteiro fica no zero.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>A corrente induzida ajuda o movimento do ímã.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela sempre <strong>se opõe</strong> à variação (Lenz). Se ajudasse, teríamos energia de graça.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Mais rápido</h2>
+  <p>Você aproxima um ímã de uma bobina com o dobro da rapidez (mesmo ímã, mesma bobina). A tensão induzida média:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> fica igual.</button>
+    <button class="opt" data-correct><b>B</b> dobra.</button>
+    <button class="opt"><b>C</b> cai pela metade.</button>
+    <button class="opt"><b>D</b> fica zero.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Mesma ΔΦ em metade do tempo: ε = N ΔΦ/Δt dobra.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O cano freia o ímã</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Enquanto o ímã cai, o fluxo em cada pedaço do cano muda. Aparecem correntes induzidas no alumínio que, pela Lei de Lenz, criam campos que se opõem ao movimento: o ímã cai bem devagar.</p>
+    <p class="frag">O alumínio não é atraído pelo ímã parado; o efeito só existe com movimento.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Ímã caindo devagar dentro de um cano de alumínio, comparado com um ímã caindo livre"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff4d6" stroke="#111" stroke-width="4"/><path d="M150 20h40v150h-40z" fill="#cfd8dc" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M160 70h20v24h-20z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="170" y="87" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">N</text><path d="M205.0 70.0L205.0 83.6" stroke="#11a36a" stroke-width="3" fill="none"/><path d="M205.0 92.0L209.6 83.6L200.4 83.6z" fill="#11a36a"/><text x="232" y="84" font-size="12" font-weight="800" fill="#111" text-anchor="start">devagar</text><path d="M70 40h20v24H70z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="80" y="57" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">N</text><path d="M80.0 70.0L80.0 141.6" stroke="#ff4f3a" stroke-width="3" fill="none"/><path d="M80.0 150.0L84.6 141.6L75.4 141.6z" fill="#ff4f3a"/><text x="80" y="172" font-size="12" font-weight="800" fill="#111" text-anchor="middle">rápido (fora)</text><text x="170" y="185" font-size="11" font-weight="800" fill="#111" text-anchor="middle">cano de alumínio</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Fluxo</h3><p>Φ = BA cos θ (Wb).</p></div>
+   <div class="card"><h3>Faraday</h3><p>Fluxo variando gera tensão: ε = −N ΔΦ/Δt.</p></div>
+   <div class="card"><h3>Lenz</h3><p>A corrente se opõe à variação.</p></div>
+   <div class="card"><h3>Usos</h3><p>Usinas, carregadores, freios magnéticos.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Indução eletromagnética e Lei de Lenz</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=78"></script>
+<script src="../../assets/js/sims/inducao.js?v=78"></script>
+</body>
+</html>
