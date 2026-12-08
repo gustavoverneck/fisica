@@ -437,3 +437,36 @@ FIG['usina_nuclear'] = svg('0 0 300 190', 'Usina nuclear à beira-mar: prédio d
     + forma('M196 130v-26h30v26z', VM)
     + '<path d="M240 130l10-60l10 60M244 100h12M236 82h28" fill="none" stroke="#111" stroke-width="3"/>'
     + '<path d="M264 82q16 6 34 4" fill="none" stroke="#111" stroke-width="2"/>' + folha(276, 60, 20, esc=.8))
+
+# ---------- Matéria e energia escura ----------
+FIG['galaxia_banner'] = svg('0 0 300 190', 'Pessoa observando uma galáxia espiral no céu noturno, longe das luzes da cidade',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + '<ellipse cx="190" cy="62" rx="70" ry="26" fill="#c9b8ff" opacity=".35" transform="rotate(-15 190 62)"/>'
+    + '<path d="M190 62c-30-18-62 4-40 20s52-6 30-22M190 62c30 18 62-4 40-20s-52 6-30 22" fill="none" stroke="#fff" stroke-width="3" transform="rotate(-15 190 62)" opacity=".85"/>'
+    + '<circle cx="190" cy="62" r="9" fill="#ffd23f" stroke="#111" stroke-width="2"/>'
+    + bolinhas([(30, 30, 1.6), (70, 60, 1.4), (110, 24, 1.6), (270, 120, 1.6), (40, 100, 1.4)], '#fff')
+    + '<path d="M2 150q60-20 120-6t176-4V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#3a6b3f" stroke="#111" stroke-width="3"/>'
+    + pessoa(92, 160, PELES[1], VM, AZ, 'longo', braco_d=(30, -40), esc=.78))
+
+def _fatia(cx, cy, r, a0, a1, cor):
+    x0, y0 = cx + r * math.cos(a0), cy + r * math.sin(a0)
+    x1, y1 = cx + r * math.cos(a1), cy + r * math.sin(a1)
+    g = 1 if (a1 - a0) > math.pi else 0
+    return f'<path d="M{cx} {cy}L{x0:.1f} {y0:.1f}A{r} {r} 0 {g} 1 {x1:.1f} {y1:.1f}z" fill="{cor}" stroke="#111" stroke-width="3"/>'
+
+_a = [-math.pi / 2]
+for f in (0.05, 0.27, 0.68):
+    _a.append(_a[-1] + f * 2 * math.pi)
+FIG['pizza_universo'] = svg('0 0 340 180', 'Do que é feito o Universo: cerca de 5% matéria comum, 27% matéria escura e 68% energia escura',
+    _fatia(80, 90, 74, _a[0], _a[1], AM) + _fatia(80, 90, 74, _a[1], _a[2], '#c9b8ff') + _fatia(80, 90, 74, _a[2], _a[3], '#2d3561')
+    + '<rect x="172" y="34" width="16" height="16" fill="#ffd23f" stroke="#111" stroke-width="2"/>' + txt(194, 47, '5% matéria comum', tam=12)
+    + '<rect x="172" y="80" width="16" height="16" fill="#c9b8ff" stroke="#111" stroke-width="2"/>' + txt(194, 93, '27% matéria escura', tam=12)
+    + '<rect x="172" y="126" width="16" height="16" fill="#2d3561" stroke="#111" stroke-width="2"/>' + txt(194, 139, '68% energia escura', tam=12))
+
+FIG['lente'] = svg('-30 0 330 150', 'Lente gravitacional: a luz de uma galáxia distante é desviada pela massa de um aglomerado e chega à Terra por dois caminhos',
+    '<ellipse cx="20" cy="75" rx="14" ry="8" fill="#ff9f43" stroke="#111" stroke-width="2.5"/>'
+    + '<circle cx="150" cy="75" r="26" fill="#c9b8ff" stroke="#111" stroke-width="2.5" stroke-dasharray="5 4"/>'
+    + bolinhas([(142, 70, 4), (156, 80, 4), (150, 66, 3)], '#ffd23f')
+    + '<path d="M34 72Q150 10 272 72M34 78Q150 140 272 78" fill="none" stroke="#ffd23f" stroke-width="3"/>'
+    + '<circle cx="280" cy="75" r="10" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
+    + txt(20, 102, 'galáxia distante', tam=11, anc='middle') + txt(150, 124, 'massa (com matéria escura)', tam=11, anc='middle') + txt(280, 102, 'Terra', tam=11, anc='middle'))

@@ -170,7 +170,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/fusao-fissao-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/fusao-fissao-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/fusao-fissao-quadro.pdf" } ] },
-     { titulo: "Matéria e energia escura" },
+     { titulo: "Matéria e energia escura", aula: "aulas/2-serie/materia-energia-escura.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/materia-energia-escura-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/materia-energia-escura-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/materia-energia-escura-quadro.pdf" } ] },
      { titulo: "Modelos cosmológicos" } ]},
    { titulo: "Termologia e Termodinâmica", tri: "2º tri", topicos: [
      { titulo: "Temperatura e escalas termométricas", ref: "Vol. 2, caps. 1 e 2", aula: "aulas/2-serie/temperatura-escalas.html", materiais: [

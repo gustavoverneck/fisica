@@ -21,3 +21,13 @@
 - Cálculos (rodados): 1 g → 9 × 10¹³ J; Angra 2 → 6,7 × 10⁴ s ≈ 18,5 h; 2 g → 1,8 × 10¹⁴ J; Angra 1 → 78 h; Sol: 4 × 10⁹ kg/s → 3,6 × 10²⁶ W.
 - Combustível de reator com pouco urânio-235 não explode como bomba: conceito geral, sem detalhes técnicos.
 - Duração: 1 período (cerca de 57 min estimados; a comparação fusão × fissão ficou na síntese e na tabela do quadro).
+
+## Matéria e energia escura
+
+- Composição: 4,9% matéria comum, 26,8% matéria escura, 68,3% energia escura (Planck; NASA Goddard SVS "Content of the Universe Pie Chart"; NASA Science "Building Blocks"). A aula arredonda para 5%, 27% e 68%.
+- Zwicky (1933), aglomerado de Coma; Vera Rubin e Kent Ford, curvas de rotação quase planas (Andrômeda e cerca de 60 galáxias, anos 1970; artigo de 1980): APS News (maio de 2023), AMNH "Vera Rubin and Dark Matter", Physics Today (obituário, 2017).
+- Expansão acelerada: duas equipes, 1998, supernovas distantes mais fracas que o esperado; Nobel de Física 2011 para Perlmutter, Schmidt e Riess (nobelprize.org, comunicado de 4/10/2011).
+- Netuno (1846, previsão de Le Verrier a partir da órbita de Urano) e Vulcano (anomalia de Mercúrio explicada pela relatividade geral, 1915): fatos históricos clássicos.
+- Terra ≈ 29,8 km/s; Netuno ≈ 5,4 km/s, a cerca de 30 UA (NASA Planetary Fact Sheet, já usado em fontes-gravitacao.md). Estimativa 30/√30 ≈ 5,5 km/s.
+- Curvas da simulação: modelo ilustrativo (disco exponencial + halo), calibrado para cerca de 200 km/s, como a Via Láctea; não são dados reais.
+- Duração: 1 período (cerca de 49 min).

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/materia_energia_escura.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Como "pesar" uma galáxia pela velocidade das órbitas (v = √(GM/r)), curva de rotação
+prevista × observada (Vera Rubin e Kent Ford; Zwicky, 1933), o que significa "escura", outras evidências (lentes gravitacionais),
+energia escura e a expansão acelerada (supernovas, 1998; Nobel 2011), composição do Universo (5%, 27%, 68%, NASA/Planck),
+como a ciência infere o que não vê (Netuno × Vulcano), contra a ideia de "especulação sem evidência".
+EM13CNT201FIS/ES, EM13CNT209, EM13CNT301FISc/ES (2ª série · 1º tri, Astronomia e Cosmologia). Pré-requisito: Gravitação universal.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matéria e energia escura · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=53">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Astronomia e Cosmologia</p>
+  <h1>Matéria e<br>energia escura</h1>
+  <p class="lead">O que não vemos, mas sabemos que está lá.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT201FIS/ES · EM13CNT209 · EM13CNT301FISc/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Do que é feito o Universo?</h2>
+  <p><span style="display:block;max-width:230px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa observando uma galáxia espiral no céu noturno, longe das luzes da cidade"><rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><ellipse cx="190" cy="62" rx="70" ry="26" fill="#c9b8ff" opacity=".35" transform="rotate(-15 190 62)"/><path d="M190 62c-30-18-62 4-40 20s52-6 30-22M190 62c30 18 62-4 40-20s-52 6-30 22" fill="none" stroke="#fff" stroke-width="3" transform="rotate(-15 190 62)" opacity=".85"/><circle cx="190" cy="62" r="9" fill="#ffd23f" stroke="#111" stroke-width="2"/><circle cx="30" cy="30" r="1.6" fill="#fff"/><circle cx="70" cy="60" r="1.4" fill="#fff"/><circle cx="110" cy="24" r="1.6" fill="#fff"/><circle cx="270" cy="120" r="1.6" fill="#fff"/><circle cx="40" cy="100" r="1.4" fill="#fff"/><path d="M2 150q60-20 120-6t176-4V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#3a6b3f" stroke="#111" stroke-width="3"/><path d="M87.32 124.12 L82.64 156.88 l-6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M87.32 124.12 L82.64 156.88 l-6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.68 124.12 L101.36 156.88 l6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.68 124.12 L101.36 156.88 l6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M74.84 127.24000000000001 C71.72 99.16000000000001 81.08 85.12 92 85.12 C104.48 85.12 112.28 99.16000000000001 109.16 127.24000000000001Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M79.52 92.92 Q64.69999999999999 106.96000000000001 59.239999999999995 116.32000000000001" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M79.52 92.92 Q64.69999999999999 106.96000000000001 59.239999999999995 116.32000000000001" fill="none" stroke="#e0ac69" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.48 92.92 Q120.86000000000001 74.2 127.88000000000001 61.72" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.48 92.92 Q120.86000000000001 74.2 127.88000000000001 61.72" fill="none" stroke="#e0ac69" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><rect x="80.768" y="63.904" width="22.464" height="27.144" rx="10.296" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="92" cy="74.2" r="9.36" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><path d="M82.64 73.2 q0 -12.168 9.36 -12.168 q9.36 0 9.36 12.168 q-3.7439999999999998 -5.616 -9.36 -5.616 q-5.616 0 -9.36 5.616z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Quase tudo de átomos: estrelas, planetas e gás.</button>
+    <button class="opt" data-correct><b>B</b> Só uns 5% de átomos; o resto, ainda não sabemos o que é.</button>
+    <button class="opt"><b>C</b> Metade luz, metade matéria.</button>
+    <button class="opt"><b>D</b> Só de espaço vazio.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: velocidade e massa">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Como pesar uma galáxia</h2>
+  <div class="cols">
+   <div>
+    <p>A velocidade de uma órbita revela a <mark>massa</mark> que está dentro dela. Foi assim que medimos a massa do Sol.</p>
+    <ul class="points">
+     <li class="frag">No Sistema Solar, quase toda a massa está no Sol: planetas longe dele são mais lentos.</li>
+     <li class="frag">Terra: cerca de 30 km/s. Netuno, 30 vezes mais longe: cerca de 5 km/s.</li>
+     <li class="frag">Numa galáxia, a luz das estrelas se concentra no centro. Então as estrelas da borda deveriam ser mais lentas.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Velocidade de órbita</p>
+     <div class="formula">\(v = \sqrt{\dfrac{G\,M}{r}}\)</div>
+     <dl class="legend"><div><dt>\(M\)</dt><dd>massa dentro da órbita</dd></div><div><dt>\(r\)</dt><dd>raio da órbita</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: curva de rotação">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Previsão × observação</h2>
+  <div class="sim-ep" data-rotacao>
+   <canvas class="card cena" style="height:clamp(260px,56vh,430px)" data-ro-cena aria-label="Galáxia vista de cima com estrelas girando e duas estrelas marcadas"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-ro-modo="prev">Previsão: só o que vemos</button><button class="btn" data-ro-modo="obs">Observação real</button></div>
+    <p class="pista-leitura" data-ro-leitura></p>
+    <canvas class="card graf" style="height:clamp(150px,30vh,230px)" data-ro-graf aria-label="Gráfico da velocidade das estrelas pela distância ao centro: prevista e observada"></canvas>
+    <p class="hint">Valores ilustrativos, parecidos com os da nossa galáxia, a Via Láctea.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: matéria escura">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A matéria escura</h2>
+  <div class="cols">
+   <div>
+    <p>Nos anos 1970, <strong>Vera Rubin</strong> e <strong>Kent Ford</strong> mediram dezenas de galáxias: as estrelas da borda giram quase tão rápido quanto as de dentro.</p>
+    <ul class="points">
+     <li class="frag">Conclusão: há muito mais massa do que a que brilha, espalhada num enorme "halo" em volta da galáxia.</li>
+     <li class="frag">Em 1933, Fritz Zwicky já tinha visto algo parecido: galáxias de um aglomerado rápidas demais.</li>
+     <li class="frag"><strong>"Escura"</strong> quer dizer que ela não emite, não reflete e não absorve luz: é <mark>invisível</mark>, não preta.</li>
+     <li class="frag">Até agora, só percebemos a matéria escura pela gravidade que ela faz.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: evidências">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Outras pistas, independentes</h2>
+  <div class="cols">
+   <div>
+    <p>Se fosse só um erro numa medida, as outras pistas não concordariam. Mas concordam.</p>
+    <ul class="points">
+     <li class="frag"><strong>Lentes gravitacionais</strong>: a massa desvia a luz de galáxias mais distantes. O desvio medido exige mais massa do que a que vemos.</li>
+     <li class="frag"><strong>Aglomerados de galáxias</strong>: as galáxias se movem rápido demais para a massa visível.</li>
+     <li class="frag"><strong>Radiação de fundo</strong>: a "luz" mais antiga do Universo também indica a mesma quantidade.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="-30 0 330 150" role="img" aria-label="Lente gravitacional: a luz de uma galáxia distante é desviada pela massa de um aglomerado e chega à Terra por dois caminhos"><ellipse cx="20" cy="75" rx="14" ry="8" fill="#ff9f43" stroke="#111" stroke-width="2.5"/><circle cx="150" cy="75" r="26" fill="#c9b8ff" stroke="#111" stroke-width="2.5" stroke-dasharray="5 4"/><circle cx="142" cy="70" r="4" fill="#ffd23f"/><circle cx="156" cy="80" r="4" fill="#ffd23f"/><circle cx="150" cy="66" r="3" fill="#ffd23f"/><path d="M34 72Q150 10 272 72M34 78Q150 140 272 78" fill="none" stroke="#ffd23f" stroke-width="3"/><circle cx="280" cy="75" r="10" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><text x="20" y="102" font-size="11" font-weight="800" fill="#111" text-anchor="middle">galáxia distante</text><text x="150" y="124" font-size="11" font-weight="800" fill="#111" text-anchor="middle">massa (com matéria escura)</text><text x="280" y="102" font-size="11" font-weight="800" fill="#111" text-anchor="middle">Terra</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: energia escura">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A energia escura</h2>
+  <div class="cols">
+   <div>
+    <p>Em 1998, duas equipes mediram supernovas muito distantes: elas eram mais fracas do que o esperado. A expansão do Universo está <mark>acelerando</mark>.</p>
+    <ul class="points">
+     <li class="frag">A descoberta levou ao Nobel de Física de 2011 (Perlmutter, Schmidt e Riess).</li>
+     <li class="frag"><strong>Energia escura</strong> é o nome do que causa essa aceleração. Ninguém sabe ainda o que ela é.</li>
+     <li class="frag">Medidas do satélite Planck indicam: cerca de 5% de matéria comum, 27% de matéria escura e 68% de energia escura.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 340 180" role="img" aria-label="Do que é feito o Universo: cerca de 5% matéria comum, 27% matéria escura e 68% energia escura"><path d="M80 90L80.0 16.0A74 74 0 0 1 102.9 19.6z" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M80 90L102.9 19.6A74 74 0 0 1 147.0 121.5z" fill="#c9b8ff" stroke="#111" stroke-width="3"/><path d="M80 90L147.0 121.5A74 74 0 1 1 80.0 16.0z" fill="#2d3561" stroke="#111" stroke-width="3"/><rect x="172" y="34" width="16" height="16" fill="#ffd23f" stroke="#111" stroke-width="2"/><text x="194" y="47" font-size="12" font-weight="800" fill="#111" text-anchor="start">5% matéria comum</text><rect x="172" y="80" width="16" height="16" fill="#c9b8ff" stroke="#111" stroke-width="2"/><text x="194" y="93" font-size="12" font-weight="800" fill="#111" text-anchor="start">27% matéria escura</text><rect x="172" y="126" width="16" height="16" fill="#2d3561" stroke="#111" stroke-width="2"/><text x="194" y="139" font-size="12" font-weight="800" fill="#111" text-anchor="start">68% energia escura</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Especulação ou ciência">
+ <div class="inner">
+  <p class="kicker">Especulação ou ciência?</p>
+  <h2>Inferir o que não se vê</h2>
+  <div class="cols"><div>
+    <p><strong>Netuno (1846):</strong> Urano não seguia a órbita prevista. Le Verrier calculou onde deveria estar um planeta invisível; Netuno foi encontrado muito perto do lugar previsto.</p>
+    <p class="frag"><strong>Vulcano:</strong> a órbita de Mercúrio também falhava. Procuraram um planeta "Vulcano" e ele nunca apareceu: a explicação veio de uma teoria nova da gravidade, a de Einstein (1915).</p>
+   </div><div>
+    <p class="frag"><strong>Hoje:</strong> a matéria escura é apoiada por muitas pistas independentes, mas ainda não foi detectada diretamente. Há pesquisadores testando a outra saída: mudar a teoria da gravidade.</p>
+    <p class="frag">Isso <strong>não</strong> é especulação sem evidência: é uma hipótese com provas indiretas fortes, que continua sendo testada.</p>
+   </div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Matéria escura é poeira ou nuvem escura, que dá para ver contra a luz.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Poeira bloqueia luz e aparece nas fotos. A matéria escura não interage com a luz: é <strong>invisível</strong>.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Se ninguém viu, é invenção dos cientistas.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela é medida pelos efeitos da gravidade, de vários jeitos que concordam entre si. O que falta descobrir é <strong>do que</strong> ela é feita.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>O que concluir?</h2>
+  <p>Num gráfico, a velocidade das estrelas fica quase constante até a borda da galáxia, mesmo onde quase não há estrelas. O que isso indica?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Que a gravidade não funciona nas galáxias.</button>
+    <button class="opt" data-correct><b>B</b> Que há massa invisível nas regiões externas.</button>
+    <button class="opt"><b>C</b> Que as estrelas da borda são mais leves.</button>
+    <button class="opt"><b>D</b> Que a galáxia está parada.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Para manter essa velocidade, é preciso massa dentro da órbita além da que brilha: a matéria escura.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Só 5% de matéria comum</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Tudo o que é feito de átomos (estrelas, planetas, gás e nós) é só cerca de 5% do Universo. Os outros 95% são matéria escura e energia escura.</p>
+    <p class="frag">Saber que não sabemos também é conhecimento: é aí que a pesquisa avança.</p>
+   </div><div style="max-width:300px"><svg class="illus" viewBox="0 0 340 180" role="img" aria-label="Do que é feito o Universo: cerca de 5% matéria comum, 27% matéria escura e 68% energia escura"><path d="M80 90L80.0 16.0A74 74 0 0 1 102.9 19.6z" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M80 90L102.9 19.6A74 74 0 0 1 147.0 121.5z" fill="#c9b8ff" stroke="#111" stroke-width="3"/><path d="M80 90L147.0 121.5A74 74 0 1 1 80.0 16.0z" fill="#2d3561" stroke="#111" stroke-width="3"/><rect x="172" y="34" width="16" height="16" fill="#ffd23f" stroke="#111" stroke-width="2"/><text x="194" y="47" font-size="12" font-weight="800" fill="#111" text-anchor="start">5% matéria comum</text><rect x="172" y="80" width="16" height="16" fill="#c9b8ff" stroke="#111" stroke-width="2"/><text x="194" y="93" font-size="12" font-weight="800" fill="#111" text-anchor="start">27% matéria escura</text><rect x="172" y="126" width="16" height="16" fill="#2d3561" stroke="#111" stroke-width="2"/><text x="194" y="139" font-size="12" font-weight="800" fill="#111" text-anchor="start">68% energia escura</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Curva de rotação</h3><p>Estrelas da borda rápidas demais: há massa invisível.</p></div>
+   <div class="card"><h3>Matéria escura</h3><p>Não interage com a luz; só a percebemos pela gravidade.</p></div>
+   <div class="card"><h3>Energia escura</h3><p>Causa a expansão acelerada do Universo (1998).</p></div>
+   <div class="card"><h3>Ciência</h3><p>Hipótese com muitas pistas independentes, ainda em teste.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Matéria e energia escura</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=53"></script>
+<script src="../../assets/js/sims/rotacao.js?v=53"></script>
+</body>
+</html>
