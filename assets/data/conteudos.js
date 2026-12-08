@@ -220,7 +220,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/espectro-eletromagnetico-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/espectro-eletromagnetico-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/espectro-eletromagnetico-quadro.pdf" } ] },
-     { titulo: "Introdução à óptica: luz, sombra e cor", ref: "Vol. 2, cap. 10" },
+     { titulo: "Introdução à óptica: luz, sombra e cor", ref: "Vol. 2, cap. 10", aula: "aulas/2-serie/luz-sombra-cor.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/luz-sombra-cor-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/luz-sombra-cor-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/luz-sombra-cor-quadro.pdf" } ] },
      { titulo: "Reflexão e espelhos planos", ref: "Vol. 2, cap. 11" },
      { titulo: "Espelhos esféricos", ref: "Vol. 2, cap. 12" },
      { titulo: "Refração e Lei de Snell", ref: "Vol. 2, cap. 13" },

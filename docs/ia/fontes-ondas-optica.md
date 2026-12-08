@@ -26,3 +26,10 @@
 - UV, raios X e gama como radiação ionizante; rádio, micro-ondas e Wi-Fi como não ionizantes, com efeito conhecido de aquecimento e limites de exposição: texto mantido geral, sem afirmações médicas específicas.
 - Contas (rodadas): 2,45 GHz → 0,122 m; 550 nm → 5,45 × 10¹⁴ Hz; 5 GHz → 6 cm; 700 nm → 4,3 × 10¹⁴ Hz.
 - Duração: 1 período (cerca de 48 min).
+
+## Introdução à óptica: luz, sombra e cor
+
+- Conteúdo conceitual clássico (fontes, meios, princípios da óptica geométrica, sombra e penumbra, câmara escura, cor por reflexão seletiva, mistura aditiva RGB). Newton e o prisma citados só como "século 17".
+- Contas (rodadas): 15 × 0,20/30 = 0,10 m; 0,10 × 12/0,30 = 4,0 m; 6,0 × 1,6/2,0 = 4,8 m.
+- Simulações: sombra calculada amostrando a fonte (fração visível); cor em modelo de três canais (vermelho, verde, azul), simplificação declarada no slide.
+- Duração: 1 período (cerca de 57 min, no limite; o professor pode deixar a câmara escura como exercício).

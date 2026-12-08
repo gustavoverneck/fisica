@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/luz_sombra_cor.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 57 min). Fontes primárias e secundárias; meios transparentes, translúcidos e opacos; princípios da
+óptica geométrica (propagação retilínea, independência, reversibilidade); sombra e penumbra; câmara escura (semelhança de triângulos,
+imagem invertida); cor: luz branca como mistura, reflexão seletiva, mistura aditiva das telas.
+EM13CNT205FISc/ES, EM13CNT308 (2ª série · 3º tri, Óptica). Abre a óptica geométrica.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introdução à óptica: luz, sombra e cor · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=58">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Óptica</p>
+  <h1>Luz, sombra<br>e cor</h1>
+  <p class="lead">Por que a camisa vermelha é vermelha?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT205FISc/ES · EM13CNT308</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma camisa vermelha é iluminada só com luz azul. Ela vai parecer…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa de camisa num palco iluminado só por um refletor de luz azul"><rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><path d="M150 18L80 160H220z" fill="#3f7bff" opacity=".35"/><path d="M136 8h28v14h-28z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="150" cy="24" r="7" fill="#3f7bff" stroke="#111" stroke-width="2"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M145.08 124.28 L140.16 158.72 l-6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M145.08 124.28 L140.16 158.72 l-6.56 0" fill="none" stroke="#222" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M154.92 124.28 L159.84 158.72 l6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M154.92 124.28 L159.84 158.72 l6.56 0" fill="none" stroke="#222" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M131.96 127.56 C128.68 98.04 138.52 83.28 150 83.28 C163.12 83.28 171.32 98.04 168.04 127.56Z" fill="#333" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M136.88 91.48 Q121.3 86.56 115.56 83.28" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M136.88 91.48 Q121.3 86.56 115.56 83.28" fill="none" stroke="#c68642" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.12 91.48 Q178.7 86.56 184.44 83.28" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.12 91.48 Q178.7 86.56 184.44 83.28" fill="none" stroke="#c68642" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="71.8" r="9.84" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M140.16 70.8 q0 -12.792 9.84 -12.792 q9.84 0 9.84 12.792 q-3.936 -5.904 -9.84 -5.904 q-5.904 0 -9.84 5.904z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="150" y="186" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">camisa vermelha sob luz azul</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> vermelha.</button>
+    <button class="opt"><b>B</b> roxa.</button>
+    <button class="opt" data-correct><b>C</b> preta (bem escura).</button>
+    <button class="opt"><b>D</b> azul.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: como enxergamos">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Como enxergamos</h2>
+  <div class="cols">
+   <div>
+    <p>Vemos um objeto quando a luz que sai dele <mark>chega aos nossos olhos</mark>. O olho só recebe luz; não lança nada.</p>
+    <ul class="points">
+     <li class="frag"><strong>Fonte primária</strong>: produz luz (Sol, lâmpada). <strong>Secundária</strong>: só reflete (Lua, livro, você).</li>
+     <li class="frag">Meios <strong>transparentes</strong> (vidro limpo), <strong>translúcidos</strong> (vidro fosco) e <strong>opacos</strong> (parede).</li>
+     <li class="frag">Princípios: a luz anda em <strong>linha reta</strong> num meio uniforme; feixes se cruzam sem se atrapalhar; o caminho pode ser feito de volta.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="-16 0 316 150" role="img" aria-label="Como enxergamos: a luz sai da lâmpada, bate no livro e chega ao olho"><circle cx="34" cy="34" r="20" fill="#ffd23f" stroke="#111" stroke-width="3"/><text x="34" y="70" font-size="11" font-weight="800" fill="#111" text-anchor="middle">fonte primária</text><path d="M120 96h60v34h-60z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M150 96v34" stroke="#111" stroke-width="2"/><text x="150" y="146" font-size="11" font-weight="800" fill="#111" text-anchor="middle">fonte secundária (livro)</text><path d="M52.0 44.0L129.5 89.1" stroke="#ff9f43" stroke-width="3.5" fill="none"/><path d="M138.0 94.0L132.2 84.4L126.8 93.7z" fill="#ff9f43"/><path d="M164.0 94.0L237.1 60.1" stroke="#ff9f43" stroke-width="3.5" fill="none"/><path d="M246.0 56.0L234.8 55.2L239.4 65.0z" fill="#ff9f43"/><ellipse cx="264" cy="48" rx="22" ry="13" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="258" cy="48" r="7" fill="#11a36a" stroke="#111" stroke-width="2"/><text x="264" y="80" font-size="11" font-weight="800" fill="#111" text-anchor="middle">olho recebe</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: sombra e penumbra">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Sombra e penumbra</h2>
+  <div class="cols">
+   <div>
+    <p>Como a luz anda em linha reta, um objeto opaco deixa atrás de si uma região sem luz: a <mark>sombra</mark>.</p>
+    <ul class="points">
+     <li class="frag">Fonte pequena (pontual): sombra de borda nítida.</li>
+     <li class="frag">Fonte grande (extensa): aparece a <strong>penumbra</strong>, onde só parte da fonte ilumina.</li>
+     <li class="frag">Eclipses são sombras: a da Lua na Terra ou a da Terra na Lua.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: sombra e penumbra">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Sombra e penumbra</h2>
+  <div class="sim-ep" data-sombra>
+   <canvas class="card cena" style="height:clamp(240px,50vh,390px)" data-so-cena aria-label="Fonte de luz, objeto opaco e anteparo com sombra e penumbra"></canvas>
+   <div>
+    <div class="ctrl"><label>Tamanho da fonte: <output data-so-o-fonte></output></label><input type="range" min="2" max="100" step="2" value="4" data-so-fonte></div>
+    <div class="ctrl"><label>Posição do objeto: <output data-so-o-obj></output></label><input type="range" min="25" max="85" step="1" value="50" data-so-obj></div>
+    <p class="pista-leitura" data-so-leitura></p>
+    <p class="hint">Linhas amarelas: raios que passam rente ao objeto. O anteparo mostra quanta luz chega em cada ponto.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: câmara escura">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Câmara escura</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma caixa fechada com um furinho numa face forma, na face oposta (20 cm atrás), a imagem de um prédio de 15 m que está a 30 m do furo. Qual a altura da imagem?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Raios em linha reta:</strong> os raios do topo e da base cruzam no furo: a imagem fica <strong>invertida</strong></div></li>
+    <li class="frag card"><div><strong>Semelhança de triângulos:</strong> \(\dfrac{i}{o} = \dfrac{p'}{p}\)</div></li>
+    <li class="frag card"><div><strong>Conta:</strong> \(i = 15\ \text{m}\times\dfrac{0{,}20\ \text{m}}{30\ \text{m}} = 0{,}10\) m</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> imagem de <strong>10 cm</strong>, de cabeça para baixo.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: cor">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>De onde vem a cor</h2>
+  <div class="cols">
+   <div>
+    <p>A luz branca é uma <mark>mistura de cores</mark>: um prisma a separa, como mostrou Newton no século 17.</p>
+    <ul class="points">
+     <li class="frag">Um objeto <strong>reflete</strong> algumas cores e <strong>absorve</strong> as outras. Vemos a cor refletida.</li>
+     <li class="frag">Camisa vermelha: reflete o vermelho e absorve o resto. Papel branco: reflete todas. Preto: absorve quase todas.</li>
+     <li class="frag">A cor que vemos depende do objeto <strong>e</strong> da luz que chega nele.</li>
+     <li class="frag">Telas misturam luz vermelha, verde e azul: vermelho + verde dá amarelo; as três juntas dão branco.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: luz e cor">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Luz colorida sobre objetos</h2>
+  <div class="sim-ep" data-cores>
+   <canvas class="card cena" style="height:clamp(240px,50vh,390px)" data-cr-cena aria-label="Objetos coloridos iluminados por lâmpadas vermelha, verde e azul"></canvas>
+   <div>
+    <p style="margin:0 0 .2em"><strong>Liga e desliga as lâmpadas:</strong></p>
+    <div class="btns"><button class="btn primary" data-cr-luz="r">Vermelha</button><button class="btn primary" data-cr-luz="g">Verde</button><button class="btn primary" data-cr-luz="b">Azul</button><button class="btn" data-cr-branca>Todas (branca)</button></div>
+    <p class="pista-leitura" data-cr-leitura></p>
+    <p class="hint">Modelo simples com três cores de luz, como os pontinhos de uma tela de celular.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>O olho lança alguma coisa até o objeto para enxergar.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O olho só recebe luz. No escuro total, ninguém enxerga nada, nem gatos.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>A cor está só no objeto.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A cor depende da luz que ilumina. Sob luz azul, a camisa vermelha fica escura.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Mistura na tela</h2>
+  <p>Na tela do celular, pontinhos vermelhos e verdes acesos juntos, sem o azul, parecem:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> marrons.</button>
+    <button class="opt" data-correct><b>B</b> amarelos.</button>
+    <button class="opt"><b>C</b> pretos.</button>
+    <button class="opt"><b>D</b> brancos.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Na mistura de luzes (aditiva), vermelho + verde = amarelo. Com o azul também aceso, dá branco.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A camisa fica escura</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> A camisa vermelha só reflete luz vermelha. Sob luz azul, não há vermelho para refletir: ela absorve quase tudo e parece preta.</p>
+    <p class="frag">É por isso que roupas mudam de cor em festas com luz colorida.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa de camisa num palco iluminado só por um refletor de luz azul"><rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><path d="M150 18L80 160H220z" fill="#3f7bff" opacity=".35"/><path d="M136 8h28v14h-28z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="150" cy="24" r="7" fill="#3f7bff" stroke="#111" stroke-width="2"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M145.08 124.28 L140.16 158.72 l-6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M145.08 124.28 L140.16 158.72 l-6.56 0" fill="none" stroke="#222" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M154.92 124.28 L159.84 158.72 l6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M154.92 124.28 L159.84 158.72 l6.56 0" fill="none" stroke="#222" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M131.96 127.56 C128.68 98.04 138.52 83.28 150 83.28 C163.12 83.28 171.32 98.04 168.04 127.56Z" fill="#333" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M136.88 91.48 Q121.3 86.56 115.56 83.28" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M136.88 91.48 Q121.3 86.56 115.56 83.28" fill="none" stroke="#c68642" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.12 91.48 Q178.7 86.56 184.44 83.28" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M163.12 91.48 Q178.7 86.56 184.44 83.28" fill="none" stroke="#c68642" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="71.8" r="9.84" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M140.16 70.8 q0 -12.792 9.84 -12.792 q9.84 0 9.84 12.792 q-3.936 -5.904 -9.84 -5.904 q-5.904 0 -9.84 5.904z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="150" y="186" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">camisa vermelha sob luz azul</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Ver</h3><p>A luz chega ao olho; ele não emite nada.</p></div>
+   <div class="card"><h3>Linha reta</h3><p>Explica sombra, penumbra e câmara escura.</p></div>
+   <div class="card"><h3>Cor</h3><p>O objeto reflete parte da luz; depende também da luz que chega.</p></div>
+   <div class="card"><h3>Telas</h3><p>Vermelho, verde e azul se somam.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Introdução à óptica: luz, sombra e cor</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=58"></script>
+<script src="../../assets/js/sims/luzcor.js?v=58"></script>
+</body>
+</html>

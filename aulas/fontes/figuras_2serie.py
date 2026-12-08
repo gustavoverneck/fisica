@@ -586,3 +586,18 @@ FIG['casa_ondas'] = svg('0 0 300 190', 'Sala com roteador de Wi-Fi, lâmpada ace
     + ''.join(f'<path d="M{252-8*i} {104-6*i}a{10+8*i} {10+8*i} 0 0 1 {16+16*i} 0" fill="none" stroke="{AZ}" stroke-width="3"/>' for i in range(3))
     + forma('M210 130h84v20h-84z', '#c68642')
     + pessoa(80, 152, PELES[1], VD, AZ, 'coque', braco_d=(20, -26), esc=.78) + forma('M98 94h10v16h-10z', '#111'))
+
+# ---------- Luz, sombra e cor ----------
+FIG['palco_azul'] = svg('0 0 300 190', 'Pessoa de camisa num palco iluminado só por um refletor de luz azul',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + '<path d="M150 18L80 160H220z" fill="#3f7bff" opacity=".35"/>' + forma('M136 8h28v14h-28z', '#555') + '<circle cx="150" cy="24" r="7" fill="#3f7bff" stroke="#111" stroke-width="2"/>'
+    + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#8d5524" stroke="#111" stroke-width="3.5"/>'
+    + pessoa(150, 162, PELES[2], '#333', '#222', 'curto', esc=.82, braco_e=(-26, -10), braco_d=(26, -10))
+    + txt(150, 186, 'camisa vermelha sob luz azul', '#fff', 11, anc='middle'))
+
+FIG['como_vemos'] = svg('-16 0 316 150', 'Como enxergamos: a luz sai da lâmpada, bate no livro e chega ao olho',
+    '<circle cx="34" cy="34" r="20" fill="#ffd23f" stroke="#111" stroke-width="3"/>' + txt(34, 70, 'fonte primária', tam=11, anc='middle')
+    + forma('M120 96h60v34h-60z', VM) + '<path d="M150 96v34" stroke="#111" stroke-width="2"/>' + txt(150, 146, 'fonte secundária (livro)', tam=11, anc='middle')
+    + seta(52, 44, 138, 94, '#ff9f43', 3.5) + seta(164, 94, 246, 56, '#ff9f43', 3.5)
+    + '<ellipse cx="264" cy="48" rx="22" ry="13" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="258" cy="48" r="7" fill="#11a36a" stroke="#111" stroke-width="2"/>'
+    + txt(264, 80, 'olho recebe', tam=11, anc='middle'))
