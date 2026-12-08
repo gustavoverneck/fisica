@@ -37,3 +37,11 @@
 - Orientações de segurança: gerais, alinhadas à cartilha do ELAT/INPE.
 - Contas (rodadas): 2,4 × 10⁻⁵ J; 100 V; 660 J; 15 000 V/m; 5,0 × 10⁻⁴ J; 90 V.
 - Duração: 1 período (cerca de 52 min).
+
+## Corrente elétrica
+
+- Velocidade de deriva calculada para cobre (n ≈ 8,5 × 10²⁸ elétrons/m³), 1 A, seção de 1 mm²: v ≈ 7 × 10⁻⁵ m/s ("menos de um décimo de milímetro por segundo").
+- Frequência da rede elétrica brasileira: 60 Hz.
+- Choque: afirmação geral de que poucos centésimos de ampere pelo corpo podem ser graves (ordem de grandeza usual em materiais de segurança elétrica), sem limiares específicos.
+- Contas (rodadas): 7 200 C; 4,5 × 10²² elétrons; 5,0 C; 360 C; 2,25 × 10²¹; 30 C.
+- Duração: 1 período (cerca de 52 min).

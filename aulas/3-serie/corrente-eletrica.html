@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/corrente_eletrica.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Corrente como movimento ordenado de cargas (i = ΔQ/Δt; ampere), condições (ddp e circuito
+fechado), sentido real e convencional, velocidade de deriva lenta × efeito imediato (o campo se estabelece rápido), área do
+gráfico i × t, corrente contínua e alternada, efeitos da corrente (térmico, luminoso, magnético, químico, fisiológico).
+EM13CNT103FIS/ES, EM13CNT107 (3ª série · 2º tri, Eletrodinâmica). Pré-requisito: Potencial elétrico.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrente elétrica · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=69">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrodinâmica</p>
+  <h1>Corrente<br>elétrica</h1>
+  <p class="lead">A lâmpada acende na hora. E os elétrons?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES · EM13CNT107</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>A lâmpada acende na hora. Os elétrons do fio andam…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa apertando o interruptor e a lâmpada do teto acendendo no mesmo instante"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M200 2v30" stroke="#111" stroke-width="3"/><circle cx="200" cy="44" r="13" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M217.2 49.3L222.0 50.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M228.7 52.9L223.1 47.1L220.8 54.5z" fill="#ff9f43"/><path d="M206.5 60.8L208.3 65.4" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M210.9 72.0L211.9 64.0L204.7 66.8z" fill="#ff9f43"/><path d="M194.2 61.0L192.6 65.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M190.3 72.4L196.2 67.0L188.9 64.5z" fill="#ff9f43"/><path d="M183.0 50.0L178.3 51.7" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M171.7 54.0L179.6 55.3L177.0 48.1z" fill="#ff9f43"/><path d="M44 84h20v30h-20z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M49 92h10v14h-10z" fill="#ddd" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M54 84V14H180" fill="none" stroke="#c68642" stroke-width="3" stroke-dasharray="5 4"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M95.2 125.19999999999999 L90.4 158.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M95.2 125.19999999999999 L90.4 158.8 l-6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 125.19999999999999 L109.6 158.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 125.19999999999999 L109.6 158.8 l6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M82.4 128.39999999999998 C79.2 99.6 88.8 85.19999999999999 100 85.19999999999999 C112.8 85.19999999999999 120.8 99.6 117.6 128.39999999999998Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M87.2 93.19999999999999 Q66.4 71.11999999999999 55.2 56.399999999999984" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M87.2 93.19999999999999 Q66.4 71.11999999999999 55.2 56.399999999999984" fill="none" stroke="#5a3825" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M112.8 93.19999999999999 Q128.0 107.6 133.6 117.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M112.8 93.19999999999999 Q128.0 107.6 133.6 117.19999999999999" fill="none" stroke="#5a3825" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="100" cy="73.99999999999999" r="9.600000000000001" fill="#5a3825" stroke="#111" stroke-width="3.5"/><circle cx="100" cy="61.999999999999986" r="5.3" fill="#111"/><path d="M90.4 72.99999999999999 q0 -12.480000000000002 9.600000000000001 -12.480000000000002 q9.600000000000001 0 9.600000000000001 12.480000000000002 q-3.8400000000000007 -5.760000000000001 -9.600000000000001 -5.760000000000001 q-5.760000000000001 0 -9.600000000000001 5.760000000000001z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> quase à velocidade da luz.</button>
+    <button class="opt"><b>B</b> a uns 300 km/h.</button>
+    <button class="opt" data-correct><b>C</b> bem devagar: menos de 1 mm/s.</button>
+    <button class="opt"><b>D</b> não andam.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: corrente elétrica">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O que é corrente elétrica</h2>
+  <div class="cols">
+   <div>
+    <p>Corrente elétrica é o movimento <mark>ordenado</mark> de cargas elétricas. Nos metais, são os elétrons livres.</p>
+    <ul class="points">
+     <li class="frag">Para haver corrente: uma <strong>ddp</strong> (pilha, tomada) e um <strong>caminho fechado</strong> de condutores.</li>
+     <li class="frag">Intensidade: carga que atravessa uma seção do fio por segundo.</li>
+     <li class="frag">Unidade: ampere (A) = coulomb por segundo (C/s).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Intensidade da corrente</p>
+     <div class="formula">\(i = \dfrac{\Delta Q}{\Delta t}\)</div>
+     <dl class="legend"><div><dt>\(i\)</dt><dd>ampere (A)</dd></div><div><dt>\(\Delta Q\)</dt><dd>carga (C) \(= n\cdot e\)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: sentido da corrente">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Sentido real e convencional</h2>
+  <div class="cols">
+   <div>
+    <p>Nos fios, os elétrons vão do polo <strong>negativo</strong> para o <strong>positivo</strong>: é o sentido real.</p>
+    <ul class="points">
+     <li class="frag">Por tradição, os circuitos são desenhados com o <mark>sentido convencional</mark>: do + para o −, como se cargas positivas andassem.</li>
+     <li class="frag">Os dois descrevem a mesma corrente; o convencional é o usado nos exercícios e nos aparelhos.</li>
+     <li class="frag">Em soluções (como na bateria) e em gases, íons positivos e negativos se movem.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: corrente elétrica">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Circuito simples</h2>
+  <div class="sim-ep" data-corrente>
+   <canvas class="card cena" style="height:clamp(250px,52vh,400px)" data-cr2-cena aria-label="Circuito com bateria, chave e lâmpada, com elétrons no fio"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-cr2-chave>Fechar a chave</button></div>
+    <div class="ctrl"><label>Tensão da bateria <output data-cr2-o-u></output></label><input type="range" min="3" max="12" step="3" value="6" data-cr2-u></div>
+    <div class="btns"><button class="btn primary" data-cr2-sentido="real">Sentido real</button><button class="btn" data-cr2-sentido="conv">Sentido convencional</button></div>
+    <p class="pista-leitura" data-cr2-leitura></p>
+    <p class="hint">Valores ilustrativos. Num fio real, os elétrons andam ainda mais devagar: décimos de milímetro por segundo.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: carga e corrente">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Carregando o celular</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um carregador fornece 2,0 A durante 1 hora. Quanta carga passou? Quantos elétrons são isso?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Tempo em segundos:</strong> \(\Delta t = 3\,600\) s</div></li>
+    <li class="frag card"><div><strong>Carga:</strong> \(\Delta Q = i\,\Delta t = 2{,}0\cdot3\,600 = 7\,200\) C</div></li>
+    <li class="frag card"><div><strong>Elétrons:</strong> \(n = \Delta Q/e = 7\,200/1{,}6\times10^{-19} = 4{,}5\times10^{22}\)</div></li>
+    <li class="frag card final"><div><strong>Gráfico i × t:</strong> a carga é a <strong>área</strong> sob a linha: \(2{,}0\times3\,600\).</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: velocidade de deriva">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Devagar e rápido ao mesmo tempo</h2>
+  <div class="cols">
+   <div>
+    <p>Num fio de cobre com 1 A, os elétrons avançam menos de um décimo de milímetro por segundo.</p>
+    <ul class="points">
+     <li class="frag">Mas o fio já está <strong>cheio</strong> de elétrons livres. Ao fechar o circuito, o campo elétrico se espalha pelo fio quase à velocidade da luz.</li>
+     <li class="frag">Todos os elétrons começam a andar quase juntos: por isso a lâmpada acende na hora.</li>
+     <li class="frag">Parece uma mangueira já cheia de água: abriu a torneira, a água sai na ponta imediatamente.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: efeitos da corrente">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Efeitos da corrente</h2>
+  <div class="cols">
+   <div>
+    <p>A corrente elétrica produz efeitos que usamos (ou evitamos) todo dia:</p>
+    <ul class="points">
+     <li class="frag"><strong>Térmico</strong> (efeito Joule): chuveiro, ferro de passar. <strong>Luminoso</strong>: lâmpadas, LEDs.</li>
+     <li class="frag"><strong>Magnético</strong>: motores, eletroímãs. <strong>Químico</strong>: carregar baterias, eletrólise.</li>
+     <li class="frag"><strong>Fisiológico</strong>: o choque. Correntes de poucos centésimos de ampere passando pelo corpo já podem ser graves.</li>
+     <li class="frag"><strong>Contínua</strong> (pilhas, sentido fixo) × <strong>alternada</strong> (tomada, sentido muda 60 vezes por segundo no Brasil).</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A corrente é "gasta" na lâmpada.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A corrente que entra é a mesma que sai. O que a lâmpada transforma é <strong>energia</strong>.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Os elétrons viajam pelo fio quase à velocidade da luz.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Quem se espalha rápido é o campo elétrico; os elétrons andam devagar.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Área do gráfico</h2>
+  <p>Uma corrente constante de 0,50 A passa durante 10 s. Qual carga atravessou o fio?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 0,05 C</button>
+    <button class="opt" data-correct><b>B</b> 5,0 C</button>
+    <button class="opt"><b>C</b> 20 C</button>
+    <button class="opt"><b>D</b> 50 C</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> ΔQ = i·Δt = 0,50 × 10 = 5,0 C (a área do retângulo no gráfico i × t).</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Elétrons lentos, efeito rápido</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> Cada elétron anda devagar, mas todos começam a andar quase ao mesmo tempo, porque o campo elétrico se estabelece no fio inteiro rapidamente.</p>
+    <p class="frag">Na tomada (corrente alternada), os elétrons nem viajam: só vão e voltam, 60 vezes por segundo.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa apertando o interruptor e a lâmpada do teto acendendo no mesmo instante"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M200 2v30" stroke="#111" stroke-width="3"/><circle cx="200" cy="44" r="13" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M217.2 49.3L222.0 50.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M228.7 52.9L223.1 47.1L220.8 54.5z" fill="#ff9f43"/><path d="M206.5 60.8L208.3 65.4" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M210.9 72.0L211.9 64.0L204.7 66.8z" fill="#ff9f43"/><path d="M194.2 61.0L192.6 65.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M190.3 72.4L196.2 67.0L188.9 64.5z" fill="#ff9f43"/><path d="M183.0 50.0L178.3 51.7" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M171.7 54.0L179.6 55.3L177.0 48.1z" fill="#ff9f43"/><path d="M44 84h20v30h-20z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M49 92h10v14h-10z" fill="#ddd" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M54 84V14H180" fill="none" stroke="#c68642" stroke-width="3" stroke-dasharray="5 4"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M95.2 125.19999999999999 L90.4 158.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M95.2 125.19999999999999 L90.4 158.8 l-6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 125.19999999999999 L109.6 158.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 125.19999999999999 L109.6 158.8 l6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M82.4 128.39999999999998 C79.2 99.6 88.8 85.19999999999999 100 85.19999999999999 C112.8 85.19999999999999 120.8 99.6 117.6 128.39999999999998Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M87.2 93.19999999999999 Q66.4 71.11999999999999 55.2 56.399999999999984" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M87.2 93.19999999999999 Q66.4 71.11999999999999 55.2 56.399999999999984" fill="none" stroke="#5a3825" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M112.8 93.19999999999999 Q128.0 107.6 133.6 117.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M112.8 93.19999999999999 Q128.0 107.6 133.6 117.19999999999999" fill="none" stroke="#5a3825" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="100" cy="73.99999999999999" r="9.600000000000001" fill="#5a3825" stroke="#111" stroke-width="3.5"/><circle cx="100" cy="61.999999999999986" r="5.3" fill="#111"/><path d="M90.4 72.99999999999999 q0 -12.480000000000002 9.600000000000001 -12.480000000000002 q9.600000000000001 0 9.600000000000001 12.480000000000002 q-3.8400000000000007 -5.760000000000001 -9.600000000000001 -5.760000000000001 q-5.760000000000001 0 -9.600000000000001 5.760000000000001z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Corrente</h3><p>i = ΔQ/Δt (A = C/s); precisa de ddp e circuito fechado.</p></div>
+   <div class="card"><h3>Sentidos</h3><p>Real: elétrons do − ao +. Convencional: do + ao −.</p></div>
+   <div class="card"><h3>Deriva</h3><p>Elétrons lentos; o campo se espalha rápido.</p></div>
+   <div class="card"><h3>Efeitos</h3><p>Térmico, luminoso, magnético, químico e fisiológico.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Corrente elétrica</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=69"></script>
+<script src="../../assets/js/sims/corrente.js?v=69"></script>
+</body>
+</html>

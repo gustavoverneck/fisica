@@ -139,3 +139,13 @@ FIG['nuvem_raio'] = svg('0 0 290 190', 'Nuvem de tempestade com a base negativa,
     + forma('M120 92l-18 36h14l-12 34l32-46h-16l12-24z', AM)
     + '<path d="M0 170H260" stroke="#3a6b3f" stroke-width="10"/>' + ''.join(txt(x, 160, '+', VM, 16, anc='middle') for x in (40, 90, 150, 210))
     + '<path d="M220 170v-60" stroke="#555" stroke-width="4"/><path d="M220 110l-6 10h12z" fill="#555"/>' + txt(232, 128, 'para-raios', tam=10))
+
+# ---------- Eletrodinâmica ----------
+FIG['interruptor'] = svg('0 0 300 190', 'Pessoa apertando o interruptor e a lâmpada do teto acendendo no mesmo instante',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/>'
+    + '<path d="M200 2v30" stroke="#111" stroke-width="3"/><circle cx="200" cy="44" r="13" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + ''.join(seta(200 + 18 * math.cos(a), 44 + 18 * math.sin(a), 200 + 30 * math.cos(a), 44 + 30 * math.sin(a), '#ff9f43', 2.5) for a in (0.3, 1.2, 1.9, 2.8))
+    + forma('M44 84h20v30h-20z', '#fff') + forma('M49 92h10v14h-10z', '#ddd')
+    + '<path d="M54 84V14H180" fill="none" stroke="#c68642" stroke-width="3" stroke-dasharray="5 4"/>'
+    + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/>'
+    + pessoa(100, 162, PELES[4], VD, AZ, 'coque', esc=.8, braco_e=(-40, -46)))
