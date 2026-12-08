@@ -511,3 +511,37 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .fig-dir.p svg{max-height:min(36vh,260px)}
 .fig-card svg{height:min(12vh,84px)}
 .cols.fig-lado.larga{grid-template-columns:1.8fr 1fr}
+
+/* ===== Figuras de apoio (ferramentas/visuais.py) e animações leves ===== */
+.vis{display:flex;justify-content:center;align-items:center}
+.vis svg{display:block;width:100%;height:auto;max-height:min(52vh,380px)}
+.vis.fig-mini svg{max-width:300px;max-height:min(17vh,125px)}
+.vis.fig-esq{justify-content:flex-start;margin-top:.5em}
+.vis.fig-esq svg{width:auto;max-width:100%;height:min(26vh,190px)}
+.vis.faixa{margin-top:.6em}
+.vis.faixa svg{width:auto;max-width:100%;height:min(19vh,140px)}
+.illus .an-gira{transform-box:fill-box;transform-origin:center;animation:an-gira 8s linear infinite}
+.illus .an-gira-r{transform-box:fill-box;transform-origin:center;animation:an-gira 2.5s linear infinite}
+.illus .an-pulsa{transform-box:fill-box;transform-origin:center;animation:an-pulsa 1.8s ease-in-out infinite}
+.illus .an-pisca{animation:an-pisca 1.4s ease-in-out infinite}
+.illus .an-flui{stroke-dasharray:7 9;animation:an-flui .9s linear infinite}
+.illus .an-flui-r{stroke-dasharray:7 9;animation:an-flui .9s linear infinite reverse}
+.illus .an-vaivem{animation:an-vaivem 2.6s ease-in-out infinite alternate}
+.illus .an-sobe{animation:an-sobe 2.4s ease-in-out infinite alternate}
+.illus .an-balanca{transform-box:fill-box;transform-origin:top center;animation:an-balanca 2.4s ease-in-out infinite alternate}
+.illus .an-d1{animation-delay:-.6s}.illus .an-d2{animation-delay:-1.2s}.illus .an-d3{animation-delay:-1.8s}
+@keyframes an-gira{to{transform:rotate(360deg)}}
+@keyframes an-pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes an-pisca{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes an-flui{to{stroke-dashoffset:-32}}
+@keyframes an-vaivem{from{transform:translateX(calc(-1 * var(--dx,14px)))}to{transform:translateX(var(--dx,14px))}}
+@keyframes an-sobe{from{transform:translateY(var(--dy,10px))}to{transform:translateY(calc(-1 * var(--dy,10px)))}}
+@keyframes an-balanca{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+@media (prefers-reduced-motion:reduce){.illus *{animation:none!important}.illus animateMotion,.illus animate{display:none}}
+
+/* ===== Simulações sem pulos: controles presos no topo e números de largura fixa ===== */
+.slide .inner > div:has(canvas), .sim-ep, .sim-bottom{align-items:start}
+.pista-leitura, .readout, output, [data-leitura], .pista-painel{font-variant-numeric:tabular-nums}
+.ctrl label output{display:inline-block;min-width:4.5ch}
+.termico .th-formula{min-height:3.1em}
+.termico .th-formula[hidden]{display:block!important;visibility:hidden}

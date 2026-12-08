@@ -93,3 +93,28 @@ document.querySelectorAll('.quiz').forEach(q=>{
   document.addEventListener('fragshown',e=>{ if(e.detail===ans) mark(true); });
   document.addEventListener('fraghidden',e=>{ if(e.detail===ans) mark(false); });
 });
+
+/* ===== Leituras estáveis nas simulações =====
+   As simulações reescrevem o texto de leitura enquanto rodam. Quando o texto encolhe e cresce,
+   tudo o que vem abaixo pula (e, se a coluna é centralizada, até os botões acima). Aqui a altura
+   de cada leitura só cresce enquanto o slide está aberto, então nada mais pula. */
+(function(){
+  const SEL='.pista-leitura,.readout,[data-leitura]';
+  const max=new WeakMap();
+  function fixa(el){ const h=el.scrollHeight; const m=max.get(el)||0; if(h>m+1){ max.set(el,h); el.style.minHeight=h+'px'; } }
+  function zera(){ document.querySelectorAll(SEL).forEach(el=>{ max.delete(el); el.style.minHeight=''; }); document.querySelectorAll('.slide .btn').forEach(b=>{ if(larg.has(b)){ larg.delete(b); b.style.minWidth=''; } }); }
+  const obs=new MutationObserver(ms=>{ const vistos=new Set(); ms.forEach(m=>{ let n=m.target.nodeType===1?m.target:m.target.parentElement; const el=n&&n.closest(SEL); if(el&&!vistos.has(el)){ vistos.add(el); fixa(el); } }); });
+  // botões que trocam de rótulo (▶ Iniciar ↔ ❚❚ Pausar): a largura só cresce, para os vizinhos não andarem
+  const larg=new WeakMap();
+  const PLAY=['❚❚ Pausar','▶ Continuar','↺ Recomeçar','▶ Iniciar','▶ Animar'];
+  function larguraPlay(b){ const t=b.textContent.trim(); if(!/^[▶❚↺⏸⏵]/.test(t)) return 0; let m=0;
+    PLAY.forEach(r=>{ const c=b.cloneNode(false); c.textContent=r; c.style.cssText='position:absolute;visibility:hidden;min-width:0'; b.parentNode.appendChild(c); m=Math.max(m,c.getBoundingClientRect().width); c.remove(); }); return m; }
+  function fixaBtn(b){ const w=Math.max(b.getBoundingClientRect().width, b.getBoundingClientRect().width?larguraPlay(b):0); if(!w) return; const m=larg.get(b)||0; if(w>m+.5){ larg.set(b,w); b.style.minWidth=w+'px'; } }
+  const obsB=new MutationObserver(ms=>ms.forEach(m=>{ const n=m.target.nodeType===1?m.target:m.target.parentElement; const b=n&&n.closest('.btn'); if(b) fixaBtn(b); }));
+  function liga(){ document.querySelectorAll(SEL).forEach(el=>{ obs.observe(el,{childList:true,subtree:true,characterData:true}); fixa(el); });
+    document.querySelectorAll('.slide .btn').forEach(b=>{ obsB.observe(b,{childList:true,subtree:true,characterData:true}); }); }
+  window.addEventListener('resize',()=>{ zera(); liga(); });
+  window.addEventListener('load',()=>{ const sl=document.querySelector('.slide.active'); if(sl) sl.querySelectorAll('.btn').forEach(fixaBtn); });
+  document.addEventListener('slidechange',e=>{ zera(); requestAnimationFrame(()=>{ const sl=e.detail||document.querySelector('.slide.active'); if(sl) sl.querySelectorAll('.btn').forEach(fixaBtn); }); });
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',liga); else liga();
+})();

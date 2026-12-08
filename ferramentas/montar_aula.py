@@ -212,6 +212,9 @@ def montar(F):
     sims = ''.join(f'\n<script src="../../assets/js/sims/{s}?v={v}"></script>' for s in getattr(F, 'SCRIPTS', []))
     cobertura = getattr(F, 'COBERTURA', '').strip()
     slides = list(F.SLIDES)
+    import visuais
+    mapa = visuais.carregar().get(F.SLUG)
+    if mapa: slides = visuais.aplicar_slides(slides, mapa)
     periodos = getattr(F, 'PERIODOS', 1)
     deck_attr = ''
     if periodos > 1:

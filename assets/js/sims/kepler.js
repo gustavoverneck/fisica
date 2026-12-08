@@ -27,7 +27,7 @@ document.querySelectorAll('[data-kepler]').forEach(root=>{
     ctx.fillStyle='#2d5bff'; ctx.strokeStyle='#111'; ctx.beginPath(); ctx.arc(X(p[0]),Y(p[1]),9,0,7); ctx.fill(); ctx.stroke();
     ctx.fillStyle='#111'; ctx.font=`700 ${Math.max(11,w/70)}px ${css('--font-body')}`; ctx.textAlign='center'; ctx.fillText('Sol (foco)',X(0),Y(0)+k*.08+18);
     const dist=Math.hypot(p[0],p[1]);
-    q('leitura').innerHTML=`<span>e = ${fmt(e)}</span><span>distância ao Sol: ${fmt(dist)} a</span><span style="color:#ff4f3a">velocidade: ${fmt(vv/(2*Math.PI/TT))} × a média</span><span>periélio ÷ afélio = ${fmt((1-e)/(1+e))}</span>`; }
+    { const _v=`<span>e = ${fmt(e)}</span><span>distância ao Sol: ${fmt(dist)} a</span><span style="color:#ff4f3a">velocidade: ${fmt(vv/(2*Math.PI/TT))} × a média</span><span>periélio ÷ afélio = ${fmt((1-e)/(1+e))}</span>`; const _n=performance.now(); if(_v!==root._lv && (_n-(root._lt||0)>250 || !root._lv)){ root._lv=_v; root._lt=_n; q('leitura').innerHTML=_v; } } }
   function loop(ts){ if(last===null) last=ts; t+=Math.min(.05,(ts-last)/1000); last=ts; if(t>=TT) t=0; draw(); requestAnimationFrame(loop); }
   q('e').oninput=()=>{ e=+q('e').value; q('o-e').textContent=String(e).replace('.',','); t=0; };
   q('areas').onclick=()=>{ areas=!areas; q('areas').classList.toggle('primary',areas); };

@@ -34,7 +34,7 @@ document.querySelectorAll('[data-mola]').forEach(root=>{
       [[by+lado/2,by+lado/2+P*s,'P'],[by,by-Fe*s,'Fel']].forEach(([y0,y1,t],i)=>{ if(Math.abs(y1-y0)<3) return; const xx=cx+(i?-lado/2-16:lado/2+16), sg=Math.sign(y1-y0);
         ctx.strokeStyle='#111'; ctx.fillStyle='#111'; ctx.lineWidth=4; ctx.beginPath(); ctx.moveTo(xx,y0); ctx.lineTo(xx,y1-sg*8); ctx.stroke();
         ctx.beginPath(); ctx.moveTo(xx,y1); ctx.lineTo(xx-7,y1-sg*12); ctx.lineTo(xx+7,y1-sg*12); ctx.fill(); ctx.font=`800 ${Math.max(13,w/26)}px ${css('--font-body')}`; ctx.textAlign=i?'right':'left'; ctx.fillText(t,xx+(i?-6:6),(y0+y1)/2); }); }
-    q('leitura').innerHTML=`<span>m = ${fmt(massa/1000,3)} kg</span><span><strong>P = m·g = ${fmt(P)} N</strong></span><span>k = ${k} N/m</span><span style="color:#2d5bff">x = ${fmt(x*100,1)} cm</span><span><strong>F<sub>el</sub> = k·x = ${fmt(Fe)} N</strong></span>`;
+    { const _v=`<span>m = ${fmt(massa/1000,3)} kg</span><span><strong>P = m·g = ${fmt(P)} N</strong></span><span>k = ${k} N/m</span><span style="color:#2d5bff">x = ${fmt(x*100,1)} cm</span><span><strong>F<sub>el</sub> = k·x = ${fmt(Fe)} N</strong></span>`; const _n=performance.now(); if(_v!==root._lv && (_n-(root._lt||0)>250 || !root._lv)){ root._lv=_v; root._lt=_n; q('leitura').innerHTML=_v; } }
     graf();
   }
   function graf(){ if(!gf) return; let [ctx,w,h]=fit(gf); ctx.clearRect(0,0,w,h); const L=30,B=22,T=24, xm=.5, fm=5, X=v=>L+(w-L-8)*v/xm, Y=f=>h-B-(h-B-T)*f/fm;

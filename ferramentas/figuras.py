@@ -108,3 +108,23 @@ def pessoa(x, chao, pele=PELES[0], roupa=AZ, calca='#555', cabelo='curto', esc=1
         out += f'<rect x="{x - r * 1.2}" y="{cy - r * 1.1}" width="{r * 2.4}" height="{r * 2.9}" rx="{r * 1.1}" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/>'
     out += cab(x, cy, r, pele) + CABELOS.get(cabelo, CABELOS[''])(x, cy, r)
     return out
+
+
+# ---------- Animações leves (classes em assets/css/aula.css; desligam com "reduzir movimento") ----------
+def anim(corpo, classe, extra=''):
+    """Envolve peças num grupo animado: an-gira, an-gira-r, an-pulsa, an-pisca, an-vaivem (--dx), an-sobe (--dy), an-balanca."""
+    return f'<g class="{classe}" style="{extra}">{corpo}</g>'
+
+
+def fluxo(d, cor=AZ, lw=4, rev=False):
+    """Traço tracejado que "anda" ao longo do caminho: corrente, raio de luz, calor, linhas de campo."""
+    return f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="{lw}" stroke-linecap="round" class="{"an-flui-r" if rev else "an-flui"}"/>'
+
+
+def no_caminho(d, peca, dur=4, atraso=0):
+    """Peça que percorre o caminho d em loop (SMIL animateMotion). A peça deve estar centrada em (0, 0)."""
+    return f'<g>{peca}<animateMotion dur="{dur}s" begin="{-atraso}s" repeatCount="indefinite" path="{d}"/></g>'
+
+
+def eletron(r=6):
+    return f'<circle r="{r}" fill="{AZ}" stroke="#111" stroke-width="1.5"/><path d="M{-r*.5} 0h{r}" stroke="#fff" stroke-width="1.6"/>'
