@@ -65,3 +65,11 @@
 - Conteúdo clássico de associação de resistores. Simulação com lâmpadas tratadas como resistores ôhmicos de 10 Ω (simplificação declarada).
 - Contas (rodadas): Rp = 2 Ω; i = 2,0 A; 8 V e 4 V; 0,67 e 1,33 A; 10 Ω; 4 Ω e 1,5 A; 1,2 A e 3,6 A.
 - Duração: 1 período (cerca de 48 min).
+
+## Pilhas, baterias e geradores elétricos
+
+- Pilha de Volta "por volta de 1800": fato histórico clássico.
+- Bateria de celular de íon-lítio: tensão nominal típica de 3,7 V (valor usual em etiquetas). Energia ≈ V × Ah (aproximação).
+- Descarte de pilhas e baterias em pontos de coleta: orientação geral (legislação ambiental brasileira prevê logística reversa), sem citar norma específica.
+- Contas (rodadas): 2,0 A, 11 V, 92%; 1,0 A, 8,0 V, 89%; 14,8 Wh; 18,5 Wh = 6,7 × 10⁴ J.
+- Duração: 1 período (cerca de 48 min).

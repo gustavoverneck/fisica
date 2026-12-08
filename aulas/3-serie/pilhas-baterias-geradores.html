@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/pilhas_baterias_geradores.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Geradores (pilha química, usinas, painel solar), força eletromotriz ε, resistência interna r,
+equação do gerador U = ε − r·i, corrente de curto ε/r, rendimento U/ε, associação de pilhas em série, capacidade (mAh e Wh),
+recarregáveis e descarte. EM13CNT107, EM13CNT103FIS/ES (3ª série · 2º tri). Pré-requisitos: Lei de Ohm e circuitos.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilhas, baterias e geradores elétricos · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=73">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrodinâmica</p>
+  <h1>Pilhas, baterias e<br>geradores elétricos</h1>
+  <p class="lead">O que a pilha guarda?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT107 · EM13CNT103FIS/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Quando uma pilha "descarrega", o que ela perdeu?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Controle remoto aberto com duas pilhas e uma pessoa trocando as pilhas"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M160 40h56v120h-56z" fill="#333" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="176" cy="60" r="6" fill="#999"/><circle cx="176" cy="80" r="6" fill="#999"/><circle cx="176" cy="100" r="6" fill="#999"/><circle cx="200" cy="60" r="6" fill="#999"/><circle cx="200" cy="80" r="6" fill="#999"/><circle cx="200" cy="100" r="6" fill="#999"/><path d="M230 70h20v56h-20z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M236 64h8v6h-8z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M256 70h20v56h-20z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M262 64h8v6h-8z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="240" y="104" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">+</text><text x="266" y="104" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">+</text><path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/><path d="M85.2 135.2 L80.4 168.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M85.2 135.2 L80.4 168.8 l-6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 135.2 L99.6 168.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 135.2 L99.6 168.8 l6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M72.4 138.39999999999998 C69.2 109.6 78.8 95.19999999999999 90 95.19999999999999 C102.8 95.19999999999999 110.8 109.6 107.6 138.39999999999998Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M77.2 103.19999999999999 Q62.0 117.6 56.400000000000006 127.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M77.2 103.19999999999999 Q62.0 117.6 56.400000000000006 127.19999999999999" fill="none" stroke="#f1c27d" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 103.19999999999999 Q134.0 83.99999999999999 155.6 71.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 103.19999999999999 Q134.0 83.99999999999999 155.6 71.19999999999999" fill="none" stroke="#f1c27d" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="78.48" y="73.43999999999998" width="23.040000000000003" height="27.840000000000003" rx="10.560000000000002" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="90" cy="83.99999999999999" r="9.600000000000001" fill="#f1c27d" stroke="#111" stroke-width="3.5"/><path d="M80.4 82.99999999999999 q0 -12.480000000000002 9.600000000000001 -12.480000000000002 q9.600000000000001 0 9.600000000000001 12.480000000000002 q-3.8400000000000007 -5.760000000000001 -9.600000000000001 -5.760000000000001 q-5.760000000000001 0 -9.600000000000001 5.760000000000001z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Seus elétrons.</button>
+    <button class="opt" data-correct><b>B</b> Energia química: os reagentes se transformaram.</button>
+    <button class="opt"><b>C</b> Sua carga elétrica total.</button>
+    <button class="opt"><b>D</b> Seu peso.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: geradores">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Geradores elétricos</h2>
+  <div class="cols">
+   <div>
+    <p>Um gerador transforma outra forma de energia em <mark>energia elétrica</mark>, mantendo uma ddp entre seus polos.</p>
+    <ul class="points">
+     <li class="frag">Pilha e bateria: energia química (a primeira pilha foi construída por Volta, por volta de 1800).</li>
+     <li class="frag">Usinas: energia mecânica girando geradores. Painel solar: energia da luz.</li>
+     <li class="frag"><strong>Força eletromotriz</strong> (ε): energia que o gerador fornece por unidade de carga, em volts.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: equação do gerador">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O gerador real</h2>
+  <div class="cols">
+   <div>
+    <p>Todo gerador tem uma <mark>resistência interna</mark> \(r\): parte da energia vira calor dentro dele.</p>
+    <ul class="points">
+     <li class="frag">A tensão nos terminais cai quando a corrente aumenta.</li>
+     <li class="frag">Sem corrente (circuito aberto): \(U = \varepsilon\).</li>
+     <li class="frag">Curto-circuito (\(R = 0\)): corrente máxima \(i_{cc} = \varepsilon/r\) e \(U = 0\).</li>
+     <li class="frag">Rendimento: \(\eta = U/\varepsilon\).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Equação do gerador</p>
+     <div class="formula">\(U = \varepsilon - r\cdot i\)</div>
+     <dl class="legend"><div><dt>\(\varepsilon\)</dt><dd>fem (V)</dd></div><div><dt>\(r\)</dt><dd>resistência interna (Ω)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: gerador real">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Gerador e carga</h2>
+  <div class="sim-ep" data-gerador>
+   <canvas class="card cena" style="height:clamp(200px,40vh,320px)" data-gr-cena aria-label="Gerador com resistência interna ligado a uma carga, com amperímetro em série e voltímetro em paralelo"></canvas>
+   <div>
+    <div class="ctrl"><label>Resistência da carga <output data-gr-o-r></output></label><input type="range" min="0" max="30" step="1" value="11" data-gr-r></div>
+    <div class="btns"><span>Resistência interna:</span><button class="btn" data-gr-int="0.5">0,5 Ω (nova)</button><button class="btn" data-gr-int="1">1 Ω</button><button class="btn" data-gr-int="4">4 Ω (gasta)</button></div>
+    <p class="pista-leitura" data-gr-leitura></p>
+    <canvas class="card graf" style="height:clamp(110px,22vh,170px)" data-gr-graf aria-label="Gráfico U × i do gerador"></canvas>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: equação do gerador">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Bateria e lâmpada</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma bateria tem \(\varepsilon = 12\) V e \(r = 0{,}5\ \Omega\). Ela alimenta um resistor de 5,5 Ω. Calcule i, U e o rendimento.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Corrente:</strong> \(i = \dfrac{\varepsilon}{R + r} = \dfrac{12}{6{,}0} = 2{,}0\) A</div></li>
+    <li class="frag card"><div><strong>Tensão útil:</strong> \(U = 12 - 0{,}5\cdot2{,}0 = 11\) V</div></li>
+    <li class="frag card"><div><strong>Rendimento:</strong> \(\eta = 11/12 \approx 0{,}92 = 92\%\)</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> 1 V \"se perde\" dentro da bateria, virando calor.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: baterias">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Baterias no dia a dia</h2>
+  <div class="cols">
+   <div>
+    <p>Uma <strong>bateria</strong> é um conjunto de células (pilhas) associadas.</p>
+    <ul class="points">
+     <li class="frag">Pilhas em <strong>série</strong> somam as fem: duas de 1,5 V no controle remoto dão 3 V.</li>
+     <li class="frag">Capacidade em mAh: carga que a bateria entrega. Bateria de celular de 3,7 V e 4 000 mAh guarda cerca de 15 Wh.</li>
+     <li class="frag">Recarregáveis: a reação química pode ser revertida com energia do carregador.</li>
+     <li class="frag">Pilhas e baterias têm metais que contaminam solo e água: devem ir para pontos de coleta.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A pilha guarda elétrons e os gasta.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Os elétrons circulam pelo circuito e voltam. A pilha guarda <strong>energia química</strong>, que se esgota.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Uma pilha sempre fornece a mesma tensão.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A tensão útil cai com a corrente (resistência interna) e com o desgaste.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Três pilhas</h2>
+  <p>Três pilhas de 1,5 V são ligadas em série, com o + de uma no − da seguinte. A fem total é:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 1,5 V</button>
+    <button class="opt"><b>B</b> 3,0 V</button>
+    <button class="opt" data-correct><b>C</b> 4,5 V</button>
+    <button class="opt"><b>D</b> 0,5 V</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> Em série, as fem se somam: 3 × 1,5 = 4,5 V.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A pilha perde energia, não elétrons</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Dentro da pilha, uma reação química empurra os elétrons pelo circuito. Os elétrons voltam pelo outro polo; o que se esgota são os reagentes, isto é, a energia química.</p>
+    <p class="frag">Uma pilha gasta também tem resistência interna maior: a tensão cai quando o aparelho pede corrente.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Controle remoto aberto com duas pilhas e uma pessoa trocando as pilhas"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M160 40h56v120h-56z" fill="#333" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="176" cy="60" r="6" fill="#999"/><circle cx="176" cy="80" r="6" fill="#999"/><circle cx="176" cy="100" r="6" fill="#999"/><circle cx="200" cy="60" r="6" fill="#999"/><circle cx="200" cy="80" r="6" fill="#999"/><circle cx="200" cy="100" r="6" fill="#999"/><path d="M230 70h20v56h-20z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M236 64h8v6h-8z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M256 70h20v56h-20z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M262 64h8v6h-8z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="240" y="104" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">+</text><text x="266" y="104" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">+</text><path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/><path d="M85.2 135.2 L80.4 168.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M85.2 135.2 L80.4 168.8 l-6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 135.2 L99.6 168.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 135.2 L99.6 168.8 l6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M72.4 138.39999999999998 C69.2 109.6 78.8 95.19999999999999 90 95.19999999999999 C102.8 95.19999999999999 110.8 109.6 107.6 138.39999999999998Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M77.2 103.19999999999999 Q62.0 117.6 56.400000000000006 127.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M77.2 103.19999999999999 Q62.0 117.6 56.400000000000006 127.19999999999999" fill="none" stroke="#f1c27d" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 103.19999999999999 Q134.0 83.99999999999999 155.6 71.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 103.19999999999999 Q134.0 83.99999999999999 155.6 71.19999999999999" fill="none" stroke="#f1c27d" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="78.48" y="73.43999999999998" width="23.040000000000003" height="27.840000000000003" rx="10.560000000000002" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="90" cy="83.99999999999999" r="9.600000000000001" fill="#f1c27d" stroke="#111" stroke-width="3.5"/><path d="M80.4 82.99999999999999 q0 -12.480000000000002 9.600000000000001 -12.480000000000002 q9.600000000000001 0 9.600000000000001 12.480000000000002 q-3.8400000000000007 -5.760000000000001 -9.600000000000001 -5.760000000000001 q-5.760000000000001 0 -9.600000000000001 5.760000000000001z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Gerador</h3><p>Transforma outra energia em elétrica; fem ε.</p></div>
+   <div class="card"><h3>Real</h3><p>U = ε − r·i; curto: i = ε/r.</p></div>
+   <div class="card"><h3>Rendimento</h3><p>η = U/ε.</p></div>
+   <div class="card"><h3>Baterias</h3><p>Células em série somam fem; capacidade em mAh; descarte correto.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Pilhas, baterias e geradores elétricos</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=73"></script>
+<script src="../../assets/js/sims/gerador.js?v=73"></script>
+</body>
+</html>

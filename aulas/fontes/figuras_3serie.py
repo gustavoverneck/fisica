@@ -174,3 +174,11 @@ FIG['casa_lampadas'] = svg('0 0 300 190', 'Casa vista em corte com três cômodo
     + '<path d="M144 76l12 12M156 76l-12 12" stroke="#ff4f3a" stroke-width="3"/>'
     + '<path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a"/>'
     + pessoa(150, 170, PELES[1], AZ, '#555', 'curto', esc=.55, braco_d=(16, -24)))
+
+FIG['pilhas'] = svg('0 0 300 190', 'Controle remoto aberto com duas pilhas e uma pessoa trocando as pilhas',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/>'
+    + forma('M160 40h56v120h-56z', '#333') + ''.join(f'<circle cx="{x}" cy="{y}" r="6" fill="#999"/>' for x in (176, 200) for y in (60, 80, 100))
+    + forma('M230 70h20v56h-20z', VD) + forma('M236 64h8v6h-8z', '#999') + forma('M256 70h20v56h-20z', VM) + forma('M262 64h8v6h-8z', '#999')
+    + txt(240, 104, '+', '#fff', 12, anc='middle') + txt(266, 104, '+', '#fff', 12, anc='middle')
+    + '<path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/>'
+    + pessoa(90, 172, PELES[0], AZ, '#555', 'longo', esc=.8, braco_d=(66, -40)))
