@@ -352,3 +352,226 @@ VIS['sistema-solar-mares'] = {
     + sol(30, 188, 12) + '<ellipse cx="160" cy="188" rx="30" ry="30" fill="#9fd4ff" stroke="#111" stroke-width="2"/>' + terra(160, 188, 20) + lua(160, 146, 9)
     + txt(236, 192, 'ângulo reto:', tam=12, anc='middle') + txt(236, 208, 'marés mortas', AZ, 12, anc='middle') + txt(236, 224, '(menores)', AZ, 12, anc='middle')),
 }
+
+# ------------------------------------------------------------------ termologia (aulas escritas à mão)
+QUENTE, FRIO = '#ff4f3a', '#2d5bff'
+
+def chama(x, y, esc=1):
+    return anim(f'<path d="M{x} {y}c{-14*esc} {-10*esc} {-10*esc} {-26*esc} 0 {-40*esc}c{4*esc} {14*esc} {14*esc} {16*esc} {10*esc} {30*esc}c{-2*esc} {6*esc} {-6*esc} {10*esc} {-10*esc} {10*esc}z" fill="#ff9f43" stroke="#111" stroke-width="2.5"/>', 'an-pulsa')
+
+def termometro(x, y, h=110, nivel=.5, cor=QUENTE):
+    t = y + h - 14 - (h - 30) * nivel
+    return (f'<rect x="{x-8}" y="{y}" width="16" height="{h}" rx="8" fill="#fff" stroke="#111" stroke-width="2.5"/>'
+            f'<circle cx="{x}" cy="{y+h}" r="13" fill="{cor}" stroke="#111" stroke-width="2.5"/>'
+            + anim(f'<rect x="{x-4}" y="{t:.1f}" width="8" height="{y+h-t:.1f}" fill="{cor}"/>', 'an-sobe', '--dy:3px'))
+
+def becker(x, y, w=70, h=80, agua=.6, cor='#9fd4ff'):
+    return (f'<rect x="{x}" y="{y+h*(1-agua)}" width="{w}" height="{h*agua}" fill="{cor}"/>'
+            f'<path d="M{x} {y}V{y+h}H{x+w}V{y}" fill="none" stroke="#111" stroke-width="3"/>')
+
+def graf(x, y, w, h, xl='', yl=''):
+    return (f'<path d="M{x} {y}V{y+h}H{x+w}" fill="none" stroke="#111" stroke-width="2.5"/>'
+            + txt(x - 4, y + 8, yl, tam=12, anc='end') + txt(x + w, y + h + 16, xl, tam=12, anc='end'))
+
+def pistao(x, y, w, h, pos=.5, n=10, anima=True):
+    """Cilindro com êmbolo; pos = fração da altura ocupada pelo gás (de baixo)."""
+    yy = y + h * (1 - pos)
+    emb = f'<rect x="{x+3}" y="{yy-10:.1f}" width="{w-6}" height="10" fill="#555" stroke="#111" stroke-width="2"/><rect x="{x+w/2-4}" y="{y-14}" width="8" height="{yy-y+4:.1f}" fill="#555"/>'
+    gas = ''.join(no_caminho(f'M{x+8+(k*37)%(w-16)} {y+h-6}L{x+8+(k*53)%(w-16)} {yy+4:.1f}L{x+w-8-(k*29)%(w-16)} {y+h-10}', f'<circle r="3.5" fill="{QUENTE}"/>', 1.2 + .15 * k, k * .3) for k in range(n)) if anima else ''
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#fff" stroke="#111" stroke-width="3"/>' + gas + emb
+
+VIS['calor-latente-fases'] = {
+ 'Durante uma transição de primeira ordem': svg('0 0 320 250', 'Gelo derretendo sobre a chama: o termômetro fica parado em 0 graus enquanto há gelo e água juntos',
+    painel(2, 2, 316, 246) + becker(80, 70, 120, 110, .7) + ''.join(anim(f'<rect x="{96+34*k}" y="{100+(k%2)*24}" width="26" height="22" rx="4" fill="#e9f7ff" stroke="#111" stroke-width="2"/>', f'an-sobe an-d{k+1}', '--dy:3px') for k in range(3))
+    + chama(140, 226, 1) + termometro(240, 50, 130, .35, FRIO) + txt(262, 130, '0 °C', tam=15) + txt(262, 150, 'parado', tam=12)
+    + txt(140, 34, 'gelo + água: T constante', tam=14, anc='middle')),
+ 'A energia para transformar uma massa': svg('0 0 320 250', 'Fusão e vaporização recebem energia; solidificação e condensação cedem energia',
+    painel(2, 2, 316, 246) + ''.join(f'<rect x="{20+102*k}" y="100" width="76" height="50" rx="10" fill="{c}" stroke="#111" stroke-width="3"/>' + txt(58 + 102 * k, 130, t, tam=13, anc='middle')
+                                    for k, (t, c) in enumerate([('sólido', '#e9f7ff'), ('líquido', '#9fd4ff'), ('gás', '#f3f3f3')]))
+    + seta(96, 92, 124, 92, QUENTE, 4) + seta(198, 92, 226, 92, QUENTE, 4) + seta(124, 160, 96, 160, FRIO, 4) + seta(226, 160, 198, 160, FRIO, 4)
+    + txt(110, 74, 'fusão', QUENTE, 12, anc='middle') + txt(212, 74, 'vaporização', QUENTE, 12, anc='middle')
+    + txt(110, 184, 'solidificação', FRIO, 12, anc='middle') + txt(212, 204, 'condensação', FRIO, 12, anc='middle')
+    + txt(160, 36, '→ recebe energia', QUENTE, 13, anc='middle') + txt(160, 236, '← cede energia', FRIO, 13, anc='middle')),
+ 'Quanto já mudou de fase?': svg('0 0 320 250', 'Metade da energia necessária transforma metade da massa',
+    painel(2, 2, 316, 246) + txt(160, 34, 'metade da energia → metade da massa', tam=13, anc='middle')
+    + '<rect x="40" y="70" width="240" height="40" fill="#fff" stroke="#111" stroke-width="3"/>' + anim(f'<rect x="40" y="70" width="120" height="40" fill="{QUENTE}"/>', 'an-pisca') + txt(160, 130, 'energia fornecida: Q', tam=12, anc='middle')
+    + becker(70, 150, 180, 80, 1, '#e9f7ff') + f'<rect x="70" y="150" width="90" height="80" fill="#9fd4ff"/>' + '<path d="M70 150V230H250V150" fill="none" stroke="#111" stroke-width="3"/>'
+    + txt(115, 196, 'água', tam=13, anc='middle') + txt(205, 196, 'gelo', tam=13, anc='middle')),
+ 'O eixo horizontal faz diferença': svg('0 0 320 250', 'Curva de aquecimento com patamares de fusão e ebulição; com potência constante, Q e tempo dão a mesma forma',
+    painel(2, 2, 316, 246) + graf(46, 30, 250, 180, 'Q ou tempo', 'T')
+    + f'<path d="M46 190L90 160H150L180 100H260L290 50" fill="none" stroke="{QUENTE}" stroke-width="4"/>'
+    + no_caminho('M46 190L90 160H150L180 100H260L290 50', f'<circle r="6" fill="#111"/>', 6)
+    + txt(120, 152, 'fusão', tam=12, anc='middle') + txt(220, 92, 'ebulição', tam=12, anc='middle') + txt(180, 238, 'Q = P · Δt', tam=13, anc='middle')),
+ 'Sensível mais latente numa troca': svg('0 0 320 250', 'Recipiente isolado com gelo e água: a água quente cede energia, o gelo derrete',
+    painel(2, 2, 316, 246) + '<rect x="50" y="40" width="220" height="180" rx="10" fill="#ffe2b8" stroke="#111" stroke-width="3"/>' + txt(160, 236, 'recipiente isolado', tam=12, anc='middle')
+    + becker(70, 70, 180, 130, .75) + ''.join(anim(f'<rect x="{110+50*k}" y="{110+(k%2)*20}" width="30" height="26" rx="4" fill="#e9f7ff" stroke="#111" stroke-width="2"/>', f'an-sobe an-d{k+1}', '--dy:3px') for k in range(2))
+    + seta(96, 170, 120, 146, QUENTE, 3) + seta(220, 176, 196, 152, QUENTE, 3) + txt(160, 60, 'água cede · gelo recebe', tam=12, anc='middle')),
+}
+
+VIS['calor-sensivel'] = {
+ 'Calor sensível muda a temperatura': svg('0 0 320 250', 'Mesma energia: água esquenta pouco, areia esquenta mais (calor específico diferente)',
+    painel(2, 2, 316, 246) + becker(40, 70, 90, 100, .8) + becker(190, 70, 90, 100, .8, '#e2c48b')
+    + chama(85, 222, .8) + chama(235, 222, .8) + termometro(112, 40, 90, .35) + termometro(262, 40, 90, .8)
+    + txt(85, 196, 'água', tam=13, anc='middle') + txt(235, 196, 'areia', tam=13, anc='middle')
+    + txt(160, 30, 'mesmo Q, mesma massa', tam=13, anc='middle')),
+ 'A temperatura final não é sempre a média': svg('0 0 320 250', 'Muita água fria e pouca água quente: o equilíbrio fica mais perto da temperatura da maior massa',
+    painel(2, 2, 316, 246) + becker(30, 80, 100, 110, .85, '#9fd4ff') + becker(200, 120, 60, 70, .7, '#ffb3a8')
+    + txt(80, 70, 'muita água fria', FRIO, 12, anc='middle') + txt(230, 110, 'pouca quente', QUENTE, 12, anc='middle')
+    + '<path d="M30 226H290" stroke="#111" stroke-width="3"/>' + ''.join(f'<path d="M{30+26*k} 220v12" stroke="#111" stroke-width="2"/>' for k in range(11))
+    + txt(30, 246, '20 °C', FRIO, 11, anc='middle') + txt(290, 246, '80 °C', QUENTE, 11, anc='middle') + txt(160, 214, 'média', '#777', 11, anc='middle')
+    + anim('<path d="M90 214l8 14h-16z" fill="#111"/>', 'an-pulsa') + txt(90, 208, 'final', tam=11, anc='middle')),
+ 'O calorímetro também participa': svg('0 0 320 250', 'Calorímetro: o recipiente também troca energia com a água',
+    painel(2, 2, 316, 246) + '<rect x="60" y="50" width="200" height="170" rx="16" fill="#ddd" stroke="#111" stroke-width="3"/>'
+    + becker(90, 80, 140, 120, .75) + f'<rect x="86" y="76" width="148" height="128" fill="none" stroke="{QUENTE}" stroke-width="6" class="an-pisca"/>'
+    + termometro(160, 20, 100, .55) + txt(160, 238, 'o recipiente (borda vermelha) também esquenta', tam=11, anc='middle')),
+}
+
+VIS['dilatacao-termica'] = {
+ 'A relação linear é uma aproximação': svg('0 0 320 250', 'Barra aquecida aumenta de comprimento: ΔL proporcional a L0 e a ΔT',
+    painel(2, 2, 316, 246) + f'<rect x="30" y="70" width="200" height="30" fill="#c9b79c" stroke="#111" stroke-width="3"/>' + txt(130, 60, 'L₀ (frio)', FRIO, 13, anc='middle')
+    + anim(f'<rect x="30" y="140" width="230" height="30" fill="#ffb38a" stroke="#111" stroke-width="3"/>', 'an-pisca') + txt(145, 130, 'L = L₀ + ΔL (quente)', QUENTE, 13, anc='middle')
+    + '<path d="M230 186V196M260 186V196M230 192H260" stroke="#111" stroke-width="2"/>' + txt(245, 214, 'ΔL', tam=13, anc='middle')
+    + ''.join(chama(60 + 60 * k, 236, .6) for k in range(3))),
+ 'Dilatação impedida não desaparece': svg('0 0 320 250', 'Trilhos e pontes têm juntas de dilatação: folgas que absorvem a expansão',
+    painel(2, 2, 316, 246, CEU) + txt(160, 30, 'junta de dilatação', tam=14, anc='middle')
+    + f'<rect x="20" y="100" width="130" height="30" fill="#999" stroke="#111" stroke-width="3"/>'
+    + anim(f'<rect x="166" y="100" width="134" height="30" fill="#999" stroke="#111" stroke-width="3"/>', 'an-vaivem', '--dx:-4px')
+    + '<path d="M150 90V140M166 90V140" stroke="#ff4f3a" stroke-width="2" stroke-dasharray="4 3"/>' + txt(158, 160, 'folga', VM, 12, anc='middle')
+    + '<path d="M20 130H300" stroke="#111" stroke-width="0"/>' + ''.join(f'<rect x="{30+40*k}" y="130" width="14" height="10" fill="#8d5524"/>' for k in range(7))
+    + txt(160, 210, 'sem folga: a peça empena', tam=13, anc='middle') + '<path d="M60 234Q160 200 260 234" fill="none" stroke="#999" stroke-width="10"/>'),
+ 'Duas dimensões entram na área': svg('0 0 320 250', 'Chapa quadrada aquecida cresce nas duas direções: β ≈ 2α',
+    painel(2, 2, 316, 246) + anim(f'<rect x="80" y="50" width="160" height="160" fill="#ffb38a" stroke="#111" stroke-width="3"/>', 'an-pulsa')
+    + f'<rect x="90" y="60" width="140" height="140" fill="#c9b79c" stroke="#111" stroke-width="2" stroke-dasharray="6 5"/>'
+    + seta(160, 130, 236, 130, QUENTE, 3) + seta(160, 130, 160, 206, QUENTE, 3) + txt(160, 236, 'cresce em x e em y: β ≈ 2α', tam=13, anc='middle')),
+ 'Volume real e expansão aparente': svg('0 0 320 250', 'Frasco cheio de líquido aquecido: o líquido dilata mais que o vidro e transborda',
+    painel(2, 2, 316, 246) + '<path d="M120 50h80v30l30 40v100H90V120l30-40z" fill="#fff" stroke="#111" stroke-width="3"/>'
+    + '<path d="M93 122l30-40h74l30 40v96H93z" fill="#9fd4ff"/>' + anim('<path d="M196 50q14 -6 18 10" fill="none" stroke="#2d5bff" stroke-width="5"/>', 'an-pisca')
+    + chama(160, 246, .7) + txt(250, 70, 'transborda:', tam=12) + txt(250, 86, 'aparente', tam=12) + txt(160, 170, 'líquido', tam=13, anc='middle')),
+}
+
+VIS['estudo-gases'] = {
+ 'A equação de estado liga grandezas': svg('0 0 320 250', 'Gás num cilindro com êmbolo: pressão, volume, temperatura e quantidade ligados por pV = nRT',
+    painel(2, 2, 316, 246) + pistao(100, 60, 120, 150, .6, 10) + chama(160, 246, .7)
+    + txt(250, 100, 'p', tam=18) + txt(250, 130, 'V', tam=18) + txt(250, 160, 'T', tam=18) + txt(250, 190, 'n', tam=18)
+    + txt(160, 34, 'pV = nRT', tam=16, anc='middle')),
+ 'Boyle: uma curva, não uma reta': svg('0 0 320 250', 'Isoterma: gráfico p × V é uma hipérbole; se V dobra, p cai à metade',
+    painel(2, 2, 316, 246) + graf(50, 30, 250, 180, 'V', 'p')
+    + '<path d="M70 40Q100 160 280 192" fill="none" stroke="#ff4f3a" stroke-width="4"/>' + no_caminho('M70 40Q100 160 280 192', '<circle r="6" fill="#111"/>', 4)
+    + '<path d="M60 52L280 196" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/>' + txt(196, 120, 'não é reta', '#777', 12)
+    + txt(180, 236, 'V dobra → p cai à metade', tam=13, anc='middle')),
+ 'Volume acompanha T absoluta': svg('0 0 320 250', 'Isobárica: aquecendo de 300 K para 450 K o êmbolo sobe e o volume aumenta 1,5 vez',
+    painel(2, 2, 316, 246) + pistao(40, 70, 90, 140, .45, 6) + anim(pistao(190, 70, 90, 140, .68, 8), '') + chama(235, 246, .7)
+    + txt(85, 60, '300 K', FRIO, 14, anc='middle') + txt(235, 60, '450 K', QUENTE, 14, anc='middle') + txt(160, 140, 'V × 1,5', tam=14, anc='middle')),
+ 'Pressão acompanha T absoluta': svg('0 0 320 250', 'Isocórica: recipiente rígido aquecido; partículas batem mais forte nas paredes e a pressão aumenta',
+    painel(2, 2, 316, 246) + f'<rect x="80" y="50" width="160" height="150" rx="12" fill="#fff" stroke="#111" stroke-width="5"/>'
+    + ''.join(no_caminho(f'M{90+(k*31)%140} {60+(k*47)%130}L{230-(k*23)%140} {190-(k*37)%130}L{90+(k*41)%140} {190-(k*19)%130}z', f'<circle r="4" fill="{QUENTE}"/>', .9 + .1 * k, k * .2) for k in range(10))
+    + chama(160, 240, .7) + '<circle cx="280" cy="40" r="16" fill="#fff" stroke="#111" stroke-width="3"/>' + anim('<path d="M280 40L290 30" stroke="#ff4f3a" stroke-width="3"/>', 'an-balanca')
+    + '<path d="M240 60H264" stroke="#111" stroke-width="3"/>' + txt(280, 76, 'p sobe', tam=12, anc='middle')),
+ 'Quando p, V e T mudam juntos': svg('0 0 320 250', 'Balão meteorológico sobe: a pressão de fora cai, a temperatura cai e o volume aumenta',
+    painel(2, 2, 316, 246, CEU) + anim('<circle cx="160" cy="86" r="44" fill="#fff" stroke="#111" stroke-width="3"/><path d="M160 130V180" stroke="#111" stroke-width="2"/><rect x="150" y="180" width="20" height="16" fill="#ffd23f" stroke="#111" stroke-width="2"/>', 'an-sobe', '--dy:8px')
+    + txt(160, 230, 'pV/T fica igual (n fixo)', tam=13, anc='middle') + txt(268, 50, 'p ↓', tam=14, anc='middle') + txt(268, 76, 'T ↓', tam=14, anc='middle') + txt(268, 102, 'V ↑', tam=14, anc='middle')),
+ 'Pressão absoluta não é sempre a do manômetro': svg('0 0 320 250', 'Pneu: o calibrador mede a pressão acima da atmosférica; a absoluta soma a atmosfera',
+    painel(2, 2, 316, 246) + '<circle cx="100" cy="130" r="70" fill="#333" stroke="#111" stroke-width="3"/><circle cx="100" cy="130" r="32" fill="#bbb" stroke="#111" stroke-width="3"/>'
+    + '<circle cx="236" cy="96" r="38" fill="#fff" stroke="#111" stroke-width="3"/>' + anim('<path d="M236 96L256 74" stroke="#ff4f3a" stroke-width="4"/>', 'an-balanca') + txt(236, 150, 'calibrador', tam=12, anc='middle')
+    + txt(236, 182, 'p_abs =', tam=13, anc='middle') + txt(236, 200, 'p_man + p_atm', tam=13, anc='middle')),
+ 'Temperatura e energia interna': svg('0 0 320 250', 'Gás frio com partículas lentas e gás quente com partículas rápidas: U depende de T',
+    painel(2, 2, 154, 246, '#e8f1ff') + painel(164, 2, 154, 246, '#ffe9e4')
+    + ''.join(no_caminho(f'M{20+(k*31)%110} {40+(k*47)%150}L{130-(k*23)%110} {200-(k*37)%150}L{20+(k*41)%110} {200-(k*19)%150}z', f'<circle r="5" fill="{FRIO}"/>', 6 + k * .5, k) for k in range(8))
+    + ''.join(no_caminho(f'M{182+(k*31)%110} {40+(k*47)%150}L{292-(k*23)%110} {200-(k*37)%150}L{182+(k*41)%110} {200-(k*19)%150}z', f'<circle r="5" fill="{QUENTE}"/>', 1.2 + k * .1, k * .3) for k in range(8))
+    + txt(79, 236, 'T baixa: U menor', FRIO, 12, anc='middle') + txt(241, 236, 'T alta: U maior', QUENTE, 12, anc='middle')),
+}
+
+VIS['propagacao-calor'] = {
+ 'Da diferença de temperatura ao fluxo': svg('0 0 320 250', 'Parede com lado quente e lado frio: a energia atravessa por condução, P = kAΔT/L',
+    painel(2, 2, 316, 246) + f'<rect x="2" y="2" width="110" height="246" rx="12" fill="#ffe2dc"/><rect x="208" y="2" width="110" height="246" rx="12" fill="#e2ecff"/>'
+    + '<rect x="112" y="30" width="96" height="190" fill="#c9b79c" stroke="#111" stroke-width="3"/>'
+    + ''.join(fluxo(f'M40 {60+40*k}H280', QUENTE, 4) for k in range(4))
+    + txt(56, 30, 'quente', QUENTE, 14, anc='middle') + txt(264, 30, 'frio', FRIO, 14, anc='middle')
+    + '<path d="M112 236H208M112 230V242M208 230V242" stroke="#111" stroke-width="2"/>' + txt(160, 248, 'L', tam=12, anc='middle')),
+ 'Mais espesso transfere menos por segundo': svg('0 0 320 250', 'Parede fina deixa passar mais energia por segundo; parede com o dobro da espessura, a metade',
+    painel(2, 2, 316, 120) + painel(2, 128, 316, 120)
+    + '<rect x="136" y="20" width="48" height="84" fill="#c9b79c" stroke="#111" stroke-width="3"/>' + ''.join(fluxo(f'M40 {36+22*k}H280', QUENTE, 4) for k in range(4))
+    + '<rect x="112" y="146" width="96" height="84" fill="#c9b79c" stroke="#111" stroke-width="3"/>' + ''.join(fluxo(f'M40 {166+40*k}H280', QUENTE, 4) for k in range(2))
+    + txt(20, 20, 'L', tam=13) + txt(20, 146, '2L: metade', tam=13)),
+ 'A troca líquida depende de duas temperaturas': svg('0 0 320 250', 'Corpo quente emite mais radiação do que absorve do ambiente mais frio',
+    painel(2, 2, 316, 246, '#e8f1ff') + anim('<circle cx="160" cy="125" r="44" fill="#ff7a59" stroke="#111" stroke-width="3"/>', 'an-pulsa')
+    + ''.join(f'<path d="M{160+52*math.cos(a):.1f} {125+52*math.sin(a):.1f}L{160+96*math.cos(a):.1f} {125+96*math.sin(a):.1f}" stroke="{QUENTE}" stroke-width="4" class="an-flui"/>' for a in [k * math.pi / 4 for k in range(8)])
+    + ''.join(f'<path d="M{160+110*math.cos(a):.1f} {125+110*math.sin(a):.1f}L{160+60*math.cos(a):.1f} {125+60*math.sin(a):.1f}" stroke="{FRIO}" stroke-width="2" class="an-flui"/>' for a in [k * math.pi / 4 + .39 for k in range(8)])
+    + txt(160, 130, 'T', '#fff', 16, anc='middle') + txt(160, 240, 'emite (vermelho) > absorve (azul)', tam=12, anc='middle')),
+ 'Uma garrafa térmica fecha vários caminhos': svg('0 0 320 250', 'Garrafa térmica: tampa, parede dupla com vácuo e superfície espelhada',
+    painel(2, 2, 316, 246) + '<rect x="110" y="20" width="100" height="26" rx="8" fill="#555" stroke="#111" stroke-width="3"/>'
+    + '<rect x="96" y="46" width="128" height="190" rx="18" fill="#ddd" stroke="#111" stroke-width="3"/><rect x="112" y="58" width="96" height="166" rx="12" fill="#fff" stroke="#7aa9ff" stroke-width="5"/>'
+    + becker(118, 90, 84, 128, .9, '#c46a3b') + txt(250, 34, 'tampa', tam=12) + txt(232, 120, 'vácuo', tam=12) + txt(232, 160, 'espelho', tam=12)
+    + anim(''.join(f'<path d="M{140+14*k} 84q-6-8 0-16" fill="none" stroke="#999" stroke-width="2.5"/>' for k in range(3)), 'an-sobe', '--dy:3px')),
+ 'Duas camadas em série': svg('0 0 320 250', 'Duas camadas em série: o mesmo fluxo atravessa as duas; as resistências térmicas se somam',
+    painel(2, 2, 316, 246) + '<rect x="90" y="40" width="60" height="170" fill="#c9b79c" stroke="#111" stroke-width="3"/><rect x="150" y="40" width="80" height="170" fill="#ffe7a8" stroke="#111" stroke-width="3"/>'
+    + ''.join(fluxo(f'M30 {70+40*k}H290', QUENTE, 4) for k in range(4))
+    + txt(120, 230, 'R₁', tam=14, anc='middle') + txt(190, 230, 'R₂', tam=14, anc='middle') + txt(160, 30, 'R = R₁ + R₂', tam=14, anc='middle')),
+}
+
+VIS['temperatura-escalas'] = {
+ 'Converter é relacionar intervalos': svg('0 0 320 250', 'Termômetros Celsius e Fahrenheit lado a lado: 0 °C = 32 °F e 100 °C = 212 °F; 100 divisões contra 180',
+    painel(2, 2, 316, 246) + termometro(110, 30, 180, .6) + termometro(210, 30, 180, .6)
+    + '<path d="M80 60H240M80 186H240" stroke="#111" stroke-width="2" stroke-dasharray="5 4"/>'
+    + txt(76, 64, '100 °C', tam=12, anc='end') + txt(76, 190, '0 °C', tam=12, anc='end') + txt(244, 64, '212 °F', tam=12) + txt(244, 190, '32 °F', tam=12)
+    + txt(110, 240, '100 partes', tam=12, anc='middle') + txt(210, 240, '180 partes', tam=12, anc='middle')),
+ 'Intervalo não recebe o deslocamento 273,15': svg('0 0 320 250', 'De 20 °C a 30 °C: variação de 10 °C, que é também 10 K',
+    painel(2, 2, 316, 246) + termometro(90, 40, 160, .4) + termometro(230, 40, 160, .4)
+    + '<path d="M120 120V90M260 120V90" stroke="#111" stroke-width="2"/>' + seta(120, 120, 120, 92, QUENTE, 3) + seta(260, 120, 260, 92, QUENTE, 3)
+    + txt(126, 110, '+10 °C', QUENTE, 13) + txt(266, 110, '+10 K', QUENTE, 13)
+    + txt(90, 236, '20 → 30 °C', tam=12, anc='middle') + txt(230, 236, '293 → 303 K', tam=12, anc='middle')),
+}
+
+VIS['termodinamica'] = {
+ 'O sinal do trabalho tem significado': svg('0 0 320 250', 'Gás se expande e empurra o êmbolo: trabalho positivo; comprimido, trabalho negativo',
+    painel(2, 2, 316, 246) + pistao(40, 70, 90, 140, .7, 8) + pistao(190, 70, 90, 140, .35, 8)
+    + seta(85, 52, 85, 26, VD, 4) + seta(235, 60, 235, 94, VM, 4)
+    + txt(85, 236, 'expansão: W > 0', VD, 12, anc='middle') + txt(235, 236, 'compressão: W < 0', VM, 12, anc='middle')),
+ 'Primeira lei: declare a convenção': svg('0 0 320 250', 'Primeira lei: o calor que entra vira trabalho realizado e aumento da energia interna',
+    painel(2, 2, 316, 246) + pistao(110, 80, 100, 120, .55, 8) + chama(160, 236, .7)
+    + seta(60, 160, 104, 160, QUENTE, 5) + txt(56, 150, 'Q entra', QUENTE, 13, anc='middle')
+    + seta(160, 56, 160, 24, VD, 5) + txt(200, 40, 'W sai', VD, 13) + txt(250, 160, 'ΔU', tam=16) + txt(160, 236, '', tam=1)),
+ 'U: quando podemos usar 3nRT/2?': svg('0 0 320 250', 'Gás monoatômico: partículas simples, energia de agitação proporcional a T',
+    painel(2, 2, 316, 246) + '<rect x="40" y="40" width="240" height="160" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>'
+    + ''.join(no_caminho(f'M{50+(k*37)%220} {50+(k*47)%140}L{270-(k*23)%220} {190-(k*37)%140}L{50+(k*41)%220} {190-(k*19)%140}z', f'<circle r="6" fill="{AZ}" stroke="#111" stroke-width="1.5"/>', 1.6 + .2 * k, k * .3) for k in range(10))
+    + txt(160, 232, 'monoatômico: U = (3/2) nRT', tam=13, anc='middle')),
+ 'Voltar ao estado inicial zera ΔU': svg('0 0 320 250', 'Ciclo fechado no gráfico p × V: área interna é o trabalho líquido; voltar ao início zera ΔU',
+    painel(2, 2, 316, 246) + graf(50, 30, 250, 180, 'V', 'p')
+    + '<path d="M90 70H250V170H90z" fill="#ffd23f" opacity=".55" stroke="#111" stroke-width="3"/>'
+    + no_caminho('M90 70H250V170H90z', '<circle r="7" fill="#ff4f3a" stroke="#111" stroke-width="2"/>', 5)
+    + txt(170, 126, 'área = W líquido', tam=13, anc='middle') + txt(170, 238, 'horário: W > 0', tam=12, anc='middle')),
+ 'Kelvin é indispensável no limite de Carnot': svg('0 0 320 250', 'Máquina térmica entre fonte quente e fonte fria: parte do calor vira trabalho, o resto vai para a fonte fria',
+    painel(2, 2, 316, 246) + '<rect x="90" y="14" width="140" height="40" rx="8" fill="#ff7a59" stroke="#111" stroke-width="3"/>' + txt(160, 40, 'quente: T_q (K)', tam=13, anc='middle')
+    + '<rect x="90" y="196" width="140" height="40" rx="8" fill="#9fd4ff" stroke="#111" stroke-width="3"/>' + txt(160, 222, 'fria: T_f (K)', tam=13, anc='middle')
+    + anim('<circle cx="160" cy="125" r="34" fill="#ddd" stroke="#111" stroke-width="3"/><path d="M140 125h40M160 105v40" stroke="#111" stroke-width="4"/>', 'an-gira')
+    + fluxo('M160 56V90', QUENTE, 7) + fluxo('M160 160V194', FRIO, 5) + fluxo('M196 125H290', VD, 5) + txt(250, 116, 'W', VD, 15)),
+ 'COP não é rendimento térmico': svg('0 0 320 250', 'Geladeira: retira calor de dentro (frio) com trabalho do motor e joga mais calor para fora',
+    painel(2, 2, 316, 246) + '<rect x="100" y="20" width="120" height="210" rx="12" fill="#fff" stroke="#111" stroke-width="3"/><path d="M100 110H220" stroke="#111" stroke-width="3"/>'
+    + '<rect x="114" y="34" width="92" height="64" fill="#9fd4ff"/>' + fluxo('M160 96V130', FRIO, 5) + fluxo('M222 180H300', QUENTE, 7) + fluxo('M40 180H98', VD, 4)
+    + txt(160, 70, 'Q_f', tam=15, anc='middle') + txt(60, 170, 'W', VD, 14, anc='middle') + txt(268, 170, 'Q_q', QUENTE, 14, anc='middle')
+    + anim('<circle cx="160" cy="180" r="16" fill="#ddd" stroke="#111" stroke-width="3"/><path d="M150 180h20" stroke="#111" stroke-width="3"/>', 'an-gira-r')),
+ 'A fórmula Q/T tem condições': svg('0 0 320 250', 'Calor passando do quente para o frio: a mesma energia aumenta mais a entropia do lado frio',
+    painel(2, 2, 316, 246) + '<rect x="20" y="60" width="110" height="110" rx="10" fill="#ff7a59" stroke="#111" stroke-width="3"/><rect x="190" y="60" width="110" height="110" rx="10" fill="#9fd4ff" stroke="#111" stroke-width="3"/>'
+    + fluxo('M130 115H190', '#111', 5) + txt(160, 104, 'Q', tam=15, anc='middle')
+    + txt(75, 200, 'ΔS = −Q/T_q', tam=13, anc='middle') + txt(245, 200, 'ΔS = +Q/T_f', tam=13, anc='middle') + txt(160, 236, 'T_f menor: o frio ganha mais S', tam=12, anc='middle')),
+ 'A segunda lei fala do conjunto': svg('0 0 320 250', 'Gás se espalha sozinho pela caixa, mas não volta sozinho para um canto: a entropia total aumenta',
+    painel(2, 2, 316, 246) + '<rect x="30" y="40" width="260" height="150" rx="10" fill="#fff" stroke="#111" stroke-width="3"/>'
+    + ''.join(no_caminho(f'M{40+(k*13)%40} {50+(k*17)%40}L{280-(k*23)%200} {180-(k*37)%120}L{40+(k*41)%240} {180-(k*19)%120}z', f'<circle r="5" fill="{AZ}"/>', 3 + .3 * k, k * .4) for k in range(12))
+    + txt(160, 222, 'espalhar: sim · voltar sozinho: não', tam=13, anc='middle') + txt(160, 244, 'ΔS total ≥ 0', tam=13, anc='middle')),
+}
+
+VIS['movimento-circular'] = {
+ 'Período e frequência': (svg('0 0 300 120', 'Corpo dando voltas iguais em tempos iguais: período T é o tempo de uma volta',
+    painel(2, 2, 296, 116) + '<circle cx="80" cy="60" r="40" fill="none" stroke="#111" stroke-width="2"/>' + '<circle cx="80" cy="60" r="4" fill="#111"/>'
+    + no_caminho('M120 60A40 40 0 1 1 40 60A40 40 0 1 1 120 60', f'<circle r="8" fill="{VM}" stroke="#111" stroke-width="2"/>', 2.5)
+    + txt(210, 50, 'T: tempo de 1 volta', tam=13, anc='middle') + txt(210, 76, 'f = 1/T (Hz)', tam=13, anc='middle')), 'm'),
+ 'Velocidade linear e angular': (svg('0 0 300 120', 'Velocidade linear tangente à trajetória; ângulo varrido por segundo é a velocidade angular',
+    painel(2, 2, 296, 116) + '<circle cx="90" cy="60" r="44" fill="none" stroke="#111" stroke-width="2"/>'
+    + no_caminho('M134 60A44 44 0 1 1 46 60A44 44 0 1 1 134 60', f'<circle r="7" fill="{VM}" stroke="#111" stroke-width="2"/>' + seta(8, 0, 36, 0, AZ, 3), 4, 0, True)
+    + '<path d="M90 60L134 60" stroke="#111" stroke-width="2"/>' + txt(112, 54, 'R', tam=12, anc='middle')
+    + txt(220, 50, 'v = 2πR/T', AZ, 13, anc='middle') + txt(220, 76, 'ω = 2π/T', tam=13, anc='middle')), 'm'),
+ 'Força centrípeta': (svg('0 0 300 120', 'Bola girando presa a um fio: a tração aponta para o centro; a velocidade é tangente',
+    painel(2, 2, 296, 116) + '<circle cx="150" cy="60" r="44" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="150" cy="60" r="5" fill="#111"/>'
+    + no_caminho('M194 60A44 44 0 1 1 106 60A44 44 0 1 1 194 60', f'<path d="M0 0L0 44" stroke="#111" stroke-width="2"/><circle r="8" fill="{AM}" stroke="#111" stroke-width="2"/>' + seta(0, 8, 0, 30, VD, 3) + seta(8, 0, 36, 0, AZ, 3), 3, 0, True)
+    + txt(250, 50, 'verde: força', VD, 11, anc='middle') + txt(250, 66, '(para o centro)', VD, 11, anc='middle')), 'm'),
+}

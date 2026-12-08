@@ -57,6 +57,8 @@ def _um(sl, svg, modo):
 def aplicar_slides(slides, mapa):
     out, usados = [], set()
     for sl in slides:
+        if 'class="slide pausa' in sl:
+            out.append(sl); continue
         for rot, v in mapa.items():
             if f'aria-label="{rot}"' in sl:
                 svg, modo = (v if isinstance(v, tuple) else (v, ''))
