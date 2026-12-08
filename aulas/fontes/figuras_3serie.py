@@ -100,3 +100,10 @@ FIG['atomo'] = svg('0 0 200 180', 'Átomo: núcleo com prótons (+) e nêutrons,
     + ''.join(f'<circle cx="{x}" cy="{y}" r="9" fill="{c}" stroke="#111" stroke-width="2"/>' for x, y, c in [(94, 84, VM), (106, 84, '#ccc'), (100, 96, VM), (90, 96, '#ccc'), (110, 96, VM), (100, 74, '#ccc')])
     + ''.join(f'<circle cx="{x}" cy="{y}" r="8" fill="{AZ}" stroke="#111" stroke-width="2"/>' + txt(x, y + 5, '−', '#fff', 14, anc='middle') for x, y in [(180, 90), (60, 160), (140, 20)])
     + txt(100, 176, 'núcleo: prótons (+) e nêutrons', tam=11, anc='middle'))
+
+FIG['pente_papel'] = svg('0 0 300 190', 'Pessoa aproximando um pente de pedacinhos de papel sobre a mesa, que pulam até o pente',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/>'
+    + forma('M150 100h90v12h-90z', AZ) + ''.join(f'<path d="M{154+8*i} 112v12" stroke="#111" stroke-width="3"/>' for i in range(11))
+    + ''.join(forma(f'M{x} {y}l10 -3l2 8l-10 3z', '#fff') for x, y in [(170, 140), (196, 144), (222, 138), (186, 126), (210, 130)])
+    + pessoa(84, 152, PELES[0], VM, '#555', 'coque', esc=.8, braco_d=(64, -30)))

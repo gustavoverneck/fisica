@@ -260,7 +260,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/carga-condutores-isolantes-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/carga-condutores-isolantes-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/carga-condutores-isolantes-quadro.pdf" } ] },
-     { titulo: "Processos de eletrização", ref: "Vol. 3, cap. 1" },
+     { titulo: "Processos de eletrização", ref: "Vol. 3, cap. 1", aula: "aulas/3-serie/processos-eletrizacao.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/processos-eletrizacao-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/processos-eletrizacao-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/processos-eletrizacao-quadro.pdf" } ] },
      { titulo: "Lei de Coulomb", ref: "Vol. 3, cap. 1" },
      { titulo: "Campo elétrico", ref: "Vol. 3, cap. 2" } ]},
    { titulo: "Eletrodinâmica", tri: "2º tri", topicos: [
