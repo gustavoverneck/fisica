@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/resistores_lei_ohm.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Resistência elétrica (R = U/i, ohm), 1ª lei de Ohm (resistor ôhmico: gráfico U × i reta),
+2ª lei de Ohm (R = ρL/A; resistividade de cobre e nicromo), chuveiro verão/inverno (com tensão fixa, resistência menor dá mais
+potência), resistores não ôhmicos e reostatos. EM13CNT103FIS/ES, EM13CNT107, EM13CNT205FISd/ES (resistividade) (3ª série).
+Pré-requisito: Corrente elétrica.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resistores e Lei de Ohm · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=70">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrodinâmica</p>
+  <h1>Resistores e<br>Lei de Ohm</h1>
+  <p class="lead">Por que o chuveiro esquenta mais no inverno?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT205FISd/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Na posição inverno, a resistência elétrica do chuveiro é…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Chuveiro elétrico com a chave de verão e inverno e água saindo"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M150 2v26" stroke="#999" stroke-width="10"/><path d="M110 28h80l-8 40h-64z" fill="#f4f4f4" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M172 40h28v14h-28z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="214" y="38" font-size="11" font-weight="800" fill="#111" text-anchor="start">verão</text><text x="214" y="62" font-size="11" font-weight="800" fill="#ff4f3a" text-anchor="start">inverno</text><path d="M122 72l-4 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M132 72l-3 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M142 72l-2 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M152 72l-1 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M162 72l0 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M172 72l1 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M80 120q6-10 0-20q-6-10 0-20" fill="none" stroke="#bbb" stroke-width="3"/><path d="M230 120q6-10 0-20q-6-10 0-20" fill="none" stroke="#bbb" stroke-width="3"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#e8f0ff" stroke="#111" stroke-width="3.5"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> maior que no verão.</button>
+    <button class="opt" data-correct><b>B</b> menor que no verão.</button>
+    <button class="opt"><b>C</b> igual.</button>
+    <button class="opt"><b>D</b> zero.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: 1ª lei de Ohm">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Resistência e 1ª lei de Ohm</h2>
+  <div class="cols">
+   <div>
+    <p>A <mark>resistência</mark> mede quanto um material dificulta a passagem da corrente.</p>
+    <ul class="points">
+     <li class="frag">Para uma mesma tensão, mais resistência significa menos corrente.</li>
+     <li class="frag">Unidade: ohm (Ω) = volt por ampere.</li>
+     <li class="frag">Num resistor <strong>ôhmico</strong>, R é constante: o gráfico U × i é uma reta que passa pela origem.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">1ª lei de Ohm</p>
+     <div class="formula">\(U = R \cdot i\)</div>
+     <dl class="legend"><div><dt>\(U\)</dt><dd>tensão (V)</dd></div><div><dt>\(R\)</dt><dd>resistência (Ω)</dd></div><div><dt>\(i\)</dt><dd>corrente (A)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: 2ª lei de Ohm">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>2ª lei de Ohm</h2>
+  <div class="cols">
+   <div>
+    <p>A resistência de um fio depende do material, do comprimento e da espessura.</p>
+    <ul class="points">
+     <li class="frag">Mais <strong>comprido</strong>: mais resistência. Mais <strong>grosso</strong>: menos resistência.</li>
+     <li class="frag">Resistividade \(\rho\): cobre \(\approx 1{,}7\times10^{-8}\ \Omega\cdot\text{m}\) (ótimo para fios); nicromo \(\approx 1{,}1\times10^{-6}\ \Omega\cdot\text{m}\) (resistências de chuveiro).</li>
+     <li class="frag">Por isso o chuveiro pede fios grossos: menos resistência no caminho, menos aquecimento dos fios da casa.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">2ª lei de Ohm</p>
+     <div class="formula">\(R = \rho\,\dfrac{L}{A}\)</div>
+     <dl class="legend"><div><dt>\(\rho\)</dt><dd>resistividade (Ω·m)</dd></div><div><dt>\(L\)</dt><dd>comprimento (m)</dd></div><div><dt>\(A\)</dt><dd>área da seção (m²)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: lei de Ohm">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Fio, tensão e corrente</h2>
+  <div class="sim-ep" data-ohm>
+   <canvas class="card cena" style="height:clamp(200px,38vh,300px)" data-oh-cena aria-label="Circuito com fonte, amperímetro e fio resistor que brilha quando esquenta"></canvas>
+   <div>
+    <div class="ctrl"><label>Tensão <output data-oh-o-u></output></label><input type="range" min="0" max="12" step="1" value="6" data-oh-u></div>
+    <div class="ctrl"><label>Comprimento do fio <output data-oh-o-l></output></label><input type="range" min="50" max="200" step="10" value="100" data-oh-l></div>
+    <div class="btns"><span>Espessura:</span><button class="btn" data-oh-a="0.05">fino</button><button class="btn" data-oh-a="0.1">médio</button><button class="btn" data-oh-a="0.2">grosso</button></div>
+    <p class="pista-leitura" data-oh-leitura></p>
+    <canvas class="card graf" style="height:clamp(110px,22vh,170px)" data-oh-graf aria-label="Gráfico U × i com os pontos medidos"></canvas>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: leis de Ohm">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Duas leis numa conta</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um fio de nicromo tem 1,0 m e seção de 0,10 mm². (a) Qual sua resistência? (b) Que corrente passa com 12 V?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Área em m²:</strong> \(A = 0{,}10\ \text{mm}^2 = 1{,}0\times10^{-7}\ \text{m}^2\)</div></li>
+    <li class="frag card"><div><strong>(a)</strong> \(R = 1{,}1\times10^{-6}\cdot\dfrac{1{,}0}{1{,}0\times10^{-7}} = 11\ \Omega\)</div></li>
+    <li class="frag card"><div><strong>(b)</strong> \(i = U/R = 12/11 \approx 1{,}1\) A</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> metade do comprimento daria 5,5 Ω e o dobro da corrente.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: chuveiro">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O chuveiro: verão e inverno</h2>
+  <div class="cols">
+   <div>
+    <p>A tensão da casa é fixa (127 V ou 220 V). Então, quem decide a potência é a resistência.</p>
+    <ul class="points">
+     <li class="frag">Com U fixa, \(i = U/R\): resistência <strong>menor</strong>, corrente <strong>maior</strong>.</li>
+     <li class="frag">A potência dissipada é \(P = U^2/R\): resistência menor, mais aquecimento.</li>
+     <li class="frag">Na posição inverno, a corrente passa por um trecho <strong>menor</strong> do fio da resistência: R menor, água mais quente.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: não ôhmicos">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Nem todo resistor é ôhmico</h2>
+  <div class="cols">
+   <div>
+    <p>Em muitos componentes, a resistência muda com a corrente ou com a temperatura.</p>
+    <ul class="points">
+     <li class="frag">Lâmpada incandescente: o filamento esquenta e sua resistência aumenta; o gráfico U × i é curvo.</li>
+     <li class="frag">LEDs e diodos quase não conduzem num sentido e conduzem bem no outro.</li>
+     <li class="frag"><strong>Reostatos</strong> e potenciômetros têm resistência ajustável: controle de volume, dimmer.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Mais resistência sempre esquenta mais.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Com a tensão fixa (como na tomada), resistência <strong>menor</strong> dá mais corrente e mais potência.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>O resistor "consome" corrente.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A corrente que entra é a mesma que sai; o resistor transforma energia elétrica em calor.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Comprimento e espessura</h2>
+  <p>Um fio tem resistência R. Outro, do mesmo material, tem o dobro do comprimento e o dobro da área da seção. Sua resistência é:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> R/4</button>
+    <button class="opt"><b>B</b> R/2</button>
+    <button class="opt" data-correct><b>C</b> R</button>
+    <button class="opt"><b>D</b> 2R</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> R = ρL/A: dobrar L dobra R; dobrar A divide R por 2. Os efeitos se cancelam.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Inverno: resistência menor</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Com a tensão da casa fixa, uma resistência menor deixa passar mais corrente, e a potência \(P = U^2/R\) aumenta: a água esquenta mais.</p>
+    <p class="frag">Muitos alunos pensam o contrário porque, com a <strong>corrente</strong> fixa, mais resistência esquentaria mais. Na tomada, o que fica fixo é a tensão.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Chuveiro elétrico com a chave de verão e inverno e água saindo"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M150 2v26" stroke="#999" stroke-width="10"/><path d="M110 28h80l-8 40h-64z" fill="#f4f4f4" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M172 40h28v14h-28z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="214" y="38" font-size="11" font-weight="800" fill="#111" text-anchor="start">verão</text><text x="214" y="62" font-size="11" font-weight="800" fill="#ff4f3a" text-anchor="start">inverno</text><path d="M122 72l-4 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M132 72l-3 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M142 72l-2 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M152 72l-1 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M162 72l0 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M172 72l1 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/><path d="M80 120q6-10 0-20q-6-10 0-20" fill="none" stroke="#bbb" stroke-width="3"/><path d="M230 120q6-10 0-20q-6-10 0-20" fill="none" stroke="#bbb" stroke-width="3"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#e8f0ff" stroke="#111" stroke-width="3.5"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>1ª lei</h3><p>U = R·i; ôhmico: reta no gráfico U × i.</p></div>
+   <div class="card"><h3>2ª lei</h3><p>R = ρL/A: comprido aumenta, grosso diminui.</p></div>
+   <div class="card"><h3>Chuveiro</h3><p>Tensão fixa: R menor → mais corrente e mais calor.</p></div>
+   <div class="card"><h3>Não ôhmicos</h3><p>Lâmpada, LED, reostato.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Resistores e Lei de Ohm</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=70"></script>
+<script src="../../assets/js/sims/ohm.js?v=70"></script>
+</body>
+</html>

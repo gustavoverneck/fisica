@@ -45,3 +45,10 @@
 - Choque: afirmação geral de que poucos centésimos de ampere pelo corpo podem ser graves (ordem de grandeza usual em materiais de segurança elétrica), sem limiares específicos.
 - Contas (rodadas): 7 200 C; 4,5 × 10²² elétrons; 5,0 C; 360 C; 2,25 × 10²¹; 30 C.
 - Duração: 1 período (cerca de 52 min).
+
+## Resistores e Lei de Ohm
+
+- Resistividades a 20 °C (valores de tabela usuais): cobre 1,7 × 10⁻⁸ Ω·m; nicromo cerca de 1,1 × 10⁻⁶ Ω·m (varia com a liga).
+- Chuveiro: chave inverno usa trecho menor da resistência (R menor, P = U²/R maior), explicação usual.
+- Contas (rodadas): 11 Ω; 1,09 A; 0,113 Ω; 2,3 V; 20 Ω.
+- Duração: 1 período (cerca de 52 min).

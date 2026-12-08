@@ -149,3 +149,11 @@ FIG['interruptor'] = svg('0 0 300 190', 'Pessoa apertando o interruptor e a lâm
     + '<path d="M54 84V14H180" fill="none" stroke="#c68642" stroke-width="3" stroke-dasharray="5 4"/>'
     + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642" stroke="#111" stroke-width="3.5"/>'
     + pessoa(100, 162, PELES[4], VD, AZ, 'coque', esc=.8, braco_e=(-40, -46)))
+
+FIG['chuveiro'] = svg('0 0 300 190', 'Chuveiro elétrico com a chave de verão e inverno e água saindo',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M150 2v26" stroke="#999" stroke-width="10"/>' + forma('M110 28h80l-8 40h-64z', '#f4f4f4')
+    + forma('M172 40h28v14h-28z', '#ffd23f') + txt(214, 38, 'verão', tam=11) + txt(214, 62, 'inverno', VM, 11)
+    + ''.join(f'<path d="M{122+10*i} 72l{-4+i} 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/>' for i in range(6))
+    + ''.join(f'<path d="M{80+30*i} 120q6-10 0-20q-6-10 0-20" fill="none" stroke="#bbb" stroke-width="3"/>' for i in (0, 5))
+    + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#e8f0ff" stroke="#111" stroke-width="3.5"/>')
