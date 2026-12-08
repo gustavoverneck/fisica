@@ -182,3 +182,12 @@ FIG['pilhas'] = svg('0 0 300 190', 'Controle remoto aberto com duas pilhas e uma
     + txt(240, 104, '+', '#fff', 12, anc='middle') + txt(266, 104, '+', '#fff', 12, anc='middle')
     + '<path d="M2 170H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/>'
     + pessoa(90, 172, PELES[0], AZ, '#555', 'longo', esc=.8, braco_d=(66, -40)))
+
+FIG['transmissao'] = svg('0 0 300 190', 'Da usina à casa: usina, torre de transmissão de alta tensão, transformador e casa',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/>'
+    + forma('M14 150v-54h44v54z', '#999') + forma('M24 96v-30h10v30z', '#555') + txt(36, 166, 'usina', tam=11, anc='middle')
+    + '<path d="M120 150l14-96l14 96M124 120h20M128 90h12M110 64h48" fill="none" stroke="#111" stroke-width="3"/>' + txt(134, 166, 'transmissão', tam=11, anc='middle')
+    + '<path d="M58 80Q90 70 112 64M156 64Q190 70 214 92" fill="none" stroke="#111" stroke-width="2"/>'
+    + forma('M206 92h18v22h-18z', AM) + '<path d="M215 114v36" stroke="#8d5524" stroke-width="6"/>' + txt(215, 86, 'transformador', tam=10, anc='middle')
+    + forma('M240 150v-34l22-18l22 18v34z', VM) + '<path d="M224 100Q236 104 248 112" fill="none" stroke="#111" stroke-width="2"/>' + txt(262, 166, 'casa', tam=11, anc='middle'))

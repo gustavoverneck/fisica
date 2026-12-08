@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/matriz_energetica_es_brasil.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Caminho da energia elétrica (geração, transmissão em alta tensão no sistema interligado,
+distribuição), matriz elétrica do Brasil (EPE, BEN 2026: cerca de 87% renovável), capacidade instalada no ES por fonte e participação
+da importação (ARSP, Informações Energéticas jul–set 2026), geração distribuída solar, impactos das fontes.
+EM13CNT309FIS/ES, EM13CNT103FIS/ES, EM13CNT107 (3ª série · 2º tri). Complementa a aula de matriz energética da 1ª série.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matriz energética do ES e do Brasil · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=74">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrodinâmica</p>
+  <h1>Matriz energética<br>do ES e do Brasil</h1>
+  <p class="lead">De onde vem a eletricidade da sua casa?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT309FIS/ES · EM13CNT103FIS/ES · EM13CNT107</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Toda a eletricidade usada no ES é gerada no estado?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Da usina à casa: usina, torre de transmissão de alta tensão, transformador e casa"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/><path d="M14 150v-54h44v54z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 96v-30h10v30z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="36" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">usina</text><path d="M120 150l14-96l14 96M124 120h20M128 90h12M110 64h48" fill="none" stroke="#111" stroke-width="3"/><text x="134" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">transmissão</text><path d="M58 80Q90 70 112 64M156 64Q190 70 214 92" fill="none" stroke="#111" stroke-width="2"/><path d="M206 92h18v22h-18z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M215 114v36" stroke="#8d5524" stroke-width="6"/><text x="215" y="86" font-size="10" font-weight="800" fill="#111" text-anchor="middle">transformador</text><path d="M240 150v-34l22-18l22 18v34z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M224 100Q236 104 248 112" fill="none" stroke="#111" stroke-width="2"/><text x="262" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">casa</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Sim, toda.</button>
+    <button class="opt" data-correct><b>B</b> Não: parte vem de outros estados.</button>
+    <button class="opt"><b>C</b> Não: vem toda de Itaipu.</button>
+    <button class="opt"><b>D</b> Não: vem de outro país.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: geração, transmissão, distribuição">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Da usina à tomada</h2>
+  <div class="cols">
+   <div>
+    <p>A energia elétrica percorre um longo caminho:</p>
+    <ul class="points">
+     <li class="frag"><strong>Geração</strong>: usinas transformam outra energia em elétrica.</li>
+     <li class="frag"><strong>Transmissão</strong>: linhas de alta tensão levam a energia por centenas de quilômetros. Quase todo o país está ligado no <mark>Sistema Interligado Nacional</mark>.</li>
+     <li class="frag"><strong>Distribuição</strong>: transformadores baixam a tensão, e a distribuidora entrega 127 V ou 220 V nas casas.</li>
+     <li class="frag">Em cada etapa há perdas, principalmente por aquecimento dos fios.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Da usina à casa: usina, torre de transmissão de alta tensão, transformador e casa"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/><path d="M14 150v-54h44v54z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 96v-30h10v30z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="36" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">usina</text><path d="M120 150l14-96l14 96M124 120h20M128 90h12M110 64h48" fill="none" stroke="#111" stroke-width="3"/><text x="134" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">transmissão</text><path d="M58 80Q90 70 112 64M156 64Q190 70 214 92" fill="none" stroke="#111" stroke-width="2"/><path d="M206 92h18v22h-18z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M215 114v36" stroke="#8d5524" stroke-width="6"/><text x="215" y="86" font-size="10" font-weight="800" fill="#111" text-anchor="middle">transformador</text><path d="M240 150v-34l22-18l22 18v34z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M224 100Q236 104 248 112" fill="none" stroke="#111" stroke-width="2"/><text x="262" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">casa</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: matriz elétrica do Brasil">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A matriz elétrica do Brasil</h2>
+  <div class="cols">
+   <div>
+    <p>Em 2025, cerca de <mark>87%</mark> da eletricidade gerada no Brasil veio de fontes renováveis (EPE).</p>
+    <ul class="points">
+     <li class="frag">Hidráulica: cerca de 51%. Eólica: cerca de 15%. Solar: cerca de 11%. Biomassa: cerca de 8%.</li>
+     <li class="frag">Gás natural, carvão, nuclear e petróleo somam pouco mais de 13%.</li>
+     <li class="frag">No mundo, a maior parte da eletricidade ainda vem de combustíveis fósseis.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: painel de energia do ES e do Brasil">
+ <div class="inner">
+  <p class="kicker">Painel</p>
+  <h2>Dados oficiais</h2>
+  <div data-matriz-es>
+   <div class="btns"><button class="btn primary" data-me-vista="capacidade">Capacidade no ES</button><button class="btn" data-me-vista="origem">Gerada × importada</button><button class="btn" data-me-vista="brasil">Brasil por fonte</button></div>
+   <canvas class="card" style="width:100%;height:clamp(220px,44vh,340px)" data-me-cena aria-label="Gráfico de barras com dados oficiais de energia elétrica do ES e do Brasil"></canvas>
+   <p class="pista-leitura" data-me-leitura></p>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: o ES">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O Espírito Santo</h2>
+  <div class="cols">
+   <div>
+    <p>Segundo a ARSP, o estado tinha, em setembro de 2026, cerca de <mark>3 200 MW</mark> de capacidade instalada de geração elétrica.</p>
+    <ul class="points">
+     <li class="frag">A maior fatia já é a <strong>solar em telhados e terrenos</strong> (geração distribuída): mais de 110 mil sistemas.</li>
+     <li class="frag">Depois vêm as <strong>termelétricas</strong> (como Viana, Povoação 1 e Luiz Oscar Rodrigues de Melo) e as hidrelétricas.</li>
+     <li class="frag">Em 2025, 61,7% da eletricidade consumida foi gerada no estado; 38,3% veio de outros estados. Em 2014, a importação passava da metade.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: importação de energia">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Quanto o ES importa?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Em 2025, o consumo de eletricidade no ES (clientes cativos e livres) foi de cerca de 13 380 GWh, e 38,3% veio de fora. Quanto foi importado?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Conta:</strong> \(0{,}383\times13\,380 \approx 5\,120\) GWh</div></li>
+    <li class="frag card"><div><strong>Em kWh:</strong> \(5{,}1\times10^9\) kWh</div></li>
+    <li class="frag card"><div><strong>Comparação:</strong> uma casa que gasta 150 kWh por mês usa 1 800 kWh por ano</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> a energia importada daria para cerca de 2,8 milhões de casas assim durante um ano.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: impactos">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Escolhas e impactos</h2>
+  <div class="cols">
+   <div>
+    <p>Nenhuma fonte é perfeita; cada uma tem custos e vantagens.</p>
+    <ul class="points">
+     <li class="frag"><strong>Termelétricas</strong>: geram a qualquer hora, mas emitem gás carbônico e poluentes.</li>
+     <li class="frag"><strong>Hidrelétricas</strong>: renováveis, mas alagam áreas e mudam rios e a vida dos peixes.</li>
+     <li class="frag"><strong>Solar</strong>: limpa e perto do consumo, mas só de dia; os painéis precisam de descarte correto.</li>
+     <li class="frag">Linhas de transmissão ocupam faixas de terra e perdem energia pelo caminho.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Toda a energia que o estado usa é gerada nele.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O ES gera a maior parte, mas cerca de 38% veio de outros estados em 2025, pelo sistema interligado.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>A eletricidade do Brasil vem principalmente do petróleo.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A maior parte vem de hidrelétricas, seguidas de eólica e solar. O petróleo pesa muito nos transportes, não na eletricidade.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Alta tensão</h2>
+  <p>Por que a energia é transmitida em tensões muito altas?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Porque é mais bonito.</button>
+    <button class="opt" data-correct><b>B</b> Para a mesma potência, a corrente fica menor e se perde menos energia aquecendo os fios.</button>
+    <button class="opt"><b>C</b> Porque a alta tensão viaja mais rápido.</button>
+    <button class="opt"><b>D</b> Para ninguém roubar energia.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> P = U·i: com U alta, i é pequena. A perda nos fios é R·i², que cai muito. Transformadores sobem e baixam a tensão.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Parte vem de fora</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Em 2025, cerca de 62% da eletricidade consumida no ES foi gerada aqui e 38% chegou de outros estados pelo Sistema Interligado Nacional (ARSP).</p>
+    <p class="frag">Com o crescimento da energia solar nos telhados, o estado depende cada vez menos de energia importada.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Da usina à casa: usina, torre de transmissão de alta tensão, transformador e casa"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/><path d="M14 150v-54h44v54z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 96v-30h10v30z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="36" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">usina</text><path d="M120 150l14-96l14 96M124 120h20M128 90h12M110 64h48" fill="none" stroke="#111" stroke-width="3"/><text x="134" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">transmissão</text><path d="M58 80Q90 70 112 64M156 64Q190 70 214 92" fill="none" stroke="#111" stroke-width="2"/><path d="M206 92h18v22h-18z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M215 114v36" stroke="#8d5524" stroke-width="6"/><text x="215" y="86" font-size="10" font-weight="800" fill="#111" text-anchor="middle">transformador</text><path d="M240 150v-34l22-18l22 18v34z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M224 100Q236 104 248 112" fill="none" stroke="#111" stroke-width="2"/><text x="262" y="166" font-size="11" font-weight="800" fill="#111" text-anchor="middle">casa</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Caminho</h3><p>Geração → transmissão em alta tensão → distribuição.</p></div>
+   <div class="card"><h3>Brasil</h3><p>Cerca de 87% da eletricidade é renovável; hidráulica lidera.</p></div>
+   <div class="card"><h3>ES</h3><p>3 200 MW instalados; solar distribuída, térmicas e hidrelétricas; 38% importado em 2025.</p></div>
+   <div class="card"><h3>Impactos</h3><p>Toda fonte tem vantagens e custos.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Matriz energética do ES e do Brasil</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=74"></script>
+<script src="../../assets/js/sims/matriz-es.js?v=74"></script>
+</body>
+</html>

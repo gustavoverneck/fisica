@@ -73,3 +73,11 @@
 - Descarte de pilhas e baterias em pontos de coleta: orientação geral (legislação ambiental brasileira prevê logística reversa), sem citar norma específica.
 - Contas (rodadas): 2,0 A, 11 V, 92%; 1,0 A, 8,0 V, 89%; 14,8 Wh; 18,5 Wh = 6,7 × 10⁴ J.
 - Duração: 1 período (cerca de 48 min).
+
+## Matriz energética do ES e do Brasil
+
+- ES: ARSP, "Informações Energéticas: Julho a Setembro de 2026" (arsp.es.gov.br/boletimenergetico). P. 2: capacidade instalada total 3 207,0 MW; UTEs > 5 MW 1 213,7 MW e < 5 MW 43,3 MW (somadas como "termelétricas", 1 257,0 MW, 39,2%); UHEs 313,3 MW; PCHs 217,6 MW; CGHs 9,7 MW; UFVs registradas 36,2 MW; UFVs em geração distribuída 1 373,1 MW (42,8%), 111 526 sistemas. P. 4: térmicas Viana, Viana 1, Povoação 1 e Luiz O. R. Melo. P. 12: geração local 61,7% e importação 38,3% em 2025; importação 52,3% em 2014. P. 15: consumo cativo + livre 13 380 GWh em 2025.
+- Brasil: EPE, BEN 2026 Relatório Síntese, p. 36 (mesmos números de docs/ia/fontes-energia.md): hidráulica 51,2%, eólica 14,9%, solar 11,4%, biomassa 8,4%, gás natural 7,5%, carvão 2,2%, nuclear 2,0%, derivados de petróleo 1,5%; renováveis 86,8%.
+- O painel separa capacidade (MW) de geração (energia) e avisa a diferença.
+- Contas (rodadas): 5 124 GWh; 8 256 GWh; casas de 1 800 kWh/ano → 2,8 milhões; 200 A e 1 000 A; razão de perdas 25.
+- Duração: 1 período (cerca de 52 min).

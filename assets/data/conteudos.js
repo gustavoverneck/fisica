@@ -297,7 +297,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/pilhas-baterias-geradores-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/pilhas-baterias-geradores-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/pilhas-baterias-geradores-quadro.pdf" } ] },
-     { titulo: "Matriz energética do ES e do Brasil" } ]},
+     { titulo: "Matriz energética do ES e do Brasil", aula: "aulas/3-serie/matriz-energetica-es-brasil.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/matriz-energetica-es-brasil-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/matriz-energetica-es-brasil-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/matriz-energetica-es-brasil-quadro.pdf" } ] } ]},
    { titulo: "Magnetismo", tri: "3º tri", topicos: [
      { titulo: "Ímãs, bússola e campo magnético da Terra", ref: "Vol. 3, cap. 13" },
      { titulo: "Campo magnético de correntes: Oersted, espira e solenoide", ref: "Vol. 3, cap. 13" },
