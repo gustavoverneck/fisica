@@ -216,7 +216,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/fenomenos-ondulatorios-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/fenomenos-ondulatorios-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/fenomenos-ondulatorios-quadro.pdf" } ] },
-     { titulo: "Espectro eletromagnético", ref: "Vol. 3, cap. 17" },
+     { titulo: "Espectro eletromagnético", ref: "Vol. 3, cap. 17", aula: "aulas/2-serie/espectro-eletromagnetico.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/espectro-eletromagnetico-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/espectro-eletromagnetico-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/espectro-eletromagnetico-quadro.pdf" } ] },
      { titulo: "Introdução à óptica: luz, sombra e cor", ref: "Vol. 2, cap. 10" },
      { titulo: "Reflexão e espelhos planos", ref: "Vol. 2, cap. 11" },
      { titulo: "Espelhos esféricos", ref: "Vol. 2, cap. 12" },

@@ -16,3 +16,13 @@
 - Contas (rodadas): 340/500 = 0,68 m; 1 500/500 = 3,0 m.
 - Simulação: superposição de ondas circulares (modelo de Huygens para a fenda), com ganho de exibição na região depois da fenda para a onda difratada ficar visível; padrões qualitativos.
 - Duração: 1 período (cerca de 49 min). A 3ª série tem fenômenos sonoros e Doppler numa aula própria.
+
+## Espectro eletromagnético
+
+- c = 299 792 458 m/s (definição do SI), arredondado para 3,0 × 10⁸ m/s.
+- Luz visível de cerca de 400 a 700 nm; limites entre faixas aproximados (valores didáticos usuais; as fontes variam entre 380 e 750 nm).
+- Forno de micro-ondas doméstico: 2,45 GHz (frequência ISM usual); Wi-Fi em 2,4 e 5 GHz.
+- Maxwell (previsão, década de 1860) e Hertz (produção e detecção, 1886–1888): fatos históricos clássicos, citados só pela década.
+- UV, raios X e gama como radiação ionizante; rádio, micro-ondas e Wi-Fi como não ionizantes, com efeito conhecido de aquecimento e limites de exposição: texto mantido geral, sem afirmações médicas específicas.
+- Contas (rodadas): 2,45 GHz → 0,122 m; 550 nm → 5,45 × 10¹⁴ Hz; 5 GHz → 6 cm; 700 nm → 4,3 × 10¹⁴ Hz.
+- Duração: 1 período (cerca de 48 min).

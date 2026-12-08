@@ -575,3 +575,14 @@ FIG['interferencia'] = svg('0 0 300 200', 'Interferência: dois pulsos para cima
     + _pulso(50, 156, 18, 18, AZ) + _pulso(250, 156, 18, -18, VM)
     + '<path d="M120 156H180" stroke="#111" stroke-width="4"/>' + txt(150, 146, 'anulam no encontro', '#111', 11, anc='middle')
     + txt(150, 194, 'e depois cada pulso segue seu caminho', '#555', 11, anc='middle'))
+
+# ---------- Espectro eletromagnético ----------
+FIG['casa_ondas'] = svg('0 0 300 190', 'Sala com roteador de Wi-Fi, lâmpada acesa e uma pessoa usando o celular',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#8d5524" stroke="#111" stroke-width="3.5"/>'
+    + '<path d="M150 2v26" stroke="#111" stroke-width="3"/>' + forma('M136 28h28l-4 10h-20z', '#555') + '<circle cx="150" cy="48" r="11" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + ''.join(seta(150 + 18 * math.cos(a), 48 + 18 * math.sin(a), 150 + 30 * math.cos(a), 48 + 30 * math.sin(a), '#ff9f43', 2.5) for a in (0.3, 1.2, 1.9, 2.8))
+    + forma('M226 116h52v14h-52z', '#111') + '<path d="M236 116v-18M268 116v-18" stroke="#111" stroke-width="3"/>'
+    + ''.join(f'<path d="M{252-8*i} {104-6*i}a{10+8*i} {10+8*i} 0 0 1 {16+16*i} 0" fill="none" stroke="{AZ}" stroke-width="3"/>' for i in range(3))
+    + forma('M210 130h84v20h-84z', '#c68642')
+    + pessoa(80, 152, PELES[1], VD, AZ, 'coque', braco_d=(20, -26), esc=.78) + forma('M98 94h10v16h-10z', '#111'))

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/espectro_eletromagnetico.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 48 min). Ondas eletromagnéticas (não precisam de meio, c = 3,0 × 10⁸ m/s, c = λf; Maxwell e Hertz),
+faixas do espectro e usos (rádio, micro-ondas, infravermelho, visível de cerca de 400 a 700 nm, UV, raios X, gama),
+radiação ionizante × não ionizante, cuidados (protetor solar, proteção em raio X), mitos (rádio é som; toda radiação é perigosa).
+EM13CNT303FISb/ES, EM13CNT103 (2ª série · 3º tri, Ondas).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espectro eletromagnético · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=57">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Ondas</p>
+  <h1>Espectro<br>eletromagnético</h1>
+  <p class="lead">Rádio, Wi-Fi, luz e raio X: a mesma onda em frequências diferentes.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT303FISb/ES · EM13CNT103</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>O que o sinal de Wi-Fi, a luz da lâmpada e o raio X do hospital têm em comum?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Sala com roteador de Wi-Fi, lâmpada acesa e uma pessoa usando o celular"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M150 2v26" stroke="#111" stroke-width="3"/><path d="M136 28h28l-4 10h-20z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="150" cy="48" r="11" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M167.2 53.3L172.0 54.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M178.7 56.9L173.1 51.1L170.8 58.5z" fill="#ff9f43"/><path d="M156.5 64.8L158.3 69.4" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M160.9 76.0L161.9 68.0L154.7 70.8z" fill="#ff9f43"/><path d="M144.2 65.0L142.6 69.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M140.3 76.4L146.2 71.0L138.9 68.5z" fill="#ff9f43"/><path d="M133.0 54.0L128.3 55.7" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M121.7 58.0L129.6 59.3L127.0 52.1z" fill="#ff9f43"/><path d="M226 116h52v14h-52z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M236 116v-18M268 116v-18" stroke="#111" stroke-width="3"/><path d="M252 104a10 10 0 0 1 16 0" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M244 98a18 18 0 0 1 32 0" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M236 92a26 26 0 0 1 48 0" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M210 130h84v20h-84z" fill="#c68642" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M75.32 116.12 L70.64 148.88 l-6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M75.32 116.12 L70.64 148.88 l-6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.68 116.12 L89.36 148.88 l6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.68 116.12 L89.36 148.88 l6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M62.84 119.24000000000001 C59.72 91.16000000000001 69.08 77.12 80 77.12 C92.48 77.12 100.28 91.16000000000001 97.16 119.24000000000001Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M67.52 84.92 Q52.699999999999996 98.96000000000001 47.239999999999995 108.32000000000001" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M67.52 84.92 Q52.699999999999996 98.96000000000001 47.239999999999995 108.32000000000001" fill="none" stroke="#e0ac69" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M92.48 84.92 Q104.96000000000001 72.75200000000001 108.08000000000001 64.64" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M92.48 84.92 Q104.96000000000001 72.75200000000001 108.08000000000001 64.64" fill="none" stroke="#e0ac69" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="66.2" r="9.36" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><circle cx="80" cy="54.5" r="5.1" fill="#111"/><path d="M70.64 65.2 q0 -12.168 9.36 -12.168 q9.36 0 9.36 12.168 q-3.7439999999999998 -5.616 -9.36 -5.616 q-5.616 0 -9.36 5.616z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M98 94h10v16h-10z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Nada: são coisas diferentes.</button>
+    <button class="opt" data-correct><b>B</b> São ondas eletromagnéticas; muda a frequência.</button>
+    <button class="opt"><b>C</b> São tipos de som.</button>
+    <button class="opt"><b>D</b> São todos radioativos.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: ondas eletromagnéticas">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Ondas eletromagnéticas</h2>
+  <div class="cols">
+   <div>
+    <p>São campos elétricos e magnéticos que oscilam juntos e se propagam, <mark>mesmo no vácuo</mark>. São produzidas por cargas elétricas que oscilam, como os elétrons numa antena.</p>
+    <ul class="points">
+     <li class="frag">No vácuo, todas viajam a cerca de \(3{,}0\times10^8\) m/s: é a velocidade da luz.</li>
+     <li class="frag">Maxwell previu essas ondas na década de 1860; Hertz as produziu e detectou em laboratório no fim da década de 1880.</li>
+     <li class="frag">A luz é uma onda eletromagnética; rádio, micro-ondas e raio X também.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Velocidade da luz</p>
+     <div class="formula">\(c = \lambda \cdot f\)</div>
+     <dl class="legend"><div><dt>\(c\)</dt><dd>\(3{,}0\times10^8\) m/s</dd></div><div><dt>\(\lambda\)</dt><dd>comprimento de onda</dd></div><div><dt>\(f\)</dt><dd>frequência</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: espectro">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Passeando pelo espectro</h2>
+  <div data-espectro>
+   <canvas class="card" style="width:100%;height:clamp(220px,40vh,330px)" data-es-cena aria-label="Espectro eletromagnético em faixa, com cursor de frequência e a luz visível ampliada"></canvas>
+   <div class="cols" style="grid-template-columns:1.3fr 1fr;align-items:start;margin-top:.4em">
+    <div><div class="ctrl"><label>Arraste para mudar a frequência</label><input type="range" min="4" max="20" step="0.1" value="8" data-es-f></div>
+    <div class="btns"><button class="btn" data-es-ir="8">FM</button><button class="btn" data-es-ir="9.4">Micro-ondas</button><button class="btn" data-es-ir="13.5">Controle remoto</button><button class="btn" data-es-ir="14.74">Luz verde</button><button class="btn" data-es-ir="15.2">UV</button><button class="btn" data-es-ir="18">Raio X</button></div></div>
+    <p class="pista-leitura" data-es-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Tabela das faixas do espectro">
+ <div class="inner">
+  <p class="kicker">As faixas</p>
+  <h2>Do rádio aos raios gama</h2>
+  <table class="compare" style="font-size:.74em">
+ <thead><tr><th>Faixa</th><th>λ aproximado</th><th>Usos e exemplos</th></tr></thead>
+ <tbody><tr><td>Rádio</td><td>de metros a quilômetros</td><td>rádio, TV, celular</td></tr>
+ <tr><td>Micro-ondas</td><td>milímetros a dezenas de cm</td><td>forno (cerca de 12 cm), Wi-Fi, radar</td></tr>
+ <tr><td>Infravermelho</td><td>micrômetros a 1 mm</td><td>controle remoto, câmera térmica</td></tr>
+ <tr><td>Luz visível</td><td>cerca de 400 a 700 nm</td><td>visão: do violeta ao vermelho</td></tr>
+ <tr><td>Ultravioleta</td><td>cerca de 10 a 400 nm</td><td>queimadura solar, esterilização</td></tr>
+ <tr><td>Raios X</td><td>menos de 10 nm</td><td>radiografia, segurança em aeroportos</td></tr>
+ <tr><td>Raios gama</td><td>menores ainda</td><td>radioterapia, núcleos radioativos</td></tr></tbody></table>
+ <p class="frag" style="font-size:.78em">Os limites entre as faixas são aproximados: o espectro é contínuo.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: c = λf">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Forno e luz verde</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>(1) O forno de micro-ondas usa cerca de 2,45 GHz. Qual é o λ? (2) A luz verde tem λ ≈ 550 nm. Qual é a frequência?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Forno:</strong> \(\lambda = c/f = 3{,}0\times10^8 / 2{,}45\times10^9 \approx 0{,}12\) m = 12 cm</div></li>
+    <li class="frag card"><div><strong>Luz verde:</strong> \(f = c/\lambda = 3{,}0\times10^8 / 5{,}5\times10^{-7} \approx 5{,}5\times10^{14}\) Hz</div></li>
+    <li class="frag card"><div><strong>Comparação:</strong> a luz verde oscila cerca de 200 mil vezes mais rápido que a micro-onda</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> menor \(\lambda\), maior frequência; a velocidade é a mesma.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: radiação ionizante">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Ionizante ou não ionizante?</h2>
+  <div class="cols">
+   <div>
+    <p>Quanto maior a frequência, mais energia cada "pacote" de radiação leva.</p>
+    <ul class="points">
+     <li class="frag">A partir do <strong>ultravioleta</strong>, a radiação pode arrancar elétrons dos átomos (é <mark>ionizante</mark>) e danificar o DNA das células.</li>
+     <li class="frag">Por isso: protetor solar contra o UV; avental de chumbo e doses pequenas nos exames de raio X.</li>
+     <li class="frag">Rádio, micro-ondas, Wi-Fi e celular são <strong>não ionizantes</strong>: o efeito conhecido é aquecer, e há limites legais de exposição.</li>
+     <li class="frag">O perigo depende da <strong>frequência</strong> e da <strong>dose</strong>, não só da palavra "radiação".</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Ondas de rádio são som.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>São ondas eletromagnéticas, a 300 mil km/s. O aparelho de rádio é que transforma o sinal em som no alto-falante.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Toda radiação é perigosa.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A luz visível e o calor que sentimos são radiação. O risco depende da frequência e da quantidade.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Mais frequência</h2>
+  <p>Qual destas ondas tem a maior frequência?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Rádio FM.</button>
+    <button class="opt"><b>B</b> Micro-ondas.</button>
+    <button class="opt"><b>C</b> Luz vermelha.</button>
+    <button class="opt" data-correct><b>D</b> Raio X.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: D.</strong> Na ordem: rádio < micro-ondas < luz vermelha < raio X. Maior frequência, menor comprimento de onda.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Todas são ondas eletromagnéticas</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Wi-Fi (micro-ondas), luz e raio X são o mesmo tipo de onda, com frequências muito diferentes.</p>
+    <p class="frag">A diferença de frequência muda tudo: o que atravessa a parede, o que os nossos olhos percebem e o que pode danificar células.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Sala com roteador de Wi-Fi, lâmpada acesa e uma pessoa usando o celular"><rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M150 2v26" stroke="#111" stroke-width="3"/><path d="M136 28h28l-4 10h-20z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="150" cy="48" r="11" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M167.2 53.3L172.0 54.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M178.7 56.9L173.1 51.1L170.8 58.5z" fill="#ff9f43"/><path d="M156.5 64.8L158.3 69.4" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M160.9 76.0L161.9 68.0L154.7 70.8z" fill="#ff9f43"/><path d="M144.2 65.0L142.6 69.8" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M140.3 76.4L146.2 71.0L138.9 68.5z" fill="#ff9f43"/><path d="M133.0 54.0L128.3 55.7" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M121.7 58.0L129.6 59.3L127.0 52.1z" fill="#ff9f43"/><path d="M226 116h52v14h-52z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M236 116v-18M268 116v-18" stroke="#111" stroke-width="3"/><path d="M252 104a10 10 0 0 1 16 0" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M244 98a18 18 0 0 1 32 0" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M236 92a26 26 0 0 1 48 0" fill="none" stroke="#2d5bff" stroke-width="3"/><path d="M210 130h84v20h-84z" fill="#c68642" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M75.32 116.12 L70.64 148.88 l-6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M75.32 116.12 L70.64 148.88 l-6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.68 116.12 L89.36 148.88 l6.24 0" fill="none" stroke="#111" stroke-width="17.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M84.68 116.12 L89.36 148.88 l6.24 0" fill="none" stroke="#2d5bff" stroke-width="10.14" stroke-linecap="round" stroke-linejoin="round"/><path d="M62.84 119.24000000000001 C59.72 91.16000000000001 69.08 77.12 80 77.12 C92.48 77.12 100.28 91.16000000000001 97.16 119.24000000000001Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M67.52 84.92 Q52.699999999999996 98.96000000000001 47.239999999999995 108.32000000000001" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M67.52 84.92 Q52.699999999999996 98.96000000000001 47.239999999999995 108.32000000000001" fill="none" stroke="#e0ac69" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M92.48 84.92 Q104.96000000000001 72.75200000000001 108.08000000000001 64.64" fill="none" stroke="#111" stroke-width="14.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M92.48 84.92 Q104.96000000000001 72.75200000000001 108.08000000000001 64.64" fill="none" stroke="#e0ac69" stroke-width="7.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="66.2" r="9.36" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><circle cx="80" cy="54.5" r="5.1" fill="#111"/><path d="M70.64 65.2 q0 -12.168 9.36 -12.168 q9.36 0 9.36 12.168 q-3.7439999999999998 -5.616 -9.36 -5.616 q-5.616 0 -9.36 5.616z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M98 94h10v16h-10z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Onda EM</h3><p>Campos elétrico e magnético; propaga no vácuo a 3,0 × 10⁸ m/s.</p></div>
+   <div class="card"><h3>Espectro</h3><p>Rádio, micro-ondas, IV, visível, UV, raio X, gama.</p></div>
+   <div class="card"><h3>c = λf</h3><p>Maior frequência, menor comprimento de onda.</p></div>
+   <div class="card"><h3>Cuidado</h3><p>UV, raio X e gama são ionizantes; o risco depende da dose.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Espectro eletromagnético</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=57"></script>
+<script src="../../assets/js/sims/espectro.js?v=57"></script>
+</body>
+</html>
