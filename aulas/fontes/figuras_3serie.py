@@ -191,3 +191,20 @@ FIG['transmissao'] = svg('0 0 300 190', 'Da usina à casa: usina, torre de trans
     + '<path d="M58 80Q90 70 112 64M156 64Q190 70 214 92" fill="none" stroke="#111" stroke-width="2"/>'
     + forma('M206 92h18v22h-18z', AM) + '<path d="M215 114v36" stroke="#8d5524" stroke-width="6"/>' + txt(215, 86, 'transformador', tam=10, anc='middle')
     + forma('M240 150v-34l22-18l22 18v34z', VM) + '<path d="M224 100Q236 104 248 112" fill="none" stroke="#111" stroke-width="2"/>' + txt(262, 166, 'casa', tam=11, anc='middle'))
+
+# ---------- Magnetismo ----------
+FIG['ima_partido'] = svg('0 0 300 190', 'Pessoa partindo um ímã ao meio: cada pedaço vira um ímã com polo norte e polo sul',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#fff3c4" stroke="#111" stroke-width="4"/>'
+    + forma('M150 40h40v22h-40z', VM) + forma('M190 40h40v22h-40z', AZ) + txt(170, 56, 'N', '#fff', 14, anc='middle') + txt(210, 56, 'S', '#fff', 14, anc='middle')
+    + '<path d="M190 34v34" stroke="#111" stroke-width="3" stroke-dasharray="4 3"/>'
+    + forma('M140 110h26v20h-26z', VM) + forma('M166 110h26v20h-26z', AZ) + forma('M204 110h26v20h-26z', VM) + forma('M230 110h26v20h-26z', AZ)
+    + ''.join(txt(x, 125, t, '#fff', 12, anc='middle') for x, t in [(153, 'N'), (179, 'S'), (217, 'N'), (243, 'S')])
+    + seta(190, 74, 190, 100, PR, 3)
+    + '<path d="M2 166H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/>'
+    + pessoa(80, 168, PELES[3], VD, AZ, 'crespo', esc=.8, braco_d=(64, -70)))
+
+FIG['terra_ima'] = svg('0 0 240 200', 'A Terra como um grande ímã: o polo sul magnético fica perto do polo norte geográfico',
+    '<circle cx="120" cy="100" r="62" fill="#2d5bff" stroke="#111" stroke-width="3"/><path d="M80 80q20-20 40 0t30 10" fill="#7ccf6a"/>'
+    + ''.join(f'<path d="M120 40C{120+k} {40-k*.5} {120+k} {160+k*.5} 120 160" fill="none" stroke="#999" stroke-width="1.5"/><path d="M120 40C{120-k} {40-k*.5} {120-k} {160+k*.5} 120 160" fill="none" stroke="#999" stroke-width="1.5"/>' for k in (80, 110))
+    + forma('M112 70h16v24h-16z', AZ) + forma('M112 94h16v24h-16z', VM) + txt(120, 88, 'S', '#fff', 11, anc='middle') + txt(120, 112, 'N', '#fff', 11, anc='middle')
+    + txt(120, 26, 'norte geográfico', tam=11, anc='middle') + txt(120, 184, 'sul geográfico', tam=11, anc='middle'))

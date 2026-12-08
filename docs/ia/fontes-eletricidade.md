@@ -81,3 +81,9 @@
 - O painel separa capacidade (MW) de geração (energia) e avisa a diferença.
 - Contas (rodadas): 5 124 GWh; 8 256 GWh; casas de 1 800 kWh/ano → 2,8 milhões; 200 A e 1 000 A; razão de perdas 25.
 - Duração: 1 período (cerca de 52 min).
+
+## Ímãs, bússola e campo magnético da Terra
+
+- Conteúdo clássico (polos inseparáveis, ferromagnetismo, linhas de campo, bússola, campo terrestre gerado no núcleo externo líquido, deslocamento dos polos magnéticos, auroras). Sem números específicos de deslocamento.
+- Simulação ima.js: campo desenhado com "cargas magnéticas" nas pontas (modelo de desenho; o texto deixa claro que polos isolados não existem).
+- Duração: 1 período (cerca de 45 min).
