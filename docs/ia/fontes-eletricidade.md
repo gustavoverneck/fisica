@@ -28,3 +28,12 @@
 - Contas (rodadas): 9,0 × 10⁵ N/C; 1,8 × 10⁻³ N; 5,0 × 10⁵ N/C; 1,5 × 10⁻³ N.
 - Simulação campo.js: linhas integradas numericamente; placas representadas por fileiras de cargas.
 - Duração: 1 período (cerca de 48 min).
+
+## Potencial elétrico e descargas atmosféricas
+
+- Brasil campeão mundial em incidência de raios, cerca de 78 milhões por ano: ELAT/INPE (cartilha "Proteção contra raios"; notícias que citam o ELAT, como Monitor Mercantil e CNN Brasil). Duas de cada três mortes ao ar livre: ELAT/INPE (via Monitor Mercantil).
+- Rigidez dielétrica do ar seco: cerca de 3 × 10⁶ V/m (valor didático usual).
+- Separação de cargas por colisões de gelo e granizo, base da nuvem em geral negativa: explicação qualitativa usual.
+- Orientações de segurança: gerais, alinhadas à cartilha do ELAT/INPE.
+- Contas (rodadas): 2,4 × 10⁻⁵ J; 100 V; 660 J; 15 000 V/m; 5,0 × 10⁻⁴ J; 90 V.
+- Duração: 1 período (cerca de 52 min).

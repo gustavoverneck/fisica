@@ -124,3 +124,18 @@ FIG['carro_raio'] = svg('0 0 300 190', 'Carro na estrada durante uma tempestade 
     + forma('M150 150v-24l20-24h70l20 24v24z', VM) + forma('M176 106h56l14 18h-84z', '#9fd4ff')
     + '<circle cx="176" cy="152" r="12" fill="#111"/><circle cx="246" cy="152" r="12" fill="#111"/>'
     + '<circle cx="200" cy="114" r="6" fill="#c68642" stroke="#111" stroke-width="2"/>')
+
+FIG['passaros_fio'] = svg('0 0 300 190', 'Passarinhos pousados num fio de alta tensão entre dois postes',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="250" cy="40" r="18" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + '<path d="M30 188V40M270 188V40" stroke="#8d5524" stroke-width="10"/><path d="M14 50h32M254 50h32" stroke="#555" stroke-width="6"/>'
+    + '<path d="M30 54Q150 110 270 54" fill="none" stroke="#111" stroke-width="4"/>'
+    + ''.join(f'<ellipse cx="{x}" cy="{y}" rx="13" ry="9" fill="{c}" stroke="#111" stroke-width="2.5"/><circle cx="{x+9}" cy="{y-6}" r="6" fill="{c}" stroke="#111" stroke-width="2"/><path d="M{x+15} {y-6}l6 2l-6 2z" fill="#ff9f43"/>' for x, y, c in [(110, 66, VM), (150, 70, AZ), (188, 68, AM)])
+    + '<path d="M2 168H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a"/>')
+
+FIG['nuvem_raio'] = svg('0 0 290 190', 'Nuvem de tempestade com a base negativa, o solo com carga positiva induzida e um raio entre eles',
+    forma('M30 60q10-40 60-30q20-30 60-10q50-10 60 30q20 10 10 30H30q-20-10 0-20z', '#999')
+    + ''.join(txt(x, 82, '−', '#1b1f3b', 22, anc='middle') for x in (60, 100, 140, 180, 220)) + ''.join(txt(x, 40, '+', VM, 16, anc='middle') for x in (90, 130, 170))
+    + forma('M120 92l-18 36h14l-12 34l32-46h-16l12-24z', AM)
+    + '<path d="M0 170H260" stroke="#3a6b3f" stroke-width="10"/>' + ''.join(txt(x, 160, '+', VM, 16, anc='middle') for x in (40, 90, 150, 210))
+    + '<path d="M220 170v-60" stroke="#555" stroke-width="4"/><path d="M220 110l-6 10h12z" fill="#555"/>' + txt(232, 128, 'para-raios', tam=10))

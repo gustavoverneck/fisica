@@ -273,7 +273,10 @@ window.CONTEUDOS = [
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/campo-eletrico-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/campo-eletrico-quadro.pdf" } ] } ]},
    { titulo: "Eletrodinâmica", tri: "2º tri", topicos: [
-     { titulo: "Potencial elétrico e descargas atmosféricas", ref: "Vol. 3, cap. 3" },
+     { titulo: "Potencial elétrico e descargas atmosféricas", ref: "Vol. 3, cap. 3", aula: "aulas/3-serie/potencial-descargas-atmosfericas.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/potencial-descargas-atmosfericas-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/potencial-descargas-atmosfericas-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/potencial-descargas-atmosfericas-quadro.pdf" } ] },
      { titulo: "Corrente elétrica", ref: "Vol. 3, cap. 5" },
      { titulo: "Resistores e Lei de Ohm", ref: "Vol. 3, cap. 6" },
      { titulo: "Potência e energia elétrica", ref: "Vol. 3, cap. 6" },

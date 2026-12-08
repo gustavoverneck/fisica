@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/potencial_descargas_atmosfericas.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). Potencial elétrico (V = Ep/q, volt = J/C; carga puntiforme V = kQ/d), diferença de potencial
+(U = V_A − V_B; W = qU; campo uniforme U = E·d), equipotenciais, raios (separação de cargas na nuvem, rigidez dielétrica do ar),
+poder das pontas e para-raios, segurança (dados ELAT/INPE: Brasil campeão mundial em incidência, cerca de 78 milhões de raios por ano).
+EM13CNT103FIS/ES (3ª série · 2º tri, Eletrodinâmica). Pré-requisito: Campo elétrico.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencial elétrico e descargas atmosféricas · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=68">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrodinâmica</p>
+  <h1>Potencial elétrico e<br>descargas atmosféricas</h1>
+  <p class="lead">Do passarinho no fio aos raios.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Por que um passarinho pousa num fio de alta tensão e não leva choque?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Passarinhos pousados num fio de alta tensão entre dois postes"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="250" cy="40" r="18" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M30 188V40M270 188V40" stroke="#8d5524" stroke-width="10"/><path d="M14 50h32M254 50h32" stroke="#555" stroke-width="6"/><path d="M30 54Q150 110 270 54" fill="none" stroke="#111" stroke-width="4"/><ellipse cx="110" cy="66" rx="13" ry="9" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><circle cx="119" cy="60" r="6" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M125 60l6 2l-6 2z" fill="#ff9f43"/><ellipse cx="150" cy="70" rx="13" ry="9" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><circle cx="159" cy="64" r="6" fill="#2d5bff" stroke="#111" stroke-width="2"/><path d="M165 64l6 2l-6 2z" fill="#ff9f43"/><ellipse cx="188" cy="68" rx="13" ry="9" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="197" cy="62" r="6" fill="#ffd23f" stroke="#111" stroke-width="2"/><path d="M203 62l6 2l-6 2z" fill="#ff9f43"/><path d="M2 168H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> O fio está desligado.</button>
+    <button class="opt" data-correct><b>B</b> Não há diferença de potencial entre os pés dele.</button>
+    <button class="opt"><b>C</b> As penas isolam tudo.</button>
+    <button class="opt"><b>D</b> Animais não conduzem corrente.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: potencial elétrico">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Potencial elétrico</h2>
+  <div class="cols">
+   <div>
+    <p>Assim como um corpo no alto tem energia potencial gravitacional, uma carga num campo elétrico tem <mark>energia potencial elétrica</mark>.</p>
+    <ul class="points">
+     <li class="frag">Potencial elétrico é essa energia por unidade de carga: \(V = E_p/q\).</li>
+     <li class="frag">Unidade: volt (V) = joule por coulomb (J/C).</li>
+     <li class="frag">Perto de uma carga positiva o potencial é alto; perto de uma negativa, baixo (negativo).</li>
+     <li class="frag">Para uma carga puntiforme: \(V = kQ/d\) (com sinal; é um número, não um vetor).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Potencial de carga puntiforme</p>
+     <div class="formula">\(V = k\,\dfrac{Q}{d}\)</div>
+     <dl class="legend"><div><dt>\(V\)</dt><dd>volt (J/C)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: ddp">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Diferença de potencial (tensão)</h2>
+  <div class="cols">
+   <div>
+    <p>O que importa na prática é a <mark>diferença</mark> de potencial entre dois pontos: a ddp, ou tensão.</p>
+    <ul class="points">
+     <li class="frag">É como o desnível de um terreno: uma carga positiva solta "desce" do potencial alto para o baixo.</li>
+     <li class="frag">Trabalho da força elétrica ao levar a carga \(q\) de A até B: \(W = q\,U\).</li>
+     <li class="frag">Pilha: 1,5 V. Bateria de carro: 12 V. Tomadas: 127 V ou 220 V. Campo uniforme: \(U = E\cdot d\).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Tensão e trabalho</p>
+     <div class="formula">\(U = V_A - V_B \qquad W = q\,U\)</div>
+     <dl class="legend"><div><dt>\(U\)</dt><dd>volt</dd></div><div><dt>\(W\)</dt><dd>joule</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: mapa do potencial">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Relevo do potencial</h2>
+  <div class="sim-ep" data-potencial>
+   <canvas class="card cena" style="height:clamp(250px,54vh,420px);touch-action:none" data-pt-cena aria-label="Mapa de cores do potencial elétrico com linhas equipotenciais e uma sonda"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-pt-conf="pos">Carga +</button><button class="btn" data-pt-conf="neg">Carga −</button><button class="btn" data-pt-conf="dipolo">+ e −</button><button class="btn" data-pt-conf="placas">Placas</button></div>
+    <p class="pista-leitura" data-pt-leitura></p>
+    <p class="hint">Toque no mapa para mover a sonda amarela. Pense no potencial como a altura de um relevo.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: ddp">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Trabalho e campo uniforme</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>(a) Qual o trabalho para uma carga de 2 µC atravessar uma ddp de 12 V? (b) Duas placas a 5,0 cm têm campo uniforme de 2 000 V/m. Qual a ddp?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>(a)</strong> \(W = qU = 2\times10^{-6}\cdot12 = 2{,}4\times10^{-5}\) J</div></li>
+    <li class="frag card"><div><strong>(b)</strong> \(U = E\cdot d = 2\,000\cdot0{,}050 = 100\) V</div></li>
+    <li class="frag card"><div><strong>Unidades:</strong> V/m é o mesmo que N/C</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> o volt mede energia por carga; muitos volts com pouca carga podem ser pouca energia.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: raios">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Como nasce um raio</h2>
+  <div class="cols">
+   <div>
+    <p>Em nuvens de tempestade, colisões entre gelo e granizo separam cargas: em geral, a base fica <mark>negativa</mark> e induz carga positiva no solo.</p>
+    <ul class="points">
+     <li class="frag">A ddp entre nuvem e solo chega a milhões de volts.</li>
+     <li class="frag">O ar seco é isolante até cerca de 3 milhões de V/m; acima disso ele conduz e a descarga acontece.</li>
+     <li class="frag">O Brasil é o país com mais raios do mundo: cerca de 78 milhões por ano, segundo o ELAT/INPE.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 290 190" role="img" aria-label="Nuvem de tempestade com a base negativa, o solo com carga positiva induzida e um raio entre eles"><path d="M30 60q10-40 60-30q20-30 60-10q50-10 60 30q20 10 10 30H30q-20-10 0-20z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="60" y="82" font-size="22" font-weight="800" fill="#1b1f3b" text-anchor="middle">−</text><text x="100" y="82" font-size="22" font-weight="800" fill="#1b1f3b" text-anchor="middle">−</text><text x="140" y="82" font-size="22" font-weight="800" fill="#1b1f3b" text-anchor="middle">−</text><text x="180" y="82" font-size="22" font-weight="800" fill="#1b1f3b" text-anchor="middle">−</text><text x="220" y="82" font-size="22" font-weight="800" fill="#1b1f3b" text-anchor="middle">−</text><text x="90" y="40" font-size="16" font-weight="800" fill="#ff4f3a" text-anchor="middle">+</text><text x="130" y="40" font-size="16" font-weight="800" fill="#ff4f3a" text-anchor="middle">+</text><text x="170" y="40" font-size="16" font-weight="800" fill="#ff4f3a" text-anchor="middle">+</text><path d="M120 92l-18 36h14l-12 34l32-46h-16l12-24z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M0 170H260" stroke="#3a6b3f" stroke-width="10"/><text x="40" y="160" font-size="16" font-weight="800" fill="#ff4f3a" text-anchor="middle">+</text><text x="90" y="160" font-size="16" font-weight="800" fill="#ff4f3a" text-anchor="middle">+</text><text x="150" y="160" font-size="16" font-weight="800" fill="#ff4f3a" text-anchor="middle">+</text><text x="210" y="160" font-size="16" font-weight="800" fill="#ff4f3a" text-anchor="middle">+</text><path d="M220 170v-60" stroke="#555" stroke-width="4"/><path d="M220 110l-6 10h12z" fill="#555"/><text x="232" y="128" font-size="10" font-weight="800" fill="#111" text-anchor="start">para-raios</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: para-raios e segurança">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Para-raios e segurança</h2>
+  <div class="cols">
+   <div>
+    <p>Num condutor, as cargas se acumulam nas <mark>pontas</mark>, onde o campo fica mais intenso (poder das pontas).</p>
+    <ul class="points">
+     <li class="frag">O para-raios é uma haste pontiaguda ligada à terra: oferece um caminho seguro para a descarga.</li>
+     <li class="frag">Na tempestade, evite áreas abertas, árvores isoladas, rios e mar; prefira casas e carros fechados.</li>
+     <li class="frag">Dentro de casa, evite usar aparelhos ligados à tomada e tomar banho de chuveiro elétrico durante raios.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Potencial e carga são a mesma coisa.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Carga é uma propriedade do corpo (C). Potencial é energia por carga num ponto (V).</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Um raio nunca cai duas vezes no mesmo lugar.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Cai, sim: prédios altos e torres são atingidos muitas vezes por ano.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Energia de 220 V</h2>
+  <p>Quanta energia a rede entrega a 3,0 C de carga que passam por uma ddp de 220 V?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 73 J.</button>
+    <button class="opt"><b>B</b> 223 J.</button>
+    <button class="opt" data-correct><b>C</b> 660 J.</button>
+    <button class="opt"><b>D</b> 6 600 J.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> W = qU = 3,0 × 220 = 660 J.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Sem ddp, sem corrente</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Os dois pés estão no mesmo fio, praticamente no mesmo potencial. Sem diferença de potencial, quase nenhuma corrente passa pelo corpo do passarinho.</p>
+    <p class="frag">O perigo seria tocar o fio e outro ponto de potencial diferente (outro fio ou o poste ligado à terra) ao mesmo tempo.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Passarinhos pousados num fio de alta tensão entre dois postes"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="250" cy="40" r="18" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M30 188V40M270 188V40" stroke="#8d5524" stroke-width="10"/><path d="M14 50h32M254 50h32" stroke="#555" stroke-width="6"/><path d="M30 54Q150 110 270 54" fill="none" stroke="#111" stroke-width="4"/><ellipse cx="110" cy="66" rx="13" ry="9" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><circle cx="119" cy="60" r="6" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M125 60l6 2l-6 2z" fill="#ff9f43"/><ellipse cx="150" cy="70" rx="13" ry="9" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><circle cx="159" cy="64" r="6" fill="#2d5bff" stroke="#111" stroke-width="2"/><path d="M165 64l6 2l-6 2z" fill="#ff9f43"/><ellipse cx="188" cy="68" rx="13" ry="9" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="197" cy="62" r="6" fill="#ffd23f" stroke="#111" stroke-width="2"/><path d="M203 62l6 2l-6 2z" fill="#ff9f43"/><path d="M2 168H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Potencial</h3><p>Energia por carga: V = Ep/q (volt).</p></div>
+   <div class="card"><h3>Tensão</h3><p>U = V_A − V_B; W = qU; campo uniforme U = Ed.</p></div>
+   <div class="card"><h3>Raios</h3><p>Nuvem separa cargas; o ar deixa de isolar.</p></div>
+   <div class="card"><h3>Segurança</h3><p>Para-raios, abrigo fechado, longe de árvores e água.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Potencial elétrico e descargas atmosféricas</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=68"></script>
+<script src="../../assets/js/sims/potencial.js?v=68"></script>
+</body>
+</html>
