@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/lentes_esfericas.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). Lentes convergentes e divergentes (no ar), focos e raios notáveis; casos de imagem da
+convergente (câmera e olho, projetor, lupa) e da divergente (sempre virtual, direita, menor); equação de Gauss e aumento;
+vergência em dioptrias ("graus" dos óculos); cobrir metade da lente não corta a imagem.
+EM13CNT205FISc/ES, EM13CNT308 (2ª série · 3º tri, Óptica). Pré-requisitos: Espelhos esféricos e Refração.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentes esféricas · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=62">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Óptica</p>
+  <h1>Lentes<br>esféricas</h1>
+  <p class="lead">Da lupa à câmera do celular.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT205FISc/ES · EM13CNT308</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma lente projeta uma imagem na parede. Se você cobrir metade da lente, a imagem…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa usando uma lupa para ver uma joaninha numa folha"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e9fbe6" stroke="#111" stroke-width="4"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/><g transform="translate(220 128) rotate(-30) scale(2.2)"><path d="M0 0 C14 -30 40 -30 46 -46 C40 -10 26 4 0 0z" fill="#7ccf6a" stroke="#111" stroke-width="3"/><path d="M0 0 L34 -32" stroke="#111" stroke-width="2.5"/></g><circle cx="222" cy="122" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M222 113v18" stroke="#111" stroke-width="2"/><circle cx="200" cy="92" r="30" fill="#dff3ff" stroke="#111" stroke-width="6" opacity=".85"/><path d="M178 114l-30 30" stroke="#8d5524" stroke-width="10" stroke-linecap="round"/><circle cx="206" cy="96" r="17" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M206 79v34" stroke="#111" stroke-width="2"/><circle cx="200" cy="90" r="3" fill="#111"/><circle cx="212" cy="102" r="3" fill="#111"/><path d="M87.2 115.19999999999999 L82.4 148.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M87.2 115.19999999999999 L82.4 148.8 l-6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.8 115.19999999999999 L101.6 148.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.8 115.19999999999999 L101.6 148.8 l6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M74.4 118.39999999999999 C71.2 89.6 80.8 75.19999999999999 92 75.19999999999999 C104.8 75.19999999999999 112.8 89.6 109.6 118.39999999999999Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M79.2 83.19999999999999 Q64.0 97.6 58.400000000000006 107.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M79.2 83.19999999999999 Q64.0 97.6 58.400000000000006 107.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 83.19999999999999 Q130.4 76.47999999999999 146.4 71.99999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 83.19999999999999 Q130.4 76.47999999999999 146.4 71.99999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="63.999999999999986" r="9.600000000000001" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M82.4 61.999999999999986 q2 -11.520000000000001 9.600000000000001 -11.520000000000001 q9.600000000000001 0 9.600000000000001 10.560000000000002z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M97.76 59.679999999999986h11.520000000000001" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> perde a metade.</button>
+    <button class="opt" data-correct><b>B</b> fica inteira, porém mais escura.</button>
+    <button class="opt"><b>C</b> some.</button>
+    <button class="opt"><b>D</b> fica de cabeça para baixo.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: tipos de lente">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Convergentes e divergentes</h2>
+  <div class="cols">
+   <div>
+    <p>Lentes desviam a luz por <mark>refração</mark>. No ar, a forma diz o efeito:</p>
+    <ul class="points">
+     <li class="frag"><strong>Convergente</strong> (bordas finas): raios paralelos se juntam no foco F'.</li>
+     <li class="frag"><strong>Divergente</strong> (bordas grossas): raios paralelos se espalham, como se viessem do foco F.</li>
+     <li class="frag">Raios notáveis: paralelo ao eixo sai pelo foco; pelo centro óptico passa sem desviar; pelo foco sai paralelo.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 300 160" role="img" aria-label="Lente convergente de bordas finas e lente divergente de bordas grossas, com seus efeitos sobre raios paralelos"><path d="M70 20q22 60 0 120q-22-60 0-120z" fill="#9fd4ff" stroke="#111" stroke-width="3"/><path d="M10.0 40.0L59.0 40.0" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M66.0 40.0L59.0 36.1L59.0 43.9z" fill="#ffb000"/><path d="M74.0 40.0L122.4 75.8" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M128.0 80.0L124.7 72.7L120.1 78.9z" fill="#ffb000"/><path d="M10.0 80.0L59.0 80.0" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M66.0 80.0L59.0 76.2L59.0 83.8z" fill="#ffb000"/><path d="M74.0 80.0L121.0 80.0" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M128.0 80.0L121.0 76.2L121.0 83.8z" fill="#ffb000"/><path d="M10.0 120.0L59.0 120.0" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M66.0 120.0L59.0 116.2L59.0 123.8z" fill="#ffb000"/><path d="M74.0 120.0L122.4 84.2" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M128.0 80.0L120.1 81.1L124.7 87.3z" fill="#ffb000"/><circle cx="128" cy="80" r="4" fill="#111"/><text x="128" y="100" font-size="12" font-weight="800" fill="#111" text-anchor="middle">F'</text><text x="70" y="156" font-size="11" font-weight="800" fill="#111" text-anchor="middle">convergente (bordas finas)</text><path d="M205 20h20q-12 60 0 120h-20q12-60 0-120z" fill="#9fd4ff" stroke="#111" stroke-width="3"/><path d="M160.0 50.0L203.0 50.0" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M210.0 50.0L203.0 46.1L203.0 53.9z" fill="#ffb000"/><path d="M220.0 50.0L283.8 17.2" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M290.0 14.0L282.0 13.8L285.5 20.6z" fill="#ffb000"/><path d="M220 50L180 80" stroke="#ffb000" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M160.0 110.0L203.0 110.0" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M210.0 110.0L203.0 106.2L203.0 113.8z" fill="#ffb000"/><path d="M220.0 110.0L283.8 142.8" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M290.0 146.0L285.5 139.4L282.0 146.2z" fill="#ffb000"/><path d="M220 110L180 80" stroke="#ffb000" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="180" cy="80" r="4" fill="#111"/><text x="180" y="100" font-size="12" font-weight="800" fill="#111" text-anchor="middle">F</text><text x="220" y="156" font-size="11" font-weight="800" fill="#111" text-anchor="middle">divergente (bordas grossas)</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: lentes">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Bancada da lente</h2>
+  <div class="sim-ep" data-bancada>
+   <canvas class="card cena" style="height:clamp(250px,54vh,410px)" data-bc-cena aria-label="Lente com objeto, raios notáveis e imagem"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-bc-tipo="convergente">Convergente</button><button class="btn" data-bc-tipo="divergente">Divergente</button></div>
+    <div class="ctrl"><label>Distância do objeto (p) <output data-bc-o-p></output></label><input type="range" min="3" max="40" step="1" value="25" data-bc-p></div>
+    <p class="pista-leitura" data-bc-leitura></p>
+    <p class="hint">Distância focal: 10 cm. Aproxime o objeto da convergente até menos de 10 cm: ela vira uma lupa.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Tabela: casos de imagem em lentes">
+ <div class="inner">
+  <p class="kicker">Casos de imagem</p>
+  <h2>Onde está o objeto, como é a imagem</h2>
+  <table class="compare" style="font-size:.8em">
+ <thead><tr><th>Objeto (lente convergente)</th><th>Imagem</th><th>Exemplo</th></tr></thead>
+ <tbody><tr><td>Muito longe (além de 2F)</td><td>real, invertida, menor</td><td>câmera do celular, olho</td></tr>
+ <tr><td>Entre F e 2F</td><td>real, invertida, maior</td><td>projetor</td></tr>
+ <tr><td>Sobre F</td><td>imprópria (raios paralelos)</td><td>lanterna, farol</td></tr>
+ <tr><td>Entre F e a lente</td><td>virtual, direita, maior</td><td>lupa</td></tr>
+ <tr><td colspan="3"><strong>Divergente</strong>: sempre virtual, direita e menor (óculos de míope, olho mágico de porta).</td></tr></tbody></table>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: Gauss e vergência">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Gauss e o "grau" dos óculos</h2>
+  <div class="cols">
+   <div>
+    <p>A mesma equação dos espelhos vale para as lentes delgadas.</p>
+    <ul class="points">
+     <li class="frag">\(f\) positivo na convergente e negativo na divergente; \(p'\) positivo: imagem real, do outro lado da lente.</li>
+     <li class="frag"><strong>Vergência</strong> \(V = 1/f\), com \(f\) em metros, medida em <strong>dioptrias</strong>: é o "grau" dos óculos.</li>
+     <li class="frag">Óculos de +2 graus: convergente com \(f = 0{,}5\) m. De −2 graus: divergente com \(f = -0{,}5\) m.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Lentes delgadas</p>
+     <div class="formula">\(\dfrac{1}{f} = \dfrac{1}{p} + \dfrac{1}{p'}\)</div>
+     <dl class="legend"><div><dt>\(A\)</dt><dd>\(= -\dfrac{p'}{p}\)</dd></div><div><dt>\(V\)</dt><dd>\(= \dfrac{1}{f}\) (di)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: lupa">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>A lupa</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma lupa tem \(f = 5\) cm. Você a segura a 4 cm de uma formiga. Onde está a imagem e quanto ela aumenta?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Gauss:</strong> \(\tfrac{1}{p'} = \tfrac{1}{5}-\tfrac{1}{4} = -\tfrac{1}{20}\Rightarrow p' = -20\) cm</div></li>
+    <li class="frag card"><div><strong>Aumento:</strong> \(A = -\tfrac{p'}{p} = \tfrac{20}{4} = 5\)</div></li>
+    <li class="frag card"><div><strong>Natureza:</strong> \(p' < 0\): virtual, do mesmo lado da formiga; \(A > 0\): direita</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> a formiga parece <strong>5 vezes maior</strong>, a 20 cm da lente.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: aplicações de lentes">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Onde usamos</h2>
+  <div class="cols">
+   <div>
+    <p>Lentes estão em toda parte:</p>
+    <ul class="points">
+     <li class="frag"><strong>Câmera do celular</strong> e <strong>olho</strong>: objeto longe, imagem real, menor e invertida no sensor ou na retina.</li>
+     <li class="frag"><strong>Projetor</strong>: objeto perto do foco, imagem real e ampliada na tela.</li>
+     <li class="frag"><strong>Lupa</strong>: objeto entre o foco e a lente.</li>
+     <li class="frag"><strong>Óculos</strong>: convergentes ou divergentes, conforme o defeito da visão (próxima aula).</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Cobrir metade da lente corta metade da imagem.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Cada ponto da imagem recebe luz de toda a lente. Coberta pela metade, a imagem fica <strong>inteira, mais escura</strong>.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Toda lente aumenta.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A divergente sempre forma imagem menor; a convergente só aumenta em certas posições.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Grau negativo</h2>
+  <p>Óculos com lentes de −2 dioptrias têm lentes:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> convergentes com f = 2 m.</button>
+    <button class="opt" data-correct><b>B</b> divergentes com f = −0,5 m.</button>
+    <button class="opt"><b>C</b> convergentes com f = 0,5 m.</button>
+    <button class="opt"><b>D</b> divergentes com f = −2 m.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> V = 1/f → f = 1/(−2) = −0,5 m. Vergência negativa: lente divergente.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A imagem fica inteira</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Luz de cada ponto do objeto passa por toda a lente e se junta num ponto da imagem. Cobrindo metade, cada ponto da imagem recebe só metade da luz: a imagem continua inteira, mas mais escura.</p>
+    <p class="frag">Teste com uma lupa projetando uma janela numa folha de papel.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa usando uma lupa para ver uma joaninha numa folha"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e9fbe6" stroke="#111" stroke-width="4"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/><g transform="translate(220 128) rotate(-30) scale(2.2)"><path d="M0 0 C14 -30 40 -30 46 -46 C40 -10 26 4 0 0z" fill="#7ccf6a" stroke="#111" stroke-width="3"/><path d="M0 0 L34 -32" stroke="#111" stroke-width="2.5"/></g><circle cx="222" cy="122" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M222 113v18" stroke="#111" stroke-width="2"/><circle cx="200" cy="92" r="30" fill="#dff3ff" stroke="#111" stroke-width="6" opacity=".85"/><path d="M178 114l-30 30" stroke="#8d5524" stroke-width="10" stroke-linecap="round"/><circle cx="206" cy="96" r="17" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M206 79v34" stroke="#111" stroke-width="2"/><circle cx="200" cy="90" r="3" fill="#111"/><circle cx="212" cy="102" r="3" fill="#111"/><path d="M87.2 115.19999999999999 L82.4 148.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M87.2 115.19999999999999 L82.4 148.8 l-6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.8 115.19999999999999 L101.6 148.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.8 115.19999999999999 L101.6 148.8 l6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M74.4 118.39999999999999 C71.2 89.6 80.8 75.19999999999999 92 75.19999999999999 C104.8 75.19999999999999 112.8 89.6 109.6 118.39999999999999Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M79.2 83.19999999999999 Q64.0 97.6 58.400000000000006 107.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M79.2 83.19999999999999 Q64.0 97.6 58.400000000000006 107.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 83.19999999999999 Q130.4 76.47999999999999 146.4 71.99999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.8 83.19999999999999 Q130.4 76.47999999999999 146.4 71.99999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="63.999999999999986" r="9.600000000000001" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M82.4 61.999999999999986 q2 -11.520000000000001 9.600000000000001 -11.520000000000001 q9.600000000000001 0 9.600000000000001 10.560000000000002z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M97.76 59.679999999999986h11.520000000000001" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Convergente</h3><p>Bordas finas; imagem real ou, perto do foco, virtual e maior (lupa).</p></div>
+   <div class="card"><h3>Divergente</h3><p>Bordas grossas; sempre virtual, direita e menor.</p></div>
+   <div class="card"><h3>Gauss</h3><p>1/f = 1/p + 1/p'; A = −p'/p.</p></div>
+   <div class="card"><h3>Grau</h3><p>V = 1/f em dioptrias: + convergente, − divergente.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Lentes esféricas</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=62"></script>
+<script src="../../assets/js/sims/bancada.js?v=62"></script>
+</body>
+</html>

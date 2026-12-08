@@ -236,7 +236,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/refracao-snell-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/refracao-snell-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/refracao-snell-quadro.pdf" } ] },
-     { titulo: "Lentes esféricas", ref: "Vol. 2, cap. 14" },
+     { titulo: "Lentes esféricas", ref: "Vol. 2, cap. 14", aula: "aulas/2-serie/lentes-esfericas.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/lentes-esfericas-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/lentes-esfericas-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/lentes-esfericas-quadro.pdf" } ] },
      { titulo: "O olho humano e os defeitos da visão", ref: "Vol. 2, cap. 15" } ]}
  ]},
  { serie: "3ª série", id: "3", unidades: [

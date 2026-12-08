@@ -54,3 +54,10 @@
 - Contas (rodadas): ar → água 45° → 32,1°; água → ar 30° → 41,7°; ângulos limite: água 48,8°, vidro 41,8°, diamante 24,4°; v na água 2,26 × 10⁸ m/s; 2,0/1,33 = 1,50 m.
 - Profundidade aparente h/n vale para observação quase vertical (aproximação de ângulos pequenos), dito como "olhando de cima".
 - Duração: 1 período (cerca de 52 min).
+
+## Lentes esféricas
+
+- Conteúdo clássico (lentes delgadas no ar, raios notáveis, casos de imagem, Gauss, vergência em dioptrias).
+- Contas (rodadas): f = 5, p = 4 → p' = −20, A = 5; f = 20, p = 30 → p' = 60, A = −2; f = −25, p = 50 → p' = −16,7, A = 0,33; V = ±2 di → f = ±0,5 m.
+- Simulação: mesma bancada.js dos espelhos (tipos convergente e divergente).
+- Duração: 1 período (cerca de 52 min).

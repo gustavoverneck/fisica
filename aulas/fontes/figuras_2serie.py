@@ -650,3 +650,20 @@ FIG['lapis_copo'] = svg('0 0 200 200', 'Lápis dentro de um copo de água parece
     + '<path d="M40 40h120l-10 150H50z" fill="none" stroke="#111" stroke-width="4"/>'
     + '<path d="M60 10L102 90" stroke="#ffd23f" stroke-width="10"/><path d="M60 10L102 90" stroke="#111" stroke-width="2" fill="none"/>'
     + '<path d="M112 90L134 170" stroke="#ffd23f" stroke-width="10"/>' + '<path d="M44 90H156" stroke="#2d5bff" stroke-width="3"/>')
+
+# ---------- Lentes esféricas ----------
+FIG['lupa_banner'] = svg('0 0 300 190', 'Pessoa usando uma lupa para ver uma joaninha numa folha',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#e9fbe6" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#7ccf6a" stroke="#111" stroke-width="3.5"/>'
+    + folha(220, 128, -30, esc=2.2) + '<circle cx="222" cy="122" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M222 113v18" stroke="#111" stroke-width="2"/>'
+    + '<circle cx="200" cy="92" r="30" fill="#dff3ff" stroke="#111" stroke-width="6" opacity=".85"/><path d="M178 114l-30 30" stroke="#8d5524" stroke-width="10" stroke-linecap="round"/>'
+    + '<circle cx="206" cy="96" r="17" fill="#ff4f3a" stroke="#111" stroke-width="2"/><path d="M206 79v34" stroke="#111" stroke-width="2"/><circle cx="200" cy="90" r="3" fill="#111"/><circle cx="212" cy="102" r="3" fill="#111"/>'
+    + pessoa(92, 152, PELES[2], AZ, '#555', 'bone', esc=.8, braco_d=(52, -14)))
+
+FIG['lentes_tipos'] = svg('0 0 300 160', 'Lente convergente de bordas finas e lente divergente de bordas grossas, com seus efeitos sobre raios paralelos',
+    '<path d="M70 20q22 60 0 120q-22-60 0-120z" fill="#9fd4ff" stroke="#111" stroke-width="3"/>'
+    + ''.join(seta(10, y, 66, y, '#ffb000', 2.5) + seta(74, y, 128, 80, '#ffb000', 2.5) for y in (40, 80, 120))
+    + '<circle cx="128" cy="80" r="4" fill="#111"/>' + txt(128, 100, "F'", tam=12, anc='middle') + txt(70, 156, 'convergente (bordas finas)', tam=11, anc='middle')
+    + '<path d="M205 20h20q-12 60 0 120h-20q12-60 0-120z" fill="#9fd4ff" stroke="#111" stroke-width="3"/>'
+    + ''.join(seta(160, y, 210, y, '#ffb000', 2.5) + seta(220, y, 290, 80 + (y - 80) * 2.2, '#ffb000', 2.5) + f'<path d="M220 {y}L180 80" stroke="#ffb000" stroke-width="1.5" stroke-dasharray="5 4"/>' for y in (50, 110))
+    + '<circle cx="180" cy="80" r="4" fill="#111"/>' + txt(180, 100, 'F', tam=12, anc='middle') + txt(220, 156, 'divergente (bordas grossas)', tam=11, anc='middle'))
