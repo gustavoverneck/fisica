@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/refracao_snell.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). Índice de refração (n = c/v; ar 1,00, água 1,33, vidro 1,5, diamante 2,42), lei de Snell
+(aproxima ou afasta da normal), ângulo limite e reflexão total (fibra óptica, brilho do diamante), profundidade aparente,
+lápis "quebrado", dispersão e arco-íris.
+EM13CNT205FISc/ES, EM13CNT308 (2ª série · 3º tri, Óptica). Pré-requisito: Fenômenos ondulatórios (refração de ondas).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refração e Lei de Snell · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=61">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Óptica</p>
+  <h1>Refração e<br>Lei de Snell</h1>
+  <p class="lead">Por que o lápis parece quebrado no copo d'água?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT205FISc/ES · EM13CNT308</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Vista de fora, uma piscina de 2 m de profundidade parece…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa na borda de uma piscina olhando o fundo, que parece mais raso do que é"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="250" cy="34" r="16" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M2 80h80v108H16a14 14 0 0 1-14-14z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M82 80h216v94a14 14 0 0 1-14 14H82z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M82 80H298" stroke="#2d5bff" stroke-width="4"/><path d="M90 176H290" stroke="#111" stroke-width="4"/><path d="M90 150H290" stroke="#555" stroke-width="2" stroke-dasharray="6 5"/><text x="292" y="146" font-size="11" font-weight="800" fill="#555" text-anchor="end">parece estar aqui</text><path d="M42.28 53.480000000000004 L38.56 79.52 l-4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M42.28 53.480000000000004 L38.56 79.52 l-4.96 0" fill="none" stroke="#2d5bff" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M49.72 53.480000000000004 L53.44 79.52 l4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M49.72 53.480000000000004 L53.44 79.52 l4.96 0" fill="none" stroke="#2d5bff" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M32.36 55.96 C29.88 33.64 37.32 22.480000000000004 46 22.480000000000004 C55.92 22.480000000000004 62.120000000000005 33.64 59.64 55.96Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M36.08 28.680000000000003 Q24.299999999999997 39.84 19.959999999999997 47.28" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M36.08 28.680000000000003 Q24.299999999999997 39.84 19.959999999999997 47.28" fill="none" stroke="#f1c27d" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M55.92 28.680000000000003 Q67.7 32.400000000000006 72.04 34.88" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M55.92 28.680000000000003 Q67.7 32.400000000000006 72.04 34.88" fill="none" stroke="#f1c27d" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="37.072" y="5.616000000000005" width="17.855999999999998" height="21.575999999999997" rx="8.184" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="46" cy="13.800000000000004" r="7.4399999999999995" fill="#f1c27d" stroke="#111" stroke-width="3.5"/><path d="M38.56 12.800000000000004 q0 -9.671999999999999 7.4399999999999995 -9.671999999999999 q7.4399999999999995 0 7.4399999999999995 9.671999999999999 q-2.976 -4.4639999999999995 -7.4399999999999995 -4.4639999999999995 q-4.4639999999999995 0 -7.4399999999999995 4.4639999999999995z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> mais funda.</button>
+    <button class="opt" data-correct><b>B</b> mais rasa.</button>
+    <button class="opt"><b>C</b> igual.</button>
+    <button class="opt"><b>D</b> depende da cor do fundo.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: índice de refração">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Índice de refração</h2>
+  <div class="cols">
+   <div>
+    <p>A luz é mais lenta em meios materiais. O <mark>índice de refração</mark> diz quantas vezes ela é mais lenta que no vácuo.</p>
+    <ul class="points">
+     <li class="frag">Ar: cerca de 1,00 · água: 1,33 · vidro: cerca de 1,5 · diamante: 2,42.</li>
+     <li class="frag">Na água, a luz anda a cerca de 225 mil km/s.</li>
+     <li class="frag">Meio com n maior é chamado de "mais refringente".</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Índice de refração</p>
+     <div class="formula">\(n = \dfrac{c}{v}\)</div>
+     <dl class="legend"><div><dt>\(c\)</dt><dd>\(3{,}0\times10^8\) m/s (vácuo)</dd></div><div><dt>\(v\)</dt><dd>velocidade no meio</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: lei de Snell">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Lei de Snell</h2>
+  <div class="cols">
+   <div>
+    <p>Ao passar obliquamente de um meio para outro, a luz muda de velocidade e de <mark>direção</mark>.</p>
+    <ul class="points">
+     <li class="frag">Para um meio de n maior (ar → água): o raio se <strong>aproxima</strong> da normal.</li>
+     <li class="frag">Para um meio de n menor (água → ar): o raio se <strong>afasta</strong> da normal.</li>
+     <li class="frag">Incidência perpendicular (θ = 0): muda a velocidade, mas não a direção.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="fig-mini"><svg class="illus" viewBox="0 0 200 200" role="img" aria-label="Lápis dentro de um copo de água parecendo quebrado na superfície"><path d="M40 40h120l-10 150H50z" fill="#f4f8ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M44 90H156L148 188H52z" fill="#9fd4ff"/><path d="M40 40h120l-10 150H50z" fill="none" stroke="#111" stroke-width="4"/><path d="M60 10L102 90" stroke="#ffd23f" stroke-width="10"/><path d="M60 10L102 90" stroke="#111" stroke-width="2" fill="none"/><path d="M112 90L134 170" stroke="#ffd23f" stroke-width="10"/><path d="M44 90H156" stroke="#2d5bff" stroke-width="3"/></svg></div>
+    <div class="formula-card card">
+     <p class="label">Lei de Snell-Descartes</p>
+     <div class="formula">\(n_1 \,\text{sen}\,\theta_1 = n_2 \,\text{sen}\,\theta_2\)</div>
+     <dl class="legend"><div><dt>\(\theta\)</dt><dd>ângulo com a normal</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: lei de Snell">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Raio de luz entre dois meios</h2>
+  <div class="sim-ep" data-snell>
+   <canvas class="card cena" style="height:clamp(250px,54vh,410px)" data-sn-cena aria-label="Raio de luz passando de um meio para outro, com a normal e os ângulos"></canvas>
+   <div>
+    <p style="margin:0">Meio de cima:</p>
+    <div class="btns"><button class="btn" data-sn-m1="ar">Ar</button><button class="btn" data-sn-m1="agua">Água</button><button class="btn" data-sn-m1="vidro">Vidro</button><button class="btn" data-sn-m1="diamante">Diamante</button></div>
+    <p style="margin:0">Meio de baixo:</p>
+    <div class="btns"><button class="btn" data-sn-m2="ar">Ar</button><button class="btn" data-sn-m2="agua">Água</button><button class="btn" data-sn-m2="vidro">Vidro</button><button class="btn" data-sn-m2="diamante">Diamante</button></div>
+    <div class="ctrl"><label>Ângulo de incidência <output data-sn-o-a></output></label><input type="range" min="0" max="85" step="1" value="45" data-sn-a></div>
+    <p class="pista-leitura" data-sn-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: lei de Snell">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Do ar para a água</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um raio de luz passa do ar (\(n = 1{,}00\)) para a água (\(n = 1{,}33\)) com ângulo de incidência de 45°. Qual o ângulo de refração?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Snell:</strong> \(1{,}00\cdot\text{sen}\,45^\circ = 1{,}33\cdot\text{sen}\,\theta_2\)</div></li>
+    <li class="frag card"><div><strong>Conta:</strong> \(\text{sen}\,\theta_2 = 0{,}707/1{,}33 \approx 0{,}53\)</div></li>
+    <li class="frag card"><div><strong>Ângulo:</strong> \(\theta_2 \approx 32^\circ\)</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> de 45° para 32°: o raio se aproximou da normal ao entrar na água.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: reflexão total">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Reflexão total</h2>
+  <div class="cols">
+   <div>
+    <p>Saindo de um meio de n maior para um de n menor, acima de um certo ângulo, o <mark>ângulo limite</mark>, a luz não sai: volta toda.</p>
+    <ul class="points">
+     <li class="frag">\(\text{sen}\,L = n_{menor}/n_{maior}\). Água → ar: cerca de 49°. Vidro → ar: cerca de 42°. Diamante → ar: cerca de 24°.</li>
+     <li class="frag"><strong>Fibras ópticas</strong>: a luz fica presa no vidro, refletindo totalmente, e leva internet por milhares de quilômetros.</li>
+     <li class="frag">O ângulo limite pequeno faz a luz "rodar" dentro do diamante: daí o brilho.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: refração no dia a dia">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Refração no dia a dia</h2>
+  <div class="cols">
+   <div>
+    <p>Nosso cérebro supõe que a luz sempre andou em linha reta, e isso engana.</p>
+    <ul class="points">
+     <li class="frag"><strong>Lápis "quebrado"</strong> e <strong>piscina mais rasa</strong>: a luz que sai da água se afasta da normal; parece vir de um ponto mais alto.</li>
+     <li class="frag">Olhando de cima, profundidade aparente ≈ profundidade real ÷ 1,33.</li>
+     <li class="frag"><strong>Dispersão</strong>: cada cor tem um índice um pouco diferente; o prisma e as gotas de chuva separam as cores (arco-íris).</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Ao refratar, a luz sempre se aproxima da normal.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Só quando vai para um meio de índice maior. Saindo da água para o ar, ela se afasta.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Na refração, a cor (a frequência) da luz muda.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Mudam a velocidade e o comprimento de onda; a frequência, que define a cor, fica igual.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Fibra óptica</h2>
+  <p>Por que a luz não escapa pelas laterais de uma fibra óptica?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Porque a fibra é pintada por fora.</button>
+    <button class="opt" data-correct><b>B</b> Por reflexão total: ela incide acima do ângulo limite.</button>
+    <button class="opt"><b>C</b> Porque a luz é absorvida.</button>
+    <button class="opt"><b>D</b> Porque a fibra é um espelho plano.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> A luz bate na parede da fibra com ângulo maior que o limite e reflete totalmente, presa no vidro.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A piscina parece mais rasa</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> A luz do fundo sai da água se afastando da normal. O cérebro prolonga os raios em linha reta e "vê" o fundo mais alto: cerca de \(2{,}0/1{,}33 \approx 1{,}5\) m, olhando de cima.</p>
+    <p class="frag">Por isso é perigoso pular em águas que você não conhece: elas são mais fundas do que parecem.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa na borda de uma piscina olhando o fundo, que parece mais raso do que é"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="250" cy="34" r="16" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M2 80h80v108H16a14 14 0 0 1-14-14z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M82 80h216v94a14 14 0 0 1-14 14H82z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M82 80H298" stroke="#2d5bff" stroke-width="4"/><path d="M90 176H290" stroke="#111" stroke-width="4"/><path d="M90 150H290" stroke="#555" stroke-width="2" stroke-dasharray="6 5"/><text x="292" y="146" font-size="11" font-weight="800" fill="#555" text-anchor="end">parece estar aqui</text><path d="M42.28 53.480000000000004 L38.56 79.52 l-4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M42.28 53.480000000000004 L38.56 79.52 l-4.96 0" fill="none" stroke="#2d5bff" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M49.72 53.480000000000004 L53.44 79.52 l4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M49.72 53.480000000000004 L53.44 79.52 l4.96 0" fill="none" stroke="#2d5bff" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M32.36 55.96 C29.88 33.64 37.32 22.480000000000004 46 22.480000000000004 C55.92 22.480000000000004 62.120000000000005 33.64 59.64 55.96Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M36.08 28.680000000000003 Q24.299999999999997 39.84 19.959999999999997 47.28" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M36.08 28.680000000000003 Q24.299999999999997 39.84 19.959999999999997 47.28" fill="none" stroke="#f1c27d" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M55.92 28.680000000000003 Q67.7 32.400000000000006 72.04 34.88" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M55.92 28.680000000000003 Q67.7 32.400000000000006 72.04 34.88" fill="none" stroke="#f1c27d" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="37.072" y="5.616000000000005" width="17.855999999999998" height="21.575999999999997" rx="8.184" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="46" cy="13.800000000000004" r="7.4399999999999995" fill="#f1c27d" stroke="#111" stroke-width="3.5"/><path d="M38.56 12.800000000000004 q0 -9.671999999999999 7.4399999999999995 -9.671999999999999 q7.4399999999999995 0 7.4399999999999995 9.671999999999999 q-2.976 -4.4639999999999995 -7.4399999999999995 -4.4639999999999995 q-4.4639999999999995 0 -7.4399999999999995 4.4639999999999995z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Índice</h3><p>n = c/v: água 1,33; vidro 1,5; diamante 2,42.</p></div>
+   <div class="card"><h3>Snell</h3><p>n₁ sen θ₁ = n₂ sen θ₂: aproxima ou afasta da normal.</p></div>
+   <div class="card"><h3>Reflexão total</h3><p>Do n maior para o menor, acima do ângulo limite.</p></div>
+   <div class="card"><h3>Dia a dia</h3><p>Piscina mais rasa, lápis quebrado, fibras, arco-íris.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Refração e Lei de Snell</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=61"></script>
+<script src="../../assets/js/sims/snell.js?v=61"></script>
+</body>
+</html>

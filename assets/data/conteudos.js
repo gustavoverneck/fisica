@@ -232,7 +232,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/espelhos-esfericos-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/espelhos-esfericos-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/espelhos-esfericos-quadro.pdf" } ] },
-     { titulo: "Refração e Lei de Snell", ref: "Vol. 2, cap. 13" },
+     { titulo: "Refração e Lei de Snell", ref: "Vol. 2, cap. 13", aula: "aulas/2-serie/refracao-snell.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/refracao-snell-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/refracao-snell-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/refracao-snell-quadro.pdf" } ] },
      { titulo: "Lentes esféricas", ref: "Vol. 2, cap. 14" },
      { titulo: "O olho humano e os defeitos da visão", ref: "Vol. 2, cap. 15" } ]}
  ]},

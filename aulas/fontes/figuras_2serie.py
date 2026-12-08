@@ -635,3 +635,18 @@ FIG['espelhos_elementos'] = svg('0 0 300 150', 'Espelho côncavo e convexo com e
     + '<path d="M160 60H290" stroke="#999" stroke-width="2"/><path d="M180 10q-24 50 0 100" fill="none" stroke="#2d5bff" stroke-width="5"/>'
     + ''.join(f'<circle cx="{x}" cy="60" r="4" fill="#111"/>' + txt(x, 80, n, tam=13, anc='middle') for x, n in [(172, 'V'), (222, 'F'), (272, 'C')])
     + txt(225, 130, 'convexo (F e C atrás)', tam=12, anc='middle'))
+
+# ---------- Refração ----------
+FIG['piscina'] = svg('0 0 300 190', 'Pessoa na borda de uma piscina olhando o fundo, que parece mais raso do que é',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="250" cy="34" r="16" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + forma('M2 80h80v108H16a14 14 0 0 1-14-14z', '#ffd23f') + forma('M82 80h216v94a14 14 0 0 1-14 14H82z', '#9fd4ff')
+    + '<path d="M82 80H298" stroke="#2d5bff" stroke-width="4"/>' + '<path d="M90 176H290" stroke="#111" stroke-width="4"/>'
+    + '<path d="M90 150H290" stroke="#555" stroke-width="2" stroke-dasharray="6 5"/>' + txt(292, 146, 'parece estar aqui', '#555', 11, anc='end')
+    + pessoa(46, 82, PELES[0], VM, AZ, 'longo', esc=.62, braco_d=(26, 10)))
+
+FIG['lapis_copo'] = svg('0 0 200 200', 'Lápis dentro de um copo de água parecendo quebrado na superfície',
+    forma('M40 40h120l-10 150H50z', '#f4f8ff') + '<path d="M44 90H156L148 188H52z" fill="#9fd4ff"/>'
+    + '<path d="M40 40h120l-10 150H50z" fill="none" stroke="#111" stroke-width="4"/>'
+    + '<path d="M60 10L102 90" stroke="#ffd23f" stroke-width="10"/><path d="M60 10L102 90" stroke="#111" stroke-width="2" fill="none"/>'
+    + '<path d="M112 90L134 170" stroke="#ffd23f" stroke-width="10"/>' + '<path d="M44 90H156" stroke="#2d5bff" stroke-width="3"/>')

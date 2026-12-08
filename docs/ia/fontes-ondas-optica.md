@@ -47,3 +47,10 @@
 - Contas (rodadas): f = 10, p = 30 → p' = 15, A = −0,5; p = 5 → p' = −10, A = 2; f = 15, p = 45 → p' = 22,5, A = −0,5; f = −10, p = 20 → p' = −6,67, A = 0,33.
 - Simulação bancada.js: todos os raios refletidos (ou seus prolongamentos) passam pela imagem calculada pela equação de Gauss; aproximação paraxial (espelho desenhado curvo, raios refletidos no plano do vértice).
 - Duração: 1 período (cerca de 52 min).
+
+## Refração e Lei de Snell
+
+- Índices usuais: ar 1,00; água 1,33; vidro comum cerca de 1,5; diamante 2,42 (valores didáticos para luz amarela).
+- Contas (rodadas): ar → água 45° → 32,1°; água → ar 30° → 41,7°; ângulos limite: água 48,8°, vidro 41,8°, diamante 24,4°; v na água 2,26 × 10⁸ m/s; 2,0/1,33 = 1,50 m.
+- Profundidade aparente h/n vale para observação quase vertical (aproximação de ângulos pequenos), dito como "olhando de cima".
+- Duração: 1 período (cerca de 52 min).
