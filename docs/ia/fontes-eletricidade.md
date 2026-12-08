@@ -14,3 +14,10 @@
 - Contas (rodadas): (8 − 2)/2 = 3; (3 + 0)/2 = 1,5; (12 + 0)/2 = 6; (6 − 4)/2 = 1; (10 + 2)/2 = 6.
 - Caminhões com fita de aterramento: exemplo qualitativo de segurança.
 - Duração: 1 período (cerca de 52 min).
+
+## Lei de Coulomb
+
+- k = 8,99 × 10⁹ N·m²/C², arredondado para 9,0 × 10⁹. Coulomb e a balança de torção citados como "século 18".
+- Razão força elétrica/gravitacional no hidrogênio: calculada com e = 1,6 × 10⁻¹⁹ C, G = 6,67 × 10⁻¹¹, mp = 1,67 × 10⁻²⁷ kg, me = 9,11 × 10⁻³¹ kg → 2,3 × 10³⁹ ("cerca de 10³⁹").
+- Contas (rodadas): 0,60 N; 4,5 N; q = 1,0 × 10⁻⁵ C.
+- Duração: 1 período (cerca de 48 min).

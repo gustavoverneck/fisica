@@ -107,3 +107,11 @@ FIG['pente_papel'] = svg('0 0 300 190', 'Pessoa aproximando um pente de pedacinh
     + forma('M150 100h90v12h-90z', AZ) + ''.join(f'<path d="M{154+8*i} 112v12" stroke="#111" stroke-width="3"/>' for i in range(11))
     + ''.join(forma(f'M{x} {y}l10 -3l2 8l-10 3z', '#fff') for x, y in [(170, 140), (196, 144), (222, 138), (186, 126), (210, 130)])
     + pessoa(84, 152, PELES[0], VM, '#555', 'coque', esc=.8, braco_d=(64, -30)))
+
+FIG['baloes'] = svg('0 0 300 190', 'Dois balões esfregados no cabelo, pendurados por fios, se afastando um do outro',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M40 14H260" stroke="#555" stroke-width="5"/>'
+    + '<path d="M150 14L104 110M150 14L196 110" stroke="#111" stroke-width="2.5"/>'
+    + '<ellipse cx="98" cy="128" rx="26" ry="32" fill="#ff4f3a" stroke="#111" stroke-width="3"/><ellipse cx="202" cy="128" rx="26" ry="32" fill="#2d5bff" stroke="#111" stroke-width="3"/>'
+    + txt(98, 134, '− −', '#fff', 16, anc='middle') + txt(202, 134, '− −', '#fff', 16, anc='middle')
+    + seta(70, 128, 40, 128, VD, 4) + seta(230, 128, 260, 128, VD, 4))

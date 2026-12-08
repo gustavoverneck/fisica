@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/lei_coulomb.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 48 min). Força elétrica entre cargas pontuais F = k|q₁q₂|/d² (k = 9,0 × 10⁹ N·m²/C²), atração e repulsão,
+ação e reação (forças iguais mesmo com cargas diferentes), inverso do quadrado da distância, comparação com a gravitação
+(no átomo de hidrogênio, a elétrica é cerca de 10³⁹ vezes maior). EM13CNT106, EM13CNT205FISd/ES, EM13CNT307 (3ª série · 1º tri).
+Pré-requisito: Processos de eletrização; dialoga com Gravitação universal (2ª série).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lei de Coulomb · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=66">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrostática</p>
+  <h1>Lei de<br>Coulomb</h1>
+  <p class="lead">Quanto uma carga empurra ou puxa a outra.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT106 · EM13CNT205FISd/ES · EM13CNT307</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma carga de 4 µC está perto de outra de 1 µC. Qual empurra mais a outra?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Dois balões esfregados no cabelo, pendurados por fios, se afastando um do outro"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/><path d="M40 14H260" stroke="#555" stroke-width="5"/><path d="M150 14L104 110M150 14L196 110" stroke="#111" stroke-width="2.5"/><ellipse cx="98" cy="128" rx="26" ry="32" fill="#ff4f3a" stroke="#111" stroke-width="3"/><ellipse cx="202" cy="128" rx="26" ry="32" fill="#2d5bff" stroke="#111" stroke-width="3"/><text x="98" y="134" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">− −</text><text x="202" y="134" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">− −</text><path d="M70.0 128.0L51.2 128.0" stroke="#11a36a" stroke-width="4" fill="none"/><path d="M40.0 128.0L51.2 134.2L51.2 121.8z" fill="#11a36a"/><path d="M230.0 128.0L248.8 128.0" stroke="#11a36a" stroke-width="4" fill="none"/><path d="M260.0 128.0L248.8 121.8L248.8 134.2z" fill="#11a36a"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A de 4 µC.</button>
+    <button class="opt"><b>B</b> A de 1 µC.</button>
+    <button class="opt" data-correct><b>C</b> As duas, com forças de mesmo valor.</button>
+    <button class="opt"><b>D</b> Nenhuma das duas.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: lei de Coulomb">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A lei de Coulomb</h2>
+  <div class="cols">
+   <div>
+    <p>No século 18, Coulomb mediu com uma balança de torção como a força entre cargas depende delas e da distância.</p>
+    <ul class="points">
+     <li class="frag">A força é proporcional ao produto das cargas.</li>
+     <li class="frag">É inversamente proporcional ao <strong>quadrado</strong> da distância.</li>
+     <li class="frag">Sinais iguais: repulsão. Sinais opostos: atração.</li>
+     <li class="frag">Cada carga faz na outra uma força de mesmo valor e sentido oposto (3ª lei de Newton).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Lei de Coulomb</p>
+     <div class="formula">\(F = k\,\dfrac{|q_1\,q_2|}{d^2}\)</div>
+     <dl class="legend"><div><dt>\(k\)</dt><dd>\(9{,}0\times10^9\) N·m²/C² (no vácuo)</dd></div><div><dt>\(d\)</dt><dd>distância entre as cargas (m)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: lei de Coulomb">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Duas cargas</h2>
+  <div class="sim-ep" data-coulomb>
+   <canvas class="card cena" style="height:clamp(200px,38vh,300px)" data-cl-cena aria-label="Duas cargas com as setas das forças que uma faz na outra"></canvas>
+   <div>
+    <div class="ctrl"><label>Carga 1 <output data-cl-o-q1></output></label><input type="range" min="-5" max="5" step="1" value="2" data-cl-q1></div>
+    <div class="ctrl"><label>Carga 2 <output data-cl-o-q2></output></label><input type="range" min="-5" max="5" step="1" value="3" data-cl-q2></div>
+    <div class="ctrl"><label>Distância <output data-cl-o-d></output></label><input type="range" min="10" max="100" step="5" value="30" data-cl-d></div>
+    <p class="pista-leitura" data-cl-leitura></p>
+    <canvas class="card graf" style="height:clamp(110px,20vh,160px)" data-cl-graf aria-label="Gráfico da força pela distância"></canvas>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: lei de Coulomb">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Calculando a força</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Duas cargas, \(q_1 = 2\ \mu\text{C}\) e \(q_2 = 3\ \mu\text{C}\), estão a 30 cm uma da outra. Qual a força entre elas?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Unidades do SI:</strong> \(q_1 = 2\times10^{-6}\) C; \(q_2 = 3\times10^{-6}\) C; \(d = 0{,}30\) m</div></li>
+    <li class="frag card"><div><strong>Coulomb:</strong> \(F = 9\times10^9\cdot\dfrac{2\times10^{-6}\cdot3\times10^{-6}}{0{,}30^2}\)</div></li>
+    <li class="frag card"><div><strong>Conta:</strong> \(F = \dfrac{5{,}4\times10^{-2}}{9\times10^{-2}} = 0{,}60\) N</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> repulsão de 0,60 N em <strong>cada</strong> carga.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: inverso do quadrado">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A distância manda muito</h2>
+  <div class="cols">
+   <div>
+    <p>Por causa do quadrado, pequenas mudanças de distância mudam muito a força.</p>
+    <ul class="points">
+     <li class="frag">Distância 2 vezes maior: força <strong>4 vezes</strong> menor.</li>
+     <li class="frag">Distância 3 vezes maior: força <strong>9 vezes</strong> menor.</li>
+     <li class="frag">Distância pela metade: força <strong>4 vezes maior</strong>.</li>
+     <li class="frag">É a mesma regra do inverso do quadrado da gravitação de Newton.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: Coulomb e gravitação">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Coulomb × gravitação</h2>
+  <div class="cols">
+   <div>
+    <p>As duas leis têm a mesma forma, mas há diferenças importantes.</p>
+    <ul class="points">
+     <li class="frag">A gravidade só atrai; a força elétrica atrai <strong>ou</strong> repele.</li>
+     <li class="frag">Entre o próton e o elétron do átomo de hidrogênio, a força elétrica é cerca de \(10^{39}\) vezes maior que a gravitacional.</li>
+     <li class="frag">Então por que a gravidade domina planetas e estrelas? Porque os corpos grandes são quase neutros: as forças elétricas se cancelam.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A carga maior faz mais força na menor.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>As forças são <strong>iguais</strong> em valor e opostas, como em toda interação (ação e reação).</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Força elétrica só existe com contato.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela age a distância, como a gravidade.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Triplicando a distância</h2>
+  <p>Duas cargas se repelem com 9,0 N. Se a distância triplica, a força passa a ser:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 27 N.</button>
+    <button class="opt"><b>B</b> 3,0 N.</button>
+    <button class="opt" data-correct><b>C</b> 1,0 N.</button>
+    <button class="opt"><b>D</b> 0,33 N.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> Força ∝ 1/d². Distância 3 vezes maior → força 9 vezes menor: 9,0/9 = 1,0 N.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Forças de mesmo valor</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: C.</strong> Na fórmula, o produto \(q_1 q_2\) é o mesmo para as duas cargas. A de 4 µC empurra a de 1 µC exatamente com a mesma força com que é empurrada.</p>
+    <p class="frag">O que muda é o efeito: se as massas forem diferentes, a de menor massa acelera mais.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Dois balões esfregados no cabelo, pendurados por fios, se afastando um do outro"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/><path d="M40 14H260" stroke="#555" stroke-width="5"/><path d="M150 14L104 110M150 14L196 110" stroke="#111" stroke-width="2.5"/><ellipse cx="98" cy="128" rx="26" ry="32" fill="#ff4f3a" stroke="#111" stroke-width="3"/><ellipse cx="202" cy="128" rx="26" ry="32" fill="#2d5bff" stroke="#111" stroke-width="3"/><text x="98" y="134" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">− −</text><text x="202" y="134" font-size="16" font-weight="800" fill="#fff" text-anchor="middle">− −</text><path d="M70.0 128.0L51.2 128.0" stroke="#11a36a" stroke-width="4" fill="none"/><path d="M40.0 128.0L51.2 134.2L51.2 121.8z" fill="#11a36a"/><path d="M230.0 128.0L248.8 128.0" stroke="#11a36a" stroke-width="4" fill="none"/><path d="M260.0 128.0L248.8 121.8L248.8 134.2z" fill="#11a36a"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Coulomb</h3><p>F = k|q₁q₂|/d², k = 9,0 × 10⁹ N·m²/C².</p></div>
+   <div class="card"><h3>Sinais</h3><p>Iguais repelem; opostos atraem.</p></div>
+   <div class="card"><h3>Ação e reação</h3><p>Forças de mesmo valor nas duas cargas.</p></div>
+   <div class="card"><h3>Distância</h3><p>Dobrar d divide F por 4.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Lei de Coulomb</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=66"></script>
+<script src="../../assets/js/sims/coulomb.js?v=66"></script>
+</body>
+</html>
