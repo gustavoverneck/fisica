@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/espelhos_planos.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 48 min). Leis da reflexão (i = r; raios e normal no mesmo plano), reflexão regular × difusa,
+imagem no espelho plano (virtual, direita, mesmo tamanho, simétrica, troca esquerda e direita), espelho mínimo para se ver de
+corpo inteiro (metade da altura, independe da distância), translação do espelho, associação de espelhos (N = 360°/α − 1).
+EM13CNT205FISc/ES, EM13CNT308 (2ª série · 3º tri, Óptica).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflexão e espelhos planos · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=59">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Óptica</p>
+  <h1>Reflexão e<br>espelhos planos</h1>
+  <p class="lead">Onde está a imagem que você vê no espelho?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT205FISc/ES · EM13CNT308</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Para se ver de corpo inteiro, o espelho precisa ter, no mínimo:</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa em frente a um espelho de provador, vendo a própria imagem"><rect x="2" y="2" width="296" height="186" rx="18" fill="#ffe7d6" stroke="#111" stroke-width="4"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c9b8ff" stroke="#111" stroke-width="3.5"/><path d="M170 20h90v140h-90z" fill="#dff3ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M180 40l20-14M184 70l40-30" stroke="#fff" stroke-width="5"/><path d="M104.9 122.9 L99.8 158.6 l-6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.9 122.9 L99.8 158.6 l-6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M115.1 122.9 L120.2 158.6 l6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M115.1 122.9 L120.2 158.6 l6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M91.3 126.30000000000001 C87.9 95.7 98.1 80.4 110 80.4 C123.6 80.4 132.1 95.7 128.7 126.30000000000001Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M96.4 88.9 Q80.25000000000001 104.2 74.30000000000001 114.4" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.4 88.9 Q80.25000000000001 104.2 74.30000000000001 114.4" fill="none" stroke="#8d5524" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.6 88.9 Q139.75 85.84 145.7 83.80000000000001" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.6 88.9 Q139.75 85.84 145.7 83.80000000000001" fill="none" stroke="#8d5524" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="68.5" r="10.2" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="101.84" cy="61.36" r="7.3" fill="#111"/><circle cx="110.0" cy="57.28" r="7.3" fill="#111"/><circle cx="118.16" cy="61.36" r="7.3" fill="#111"/><g opacity=".55"><path d="M217.92 118.72 L213.84 147.28 l-5.44 0" fill="none" stroke="#111" stroke-width="15.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M217.92 118.72 L213.84 147.28 l-5.44 0" fill="none" stroke="#2d5bff" stroke-width="8.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M226.08 118.72 L230.16 147.28 l5.44 0" fill="none" stroke="#111" stroke-width="15.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M226.08 118.72 L230.16 147.28 l5.44 0" fill="none" stroke="#2d5bff" stroke-width="8.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M207.04 121.44 C204.32 96.96 212.48 84.72 222 84.72 C232.88 84.72 239.68 96.96 236.96 121.44Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M211.12 91.52 Q199.56 89.072 196.16 87.44" fill="none" stroke="#111" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M211.12 91.52 Q199.56 89.072 196.16 87.44" fill="none" stroke="#8d5524" stroke-width="6.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M232.88 91.52 Q245.8 103.75999999999999 250.56 111.92" fill="none" stroke="#111" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M232.88 91.52 Q245.8 103.75999999999999 250.56 111.92" fill="none" stroke="#8d5524" stroke-width="6.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><circle cx="222" cy="75.2" r="8.16" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="215.472" cy="69.488" r="5.9" fill="#111"/><circle cx="222.0" cy="66.224" r="5.9" fill="#111"/><circle cx="228.528" cy="69.488" r="5.9" fill="#111"/></g></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> a sua altura.</button>
+    <button class="opt" data-correct><b>B</b> metade da sua altura.</button>
+    <button class="opt"><b>C</b> depende da distância.</button>
+    <button class="opt"><b>D</b> um quarto da sua altura.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: leis da reflexão">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Leis da reflexão</h2>
+  <div class="cols">
+   <div>
+    <p>Quando a luz reflete, o <mark>ângulo de incidência é igual ao ângulo de reflexão</mark>, medidos a partir da normal (reta perpendicular à superfície).</p>
+    <ul class="points">
+     <li class="frag">O raio incidente, o refletido e a normal ficam no mesmo plano.</li>
+     <li class="frag"><strong>Regular</strong>: superfície lisa (espelho, água parada): os raios saem organizados e formam imagem.</li>
+     <li class="frag"><strong>Difusa</strong>: superfície áspera (parede, papel): a luz se espalha. É por ela que vemos os objetos de qualquer lugar.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 300 150" role="img" aria-label="Reflexão regular num espelho liso e reflexão difusa numa superfície áspera"><path d="M10 100H140" stroke="#9fd4ff" stroke-width="8"/><path d="M20.0 30.0L47.1 89.6" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M50.0 96.0L50.6 88.0L43.6 91.2z" fill="#ff9f43"/><path d="M50.0 96.0L77.1 36.4" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M80.0 30.0L73.6 34.8L80.6 38.0z" fill="#ffb000"/><path d="M42.0 30.0L69.1 89.6" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M72.0 96.0L72.6 88.0L65.6 91.2z" fill="#ff9f43"/><path d="M72.0 96.0L99.1 36.4" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M102.0 30.0L95.6 34.8L102.6 38.0z" fill="#ffb000"/><path d="M64.0 30.0L91.1 89.6" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M94.0 96.0L94.6 88.0L87.6 91.2z" fill="#ff9f43"/><path d="M94.0 96.0L121.1 36.4" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M124.0 30.0L117.6 34.8L124.6 38.0z" fill="#ffb000"/><text x="75" y="126" font-size="12" font-weight="800" fill="#111" text-anchor="middle">regular (espelho)</text><path d="M160 100l10-6l10 8l10-7l10 9l10-8l10 6l10-9l10 8l10-6l10 7" fill="none" stroke="#555" stroke-width="5"/><path d="M170.0 30.0L193.4 87.5" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M196.0 94.0L196.9 86.1L189.8 89.0z" fill="#ff9f43"/><path d="M192.0 30.0L215.4 87.5" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M218.0 94.0L218.9 86.1L211.8 89.0z" fill="#ff9f43"/><path d="M214.0 30.0L237.4 87.5" stroke="#ff9f43" stroke-width="2.5" fill="none"/><path d="M240.0 94.0L240.9 86.1L233.8 89.0z" fill="#ff9f43"/><path d="M196.0 94.0L173.0 46.3" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M170.0 40.0L169.6 48.0L176.5 44.6z" fill="#ffb000"/><path d="M218.0 94.0L246.9 36.3" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M250.0 30.0L243.4 34.5L250.3 38.0z" fill="#ffb000"/><path d="M240.0 94.0L284.2 63.9" stroke="#ffb000" stroke-width="2.5" fill="none"/><path d="M290.0 60.0L282.0 60.8L286.4 67.1z" fill="#ffb000"/><text x="225" y="126" font-size="12" font-weight="800" fill="#111" text-anchor="middle">difusa (parede, papel)</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: imagem no espelho plano">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A imagem no espelho plano</h2>
+  <div class="cols">
+   <div>
+    <p>Os raios refletidos parecem vir de um ponto <mark>atrás do espelho</mark>. Ali o cérebro "vê" a imagem.</p>
+    <ul class="points">
+     <li class="frag"><strong>Virtual</strong>: formada pelos prolongamentos dos raios; não dá para projetar numa tela.</li>
+     <li class="frag"><strong>Mesmo tamanho</strong> e <strong>direita</strong> (não fica de cabeça para baixo).</li>
+     <li class="frag"><strong>Simétrica</strong>: tão atrás do espelho quanto o objeto está na frente.</li>
+     <li class="frag">Troca esquerda e direita: por isso "AMBULÂNCIA" é escrito ao contrário na frente do carro.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: espelho plano">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Espelho plano</h2>
+  <div class="sim-ep" data-espelho>
+   <canvas class="card cena" style="height:clamp(250px,54vh,410px)" data-ep-cena aria-label="Espelho plano visto de lado, com objeto, raios, olho e imagem atrás do espelho"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-ep-modo="img">Onde fica a imagem</button><button class="btn" data-ep-modo="corpo">Corpo inteiro</button></div>
+    <div class="ctrl"><label>Distância até o espelho <output data-ep-o-d></output></label><input type="range" min="0.5" max="2.5" step="0.25" value="1.5" data-ep-d></div>
+    <p class="pista-leitura" data-ep-leitura></p>
+    <p class="hint">Linhas cheias: luz de verdade. Tracejadas: prolongamentos que o cérebro "enxerga".</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: espelho mínimo">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Espelho para o corpo inteiro</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Pessoa de 1,70 m, olhos a 1,60 m do chão. Qual o menor espelho para se ver inteira? A que altura ele começa?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Topo da cabeça:</strong> reflete no meio entre cabeça e olhos: 1,65 m</div></li>
+    <li class="frag card"><div><strong>Pés:</strong> reflete na metade da altura dos olhos: 0,80 m</div></li>
+    <li class="frag card"><div><strong>Tamanho:</strong> \(1{,}65 - 0{,}80 = 0{,}85\) m, metade de 1,70 m</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> 85 cm de espelho, começando a 80 cm do chão, <strong>a qualquer distância</strong>.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: translação e associação">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Mais sobre espelhos planos</h2>
+  <div class="cols">
+   <div>
+    <p>Algumas consequências da simetria:</p>
+    <ul class="points">
+     <li class="frag">Se você se afasta 1 m do espelho, a distância até a sua imagem aumenta 2 m.</li>
+     <li class="frag">Dois espelhos formando um ângulo α produzem \(N = \dfrac{360^\circ}{\alpha} - 1\) imagens (quando a conta dá inteiro). Com 90°, são 3; com 60°, são 5.</li>
+     <li class="frag">Caleidoscópios usam espelhos em ângulo; periscópios usam dois espelhos paralelos inclinados a 45°.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A imagem fica na superfície do espelho.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ela parece estar <strong>atrás</strong>, à mesma distância que você está na frente. Por isso a câmera do celular precisa "focar" lá atrás.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Afastando-se do espelho, você consegue ver mais do seu corpo.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O pedaço de espelho necessário é sempre metade da sua altura, a qualquer distância.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>AMBULÂNCIA</h2>
+  <p>Por que a palavra AMBULÂNCIA é pintada ao contrário na frente do veículo?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Por um erro de fábrica.</button>
+    <button class="opt" data-correct><b>B</b> Para ser lida corretamente pelo retrovisor de quem vai à frente.</button>
+    <button class="opt"><b>C</b> Para chamar mais atenção.</button>
+    <button class="opt"><b>D</b> Porque espelhos aumentam as letras.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O espelho troca esquerda e direita. Escrita ao contrário, a palavra aparece certa no retrovisor.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Metade da sua altura</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Os raios do topo da cabeça e dos pés refletem nos pontos médios entre eles e os olhos. O pedaço útil do espelho é metade da altura, a qualquer distância.</p>
+    <p class="frag">Faça o teste em casa: marque com fita até onde você se vê e depois mude de distância.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa em frente a um espelho de provador, vendo a própria imagem"><rect x="2" y="2" width="296" height="186" rx="18" fill="#ffe7d6" stroke="#111" stroke-width="4"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c9b8ff" stroke="#111" stroke-width="3.5"/><path d="M170 20h90v140h-90z" fill="#dff3ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M180 40l20-14M184 70l40-30" stroke="#fff" stroke-width="5"/><path d="M104.9 122.9 L99.8 158.6 l-6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M104.9 122.9 L99.8 158.6 l-6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M115.1 122.9 L120.2 158.6 l6.8 0" fill="none" stroke="#111" stroke-width="18.049999999999997" stroke-linecap="round" stroke-linejoin="round"/><path d="M115.1 122.9 L120.2 158.6 l6.8 0" fill="none" stroke="#2d5bff" stroke-width="11.049999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M91.3 126.30000000000001 C87.9 95.7 98.1 80.4 110 80.4 C123.6 80.4 132.1 95.7 128.7 126.30000000000001Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M96.4 88.9 Q80.25000000000001 104.2 74.30000000000001 114.4" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.4 88.9 Q80.25000000000001 104.2 74.30000000000001 114.4" fill="none" stroke="#8d5524" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.6 88.9 Q139.75 85.84 145.7 83.80000000000001" fill="none" stroke="#111" stroke-width="15.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.6 88.9 Q139.75 85.84 145.7 83.80000000000001" fill="none" stroke="#8d5524" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="68.5" r="10.2" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="101.84" cy="61.36" r="7.3" fill="#111"/><circle cx="110.0" cy="57.28" r="7.3" fill="#111"/><circle cx="118.16" cy="61.36" r="7.3" fill="#111"/><g opacity=".55"><path d="M217.92 118.72 L213.84 147.28 l-5.44 0" fill="none" stroke="#111" stroke-width="15.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M217.92 118.72 L213.84 147.28 l-5.44 0" fill="none" stroke="#2d5bff" stroke-width="8.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M226.08 118.72 L230.16 147.28 l5.44 0" fill="none" stroke="#111" stroke-width="15.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M226.08 118.72 L230.16 147.28 l5.44 0" fill="none" stroke="#2d5bff" stroke-width="8.84" stroke-linecap="round" stroke-linejoin="round"/><path d="M207.04 121.44 C204.32 96.96 212.48 84.72 222 84.72 C232.88 84.72 239.68 96.96 236.96 121.44Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M211.12 91.52 Q199.56 89.072 196.16 87.44" fill="none" stroke="#111" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M211.12 91.52 Q199.56 89.072 196.16 87.44" fill="none" stroke="#8d5524" stroke-width="6.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M232.88 91.52 Q245.8 103.75999999999999 250.56 111.92" fill="none" stroke="#111" stroke-width="13.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M232.88 91.52 Q245.8 103.75999999999999 250.56 111.92" fill="none" stroke="#8d5524" stroke-width="6.800000000000001" stroke-linecap="round" stroke-linejoin="round"/><circle cx="222" cy="75.2" r="8.16" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="215.472" cy="69.488" r="5.9" fill="#111"/><circle cx="222.0" cy="66.224" r="5.9" fill="#111"/><circle cx="228.528" cy="69.488" r="5.9" fill="#111"/></g></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Reflexão</h3><p>Ângulo de incidência = ângulo de reflexão.</p></div>
+   <div class="card"><h3>Imagem</h3><p>Virtual, direita, mesmo tamanho, simétrica, troca esquerda e direita.</p></div>
+   <div class="card"><h3>Corpo inteiro</h3><p>Espelho com metade da altura, a qualquer distância.</p></div>
+   <div class="card"><h3>Associação</h3><p>N = 360°/α − 1 imagens.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Reflexão e espelhos planos</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=59"></script>
+<script src="../../assets/js/sims/espelho.js?v=59"></script>
+</body>
+</html>

@@ -601,3 +601,19 @@ FIG['como_vemos'] = svg('-16 0 316 150', 'Como enxergamos: a luz sai da lâmpada
     + seta(52, 44, 138, 94, '#ff9f43', 3.5) + seta(164, 94, 246, 56, '#ff9f43', 3.5)
     + '<ellipse cx="264" cy="48" rx="22" ry="13" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="258" cy="48" r="7" fill="#11a36a" stroke="#111" stroke-width="2"/>'
     + txt(264, 80, 'olho recebe', tam=11, anc='middle'))
+
+# ---------- Reflexão e espelhos planos ----------
+FIG['provador'] = svg('0 0 300 190', 'Pessoa em frente a um espelho de provador, vendo a própria imagem',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#ffe7d6" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c9b8ff" stroke="#111" stroke-width="3.5"/>'
+    + forma('M170 20h90v140h-90z', '#dff3ff') + '<path d="M180 40l20-14M184 70l40-30" stroke="#fff" stroke-width="5"/>'
+    + pessoa(110, 162, PELES[3], VM, AZ, 'crespo', esc=.85, braco_d=(26, -6))
+    + '<g opacity=".55">' + pessoa(222, 150, PELES[3], VM, AZ, 'crespo', esc=.68, braco_e=(-22, -6)) + '</g>')
+
+FIG['reflexao_tipos'] = svg('0 0 300 150', 'Reflexão regular num espelho liso e reflexão difusa numa superfície áspera',
+    '<path d="M10 100H140" stroke="#9fd4ff" stroke-width="8"/>' + ''.join(seta(20 + 22 * i, 30, 50 + 22 * i, 96, '#ff9f43', 2.5) + seta(50 + 22 * i, 96, 80 + 22 * i, 30, '#ffb000', 2.5) for i in range(3))
+    + txt(75, 126, 'regular (espelho)', tam=12, anc='middle')
+    + '<path d="M160 100l10-6l10 8l10-7l10 9l10-8l10 6l10-9l10 8l10-6l10 7" fill="none" stroke="#555" stroke-width="5"/>'
+    + ''.join(seta(170 + 22 * i, 30, 196 + 22 * i, 94, '#ff9f43', 2.5) for i in range(3))
+    + seta(196, 94, 170, 40, '#ffb000', 2.5) + seta(218, 94, 250, 30, '#ffb000', 2.5) + seta(240, 94, 290, 60, '#ffb000', 2.5)
+    + txt(225, 126, 'difusa (parede, papel)', tam=12, anc='middle'))

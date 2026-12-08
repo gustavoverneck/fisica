@@ -33,3 +33,10 @@
 - Contas (rodadas): 15 × 0,20/30 = 0,10 m; 0,10 × 12/0,30 = 4,0 m; 6,0 × 1,6/2,0 = 4,8 m.
 - Simulações: sombra calculada amostrando a fonte (fração visível); cor em modelo de três canais (vermelho, verde, azul), simplificação declarada no slide.
 - Duração: 1 período (cerca de 57 min, no limite; o professor pode deixar a câmara escura como exercício).
+
+## Reflexão e espelhos planos
+
+- Conteúdo clássico de óptica geométrica (leis da reflexão, imagem no espelho plano, espelho mínimo, translação, N = 360°/α − 1 quando 360/α é inteiro).
+- Contas (rodadas): 1,70/2 = 0,85; 1,60/2 = 0,80; (1,70 + 1,60)/2 = 1,65; 360/45 − 1 = 7.
+- Simulação: geometria exata dos raios (ponto de reflexão por semelhança); escala ilustrativa.
+- Duração: 1 período (cerca de 48 min).

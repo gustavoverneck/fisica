@@ -224,7 +224,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/luz-sombra-cor-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/luz-sombra-cor-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/luz-sombra-cor-quadro.pdf" } ] },
-     { titulo: "Reflexão e espelhos planos", ref: "Vol. 2, cap. 11" },
+     { titulo: "Reflexão e espelhos planos", ref: "Vol. 2, cap. 11", aula: "aulas/2-serie/espelhos-planos.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/espelhos-planos-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/espelhos-planos-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/espelhos-planos-quadro.pdf" } ] },
      { titulo: "Espelhos esféricos", ref: "Vol. 2, cap. 12" },
      { titulo: "Refração e Lei de Snell", ref: "Vol. 2, cap. 13" },
      { titulo: "Lentes esféricas", ref: "Vol. 2, cap. 14" },
