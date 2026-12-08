@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/espelhos_esfericos.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 52 min). Espelhos côncavo e convexo; vértice, foco e centro de curvatura (f = R/2); raios notáveis;
+casos de imagem do côncavo (real e invertida além do foco; virtual, direita e maior entre o foco e o vértice) e do convexo (sempre
+virtual, direita e menor); equação de Gauss e aumento; aplicações (maquiagem, faróis, retrovisores, garagens).
+EM13CNT205FISc/ES, EM13CNT308 (2ª série · 3º tri, Óptica). Pré-requisito: Reflexão e espelhos planos.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espelhos esféricos · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=60">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Óptica</p>
+  <h1>Espelhos<br>esféricos</h1>
+  <p class="lead">Do espelho de maquiagem ao espelho da garagem.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT205FISc/ES · EM13CNT308</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Toda imagem de espelho é virtual (não dá para projetar)?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Saída de garagem com espelho convexo no muro mostrando a rua, e uma pessoa olhando"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 40h140v120H2z" fill="#c9b8ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M30 80h80v80H30z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M142 150H298V174a14 14 0 0 1-14 14H158a14 14 0 0 1-14-14z" fill="#777" stroke="#111" stroke-width="3"/><path d="M230 150v-90" stroke="#111" stroke-width="5"/><circle cx="230" cy="50" r="26" fill="#9fd4ff" stroke="#111" stroke-width="4"/><circle cx="230" cy="50" r="26" fill="none" stroke="#ffd23f" stroke-width="5"/><path d="M214 54h24v8h-24z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="219" cy="63" r="3" fill="#111"/><circle cx="233" cy="63" r="3" fill="#111"/><path d="M171.68 118.88 L167.36 149.12 l-5.76 0" fill="none" stroke="#111" stroke-width="16.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M171.68 118.88 L167.36 149.12 l-5.76 0" fill="none" stroke="#2d5bff" stroke-width="9.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M180.32 118.88 L184.64 149.12 l5.76 0" fill="none" stroke="#111" stroke-width="16.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M180.32 118.88 L184.64 149.12 l5.76 0" fill="none" stroke="#2d5bff" stroke-width="9.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M160.16 121.75999999999999 C157.28 95.83999999999999 165.92 82.88 176 82.88 C187.52 82.88 194.72 95.83999999999999 191.84 121.75999999999999Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M164.48 90.08 Q150.8 103.03999999999999 145.76 111.67999999999999" fill="none" stroke="#111" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M164.48 90.08 Q150.8 103.03999999999999 145.76 111.67999999999999" fill="none" stroke="#5a3825" stroke-width="7.199999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M187.52 90.08 Q201.2 75.392 206.24 65.6" fill="none" stroke="#111" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M187.52 90.08 Q201.2 75.392 206.24 65.6" fill="none" stroke="#5a3825" stroke-width="7.199999999999999" stroke-linecap="round" stroke-linejoin="round"/><circle cx="176" cy="72.8" r="8.64" fill="#5a3825" stroke="#111" stroke-width="3.5"/><path d="M167.36 71.8 q0 -11.232000000000001 8.64 -11.232000000000001 q8.64 0 8.64 11.232000000000001 q-3.4560000000000004 -5.184 -8.64 -5.184 q-5.184 0 -8.64 5.184z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Sim, sempre.</button>
+    <button class="opt" data-correct><b>B</b> Não: o espelho côncavo pode formar imagem real.</button>
+    <button class="opt"><b>C</b> Só o convexo forma imagem real.</button>
+    <button class="opt"><b>D</b> Espelhos não formam imagens.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: côncavo e convexo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Côncavo e convexo</h2>
+  <div class="cols">
+   <div>
+    <p>São pedaços de uma esfera espelhada: <mark>côncavo</mark> reflete do lado de dentro; <mark>convexo</mark>, do lado de fora.</p>
+    <ul class="points">
+     <li class="frag">Elementos: vértice (V), centro de curvatura (C) e foco (F). A distância focal é metade do raio: \(f = R/2\).</li>
+     <li class="frag">Raio paralelo ao eixo reflete passando pelo foco (no convexo, parece vir do foco atrás).</li>
+     <li class="frag">Raio pelo foco reflete paralelo. Raio pelo centro C volta sobre si mesmo.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 300 150" role="img" aria-label="Espelho côncavo e convexo com eixo principal, vértice V, foco F e centro de curvatura C"><path d="M10 60H140" stroke="#999" stroke-width="2"/><path d="M128 10q24 50 0 100" fill="none" stroke="#2d5bff" stroke-width="5"/><circle cx="136" cy="60" r="4" fill="#111"/><text x="136" y="80" font-size="13" font-weight="800" fill="#111" text-anchor="middle">V</text><circle cx="86" cy="60" r="4" fill="#111"/><text x="86" y="80" font-size="13" font-weight="800" fill="#111" text-anchor="middle">F</text><circle cx="36" cy="60" r="4" fill="#111"/><text x="36" y="80" font-size="13" font-weight="800" fill="#111" text-anchor="middle">C</text><text x="75" y="130" font-size="12" font-weight="800" fill="#111" text-anchor="middle">côncavo (f = R/2)</text><path d="M160 60H290" stroke="#999" stroke-width="2"/><path d="M180 10q-24 50 0 100" fill="none" stroke="#2d5bff" stroke-width="5"/><circle cx="172" cy="60" r="4" fill="#111"/><text x="172" y="80" font-size="13" font-weight="800" fill="#111" text-anchor="middle">V</text><circle cx="222" cy="60" r="4" fill="#111"/><text x="222" y="80" font-size="13" font-weight="800" fill="#111" text-anchor="middle">F</text><circle cx="272" cy="60" r="4" fill="#111"/><text x="272" y="80" font-size="13" font-weight="800" fill="#111" text-anchor="middle">C</text><text x="225" y="130" font-size="12" font-weight="800" fill="#111" text-anchor="middle">convexo (F e C atrás)</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: espelhos esféricos">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Bancada do espelho</h2>
+  <div class="sim-ep" data-bancada>
+   <canvas class="card cena" style="height:clamp(250px,54vh,410px)" data-bc-cena aria-label="Espelho esférico com objeto, raios notáveis e imagem"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-bc-tipo="concavo">Côncavo</button><button class="btn" data-bc-tipo="convexo">Convexo</button></div>
+    <div class="ctrl"><label>Distância do objeto (p) <output data-bc-o-p></output></label><input type="range" min="3" max="40" step="1" value="25" data-bc-p></div>
+    <p class="pista-leitura" data-bc-leitura></p>
+    <p class="hint">Distância focal: 10 cm. Leve o objeto para perto do espelho côncavo (menos de 10 cm) e veja a imagem mudar de lado.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Tabela: casos de imagem">
+ <div class="inner">
+  <p class="kicker">Casos de imagem</p>
+  <h2>Onde está o objeto, como é a imagem</h2>
+  <table class="compare" style="font-size:.8em">
+ <thead><tr><th>Objeto (espelho côncavo)</th><th>Imagem</th><th>Exemplo</th></tr></thead>
+ <tbody><tr><td>Além de C</td><td>real, invertida, menor</td><td>telescópio refletor</td></tr>
+ <tr><td>Sobre C</td><td>real, invertida, mesmo tamanho</td><td>—</td></tr>
+ <tr><td>Entre C e F</td><td>real, invertida, maior</td><td>projeção numa parede</td></tr>
+ <tr><td>Sobre F</td><td>imprópria (raios paralelos)</td><td>farol com lâmpada no foco</td></tr>
+ <tr><td>Entre F e o vértice</td><td>virtual, direita, maior</td><td>espelho de maquiagem</td></tr>
+ <tr><td colspan="3"><strong>Convexo</strong>: sempre virtual, direita e menor, para qualquer posição (retrovisor, garagem).</td></tr></tbody></table>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: equação de Gauss">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Equação de Gauss</h2>
+  <div class="cols">
+   <div>
+    <p>A posição e o tamanho da imagem podem ser calculados.</p>
+    <ul class="points">
+     <li class="frag">\(p\): distância do objeto; \(p'\): distância da imagem (positiva se real, negativa se virtual).</li>
+     <li class="frag">\(f\) positivo no côncavo e negativo no convexo.</li>
+     <li class="frag">Aumento \(A = -p'/p\): negativo, imagem invertida; positivo, direita; \(|A| > 1\), maior.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Equação dos pontos conjugados</p>
+     <div class="formula">\(\dfrac{1}{f} = \dfrac{1}{p} + \dfrac{1}{p'}\)</div>
+     <dl class="legend"><div><dt>\(A\)</dt><dd>\(= -\dfrac{p'}{p} = \dfrac{i}{o}\)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: equação de Gauss">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Espelho côncavo de 10 cm</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um espelho côncavo tem \(f = 10\) cm. Encontre a imagem para (a) \(p = 30\) cm e (b) \(p = 5\) cm.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>(a)</strong> \(\tfrac{1}{p'} = \tfrac{1}{10}-\tfrac{1}{30} = \tfrac{2}{30}\Rightarrow p' = 15\) cm; \(A = -0{,}5\)</div></li>
+    <li class="frag card"><div><strong>Leitura (a):</strong> real, invertida, metade do tamanho</div></li>
+    <li class="frag card"><div><strong>(b)</strong> \(\tfrac{1}{p'} = \tfrac{1}{10}-\tfrac{1}{5} = -\tfrac{1}{10}\Rightarrow p' = -10\) cm; \(A = +2\)</div></li>
+    <li class="frag card final"><div><strong>Leitura (b):</strong> virtual, direita, <strong>duas vezes maior</strong>: espelho de maquiagem.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: aplicações">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Onde usamos</h2>
+  <div class="cols">
+   <div>
+    <p>Cada tipo de espelho resolve um problema.</p>
+    <ul class="points">
+     <li class="frag"><strong>Convexo</strong>: mostra uma região maior, com imagens menores. Retrovisores externos, garagens, ônibus e lojas.</li>
+     <li class="frag">Por isso alguns retrovisores avisam que os objetos estão mais perto do que parecem.</li>
+     <li class="frag"><strong>Côncavo</strong>: aumenta quando o rosto fica perto (maquiagem, barbear, dentista).</li>
+     <li class="frag">Com a lâmpada no foco, gera feixe paralelo (lanternas, faróis); concentra a luz do Sol (fornos solares).</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Toda imagem de espelho é virtual.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O côncavo forma imagem <strong>real</strong> quando o objeto está além do foco: dá para projetar numa parede.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>O espelho convexo aumenta as coisas.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Ele sempre forma imagens <strong>menores</strong>, mas mostra um campo de visão maior.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Retrovisor</h2>
+  <p>Por que o espelho da saída de garagem é convexo?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Porque aumenta os carros.</button>
+    <button class="opt" data-correct><b>B</b> Porque mostra uma região maior da rua.</button>
+    <button class="opt"><b>C</b> Porque forma imagem real.</button>
+    <button class="opt"><b>D</b> Porque concentra a luz.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O convexo forma imagens menores, mas cabe muito mais coisa nele: um campo visual maior.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O côncavo forma imagem real</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Com o objeto além do foco de um espelho côncavo, os raios refletidos se cruzam de verdade na frente do espelho: a imagem é real e pode aparecer numa folha de papel.</p>
+    <p class="frag">Teste: com uma colher bem polida (lado de dentro), olhe de longe: você aparece de cabeça para baixo.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Saída de garagem com espelho convexo no muro mostrando a rua, e uma pessoa olhando"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 40h140v120H2z" fill="#c9b8ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M30 80h80v80H30z" fill="#555" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M142 150H298V174a14 14 0 0 1-14 14H158a14 14 0 0 1-14-14z" fill="#777" stroke="#111" stroke-width="3"/><path d="M230 150v-90" stroke="#111" stroke-width="5"/><circle cx="230" cy="50" r="26" fill="#9fd4ff" stroke="#111" stroke-width="4"/><circle cx="230" cy="50" r="26" fill="none" stroke="#ffd23f" stroke-width="5"/><path d="M214 54h24v8h-24z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="219" cy="63" r="3" fill="#111"/><circle cx="233" cy="63" r="3" fill="#111"/><path d="M171.68 118.88 L167.36 149.12 l-5.76 0" fill="none" stroke="#111" stroke-width="16.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M171.68 118.88 L167.36 149.12 l-5.76 0" fill="none" stroke="#2d5bff" stroke-width="9.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M180.32 118.88 L184.64 149.12 l5.76 0" fill="none" stroke="#111" stroke-width="16.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M180.32 118.88 L184.64 149.12 l5.76 0" fill="none" stroke="#2d5bff" stroke-width="9.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M160.16 121.75999999999999 C157.28 95.83999999999999 165.92 82.88 176 82.88 C187.52 82.88 194.72 95.83999999999999 191.84 121.75999999999999Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M164.48 90.08 Q150.8 103.03999999999999 145.76 111.67999999999999" fill="none" stroke="#111" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M164.48 90.08 Q150.8 103.03999999999999 145.76 111.67999999999999" fill="none" stroke="#5a3825" stroke-width="7.199999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M187.52 90.08 Q201.2 75.392 206.24 65.6" fill="none" stroke="#111" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M187.52 90.08 Q201.2 75.392 206.24 65.6" fill="none" stroke="#5a3825" stroke-width="7.199999999999999" stroke-linecap="round" stroke-linejoin="round"/><circle cx="176" cy="72.8" r="8.64" fill="#5a3825" stroke="#111" stroke-width="3.5"/><path d="M167.36 71.8 q0 -11.232000000000001 8.64 -11.232000000000001 q8.64 0 8.64 11.232000000000001 q-3.4560000000000004 -5.184 -8.64 -5.184 q-5.184 0 -8.64 5.184z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Côncavo</h3><p>Real e invertida (objeto além de F); virtual e maior (entre F e V).</p></div>
+   <div class="card"><h3>Convexo</h3><p>Sempre virtual, direita e menor: campo visual amplo.</p></div>
+   <div class="card"><h3>Gauss</h3><p>1/f = 1/p + 1/p'; A = −p'/p.</p></div>
+   <div class="card"><h3>Usos</h3><p>Maquiagem, faróis, retrovisores, garagens.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Espelhos esféricos</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=60"></script>
+<script src="../../assets/js/sims/bancada.js?v=60"></script>
+</body>
+</html>

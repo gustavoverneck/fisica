@@ -617,3 +617,21 @@ FIG['reflexao_tipos'] = svg('0 0 300 150', 'Reflexão regular num espelho liso e
     + ''.join(seta(170 + 22 * i, 30, 196 + 22 * i, 94, '#ff9f43', 2.5) for i in range(3))
     + seta(196, 94, 170, 40, '#ffb000', 2.5) + seta(218, 94, 250, 30, '#ffb000', 2.5) + seta(240, 94, 290, 60, '#ffb000', 2.5)
     + txt(225, 126, 'difusa (parede, papel)', tam=12, anc='middle'))
+
+# ---------- Espelhos esféricos ----------
+FIG['garagem'] = svg('0 0 300 190', 'Saída de garagem com espelho convexo no muro mostrando a rua, e uma pessoa olhando',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + forma('M2 40h140v120H2z', '#c9b8ff') + forma('M30 80h80v80H30z', '#555')
+    + '<path d="M142 150H298V174a14 14 0 0 1-14 14H158a14 14 0 0 1-14-14z" fill="#777" stroke="#111" stroke-width="3"/>'
+    + '<path d="M230 150v-90" stroke="#111" stroke-width="5"/>' + '<circle cx="230" cy="50" r="26" fill="#9fd4ff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="230" cy="50" r="26" fill="none" stroke="#ffd23f" stroke-width="5"/>'
+    + forma('M214 54h24v8h-24z', VM) + '<circle cx="219" cy="63" r="3" fill="#111"/><circle cx="233" cy="63" r="3" fill="#111"/>'
+    + pessoa(176, 152, PELES[4], VD, AZ, 'curto', esc=.72, braco_d=(26, -34)))
+
+FIG['espelhos_elementos'] = svg('0 0 300 150', 'Espelho côncavo e convexo com eixo principal, vértice V, foco F e centro de curvatura C',
+    '<path d="M10 60H140" stroke="#999" stroke-width="2"/><path d="M128 10q24 50 0 100" fill="none" stroke="#2d5bff" stroke-width="5"/>'
+    + ''.join(f'<circle cx="{x}" cy="60" r="4" fill="#111"/>' + txt(x, 80, n, tam=13, anc='middle') for x, n in [(136, 'V'), (86, 'F'), (36, 'C')])
+    + txt(75, 130, 'côncavo (f = R/2)', tam=12, anc='middle')
+    + '<path d="M160 60H290" stroke="#999" stroke-width="2"/><path d="M180 10q-24 50 0 100" fill="none" stroke="#2d5bff" stroke-width="5"/>'
+    + ''.join(f'<circle cx="{x}" cy="60" r="4" fill="#111"/>' + txt(x, 80, n, tam=13, anc='middle') for x, n in [(172, 'V'), (222, 'F'), (272, 'C')])
+    + txt(225, 130, 'convexo (F e C atrás)', tam=12, anc='middle'))

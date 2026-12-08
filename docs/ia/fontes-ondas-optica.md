@@ -40,3 +40,10 @@
 - Contas (rodadas): 1,70/2 = 0,85; 1,60/2 = 0,80; (1,70 + 1,60)/2 = 1,65; 360/45 − 1 = 7.
 - Simulação: geometria exata dos raios (ponto de reflexão por semelhança); escala ilustrativa.
 - Duração: 1 período (cerca de 48 min).
+
+## Espelhos esféricos
+
+- Conteúdo clássico (f = R/2, raios notáveis, casos de imagem, equação de Gauss com convenção de sinais usual no ensino médio brasileiro).
+- Contas (rodadas): f = 10, p = 30 → p' = 15, A = −0,5; p = 5 → p' = −10, A = 2; f = 15, p = 45 → p' = 22,5, A = −0,5; f = −10, p = 20 → p' = −6,67, A = 0,33.
+- Simulação bancada.js: todos os raios refletidos (ou seus prolongamentos) passam pela imagem calculada pela equação de Gauss; aproximação paraxial (espelho desenhado curvo, raios refletidos no plano do vértice).
+- Duração: 1 período (cerca de 52 min).
