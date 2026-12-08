@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/elementos_ondas.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Onda transporta energia sem transportar matéria (boia, ola); classificação por natureza
+(mecânica × eletromagnética), por direção de vibração (transversal × longitudinal) e por dimensões; elementos (amplitude,
+comprimento de onda, período, frequência) e v = λ·f; a fonte define a frequência e o meio define a velocidade.
+EM13CNT303FISb/ES, EM13CNT103 (2ª série · 3º tri, Ondas). Abre a unidade de Ondas e Óptica.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elementos e classificação das ondas · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=55">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Ondas</p>
+  <h1>Elementos e classificação<br>das ondas</h1>
+  <p class="lead">A onda passa, a boia fica.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT303FISb/ES · EM13CNT103</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Uma boia está no mar, longe da praia. Quando as ondas passam, a boia…</h2>
+  <p><span style="display:block;max-width:230px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Mar com ondas, uma boia vermelha e uma pessoa observando da areia"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="250" cy="40" r="18" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M2 92q25-18 50 0t50 0t50 0t50 0t50 0t50 0V150H2z" fill="#2d5bff" stroke="#111" stroke-width="3"/><path d="M2 112q25-12 50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#9fd4ff" stroke-width="3"/><circle cx="152" cy="84" r="12" fill="#ff4f3a" stroke="#111" stroke-width="3"/><path d="M152 72v-14" stroke="#111" stroke-width="3"/><path d="M152 58l12 5l-12 5z" fill="#ffd23f" stroke="#111" stroke-width="2"/><path d="M178.0 70.0L178.0 60.4" stroke="#111" stroke-width="3" fill="none"/><path d="M178.0 52.0L173.4 60.4L182.6 60.4z" fill="#111"/><path d="M178.0 88.0L178.0 97.6" stroke="#111" stroke-width="3" fill="none"/><path d="M178.0 106.0L182.6 97.6L173.4 97.6z" fill="#111"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/><path d="M56.28 149.48 L52.56 175.52 l-4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.28 149.48 L52.56 175.52 l-4.96 0" fill="none" stroke="#555" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M63.72 149.48 L67.44 175.52 l4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M63.72 149.48 L67.44 175.52 l4.96 0" fill="none" stroke="#555" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M46.36 151.95999999999998 C43.879999999999995 129.64000000000001 51.32 118.48 60 118.48 C69.92 118.48 76.12 129.64000000000001 73.64 151.95999999999998Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M50.08 124.68 Q38.3 135.84 33.959999999999994 143.28" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50.08 124.68 Q38.3 135.84 33.959999999999994 143.28" fill="none" stroke="#c68642" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M69.92 124.68 Q82.32 113.52000000000001 87.28 106.08000000000001" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M69.92 124.68 Q82.32 113.52000000000001 87.28 106.08000000000001" fill="none" stroke="#c68642" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="109.80000000000001" r="7.4399999999999995" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M52.56 108.80000000000001 q0 -9.671999999999999 7.4399999999999995 -9.671999999999999 q7.4399999999999995 0 7.4399999999999995 9.671999999999999 q-2.976 -4.4639999999999995 -7.4399999999999995 -4.4639999999999995 q-4.4639999999999995 0 -7.4399999999999995 4.4639999999999995z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> é levada até a praia.</button>
+    <button class="opt" data-correct><b>B</b> sobe e desce, quase no mesmo lugar.</button>
+    <button class="opt"><b>C</b> afunda.</button>
+    <button class="opt"><b>D</b> fica completamente parada.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: o que é onda">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O que é uma onda</h2>
+  <div class="cols">
+   <div>
+    <p>Onda é uma perturbação que se propaga transportando <mark>energia</mark>, sem transportar matéria.</p>
+    <ul class="points">
+     <li class="frag">Na ola do estádio, cada torcedor só levanta e abaixa os braços; quem anda é a ola.</li>
+     <li class="frag">Na corda, cada pedaço só sobe e desce; o pulso viaja.</li>
+     <li class="frag">Som, luz, terremotos e ondas do mar: todos levam energia de um lugar a outro.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 300 150" role="img" aria-label="Torcida fazendo a ola: cada pessoa só levanta e abaixa os braços no lugar, mas a ola percorre a arquibancada"><rect x="2" y="2" width="296" height="146" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/><path d="M2 118H298" stroke="#111" stroke-width="3"/><path d="M26.88 94.08 L23.759999999999998 115.92 l-4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M26.88 94.08 L23.759999999999998 115.92 l-4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M33.12 94.08 L36.24 115.92 l4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M33.12 94.08 L36.24 115.92 l4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.56 96.16 C16.48 77.44 22.72 68.08 30 68.08 C38.32 68.08 43.519999999999996 77.44 41.44 96.16Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M21.68 73.28 Q14.399999999999999 75.152 13.36 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21.68 73.28 Q14.399999999999999 75.152 13.36 76.4" fill="none" stroke="#f1c27d" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M38.32 73.28 Q45.6 75.152 46.64 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M38.32 73.28 Q45.6 75.152 46.64 76.4" fill="none" stroke="#f1c27d" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="60.8" r="6.24" fill="#f1c27d" stroke="#111" stroke-width="3.5"/><path d="M23.759999999999998 59.8 q0 -8.112 6.24 -8.112 q6.24 0 6.24 8.112 q-2.4960000000000004 -3.7439999999999998 -6.24 -3.7439999999999998 q-3.7439999999999998 0 -6.24 3.7439999999999998z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M66.88 94.08 L63.76 115.92 l-4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M66.88 94.08 L63.76 115.92 l-4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M73.12 94.08 L76.24 115.92 l4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M73.12 94.08 L76.24 115.92 l4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M58.56 96.16 C56.480000000000004 77.44 62.72 68.08 70 68.08 C78.32 68.08 83.52 77.44 81.44 96.16Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M61.68 73.28 Q54.4 75.152 53.36 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M61.68 73.28 Q54.4 75.152 53.36 76.4" fill="none" stroke="#e0ac69" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M78.32 73.28 Q85.6 75.152 86.63999999999999 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M78.32 73.28 Q85.6 75.152 86.63999999999999 76.4" fill="none" stroke="#e0ac69" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="60.8" r="6.24" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><circle cx="65.008" cy="56.431999999999995" r="4.5" fill="#111"/><circle cx="70.0" cy="53.93599999999999" r="4.5" fill="#111"/><circle cx="74.992" cy="56.431999999999995" r="4.5" fill="#111"/><path d="M106.88 94.08 L103.76 115.92 l-4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M106.88 94.08 L103.76 115.92 l-4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M113.12 94.08 L116.24 115.92 l4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M113.12 94.08 L116.24 115.92 l4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M98.56 96.16 C96.48 77.44 102.72 68.08 110 68.08 C118.32 68.08 123.52 77.44 121.44 96.16Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M101.68 73.28 Q94.4 75.152 93.36000000000001 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M101.68 73.28 Q94.4 75.152 93.36000000000001 76.4" fill="none" stroke="#c68642" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M118.32 73.28 Q125.6 75.152 126.63999999999999 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M118.32 73.28 Q125.6 75.152 126.63999999999999 76.4" fill="none" stroke="#c68642" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="102.512" y="53.93599999999999" width="14.975999999999999" height="18.096" rx="6.864000000000001" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="110" cy="60.8" r="6.24" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M103.76 59.8 q0 -8.112 6.24 -8.112 q6.24 0 6.24 8.112 q-2.4960000000000004 -3.7439999999999998 -6.24 -3.7439999999999998 q-3.7439999999999998 0 -6.24 3.7439999999999998z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M146.88 80.08 L143.76 101.92 l-4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M146.88 80.08 L143.76 101.92 l-4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M153.12 80.08 L156.24 101.92 l4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M153.12 80.08 L156.24 101.92 l4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M138.56 82.16 C136.48 63.44 142.72 54.08 150 54.08 C158.32 54.08 163.52 63.44 161.44 82.16Z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M141.68 59.28 Q135.96 44.928000000000004 136.48000000000002 35.36" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M141.68 59.28 Q135.96 44.928000000000004 136.48000000000002 35.36" fill="none" stroke="#8d5524" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M158.32 59.28 Q164.04 44.928000000000004 163.51999999999998 35.36" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M158.32 59.28 Q164.04 44.928000000000004 163.51999999999998 35.36" fill="none" stroke="#8d5524" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="46.8" r="6.24" fill="#8d5524" stroke="#111" stroke-width="3.5"/><circle cx="150" cy="39.0" r="3.4" fill="#111"/><path d="M143.76 45.8 q0 -8.112 6.24 -8.112 q6.24 0 6.24 8.112 q-2.4960000000000004 -3.7439999999999998 -6.24 -3.7439999999999998 q-3.7439999999999998 0 -6.24 3.7439999999999998z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M186.88 80.08 L183.76 101.92 l-4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M186.88 80.08 L183.76 101.92 l-4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M193.12 80.08 L196.24 101.92 l4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M193.12 80.08 L196.24 101.92 l4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M178.56 82.16 C176.48 63.44 182.72 54.08 190 54.08 C198.32 54.08 203.52 63.44 201.44 82.16Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M181.68 59.28 Q175.96 44.928000000000004 176.48000000000002 35.36" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M181.68 59.28 Q175.96 44.928000000000004 176.48000000000002 35.36" fill="none" stroke="#5a3825" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M198.32 59.28 Q204.04 44.928000000000004 203.51999999999998 35.36" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M198.32 59.28 Q204.04 44.928000000000004 203.51999999999998 35.36" fill="none" stroke="#5a3825" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="190" cy="46.8" r="6.24" fill="#5a3825" stroke="#111" stroke-width="3.5"/><path d="M183.76 44.8 q2 -7.4879999999999995 6.24 -7.4879999999999995 q6.24 0 6.24 6.864000000000001z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M193.744 43.992h7.4879999999999995" stroke="#111" stroke-width="5" stroke-linecap="round"/><path d="M226.88 94.08 L223.76 115.92 l-4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M226.88 94.08 L223.76 115.92 l-4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M233.12 94.08 L236.24 115.92 l4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M233.12 94.08 L236.24 115.92 l4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M218.56 96.16 C216.48 77.44 222.72 68.08 230 68.08 C238.32 68.08 243.52 77.44 241.44 96.16Z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M221.68 73.28 Q214.4 75.152 213.36 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M221.68 73.28 Q214.4 75.152 213.36 76.4" fill="none" stroke="#f1c27d" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M238.32 73.28 Q245.6 75.152 246.64 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M238.32 73.28 Q245.6 75.152 246.64 76.4" fill="none" stroke="#f1c27d" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="230" cy="60.8" r="6.24" fill="#f1c27d" stroke="#111" stroke-width="3.5"/><path d="M223.76 59.8 q0 -8.112 6.24 -8.112 q6.24 0 6.24 8.112 q-2.4960000000000004 -3.7439999999999998 -6.24 -3.7439999999999998 q-3.7439999999999998 0 -6.24 3.7439999999999998z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M266.88 94.08 L263.76 115.92 l-4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M266.88 94.08 L263.76 115.92 l-4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M273.12 94.08 L276.24 115.92 l4.16 0" fill="none" stroke="#111" stroke-width="13.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M273.12 94.08 L276.24 115.92 l4.16 0" fill="none" stroke="#555" stroke-width="6.76" stroke-linecap="round" stroke-linejoin="round"/><path d="M258.56 96.16 C256.48 77.44 262.72 68.08 270 68.08 C278.32 68.08 283.52 77.44 281.44 96.16Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M261.68 73.28 Q254.39999999999998 75.152 253.36 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M261.68 73.28 Q254.39999999999998 75.152 253.36 76.4" fill="none" stroke="#e0ac69" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M278.32 73.28 Q285.6 75.152 286.64 76.4" fill="none" stroke="#111" stroke-width="12.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M278.32 73.28 Q285.6 75.152 286.64 76.4" fill="none" stroke="#e0ac69" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="270" cy="60.8" r="6.24" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><circle cx="265.008" cy="56.431999999999995" r="4.5" fill="#111"/><circle cx="270.0" cy="53.93599999999999" r="4.5" fill="#111"/><circle cx="274.992" cy="56.431999999999995" r="4.5" fill="#111"/><path d="M110.0 22.0L218.8 22.0" stroke="#ff4f3a" stroke-width="4" fill="none"/><path d="M230.0 22.0L218.8 15.8L218.8 28.2z" fill="#ff4f3a"/><text x="170" y="16" font-size="12" font-weight="800" fill="#ff4f3a" text-anchor="middle">a ola anda</text><text x="150" y="142" font-size="12" font-weight="800" fill="#111" text-anchor="middle">as pessoas ficam no lugar</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Classificação das ondas">
+ <div class="inner">
+  <p class="kicker">Classificação</p>
+  <h2>Como classificar ondas</h2>
+  <div class="cols" style="grid-template-columns:1.6fr 1fr;align-items:center"><div><table class="compare" style="font-size:.78em">
+ <thead><tr><th>Critério</th><th>Tipos</th><th>Exemplos</th></tr></thead>
+ <tbody><tr><td rowspan="2"><strong>Natureza</strong></td><td>Mecânica: precisa de um meio material</td><td>Ondas do mar, corda, som (não existe som no vácuo)</td></tr>
+ <tr><td>Eletromagnética: não precisa de meio</td><td>Luz, rádio, micro-ondas: no vácuo, a \(3{,}0\times10^8\) m/s</td></tr>
+ <tr><td rowspan="2"><strong>Direção da vibração</strong></td><td>Transversal: perpendicular à propagação</td><td>Corda, luz</td></tr>
+ <tr><td>Longitudinal: na mesma direção</td><td>Som, mola empurrada</td></tr>
+ <tr><td><strong>Dimensões</strong></td><td>Uni, bi ou tridimensional</td><td>Corda · superfície da água · som no ar</td></tr></tbody></table></div><div><svg class="illus" viewBox="0 0 300 196" role="img" aria-label="Mola: sacudida para cima e para baixo faz onda transversal; empurrada para frente e para trás faz onda longitudinal"><text x="4" y="14" font-size="13" font-weight="800" fill="#2d5bff" text-anchor="start">TRANSVERSAL</text><path d="M200.0 10.0L271.6 10.0" stroke="#ff4f3a" stroke-width="3" fill="none"/><path d="M280.0 10.0L271.6 5.4L271.6 14.6z" fill="#ff4f3a"/><path d="M20 55q20-30 40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#2d5bff" stroke-width="4"/><path d="M150.0 92.0L150.0 80.4" stroke="#111" stroke-width="3" fill="none"/><path d="M150.0 72.0L145.4 80.4L154.6 80.4z" fill="#111"/><path d="M150.0 92.0L150.0 103.6" stroke="#111" stroke-width="3" fill="none"/><path d="M150.0 112.0L154.6 103.6L145.4 103.6z" fill="#111"/><text x="160" y="98" font-size="11" font-weight="800" fill="#111" text-anchor="start">vibra ⊥ à propagação</text><text x="4" y="136" font-size="13" font-weight="800" fill="#ff4f3a" text-anchor="start">LONGITUDINAL</text><path d="M200.0 132.0L271.6 132.0" stroke="#ff4f3a" stroke-width="3" fill="none"/><path d="M280.0 132.0L271.6 127.4L271.6 136.6z" fill="#ff4f3a"/><path d="M20 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M26 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M32 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M38 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M60 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M82 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M104 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M110 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M116 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M122 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M144 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M166 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M188 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M194 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M200 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M206 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M228 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M250 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M272 146v26" stroke="#ff4f3a" stroke-width="3"/><path d="M278 146v26" stroke="#ff4f3a" stroke-width="3"/><text x="29" y="188" font-size="10" font-weight="800" fill="#111" text-anchor="middle">compressão</text><text x="130" y="188" font-size="10" font-weight="800" fill="#111" text-anchor="middle">rarefação</text><path d="M130.0 178.0L97.5 172.9" stroke="#555" stroke-width="2" fill="none"/><path d="M92.0 172.0L97.1 175.9L98.0 169.8z" fill="#555"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: onda numa corda">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Onda numa corda</h2>
+  <div class="sim-ep" data-corda>
+   <canvas class="card cena" style="height:clamp(240px,50vh,400px)" data-co-cena aria-label="Onda numa corda com uma conta vermelha marcada e régua do comprimento de onda"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-co-modo="t">Transversal</button><button class="btn" data-co-modo="l">Longitudinal</button></div>
+    <div class="btns"><button class="btn primary" data-co-meio="leve">Corda leve</button><button class="btn" data-co-meio="pesada">Corda pesada</button><button class="btn" data-co-play>❚❚ Pausar</button></div>
+    <div class="ctrl"><label>Frequência da fonte <output data-co-o-f>1 Hz</output></label><input type="range" min="0.5" max="3" step="0.5" value="1" data-co-f></div>
+    <div class="ctrl"><label>Amplitude <output data-co-o-a>20 cm</output></label><input type="range" min="5" max="40" step="5" value="20" data-co-a></div>
+    <p class="pista-leitura" data-co-leitura></p>
+    <p class="hint">Animação em câmera lenta (metade da velocidade).</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: elementos da onda">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Elementos de uma onda</h2>
+  <div class="cols">
+   <div>
+    <p>Cada onda periódica tem medidas que a descrevem:</p>
+    <ul class="points">
+     <li class="frag"><strong>Amplitude (A)</strong>: altura da crista em relação ao equilíbrio. Ligada à energia.</li>
+     <li class="frag"><strong>Comprimento de onda (λ)</strong>: distância entre duas cristas seguidas.</li>
+     <li class="frag"><strong>Período (T)</strong>: tempo de uma oscilação completa. <strong>Frequência (f)</strong>: oscilações por segundo, em hertz (Hz); \(f = 1/T\).</li>
+    </ul>
+    <div class="fig-esq p"><svg class="illus" viewBox="0 0 320 170" role="img" aria-label="Elementos de uma onda: comprimento de onda entre duas cristas e amplitude da posição de equilíbrio até a crista"><path d="M10 90H310" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/><polyline points="10.0,90.0 13.8,80.2 17.5,70.9 21.2,62.2 25.0,54.6 28.8,48.4 32.5,43.8 36.2,41.0 40.0,40.0 43.8,41.0 47.5,43.8 51.2,48.4 55.0,54.6 58.8,62.2 62.5,70.9 66.2,80.2 70.0,90.0 73.8,99.8 77.5,109.1 81.2,117.8 85.0,125.4 88.8,131.6 92.5,136.2 96.2,139.0 100.0,140.0 103.8,139.0 107.5,136.2 111.2,131.6 115.0,125.4 118.8,117.8 122.5,109.1 126.2,99.8 130.0,90.0 133.8,80.2 137.5,70.9 141.2,62.2 145.0,54.6 148.8,48.4 152.5,43.8 156.2,41.0 160.0,40.0 163.8,41.0 167.5,43.8 171.2,48.4 175.0,54.6 178.8,62.2 182.5,70.9 186.2,80.2 190.0,90.0 193.8,99.8 197.5,109.1 201.2,117.8 205.0,125.4 208.8,131.6 212.5,136.2 216.2,139.0 220.0,140.0 223.8,139.0 227.5,136.2 231.2,131.6 235.0,125.4 238.8,117.8 242.5,109.1 246.2,99.8 250.0,90.0 253.8,80.2 257.5,70.9 261.2,62.2 265.0,54.6 268.8,48.4 272.5,43.8 276.2,41.0 280.0,40.0 283.8,41.0 287.5,43.8 291.2,48.4 295.0,54.6 298.8,62.2 302.5,70.9 306.2,80.2 310.0,90.0" fill="none" stroke="#2d5bff" stroke-width="4"/><path d="M40 26H160M40 20v12M160 20v12" stroke="#11a36a" stroke-width="3"/><text x="100" y="18" font-size="12" font-weight="800" fill="#11a36a" text-anchor="middle">comprimento de onda λ</text><path d="M280 90V40" stroke="#b8860b" stroke-width="3"/><text x="286" y="70" font-size="15" font-weight="800" fill="#b8860b" text-anchor="start">A</text><text x="40" y="56" font-size="11" font-weight="800" fill="#111" text-anchor="middle">crista</text><text x="100" y="160" font-size="11" font-weight="800" fill="#111" text-anchor="middle">vale</text><text x="312" y="104" font-size="10" font-weight="800" fill="#777" text-anchor="end">equilíbrio</text></svg></div>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Equação fundamental</p>
+     <div class="formula">\(v = \lambda \cdot f\)</div>
+     <dl class="legend"><div><dt>\(v\)</dt><dd>velocidade (m/s)</dd></div><div><dt>\(\lambda\)</dt><dd>comprimento de onda (m)</dd></div><div><dt>\(f\)</dt><dd>frequência (Hz)</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: v = λf">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Rádio e som</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Calcule o comprimento de onda: (1) de uma rádio FM de 100 MHz; (2) de um som de 340 Hz no ar (som no ar: cerca de 340 m/s).</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Rádio:</strong> \(\lambda = v/f = 3{,}0\times10^8 / 1{,}0\times10^8 = 3{,}0\) m</div></li>
+    <li class="frag card"><div><strong>Som:</strong> \(\lambda = 340/340 = 1{,}0\) m</div></li>
+    <li class="frag card"><div><strong>Som mais agudo (3 400 Hz):</strong> \(\lambda = 0{,}10\) m: mais frequência, comprimento menor</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> no mesmo meio, a velocidade não muda; quem muda é \(\lambda\).</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: fonte e meio">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Quem decide o quê</h2>
+  <div class="cols">
+   <div>
+    <p>Duas regras que resolvem muitos problemas:</p>
+    <ul class="points">
+     <li class="frag">A <mark>fonte</mark> decide a frequência: quem sacode a corda, a corda do violão, a antena da rádio.</li>
+     <li class="frag">O <mark>meio</mark> decide a velocidade: corda leve ou pesada, ar ou água.</li>
+     <li class="frag">O comprimento de onda se ajusta: \(\lambda = v/f\).</li>
+     <li class="frag">Quando a onda passa de um meio para outro, a frequência não muda.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>A onda do mar carrega a água (e a boia) até a praia.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A água sobe, desce e dá pequenas voltas no lugar. O que viaja até a praia é a energia.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Frequência maior faz a onda andar mais rápido.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>No mesmo meio, a velocidade é a mesma. Aumentar a frequência deixa o comprimento de onda menor.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Dobrando a frequência</h2>
+  <p>Na mesma corda, você passa a sacudir com o dobro da frequência. O que acontece?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A velocidade dobra.</button>
+    <button class="opt" data-correct><b>B</b> O comprimento de onda cai pela metade.</button>
+    <button class="opt"><b>C</b> O comprimento de onda dobra.</button>
+    <button class="opt"><b>D</b> A amplitude dobra.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O meio é o mesmo, então v não muda. Como v = λf, se f dobra, λ cai pela metade.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A boia sobe e desce</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> A onda leva energia, não a água. A boia sobe e desce (e balança um pouco) quase no mesmo lugar.</p>
+    <p class="frag">Perto da praia, as ondas "quebram" e aí, sim, a água avança na areia. Correntes e vento também podem arrastar objetos, mas isso não é a onda.</p>
+   </div><div style="max-width:250px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Mar com ondas, uma boia vermelha e uma pessoa observando da areia"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><circle cx="250" cy="40" r="18" fill="#ffd23f" stroke="#111" stroke-width="3"/><path d="M2 92q25-18 50 0t50 0t50 0t50 0t50 0t50 0V150H2z" fill="#2d5bff" stroke="#111" stroke-width="3"/><path d="M2 112q25-12 50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#9fd4ff" stroke-width="3"/><circle cx="152" cy="84" r="12" fill="#ff4f3a" stroke="#111" stroke-width="3"/><path d="M152 72v-14" stroke="#111" stroke-width="3"/><path d="M152 58l12 5l-12 5z" fill="#ffd23f" stroke="#111" stroke-width="2"/><path d="M178.0 70.0L178.0 60.4" stroke="#111" stroke-width="3" fill="none"/><path d="M178.0 52.0L173.4 60.4L182.6 60.4z" fill="#111"/><path d="M178.0 88.0L178.0 97.6" stroke="#111" stroke-width="3" fill="none"/><path d="M178.0 106.0L182.6 97.6L173.4 97.6z" fill="#111"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/><path d="M56.28 149.48 L52.56 175.52 l-4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M56.28 149.48 L52.56 175.52 l-4.96 0" fill="none" stroke="#555" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M63.72 149.48 L67.44 175.52 l4.96 0" fill="none" stroke="#111" stroke-width="15.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M63.72 149.48 L67.44 175.52 l4.96 0" fill="none" stroke="#555" stroke-width="8.06" stroke-linecap="round" stroke-linejoin="round"/><path d="M46.36 151.95999999999998 C43.879999999999995 129.64000000000001 51.32 118.48 60 118.48 C69.92 118.48 76.12 129.64000000000001 73.64 151.95999999999998Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M50.08 124.68 Q38.3 135.84 33.959999999999994 143.28" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50.08 124.68 Q38.3 135.84 33.959999999999994 143.28" fill="none" stroke="#c68642" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M69.92 124.68 Q82.32 113.52000000000001 87.28 106.08000000000001" fill="none" stroke="#111" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M69.92 124.68 Q82.32 113.52000000000001 87.28 106.08000000000001" fill="none" stroke="#c68642" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="109.80000000000001" r="7.4399999999999995" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M52.56 108.80000000000001 q0 -9.671999999999999 7.4399999999999995 -9.671999999999999 q7.4399999999999995 0 7.4399999999999995 9.671999999999999 q-2.976 -4.4639999999999995 -7.4399999999999995 -4.4639999999999995 q-4.4639999999999995 0 -7.4399999999999995 4.4639999999999995z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Onda</h3><p>Leva energia, não leva matéria.</p></div>
+   <div class="card"><h3>Classificação</h3><p>Mecânica × eletromagnética; transversal × longitudinal.</p></div>
+   <div class="card"><h3>Elementos</h3><p>A, λ, T e f = 1/T; v = λ·f.</p></div>
+   <div class="card"><h3>Regra</h3><p>A fonte define f; o meio define v.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Elementos e classificação das ondas</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=55"></script>
+<script src="../../assets/js/sims/corda.js?v=55"></script>
+</body>
+</html>

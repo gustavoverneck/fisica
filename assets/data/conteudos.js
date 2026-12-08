@@ -208,7 +208,10 @@ window.CONTEUDOS = [
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/termodinamica-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/termodinamica-quadro.pdf" } ] } ]},
    { titulo: "Ondas e Óptica", tri: "3º tri", topicos: [
-     { titulo: "Elementos e classificação das ondas", ref: "Vol. 2, cap. 17" },
+     { titulo: "Elementos e classificação das ondas", ref: "Vol. 2, cap. 17", aula: "aulas/2-serie/elementos-ondas.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/elementos-ondas-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/elementos-ondas-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/elementos-ondas-quadro.pdf" } ] },
      { titulo: "Fenômenos ondulatórios", ref: "Vol. 2, caps. 17 e 18" },
      { titulo: "Espectro eletromagnético", ref: "Vol. 3, cap. 17" },
      { titulo: "Introdução à óptica: luz, sombra e cor", ref: "Vol. 2, cap. 10" },

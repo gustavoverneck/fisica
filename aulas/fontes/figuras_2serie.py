@@ -496,3 +496,42 @@ FIG['linha_cosmologia'] = svg('-10 0 700 160', 'Linha do tempo dos modelos cosmo
     + _marco(395, '1948', 'Estado estacionário|(Bondi, Gold, Hoyle)', '#ddd', 75, True)
     + _marco(490, '1965', 'Radiação de fundo|confirma o Big Bang', VD, 75, False)
     + _marco(590, '1998', 'Expansão|acelerando', '#2d3561', 75, True))
+
+# ---------- Ondas: elementos e classificação ----------
+FIG['boia_mar'] = svg('0 0 300 190', 'Mar com ondas, uma boia vermelha e uma pessoa observando da areia',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="250" cy="40" r="18" fill="#ffd23f" stroke="#111" stroke-width="3"/>'
+    + '<path d="M2 92q25-18 50 0t50 0t50 0t50 0t50 0t50 0V150H2z" fill="#2d5bff" stroke="#111" stroke-width="3"/>'
+    + '<path d="M2 112q25-12 50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#9fd4ff" stroke-width="3"/>'
+    + '<circle cx="152" cy="84" r="12" fill="#ff4f3a" stroke="#111" stroke-width="3"/><path d="M152 72v-14" stroke="#111" stroke-width="3"/><path d="M152 58l12 5l-12 5z" fill="#ffd23f" stroke="#111" stroke-width="2"/>'
+    + seta(178, 70, 178, 52, PR, 3) + seta(178, 88, 178, 106, PR, 3)
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/>'
+    + pessoa(60, 178, PELES[2], VD, '#555', 'curto', braco_d=(28, -30), esc=.62))
+
+def _torcedor(x, chao, pele, roupa, cab, alto):
+    b = (-10, -46) if alto else (-16, 6)
+    return pessoa(x, chao, pele, roupa, '#555', cab, esc=.52, braco_e=b, braco_d=(-b[0], b[1]))
+
+FIG['ola'] = svg('0 0 300 150', 'Torcida fazendo a ola: cada pessoa só levanta e abaixa os braços no lugar, mas a ola percorre a arquibancada',
+    '<rect x="2" y="2" width="296" height="146" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 118H298" stroke="#111" stroke-width="3"/>'
+    + ''.join(_torcedor(30 + 40 * i, 118 - (14 if i in (3, 4) else 0), PELES[i % 5], [AZ, VM, VD, AM, AZ, VM, VD][i], ['curto', 'crespo', 'longo', 'coque', 'bone', 'curto', 'crespo'][i], i in (3, 4)) for i in range(7))
+    + seta(110, 22, 230, 22, VM, 4) + txt(170, 16, 'a ola anda', VM, 12, anc='middle') + txt(150, 142, 'as pessoas ficam no lugar', tam=12, anc='middle'))
+
+FIG['mola_tipos'] = svg('0 0 300 196', 'Mola: sacudida para cima e para baixo faz onda transversal; empurrada para frente e para trás faz onda longitudinal',
+    txt(4, 14, 'TRANSVERSAL', AZ, 13) + seta(200, 10, 280, 10, VM, 3)
+    + '<path d="M20 55q20-30 40 0t40 0t40 0t40 0t40 0t40 0" fill="none" stroke="#2d5bff" stroke-width="4"/>'
+    + seta(150, 92, 150, 72, PR, 3) + seta(150, 92, 150, 112, PR, 3) + txt(160, 98, 'vibra ⊥ à propagação', tam=11)
+    + txt(4, 136, 'LONGITUDINAL', VM, 13) + seta(200, 132, 280, 132, VM, 3)
+    + ''.join(f'<path d="M{x} 146v26" stroke="#ff4f3a" stroke-width="3"/>' for x in [20, 26, 32, 38, 60, 82, 104, 110, 116, 122, 144, 166, 188, 194, 200, 206, 228, 250, 272, 278])
+    + txt(29, 188, 'compressão', tam=10, anc='middle') + txt(130, 188, 'rarefação', tam=10, anc='middle') + seta(130, 178, 92, 172, '#555', 2))
+
+def _senoide(x0, y0, comp, amp, ciclos, cor):
+    pts = ' '.join(f'{x0 + i * comp * ciclos / 80:.1f},{y0 - amp * math.sin(2 * math.pi * ciclos * i / 80):.1f}' for i in range(81))
+    return f'<polyline points="{pts}" fill="none" stroke="{cor}" stroke-width="4"/>'
+
+FIG['elementos_onda'] = svg('0 0 320 170', 'Elementos de uma onda: comprimento de onda entre duas cristas e amplitude da posição de equilíbrio até a crista',
+    '<path d="M10 90H310" stroke="#999" stroke-width="2" stroke-dasharray="6 5"/>' + _senoide(10, 90, 120, 50, 2.5, AZ)
+    + '<path d="M40 26H160M40 20v12M160 20v12" stroke="#11a36a" stroke-width="3"/>' + txt(100, 18, 'comprimento de onda λ', VD, 12, anc='middle')
+    + '<path d="M280 90V40" stroke="#b8860b" stroke-width="3"/>' + txt(286, 70, 'A', '#b8860b', 15)
+    + txt(40, 30 + 26, 'crista', tam=11, anc='middle') + txt(100, 160, 'vale', tam=11, anc='middle') + txt(312, 104, 'equilíbrio', '#777', 10, anc='end'))
