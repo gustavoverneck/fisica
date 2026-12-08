@@ -285,7 +285,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/resistores-lei-ohm-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/resistores-lei-ohm-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/resistores-lei-ohm-quadro.pdf" } ] },
-     { titulo: "Potência e energia elétrica", ref: "Vol. 3, cap. 6" },
+     { titulo: "Potência e energia elétrica", ref: "Vol. 3, cap. 6", aula: "aulas/3-serie/potencia-energia-eletrica.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/potencia-energia-eletrica-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/potencia-energia-eletrica-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/potencia-energia-eletrica-quadro.pdf" } ] },
      { titulo: "Circuitos em série, paralelo e misto", ref: "Vol. 3, cap. 7" },
      { titulo: "Pilhas, baterias e geradores elétricos", ref: "Vol. 3, cap. 9" },
      { titulo: "Matriz energética do ES e do Brasil" } ]},

@@ -52,3 +52,10 @@
 - Chuveiro: chave inverno usa trecho menor da resistência (R menor, P = U²/R maior), explicação usual.
 - Contas (rodadas): 11 Ω; 1,09 A; 0,113 Ω; 2,3 V; 20 Ω.
 - Duração: 1 período (cerca de 52 min).
+
+## Potência e energia elétrica
+
+- Potências da calculadora: valores típicos aproximados (chuveiro 5 500 W, geladeira com potência média de 40 W, TV 100 W, LED 9 W, ferro 1 000 W, micro-ondas 1 200 W, carregador 10 W); o slide pede para conferir a etiqueta. Tarifa: ilustrativa (ajustável), sem valor oficial.
+- Etiqueta Nacional de Conservação de Energia (Inmetro) e selo Procel: descritos de forma geral.
+- Contas (rodadas): 41,25 kWh; 25 A; 43,3 A; 1,5 kWh; 88 kWh; R$ 70,40; 76,5 kWh.
+- Duração: 1 período (cerca de 47 min).

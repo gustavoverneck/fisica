@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/potencia_energia_eletrica.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Potência elétrica (P = U·i = R·i² = U²/R, watt), energia (E = P·Δt, kWh = 3,6 × 10⁶ J), leitura
+da conta de luz, calculadora de consumo doméstico, etiqueta do Inmetro e selo Procel, economia (LED, banho), corrente e disjuntor.
+Tarifa ilustrativa, sem valores oficiais. EM13CNT103FIS/ES, EM13CNT107 (3ª série · 2º tri). Pré-requisito: Resistores e Lei de Ohm.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potência e energia elétrica · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=71">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrodinâmica</p>
+  <h1>Potência e<br>energia elétrica</h1>
+  <p class="lead">Lendo a conta de luz.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT103FIS/ES · EM13CNT107</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Na conta de luz, o consumo vem em kWh. O kWh é unidade de…</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa lendo a conta de luz, com o consumo em kWh destacado"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e9fbe6" stroke="#111" stroke-width="4"/><path d="M150 30h110v130H150z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M162 50h86M162 66h60M162 82h70" stroke="#bbb" stroke-width="5" stroke-linecap="round"/><path d="M160 100h90v30h-90z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="205" y="121" font-size="16" font-weight="800" fill="#111" text-anchor="middle">180 kWh</text><path d="M162 146h50" stroke="#bbb" stroke-width="5" stroke-linecap="round"/><path d="M2 166H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/><path d="M85.2 131.2 L80.4 164.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M85.2 131.2 L80.4 164.8 l-6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 131.2 L99.6 164.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 131.2 L99.6 164.8 l6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M72.4 134.39999999999998 C69.2 105.6 78.8 91.19999999999999 90 91.19999999999999 C102.8 91.19999999999999 110.8 105.6 107.6 134.39999999999998Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M77.2 99.19999999999999 Q62.0 113.6 56.400000000000006 123.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M77.2 99.19999999999999 Q62.0 113.6 56.400000000000006 123.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 99.19999999999999 Q130.0 79.99999999999999 147.6 67.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 99.19999999999999 Q130.0 79.99999999999999 147.6 67.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="90" cy="79.99999999999999" r="9.600000000000001" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M80.4 78.99999999999999 q0 -12.480000000000002 9.600000000000001 -12.480000000000002 q9.600000000000001 0 9.600000000000001 12.480000000000002 q-3.8400000000000007 -5.760000000000001 -9.600000000000001 -5.760000000000001 q-5.760000000000001 0 -9.600000000000001 5.760000000000001z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> potência.</button>
+    <button class="opt" data-correct><b>B</b> energia.</button>
+    <button class="opt"><b>C</b> corrente.</button>
+    <button class="opt"><b>D</b> tensão.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: potência elétrica">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Potência elétrica</h2>
+  <div class="cols">
+   <div>
+    <p>Potência é a energia transformada por segundo. Num aparelho elétrico:</p>
+    <ul class="points">
+     <li class="frag">\(P = U\cdot i\): tensão vezes corrente. Unidade: watt (W) = J/s.</li>
+     <li class="frag">Num resistor, usando a lei de Ohm: \(P = R\,i^2 = U^2/R\).</li>
+     <li class="frag">A potência vem na etiqueta: chuveiro de 5 500 W, lâmpada LED de 9 W.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Potência elétrica</p>
+     <div class="formula">\(P = U\cdot i\)</div>
+     <dl class="legend"><div><dt>\(P\)</dt><dd>watt (W)</dd></div><div><dt>\(U\)</dt><dd>volt</dd></div><div><dt>\(i\)</dt><dd>ampere</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: energia e kWh">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Energia e o kWh</h2>
+  <div class="cols">
+   <div>
+    <p>A energia depende da potência <strong>e</strong> do tempo de uso.</p>
+    <ul class="points">
+     <li class="frag">\(E = P\cdot\Delta t\). Com P em kW e Δt em horas, a energia sai em <mark>kWh</mark>.</li>
+     <li class="frag">1 kWh é a energia de um aparelho de 1 000 W ligado por 1 hora: \(3{,}6\times10^6\) J.</li>
+     <li class="frag">A conta cobra a energia (kWh), não a potência.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Energia</p>
+     <div class="formula">\(E = P\cdot\Delta t\)</div>
+     <dl class="legend"><div><dt>\(E\)</dt><dd>J ou kWh</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: calculadora de consumo">
+ <div class="inner">
+  <p class="kicker">Calculadora</p>
+  <h2>Quanto a casa consome?</h2>
+  <div data-consumo>
+   <div data-cs-lista></div>
+   <div class="cols" style="grid-template-columns:1fr 1.4fr;align-items:center;margin-top:.3em">
+    <div class="ctrl"><label>Tarifa (ilustrativa): <output data-cs-o-tarifa></output></label><input type="range" min="50" max="120" step="5" value="80" data-cs-tarifa></div>
+    <p class="pista-leitura" data-cs-leitura></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: consumo do chuveiro">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>O banho</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Um chuveiro de 5 500 W é usado 15 minutos por dia, durante 30 dias. Quanta energia ele consome? Qual a corrente, em 220 V?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Tempo por mês:</strong> \(0{,}25\ \text{h}\times30 = 7{,}5\) h</div></li>
+    <li class="frag card"><div><strong>Energia:</strong> \(E = 5{,}5\ \text{kW}\times7{,}5\ \text{h} \approx 41\) kWh</div></li>
+    <li class="frag card"><div><strong>Corrente:</strong> \(i = P/U = 5\,500/220 = 25\) A</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> cada minuto a menos de banho economiza cerca de 2,8 kWh por mês.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: eficiência">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Etiqueta e economia</h2>
+  <div class="cols">
+   <div>
+    <p>A etiqueta do Inmetro mostra a classe de eficiência e o consumo do aparelho; o selo Procel indica os mais eficientes da categoria.</p>
+    <ul class="points">
+     <li class="frag">Lâmpada LED gasta bem menos que a incandescente para iluminar o mesmo tanto.</li>
+     <li class="frag">Banho mais curto e chuveiro na posição verão nos dias quentes.</li>
+     <li class="frag">Aparelhos em modo de espera (standby) também consomem um pouco o tempo todo.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: disjuntor">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Fios, corrente e disjuntor</h2>
+  <div class="cols">
+   <div>
+    <p>Para a mesma potência, a corrente depende da tensão: \(i = P/U\).</p>
+    <ul class="points">
+     <li class="frag">Chuveiro de 5 500 W: 25 A em 220 V, mas cerca de 43 A em 127 V.</li>
+     <li class="frag">Corrente alta pede fios mais grossos (menos resistência, menos aquecimento).</li>
+     <li class="frag">O <strong>disjuntor</strong> desliga o circuito quando a corrente passa do limite, evitando superaquecimento e incêndio.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>O kWh é unidade de potência.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>kWh é <strong>energia</strong>: potência (kW) vezes tempo (h).</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>O aparelho de maior potência é sempre o que mais gasta.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Depende do tempo de uso: a geladeira, de potência média baixa, fica ligada o dia todo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Lâmpada LED</h2>
+  <p>Uma lâmpada LED de 10 W fica acesa 5 h por dia, durante 30 dias. Quanto ela consome?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> 50 kWh</button>
+    <button class="opt"><b>B</b> 15 kWh</button>
+    <button class="opt" data-correct><b>C</b> 1,5 kWh</button>
+    <button class="opt"><b>D</b> 0,15 kWh</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: C.</strong> E = 0,010 kW × 5 h × 30 = 1,5 kWh.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>kWh é energia</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> O kWh mede energia: um aparelho de 1 kW funcionando por 1 hora. A distribuidora cobra pela energia entregue.</p>
+    <p class="frag">Procure na sua conta o consumo em kWh e a tarifa: com eles você calcula quanto custa cada banho.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa lendo a conta de luz, com o consumo em kWh destacado"><rect x="2" y="2" width="296" height="186" rx="18" fill="#e9fbe6" stroke="#111" stroke-width="4"/><path d="M150 30h110v130H150z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M162 50h86M162 66h60M162 82h70" stroke="#bbb" stroke-width="5" stroke-linecap="round"/><path d="M160 100h90v30h-90z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="205" y="121" font-size="16" font-weight="800" fill="#111" text-anchor="middle">180 kWh</text><path d="M162 146h50" stroke="#bbb" stroke-width="5" stroke-linecap="round"/><path d="M2 166H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/><path d="M85.2 131.2 L80.4 164.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M85.2 131.2 L80.4 164.8 l-6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 131.2 L99.6 164.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M94.8 131.2 L99.6 164.8 l6.4 0" fill="none" stroke="#555" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M72.4 134.39999999999998 C69.2 105.6 78.8 91.19999999999999 90 91.19999999999999 C102.8 91.19999999999999 110.8 105.6 107.6 134.39999999999998Z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M77.2 99.19999999999999 Q62.0 113.6 56.400000000000006 123.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M77.2 99.19999999999999 Q62.0 113.6 56.400000000000006 123.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 99.19999999999999 Q130.0 79.99999999999999 147.6 67.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M102.8 99.19999999999999 Q130.0 79.99999999999999 147.6 67.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="90" cy="79.99999999999999" r="9.600000000000001" fill="#c68642" stroke="#111" stroke-width="3.5"/><path d="M80.4 78.99999999999999 q0 -12.480000000000002 9.600000000000001 -12.480000000000002 q9.600000000000001 0 9.600000000000001 12.480000000000002 q-3.8400000000000007 -5.760000000000001 -9.600000000000001 -5.760000000000001 q-5.760000000000001 0 -9.600000000000001 5.760000000000001z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Potência</h3><p>P = U·i = Ri² = U²/R (watt).</p></div>
+   <div class="card"><h3>Energia</h3><p>E = P·Δt; 1 kWh = 3,6 × 10⁶ J.</p></div>
+   <div class="card"><h3>Conta</h3><p>Cobra kWh: potência e tempo importam.</p></div>
+   <div class="card"><h3>Segurança</h3><p>i = P/U; fios adequados e disjuntor.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Potência e energia elétrica</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=71"></script>
+<script src="../../assets/js/sims/consumo.js?v=71"></script>
+</body>
+</html>

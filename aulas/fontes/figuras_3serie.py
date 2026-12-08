@@ -157,3 +157,10 @@ FIG['chuveiro'] = svg('0 0 300 190', 'Chuveiro elétrico com a chave de verão e
     + ''.join(f'<path d="M{122+10*i} 72l{-4+i} 70" stroke="#2d5bff" stroke-width="3" stroke-dasharray="8 6"/>' for i in range(6))
     + ''.join(f'<path d="M{80+30*i} 120q6-10 0-20q-6-10 0-20" fill="none" stroke="#bbb" stroke-width="3"/>' for i in (0, 5))
     + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#e8f0ff" stroke="#111" stroke-width="3.5"/>')
+
+FIG['conta_luz'] = svg('0 0 300 190', 'Pessoa lendo a conta de luz, com o consumo em kWh destacado',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#e9fbe6" stroke="#111" stroke-width="4"/>'
+    + forma('M150 30h110v130H150z', '#fff') + '<path d="M162 50h86M162 66h60M162 82h70" stroke="#bbb" stroke-width="5" stroke-linecap="round"/>'
+    + forma('M160 100h90v30h-90z', AM) + txt(205, 121, '180 kWh', tam=16, anc='middle') + '<path d="M162 146h50" stroke="#bbb" stroke-width="5" stroke-linecap="round"/>'
+    + '<path d="M2 166H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c68642"/>'
+    + pessoa(90, 168, PELES[2], AZ, '#555', 'curto', esc=.8, braco_d=(56, -40)))
