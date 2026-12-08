@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/carga_condutores_isolantes.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Carga no átomo (prótons e elétrons), corpo neutro e eletrizado (excesso ou falta de elétrons),
+atração e repulsão, quantização Q = n·e (e = 1,6 × 10⁻¹⁹ C) e conservação da carga, condutores (elétrons livres) e isolantes,
+choque na maçaneta. EM13CNT106, EM13CNT205FISd/ES, EM13CNT307 (3ª série · 1º tri, Eletrostática).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carga elétrica, condutores e isolantes · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=64">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrostática</p>
+  <h1>Carga elétrica,<br>condutores e isolantes</h1>
+  <p class="lead">Por que a maçaneta dá choque?</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT106 · EM13CNT205FISd/ES · EM13CNT307</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Às vezes levamos um choquinho ao tocar a maçaneta. Por quê?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa de meias sobre um tapete tocando a maçaneta de metal e levando um pequeno choque"><rect x="2" y="2" width="296" height="186" rx="18" fill="#ffe7d6" stroke="#111" stroke-width="4"/><path d="M190 14h90v150h-90z" fill="#c68642" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="204" cy="94" r="9" fill="#ddd" stroke="#111" stroke-width="3"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c9b8ff" stroke="#111" stroke-width="3.5"/><path d="M30 156h130v8H30z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M105.08 122.28 L100.16 156.72 l-6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M105.08 122.28 L100.16 156.72 l-6.56 0" fill="none" stroke="#2d5bff" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.92 122.28 L119.84 156.72 l6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.92 122.28 L119.84 156.72 l6.56 0" fill="none" stroke="#2d5bff" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M91.96000000000001 125.56 C88.68 96.04 98.52 81.28 110 81.28 C123.12 81.28 131.32 96.04 128.04 125.56Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M96.88 89.48 Q81.3 104.24000000000001 75.56 114.08" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.88 89.48 Q81.3 104.24000000000001 75.56 114.08" fill="none" stroke="#e0ac69" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.12 89.48 Q160.01999999999998 85.54400000000001 187.07999999999998 82.92" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.12 89.48 Q160.01999999999998 85.54400000000001 187.07999999999998 82.92" fill="none" stroke="#e0ac69" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="98.19200000000001" y="58.976" width="23.616" height="28.535999999999998" rx="10.824" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="110" cy="69.8" r="9.84" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><path d="M100.16 68.8 q0 -12.792 9.84 -12.792 q9.84 0 9.84 12.792 q-3.936 -5.904 -9.84 -5.904 q-5.904 0 -9.84 5.904z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M190 88l-8 4l6 2l-8 6l12-4l-5-2l7-5z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="80" y="30" font-size="18" font-weight="800" fill="#2d5bff" text-anchor="start">− − −</text></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A maçaneta guarda eletricidade.</button>
+    <button class="opt" data-correct><b>B</b> Nosso corpo acumulou carga, que escoa pelo metal.</button>
+    <button class="opt"><b>C</b> A maçaneta está ligada à tomada.</button>
+    <button class="opt"><b>D</b> O metal cria cargas.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: carga no átomo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A carga está nos átomos</h2>
+  <div class="cols">
+   <div>
+    <p>Toda matéria tem <mark>prótons</mark> (carga positiva, no núcleo) e <mark>elétrons</mark> (carga negativa, em volta).</p>
+    <ul class="points">
+     <li class="frag">Corpo <strong>neutro</strong>: mesmo número de prótons e de elétrons.</li>
+     <li class="frag">Corpo <strong>eletrizado</strong>: ganhou elétrons (fica negativo) ou perdeu elétrons (fica positivo). Os prótons não saem do núcleo.</li>
+     <li class="frag">Cargas de mesmo sinal se <strong>repelem</strong>; de sinais opostos se <strong>atraem</strong>.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 200 180" role="img" aria-label="Átomo: núcleo com prótons (+) e nêutrons, e elétrons (−) em volta"><ellipse cx="100" cy="90" rx="80" ry="34" fill="none" stroke="#999" stroke-width="2"/><ellipse cx="100" cy="90" rx="80" ry="34" fill="none" stroke="#999" stroke-width="2" transform="rotate(60 100 90)"/><ellipse cx="100" cy="90" rx="80" ry="34" fill="none" stroke="#999" stroke-width="2" transform="rotate(-60 100 90)"/><circle cx="94" cy="84" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2"/><circle cx="106" cy="84" r="9" fill="#ccc" stroke="#111" stroke-width="2"/><circle cx="100" cy="96" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2"/><circle cx="90" cy="96" r="9" fill="#ccc" stroke="#111" stroke-width="2"/><circle cx="110" cy="96" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2"/><circle cx="100" cy="74" r="9" fill="#ccc" stroke="#111" stroke-width="2"/><circle cx="180" cy="90" r="8" fill="#2d5bff" stroke="#111" stroke-width="2"/><text x="180" y="95" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">−</text><circle cx="60" cy="160" r="8" fill="#2d5bff" stroke="#111" stroke-width="2"/><text x="60" y="165" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">−</text><circle cx="140" cy="20" r="8" fill="#2d5bff" stroke="#111" stroke-width="2"/><text x="140" y="25" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">−</text><text x="100" y="176" font-size="11" font-weight="800" fill="#111" text-anchor="middle">núcleo: prótons (+) e nêutrons</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: quantização">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Carga em pacotes</h2>
+  <div class="cols">
+   <div>
+    <p>A carga de qualquer corpo é sempre um número inteiro de <mark>cargas elementares</mark>.</p>
+    <ul class="points">
+     <li class="frag">Carga elementar: \(e = 1{,}6\times10^{-19}\) C (coulomb).</li>
+     <li class="frag">Num sistema isolado, a carga total se <strong>conserva</strong>: eletrizar é transferir elétrons, não criar carga.</li>
+     <li class="frag">1 C é muita carga: são cerca de \(6\times10^{18}\) elétrons.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Quantização da carga</p>
+     <div class="formula">\(Q = n \cdot e\)</div>
+     <dl class="legend"><div><dt>\(n\)</dt><dd>número de elétrons a mais ou a menos</dd></div><div><dt>\(e\)</dt><dd>\(1{,}6\times10^{-19}\) C</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: número de elétrons">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Quantos elétrons?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Depois de andar no tapete, uma pessoa fica com carga \(Q = -3{,}2\ \mu\text{C}\). Quantos elétrons a mais ela tem?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Converta:</strong> \(3{,}2\ \mu\text{C} = 3{,}2\times10^{-6}\) C</div></li>
+    <li class="frag card"><div><strong>Use \(n = Q/e\):</strong> \(n = 3{,}2\times10^{-6}/1{,}6\times10^{-19}\)</div></li>
+    <li class="frag card"><div><strong>Resultado:</strong> \(n = 2\times10^{13}\) elétrons</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> 20 trilhões de elétrons a mais, e ainda assim uma carga pequena.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: condutores e isolantes">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Condutores e isolantes</h2>
+  <div class="cols">
+   <div>
+    <p>A diferença está em quão presos os elétrons ficam.</p>
+    <ul class="points">
+     <li class="frag"><strong>Condutores</strong>: têm elétrons livres, que andam pelo material. Metais, grafite, corpo humano, água com sais (como a da torneira).</li>
+     <li class="frag"><strong>Isolantes</strong>: elétrons presos aos átomos. Plástico, borracha, vidro, madeira seca, ar seco.</li>
+     <li class="frag">Num condutor, a carga se espalha; num isolante, fica onde foi colocada.</li>
+     <li class="frag">Por isso fios são de cobre e capas de fio são de plástico.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: condutores e isolantes">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Metal × plástico</h2>
+  <div class="sim-ep" data-carga>
+   <canvas class="card cena" style="height:clamp(240px,50vh,390px)" data-ca-cena aria-label="Placa de metal e placa de plástico com núcleos e elétrons, perto de um bastão carregado"></canvas>
+   <div>
+    <p style="margin:0 0 .2em"><strong>Bastão:</strong></p>
+    <div class="btns"><button class="btn primary" data-ca-bastao="0">Neutro</button><button class="btn" data-ca-bastao="-1">Negativo</button><button class="btn" data-ca-bastao="1">Positivo</button></div>
+    <p class="pista-leitura" data-ca-leitura></p>
+    <p class="hint">Modelo qualitativo: os núcleos (+) ficam parados; quem se move são os elétrons.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: choque na maçaneta">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O choque na maçaneta</h2>
+  <div class="cols">
+   <div>
+    <p>Andando de meia ou de chinelo num tapete, o atrito transfere elétrons entre o calçado e o tapete: o corpo fica <mark>eletrizado</mark>.</p>
+    <ul class="points">
+     <li class="frag">Como somos condutores, a carga se espalha pelo corpo.</li>
+     <li class="frag">Ao chegar perto do metal, que também é condutor, a carga salta de uma vez: a faísca e o choquinho.</li>
+     <li class="frag">Em dias secos acontece mais: o ar úmido ajuda a carga a escapar aos poucos.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Nos metais, quem se move são as cargas positivas.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Os núcleos (+) ficam no lugar. Quem anda são os <strong>elétrons</strong>.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Eletrizar um corpo cria carga.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>A carga é transferida de um corpo para outro; a carga total se conserva.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Perdeu elétrons</h2>
+  <p>Um corpo neutro perde \(5\times10^{12}\) elétrons. Sua carga fica:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> \(-0{,}8\ \mu\text{C}\)</button>
+    <button class="opt" data-correct><b>B</b> \(+0{,}8\ \mu\text{C}\)</button>
+    <button class="opt"><b>C</b> zero</button>
+    <button class="opt"><b>D</b> \(+5\times10^{12}\) C</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Perdeu elétrons: fica positivo. Q = 5 × 10¹² × 1,6 × 10⁻¹⁹ = 8 × 10⁻⁷ C = 0,8 µC.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>A carga estava em você</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> O atrito com o tapete deixou seu corpo com elétrons a mais (ou a menos). Ao tocar o metal, essa carga escoa de repente.</p>
+    <p class="frag">A maçaneta não "guarda" eletricidade: ela só oferece o caminho, por ser condutora.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa de meias sobre um tapete tocando a maçaneta de metal e levando um pequeno choque"><rect x="2" y="2" width="296" height="186" rx="18" fill="#ffe7d6" stroke="#111" stroke-width="4"/><path d="M190 14h90v150h-90z" fill="#c68642" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="204" cy="94" r="9" fill="#ddd" stroke="#111" stroke-width="3"/><path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c9b8ff" stroke="#111" stroke-width="3.5"/><path d="M30 156h130v8H30z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M105.08 122.28 L100.16 156.72 l-6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M105.08 122.28 L100.16 156.72 l-6.56 0" fill="none" stroke="#2d5bff" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.92 122.28 L119.84 156.72 l6.56 0" fill="none" stroke="#111" stroke-width="17.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.92 122.28 L119.84 156.72 l6.56 0" fill="none" stroke="#2d5bff" stroke-width="10.66" stroke-linecap="round" stroke-linejoin="round"/><path d="M91.96000000000001 125.56 C88.68 96.04 98.52 81.28 110 81.28 C123.12 81.28 131.32 96.04 128.04 125.56Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M96.88 89.48 Q81.3 104.24000000000001 75.56 114.08" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M96.88 89.48 Q81.3 104.24000000000001 75.56 114.08" fill="none" stroke="#e0ac69" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.12 89.48 Q160.01999999999998 85.54400000000001 187.07999999999998 82.92" fill="none" stroke="#111" stroke-width="15.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M123.12 89.48 Q160.01999999999998 85.54400000000001 187.07999999999998 82.92" fill="none" stroke="#e0ac69" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="98.19200000000001" y="58.976" width="23.616" height="28.535999999999998" rx="10.824" fill="#8a5a2b" stroke="#111" stroke-width="3.5"/><circle cx="110" cy="69.8" r="9.84" fill="#e0ac69" stroke="#111" stroke-width="3.5"/><path d="M100.16 68.8 q0 -12.792 9.84 -12.792 q9.84 0 9.84 12.792 q-3.936 -5.904 -9.84 -5.904 q-5.904 0 -9.84 5.904z" fill="#8a5a2b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M190 88l-8 4l6 2l-8 6l12-4l-5-2l7-5z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="80" y="30" font-size="18" font-weight="800" fill="#2d5bff" text-anchor="start">− − −</text></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Carga</h3><p>Prótons (+) e elétrons (−); eletrizar = ganhar ou perder elétrons.</p></div>
+   <div class="card"><h3>Pacotes</h3><p>Q = n·e, com e = 1,6 × 10⁻¹⁹ C; a carga se conserva.</p></div>
+   <div class="card"><h3>Condutor</h3><p>Elétrons livres: metais, corpo, água com sais.</p></div>
+   <div class="card"><h3>Isolante</h3><p>Elétrons presos: plástico, borracha, vidro.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Carga elétrica, condutores e isolantes</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=64"></script>
+<script src="../../assets/js/sims/carga.js?v=64"></script>
+</body>
+</html>

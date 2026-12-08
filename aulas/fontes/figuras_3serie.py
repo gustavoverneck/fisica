@@ -84,3 +84,19 @@ FIG['doppler_frentes'] = svg('0 0 300 150', 'Fonte sonora se movendo para a dire
     + '<circle cx="178" cy="75" r="8" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/>' + seta(190, 75, 222, 75, VM, 4)
     + pessoa(282, 140, PELES[0], VD, AZ, 'curto', esc=.45) + pessoa(20, 140, PELES[4], AM, AZ, 'coque', esc=.45)
     + txt(250, 20, 'mais agudo', AZ, 12, anc='middle') + txt(50, 20, 'mais grave', AZ, 12, anc='middle'))
+
+# ---------- Eletrostática ----------
+FIG['macaneta'] = svg('0 0 300 190', 'Pessoa de meias sobre um tapete tocando a maçaneta de metal e levando um pequeno choque',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#ffe7d6" stroke="#111" stroke-width="4"/>'
+    + forma('M190 14h90v150h-90z', '#c68642') + '<circle cx="204" cy="94" r="9" fill="#ddd" stroke="#111" stroke-width="3"/>'
+    + '<path d="M2 160H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#c9b8ff" stroke="#111" stroke-width="3.5"/>'
+    + forma('M30 156h130v8H30z', VM)
+    + pessoa(110, 160, PELES[1], VD, AZ, 'longo', esc=.82, braco_d=(78, -8))
+    + forma('M190 88l-8 4l6 2l-8 6l12-4l-5-2l7-5z', AM)
+    + txt(80, 30, '− − −', AZ, 18))
+
+FIG['atomo'] = svg('0 0 200 180', 'Átomo: núcleo com prótons (+) e nêutrons, e elétrons (−) em volta',
+    '<ellipse cx="100" cy="90" rx="80" ry="34" fill="none" stroke="#999" stroke-width="2"/><ellipse cx="100" cy="90" rx="80" ry="34" fill="none" stroke="#999" stroke-width="2" transform="rotate(60 100 90)"/><ellipse cx="100" cy="90" rx="80" ry="34" fill="none" stroke="#999" stroke-width="2" transform="rotate(-60 100 90)"/>'
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="9" fill="{c}" stroke="#111" stroke-width="2"/>' for x, y, c in [(94, 84, VM), (106, 84, '#ccc'), (100, 96, VM), (90, 96, '#ccc'), (110, 96, VM), (100, 74, '#ccc')])
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="8" fill="{AZ}" stroke="#111" stroke-width="2"/>' + txt(x, y + 5, '−', '#fff', 14, anc='middle') for x, y in [(180, 90), (60, 160), (140, 20)])
+    + txt(100, 176, 'núcleo: prótons (+) e nêutrons', tam=11, anc='middle'))

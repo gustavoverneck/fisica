@@ -256,7 +256,10 @@ window.CONTEUDOS = [
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/fenomenos-sonoros-doppler-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/fenomenos-sonoros-doppler-quadro.pdf" } ] } ]},
    { titulo: "Eletrostática", tri: "1º tri", topicos: [
-     { titulo: "Carga elétrica, condutores e isolantes", ref: "Vol. 3, cap. 1" },
+     { titulo: "Carga elétrica, condutores e isolantes", ref: "Vol. 3, cap. 1", aula: "aulas/3-serie/carga-condutores-isolantes.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/carga-condutores-isolantes-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/carga-condutores-isolantes-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/carga-condutores-isolantes-quadro.pdf" } ] },
      { titulo: "Processos de eletrização", ref: "Vol. 3, cap. 1" },
      { titulo: "Lei de Coulomb", ref: "Vol. 3, cap. 1" },
      { titulo: "Campo elétrico", ref: "Vol. 3, cap. 2" } ]},
