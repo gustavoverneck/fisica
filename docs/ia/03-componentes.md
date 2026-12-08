@@ -226,3 +226,31 @@ No fim da fonte da aula: `from figuras_1serie import FIG` e `SLIDES = figuras(SL
 ### Figuras em aulas escritas à mão
 
 `ferramentas/inserir_figura.py` põe um SVG num slide pelo `aria-label` (modos `esq`, `lado`, `cartoes`). Para várias aulas de uma vez, escreva um plano como `ferramentas/desenhos/plano_2serie.py` e rode `python3 ferramentas/desenhos/ilustrar.py <plano>`: ele parte do HTML registrado no git, insere e reduz a figura até o slide caber no projetor (ou desiste e avisa). Não ponha figura em slide que já tem simulação (`data-termico`, `data-som`…). Figuras de cada série: `aulas/fontes/figuras_1serie.py`, `figuras_2serie.py`, `figuras_3serie.py`.
+
+## Figuras de apoio nos slides de conceito (`ferramentas/visuais.py`)
+
+Slide de conceito não fica só com texto: a coluna da direita nunca fica vazia. As figuras de apoio ficam em
+`aulas/fontes/visuais_2.py` e `visuais_3.py`, num dicionário `VIS = {slug: {aria-label do slide: svg ou (svg, modo)}}`.
+
+- `montar_aula.py` encaixa as figuras sozinho ao montar a aula. Nas aulas escritas à mão, rode
+  `python3 ferramentas/visuais.py <slug>` (pode rodar de novo: a figura antiga é trocada, não duplicada).
+- Onde entra: coluna vazia → ocupa a coluna; slide com fórmula → fim da coluna de texto (ou modo `'m'`, pequena acima
+  da fórmula); slide sem colunas → o texto vai para a esquerda e a figura para a direita. Slide já cheio: não põe nada.
+- Tamanhos: figura de coluna com `viewBox="0 0 320 250"`; figura `'m'` com `viewBox="0 0 300 120"`. Texto de no mínimo 11.
+- Sempre rode o teste: se o slide passar a rolar no projetor, tire a figura ou encurte o texto.
+
+### Animações leves nas figuras
+
+Classes em `aula.css` (todas param com "reduzir movimento" do sistema). Use com `anim(svg, classe, estilo)` de `figuras.py`:
+`an-gira` (devagar), `an-gira-r` (rápido), `an-vira` (espira girando vista de lado), `an-pulsa`, `an-pisca`,
+`an-vaivem` (`--dx`), `an-sobe` (`--dy`), `an-balanca` (agulha), atrasos `an-d1`…`an-d3`.
+`fluxo(d, cor)` desenha um tracejado que anda (corrente, luz, calor, campo). `no_caminho(d, peça, dur, atraso, gira)`
+leva uma peça por um caminho (elétron no fio, planeta na órbita); com `gira=True` a peça vira junto (setas de v e F).
+Movimento lento e contínuo; nada que pisque rápido.
+
+## Leituras e botões estáveis
+
+`aula.js` impede que a tela pule: a altura das leituras (`.pista-leitura`, `.readout`, `[data-leitura]`) só cresce
+enquanto o slide está aberto, e botões que trocam de rótulo (▶ Iniciar ↔ ❚❚ Pausar) guardam a maior largura.
+Nas simulações novas: não reescreva a leitura a cada quadro se o texto não mudou; números que mudam o tempo todo,
+no máximo 4 vezes por segundo; textos de estado (aproximando/parado) só trocam depois de o estado durar ~0,3 s.

@@ -8,7 +8,7 @@ Onde a figura entra (modo padrão):
   1. coluna da direita vazia → ocupa a coluna;
   2. slide com cartão de fórmula → fim da coluna de texto;
   3. slide sem colunas → o texto vira a coluna da esquerda e a figura fica à direita;
-  4. senão → faixa no fim do slide.
+  4. senão → não põe (avisa); use o modo 'faixa' se quiser uma faixa baixa no fim do slide.
 Toda figura vai num <div class="vis ...">, então pode ser trocada sem duplicar.
 
 - montar_aula.py aplica sozinho ao montar uma aula a partir da fonte.
@@ -52,7 +52,8 @@ def _um(sl, svg, modo):
         a = sl.index('</h2>') + 5
         k = sl.rindex('</div>\n</section>') if '</div>\n</section>' in sl else sl.rindex('</div></section>')
         return sl[:a] + '\n  <div class="cols"><div>' + sl[a:k] + '</div>\n  <div>' + caixa('') + '</div></div>\n ' + sl[k:]
-    return _um(sl, svg, 'faixa')
+    print('  aviso: slide sem espaço livre para figura (use o modo "faixa" se quiser mesmo assim)')
+    return sl
 
 def aplicar_slides(slides, mapa):
     out, usados = [], set()
