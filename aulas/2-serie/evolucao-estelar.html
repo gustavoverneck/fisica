@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/evolucao_estelar.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 55 min; o slide "Física hoje" é opcional). Nascimento (nuvem, protoestrela, anã marrom),
+equilíbrio gravidade × pressão, sequência principal, a massa decide cor, brilho e tempo de vida (t ≈ 10 bi anos × M^-2,5),
+dois caminhos (até 8 M☉: gigante vermelha, nebulosa planetária, anã branca, anã negra; acima: supergigante, supernova,
+estrela de nêutrons ou buraco negro), densidade da estrela de nêutrons, origem dos elementos químicos.
+EM13CNT201FIS/ES, EM13CNT209, EM13CNT301FISc/ES (2ª série · 1º tri, Astronomia e Cosmologia).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolução estelar · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=51">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Astronomia e Cosmologia</p>
+  <h1>Evolução<br>estelar</h1>
+  <p class="lead">Estrelas nascem, vivem e morrem. A massa decide como.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT201FIS/ES · EM13CNT209 · EM13CNT301FISc/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Daqui a alguns bilhões de anos, o Sol vai virar…</h2>
+  <p><span style="display:block;max-width:230px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa com telescópio observando estrelas vermelhas, amarelas e azuladas no céu noturno"><rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><circle cx="60" cy="40" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><circle cx="150" cy="30" r="6" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="230" cy="50" r="11" fill="#9fc3ff" stroke="#111" stroke-width="2.5"/><circle cx="110" cy="75" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/><circle cx="260" cy="95" r="5" fill="#ff9f43" stroke="#111" stroke-width="2.5"/><circle cx="30" cy="90" r="1.6" fill="#fff"/><circle cx="190" cy="80" r="1.6" fill="#fff"/><circle cx="90" cy="20" r="1.4" fill="#fff"/><circle cx="275" cy="25" r="1.6" fill="#fff"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#3a6b3f"/><path d="M168 150l14-34l14 34" fill="none" stroke="#111" stroke-width="4"/><path d="M160 112l52-30l8 12l-52 30z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M125.2 115.19999999999999 L120.4 148.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M125.2 115.19999999999999 L120.4 148.8 l-6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M134.8 115.19999999999999 L139.6 148.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M134.8 115.19999999999999 L139.6 148.8 l6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M112.4 118.39999999999999 C109.2 89.6 118.8 75.19999999999999 130 75.19999999999999 C142.8 75.19999999999999 150.8 89.6 147.6 118.39999999999999Z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M117.2 83.19999999999999 Q102.0 97.6 96.4 107.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M117.2 83.19999999999999 Q102.0 97.6 96.4 107.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M142.8 83.19999999999999 Q160.40000000000003 70.71999999999998 168.4 62.39999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M142.8 83.19999999999999 Q160.40000000000003 70.71999999999998 168.4 62.39999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="63.999999999999986" r="9.600000000000001" fill="#c68642" stroke="#111" stroke-width="3.5"/><circle cx="122.32" cy="57.27999999999999" r="6.9" fill="#111"/><circle cx="130.0" cy="53.43999999999998" r="6.9" fill="#111"/><circle cx="137.68" cy="57.27999999999999" r="6.9" fill="#111"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> um buraco negro.</button>
+    <button class="opt" data-correct><b>B</b> uma anã branca.</button>
+    <button class="opt"><b>C</b> uma supernova.</button>
+    <button class="opt"><b>D</b> nada: ele vai brilhar para sempre.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: nascimento e equilíbrio">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Como nasce uma estrela</h2>
+  <div class="cols">
+   <div>
+    <p>Uma nuvem de gás (quase só hidrogênio) e poeira se contrai pela <mark>gravidade</mark>. O centro esquenta até começar a <mark>fusão nuclear</mark>: hidrogênio vira hélio e libera energia.</p>
+    <ul class="points">
+     <li class="frag"><strong>Protoestrela</strong>: a bola de gás que ainda se contrai e esquenta.</li>
+     <li class="frag"><strong>Estrela</strong>: a fusão começou. A gravidade puxa para dentro e a pressão do gás quente empurra para fora: equilíbrio.</li>
+     <li class="frag"><strong>Anã marrom</strong>: com menos de 0,08 massa solar, a fusão do hidrogênio nunca "acende".</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 220 200" role="img" aria-label="Estrela em equilíbrio: a gravidade puxa para dentro e a pressão do gás quente empurra para fora"><circle cx="110" cy="100" r="56" fill="#ffd23f" stroke="#111" stroke-width="4"/><circle cx="110" cy="100" r="18" fill="#ff9f43" stroke="#111" stroke-width="3"/><text x="110" y="105" font-size="11" font-weight="800" fill="#111" text-anchor="middle">fusão</text><path d="M110.0 6.0L110.0 26.0" stroke="#111" stroke-width="5" fill="none"/><path d="M110.0 40.0L117.7 26.0L102.3 26.0z" fill="#111"/><path d="M110.0 194.0L110.0 174.0" stroke="#111" stroke-width="5" fill="none"/><path d="M110.0 160.0L102.3 174.0L117.7 174.0z" fill="#111"/><path d="M4.0 100.0L36.0 100.0" stroke="#111" stroke-width="5" fill="none"/><path d="M50.0 100.0L36.0 92.3L36.0 107.7z" fill="#111"/><path d="M216.0 100.0L184.0 100.0" stroke="#111" stroke-width="5" fill="none"/><path d="M170.0 100.0L184.0 107.7L184.0 92.3z" fill="#111"/><path d="M140.0 72.0L148.6 62.4" stroke="#ff4f3a" stroke-width="5" fill="none"/><path d="M158.0 52.0L142.9 57.3L154.4 67.6z" fill="#ff4f3a"/><path d="M80.0 128.0L71.4 137.6" stroke="#ff4f3a" stroke-width="5" fill="none"/><path d="M62.0 148.0L77.1 142.7L65.6 132.4z" fill="#ff4f3a"/><path d="M140.0 128.0L148.6 137.6" stroke="#ff4f3a" stroke-width="5" fill="none"/><path d="M158.0 148.0L154.4 132.4L142.9 142.7z" fill="#ff4f3a"/><path d="M80.0 72.0L71.4 62.4" stroke="#ff4f3a" stroke-width="5" fill="none"/><path d="M62.0 52.0L65.6 67.6L77.1 57.3z" fill="#ff4f3a"/><text x="6" y="14" font-size="13" font-weight="800" fill="#111" text-anchor="start">gravidade</text><text x="214" y="190" font-size="13" font-weight="800" fill="#ff4f3a" text-anchor="end">pressão</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: massa e tempo de vida">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A massa decide tudo</h2>
+  <div class="cols">
+   <div>
+    <p>Na maior parte da vida, a estrela funde hidrogênio no núcleo: é a <mark>sequência principal</mark>.</p>
+    <ul class="points">
+     <li class="frag">Mais massa: mais quente, mais brilhante e <strong>vida mais curta</strong>.</li>
+     <li class="frag">Sol: cerca de <strong>10 bilhões de anos</strong> nessa fase; já tem 4,6 bilhões.</li>
+     <li class="frag">8 massas solares: cerca de 55 milhões de anos.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Tempo de vida (estimativa)</p>
+     <div class="formula">\(t \approx 10^{10}\ \text{anos}\times\left(\dfrac{M}{M_\odot}\right)^{-2{,}5}\)</div>
+     <dl class="legend"><div><dt>\(M\)</dt><dd>massa da estrela</dd></div><div><dt>\(M_\odot\)</dt><dd>massa do Sol</dd></div></dl>
+     <p class="note frag">Regra aproximada, só para comparar estrelas.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: diagrama H-R">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>A vida de uma estrela no diagrama H-R</h2>
+  <div class="sim-ep" data-hr>
+   <canvas class="card cena" style="height:clamp(300px,60vh,460px)" data-hr-cena aria-label="Diagrama H-R com o caminho da estrela escolhida"></canvas>
+   <div>
+    <p style="margin:0 0 .2em"><strong>Massa inicial da estrela</strong> (Sol = 1):</p>
+    <div class="btns"><button class="btn" data-hr-m="0.05">0,05</button><button class="btn" data-hr-m="0.5">0,5</button><button class="btn" data-hr-m="1">1 (Sol)</button><button class="btn" data-hr-m="3">3</button><button class="btn" data-hr-m="12">12</button><button class="btn" data-hr-m="25">25</button></div>
+    <div class="btns"><button class="btn" data-hr-play>❚❚ Pausar</button></div>
+    <p class="pista-leitura" data-hr-leitura></p>
+    <p class="hint">Cada ponto do gráfico é uma estrela: à esquerda as mais quentes (azuladas), em cima as mais brilhantes. Caminhos simplificados.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Ciclo de vida das estrelas">
+ <div class="inner">
+  <p class="kicker">Os dois caminhos</p>
+  <h2>O destino depende da massa</h2>
+  <div class="ciclo" style="width:min(100%,128vh);margin:0 auto"><svg class="illus" style="width:100%;max-width:none;max-height:none;height:auto" viewBox="0 0 660 284" role="img" aria-label="Ciclo de vida das estrelas: nuvem, protoestrela e dois caminhos conforme a massa"><circle cx="34" cy="140" r="24" fill="#c9b8ff" stroke="#111" stroke-width="2.5"/><text x="34" y="178" font-size="11" font-weight="800" fill="#111" text-anchor="middle">nuvem de</text><text x="34" y="191" font-size="11" font-weight="800" fill="#111" text-anchor="middle">gás e poeira</text><path d="M60.0 140.0L87.6 140.0" stroke="#555" stroke-width="3" fill="none"/><path d="M96.0 140.0L87.6 135.4L87.6 144.6z" fill="#555"/><circle cx="116" cy="140" r="14" fill="#ff9f43" stroke="#111" stroke-width="2.5"/><text x="116" y="168" font-size="11" font-weight="800" fill="#111" text-anchor="middle">proto-</text><text x="116" y="181" font-size="11" font-weight="800" fill="#111" text-anchor="middle">estrela</text><path d="M116.0 124.0L116.0 66.4" stroke="#555" stroke-width="3" fill="none"/><path d="M116.0 58.0L111.4 66.4L120.6 66.4z" fill="#555"/><circle cx="116" cy="38" r="9" fill="#8d5524" stroke="#111" stroke-width="2.5"/><text x="116" y="22" font-size="11" font-weight="800" fill="#111" text-anchor="middle"></text><text x="130" y="42" font-size="11" font-weight="800" fill="#111" text-anchor="start">anã marrom (menos de 0,08 massa solar)</text><path d="M132.0 132.0L179.7 89.6" stroke="#555" stroke-width="3" fill="none"/><path d="M186.0 84.0L176.7 86.1L182.8 93.0z" fill="#555"/><path d="M132.0 148.0L179.7 190.4" stroke="#555" stroke-width="3" fill="none"/><path d="M186.0 196.0L182.8 187.0L176.7 193.9z" fill="#555"/><text x="300" y="18" font-size="12" font-weight="800" fill="#2d5bff" text-anchor="start">ATÉ 8 MASSAS SOLARES (como o Sol)</text><circle cx="205" cy="72" r="13" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><text x="205" y="99" font-size="11" font-weight="800" fill="#111" text-anchor="middle">estrela tipo</text><text x="205" y="112" font-size="11" font-weight="800" fill="#111" text-anchor="middle">Sol</text><path d="M222.0 72.0L259.6 72.0" stroke="#555" stroke-width="3" fill="none"/><path d="M268.0 72.0L259.6 67.4L259.6 76.6z" fill="#555"/><circle cx="300" cy="72" r="28" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><text x="300" y="114" font-size="11" font-weight="800" fill="#111" text-anchor="middle">gigante</text><text x="300" y="127" font-size="11" font-weight="800" fill="#111" text-anchor="middle">vermelha</text><path d="M332.0 72.0L363.6 72.0" stroke="#555" stroke-width="3" fill="none"/><path d="M372.0 72.0L363.6 67.4L363.6 76.6z" fill="#555"/><circle cx="400" cy="72" r="22" fill="#9fd4ff" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/><text x="400" y="108" font-size="11" font-weight="800" fill="#111" text-anchor="middle">nebulosa</text><text x="400" y="121" font-size="11" font-weight="800" fill="#111" text-anchor="middle">planetária</text><path d="M426.0 72.0L467.6 72.0" stroke="#555" stroke-width="3" fill="none"/><path d="M476.0 72.0L467.6 67.4L467.6 76.6z" fill="#555"/><circle cx="490" cy="72" r="7" fill="#fff" stroke="#111" stroke-width="2.5"/><text x="490" y="94" font-size="11" font-weight="800" fill="#111" text-anchor="middle">anã</text><text x="490" y="107" font-size="11" font-weight="800" fill="#111" text-anchor="middle">branca</text><path d="M501.0 72.0L547.6 72.0" stroke="#555" stroke-width="3" fill="none"/><path d="M556.0 72.0L547.6 67.4L547.6 76.6z" fill="#555"/><circle cx="572" cy="72" r="7" fill="#333" stroke="#111" stroke-width="2.5" stroke-dasharray="4 3"/><text x="572" y="94" font-size="11" font-weight="800" fill="#111" text-anchor="middle">anã negra</text><text x="572" y="107" font-size="11" font-weight="800" fill="#111" text-anchor="middle">(futuro)</text><text x="160" y="276" font-size="12" font-weight="800" fill="#ff4f3a" text-anchor="start">MAIS DE 8 MASSAS SOLARES</text><circle cx="205" cy="200" r="17" fill="#9fc3ff" stroke="#111" stroke-width="2.5"/><text x="205" y="231" font-size="11" font-weight="800" fill="#111" text-anchor="middle">estrela</text><text x="205" y="244" font-size="11" font-weight="800" fill="#111" text-anchor="middle">massiva</text><path d="M226.0 200.0L253.6 200.0" stroke="#555" stroke-width="3" fill="none"/><path d="M262.0 200.0L253.6 195.4L253.6 204.6z" fill="#555"/><circle cx="300" cy="200" r="34" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><text x="300" y="248" font-size="11" font-weight="800" fill="#111" text-anchor="middle">supergigante</text><text x="300" y="261" font-size="11" font-weight="800" fill="#111" text-anchor="middle">vermelha</text><path d="M338.0 200.0L363.6 200.0" stroke="#555" stroke-width="3" fill="none"/><path d="M372.0 200.0L363.6 195.4L363.6 204.6z" fill="#555"/><path d="M402 176l7 16l17-6l-9 15l15 10l-18 3l2 18l-14-12l-12 13l-2-18l-17-2l14-11l-9-15l17 6z" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><text x="402" y="250" font-size="11" font-weight="800" fill="#111" text-anchor="middle">supernova</text><path d="M432.0 192.0L466.6 173.9" stroke="#555" stroke-width="3" fill="none"/><path d="M474.0 170.0L464.4 169.8L468.7 178.0z" fill="#555"/><path d="M432.0 214.0L466.3 228.7" stroke="#555" stroke-width="3" fill="none"/><path d="M474.0 232.0L468.1 224.4L464.5 232.9z" fill="#555"/><circle cx="490" cy="166" r="6" fill="#9fc3ff" stroke="#111" stroke-width="2.5"/><text x="490" y="154" font-size="11" font-weight="800" fill="#111" text-anchor="middle">estrela de nêutrons</text><circle cx="490" cy="234" r="10" fill="#000" stroke="#111" stroke-width="2.5"/><text x="490" y="258" font-size="11" font-weight="800" fill="#111" text-anchor="middle">buraco negro</text></svg></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: os restos das estrelas">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Os restos das estrelas</h2>
+  <div class="cols">
+   <div>
+    <p>Quando a fusão termina, a gravidade espreme o que sobrou do núcleo.</p>
+    <ul class="points">
+     <li class="frag"><strong>Anã branca</strong> (estrelas como o Sol): do tamanho da Terra; uma colher de chá dela pesa mais que uma caminhonete.</li>
+     <li class="frag"><strong>Anã negra</strong>: anã branca que esfriou de vez. Ainda não existe nenhuma: o Universo, com 13,8 bilhões de anos, é jovem demais.</li>
+     <li class="frag"><strong>Estrela de nêutrons</strong> (após supernova): mais massa que o Sol em cerca de 20 km de diâmetro.</li>
+     <li class="frag"><strong>Buraco negro</strong>: núcleos ainda mais massivos colapsam tanto que nem a luz escapa.</li>
+    </ul>
+   </div>
+   <div>
+    <div style="max-width:min(100%,46vh);margin:0 auto"><svg class="illus" viewBox="0 0 240 200" role="img" aria-label="Comparação de tamanhos: anã branca do tamanho da Terra e estrela de nêutrons do tamanho de uma cidade"><rect x="2" y="2" width="236" height="196" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/><circle cx="60" cy="70" r="34" fill="#2d5bff" stroke="#111" stroke-width="3"/><path d="M40 60q14-14 30-4q-6 14-22 12z" fill="#3fb36b"/><circle cx="170" cy="70" r="34" fill="#fff" stroke="#111" stroke-width="3"/><text x="60" y="124" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Terra</text><text x="170" y="124" font-size="13" font-weight="800" fill="#111" text-anchor="middle">anã branca</text><text x="115" y="74" font-size="26" font-weight="800" fill="#ffd23f" text-anchor="middle">≈</text><path d="M24 178v-16h10v-8h12v24zM50 178v-26h12v26zM66 178v-12h14v12z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="170" cy="168" r="6" fill="#9fc3ff" stroke="#111" stroke-width="2"/><text x="60" y="194" font-size="11" font-weight="800" fill="#111" text-anchor="middle">cidade (~20 km)</text><text x="170" y="194" font-size="11" font-weight="800" fill="#111" text-anchor="middle">estrela de nêutrons</text><text x="115" y="172" font-size="22" font-weight="800" fill="#ffd23f" text-anchor="middle">≈</text></svg></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: densidade de estrela de nêutrons">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Quanto pesa uma colher de estrela de nêutrons?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Massa: \(2{,}8\times10^{30}\) kg (1,4 Sol). Raio: 10 km. Colher de chá: 5 mL \(=5\times10^{-6}\) m³.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Volume:</strong> \(V=\tfrac{4}{3}\pi R^3\approx4{,}2\times10^{12}\) m³</div></li>
+    <li class="frag card"><div><strong>Densidade:</strong> \(d=M/V\approx6{,}7\times10^{17}\) kg/m³</div></li>
+    <li class="frag card"><div><strong>Colher:</strong> \(m=d\cdot V_c\approx3\times10^{12}\) kg</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> <strong>3 bilhões de toneladas</strong> numa colher. Água: 1 000 kg/m³.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: origem dos elementos">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Somos feitos de restos de estrelas</h2>
+  <div class="cols">
+   <div>
+    <p>Os elementos químicos do nosso corpo e da Terra foram fabricados em estrelas.</p>
+    <ul class="points">
+     <li class="frag">Hidrogênio e hélio vieram do começo do Universo.</li>
+     <li class="frag">Carbono, oxigênio e outros, até o <strong>ferro</strong>, são produzidos por fusão dentro das estrelas.</li>
+     <li class="frag">Elementos mais pesados que o ferro, como o ouro, surgem em supernovas e em colisões de estrelas de nêutrons.</li>
+     <li class="frag">Esse material espalhado forma novas nuvens, de onde nasceram o Sol, a Terra e a vida.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>As estrelas são eternas e todas iguais.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Estrelas nascem, mudam e morrem; diferem em massa, cor, brilho e tempo de vida.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>O Sol vai virar um buraco negro.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O Sol tem massa pequena demais: vai virar gigante vermelha e terminar como <strong>anã branca</strong>.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Quem morre primeiro?</h2>
+  <p>Duas estrelas nascem juntas: uma com 1 massa solar e outra com 20. Qual termina a vida primeiro?</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> A de 1 massa solar.</button>
+    <button class="opt" data-correct><b>B</b> A de 20 massas solares.</button>
+    <button class="opt"><b>C</b> As duas juntas.</button>
+    <button class="opt"><b>D</b> Nenhuma: estrelas não morrem.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> A de 20 massas solares gasta o combustível muito mais rápido: vive alguns milhões de anos, contra cerca de 10 bilhões da outra.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Física hoje: estrelas de nêutrons">
+ <div class="inner">
+  <p class="kicker">Pesquisa atual (opcional)</p>
+  <h2>Física hoje: estrelas de nêutrons</h2>
+  <div class="cols">
+   <div>
+    <p>O interior de uma estrela de nêutrons é matéria mais densa que qualquer coisa possível num laboratório. Ninguém sabe ainda exatamente do que é feito o centro.</p>
+    <ul class="points">
+     <li class="frag">Em 2017, detectores de <strong>ondas gravitacionais</strong> registraram a colisão de duas estrelas de nêutrons, também observada com telescópios.</li>
+     <li class="frag">Pesquisadores, inclusive no Brasil, comparam essas observações com modelos calculados em supercomputadores.</li>
+     <li class="frag">É ciência em construção: as perguntas ainda estão abertas.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O Sol vai virar uma anã branca</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Daqui a cerca de 5 bilhões de anos, o Sol vira gigante vermelha, solta as camadas de fora (nebulosa planetária) e o núcleo fica como anã branca.</p>
+    <p class="frag">Supernova e buraco negro são destinos de estrelas com mais de cerca de 8 massas solares.</p>
+   </div><div style="max-width:250px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa com telescópio observando estrelas vermelhas, amarelas e azuladas no céu noturno"><rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><circle cx="60" cy="40" r="9" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><circle cx="150" cy="30" r="6" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><circle cx="230" cy="50" r="11" fill="#9fc3ff" stroke="#111" stroke-width="2.5"/><circle cx="110" cy="75" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/><circle cx="260" cy="95" r="5" fill="#ff9f43" stroke="#111" stroke-width="2.5"/><circle cx="30" cy="90" r="1.6" fill="#fff"/><circle cx="190" cy="80" r="1.6" fill="#fff"/><circle cx="90" cy="20" r="1.4" fill="#fff"/><circle cx="275" cy="25" r="1.6" fill="#fff"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#3a6b3f"/><path d="M168 150l14-34l14 34" fill="none" stroke="#111" stroke-width="4"/><path d="M160 112l52-30l8 12l-52 30z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M125.2 115.19999999999999 L120.4 148.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M125.2 115.19999999999999 L120.4 148.8 l-6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M134.8 115.19999999999999 L139.6 148.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M134.8 115.19999999999999 L139.6 148.8 l6.4 0" fill="none" stroke="#2d5bff" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M112.4 118.39999999999999 C109.2 89.6 118.8 75.19999999999999 130 75.19999999999999 C142.8 75.19999999999999 150.8 89.6 147.6 118.39999999999999Z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M117.2 83.19999999999999 Q102.0 97.6 96.4 107.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M117.2 83.19999999999999 Q102.0 97.6 96.4 107.19999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M142.8 83.19999999999999 Q160.40000000000003 70.71999999999998 168.4 62.39999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M142.8 83.19999999999999 Q160.40000000000003 70.71999999999998 168.4 62.39999999999999" fill="none" stroke="#c68642" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="63.999999999999986" r="9.600000000000001" fill="#c68642" stroke="#111" stroke-width="3.5"/><circle cx="122.32" cy="57.27999999999999" r="6.9" fill="#111"/><circle cx="130.0" cy="53.43999999999998" r="6.9" fill="#111"/><circle cx="137.68" cy="57.27999999999999" r="6.9" fill="#111"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Nascimento</h3><p>Nuvem se contrai; a fusão de hidrogênio acende a estrela.</p></div>
+   <div class="card"><h3>Massa</h3><p>Mais massa: mais quente, mais brilhante, vida mais curta.</p></div>
+   <div class="card"><h3>Fim</h3><p>Até 8 M☉: anã branca. Acima: supernova, estrela de nêutrons ou buraco negro.</p></div>
+   <div class="card"><h3>Nós</h3><p>Os elementos químicos foram feitos dentro de estrelas.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Evolução estelar</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=51"></script>
+<script src="../../assets/js/sims/hr.js?v=51"></script>
+</body>
+</html>

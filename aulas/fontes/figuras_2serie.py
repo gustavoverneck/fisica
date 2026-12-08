@@ -337,3 +337,64 @@ FIG['praia_mare'] = svg('0 0 300 190', 'Praia com a maré alta cobrindo a areia 
     + '<path d="M2 96H298V112L180 118L2 114z" fill="#2d5bff" opacity=".85" stroke="#111" stroke-width="3"/>'
     + forma('M230 116c0-20 30-24 40-8 6 10 0 18-6 20z', '#999') + '<path d="M232 126h34" stroke="#11a36a" stroke-width="4"/>'
     + pessoa(110, 150, PELES[3], VM, AZ, 'curto', braco_d=(26, -26), esc=.7) + txt(250, 160, 'marca da maré', '#11a36a', 11, anc='middle'))
+
+# ---------- Evolução estelar ----------
+def _estrela(x, y, r, cor, tr=2.5):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{cor}" stroke="#111" stroke-width="{tr}"/>'
+
+FIG['ceu_estrelas'] = svg('0 0 300 190', 'Pessoa com telescópio observando estrelas vermelhas, amarelas e azuladas no céu noturno',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + _estrela(60, 40, 9, '#ff4f3a') + _estrela(150, 30, 6, '#ffd23f') + _estrela(230, 50, 11, '#9fc3ff') + _estrela(110, 75, 4, '#fff') + _estrela(260, 95, 5, '#ff9f43')
+    + bolinhas([(30, 90, 1.6), (190, 80, 1.6), (90, 20, 1.4), (275, 25, 1.6)], '#fff')
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#3a6b3f"/>'
+    + '<path d="M168 150l14-34l14 34" fill="none" stroke="#111" stroke-width="4"/>'
+    + forma('M160 112l52-30l8 12l-52 30z', VM)
+    + pessoa(130, 152, PELES[2], AM, AZ, 'crespo', braco_d=(32, -26), esc=.8))
+
+FIG['equilibrio_estrela'] = svg('0 0 220 200', 'Estrela em equilíbrio: a gravidade puxa para dentro e a pressão do gás quente empurra para fora',
+    _estrela(110, 100, 56, '#ffd23f', 4) + '<circle cx="110" cy="100" r="18" fill="#ff9f43" stroke="#111" stroke-width="3"/>'
+    + txt(110, 105, 'fusão', tam=11, anc='middle')
+    + seta(110, 6, 110, 40, PR, 5) + seta(110, 194, 110, 160, PR, 5) + seta(4, 100, 50, 100, PR, 5) + seta(216, 100, 170, 100, PR, 5)
+    + seta(140, 72, 158, 52, VM, 5) + seta(80, 128, 62, 148, VM, 5) + seta(140, 128, 158, 148, VM, 5) + seta(80, 72, 62, 52, VM, 5)
+    + txt(6, 14, 'gravidade', PR, 13) + txt(214, 190, 'pressão', VM, 13, anc='end'))
+
+def _no(x, y, r, cor, nome, dy=None, trac=False):
+    dy = r + 14 if dy is None else dy
+    d = ' stroke-dasharray="4 3"' if trac else ''
+    linhas = nome.split('|')
+    t = ''.join(txt(x, y + dy + 13 * i, l, tam=11, anc='middle') for i, l in enumerate(linhas))
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{cor}" stroke="#111" stroke-width="2.5"{d}/>' + t
+
+def _sf(x1, y1, x2, y2):
+    return seta(x1, y1, x2, y2, '#555', 3)
+
+FIG['ciclo_estelar'] = svg('0 0 660 284', 'Ciclo de vida das estrelas: nuvem, protoestrela e dois caminhos conforme a massa',
+    _no(34, 140, 24, '#c9b8ff', 'nuvem de|gás e poeira') + _sf(60, 140, 96, 140)
+    + _no(116, 140, 14, '#ff9f43', 'proto-|estrela')
+    + _sf(116, 124, 116, 58) + _no(116, 38, 9, '#8d5524', '', dy=-16)
+    + txt(130, 42, 'anã marrom (menos de 0,08 massa solar)', tam=11)
+    + _sf(132, 132, 186, 84) + _sf(132, 148, 186, 196)
+    + txt(300, 18, 'ATÉ 8 MASSAS SOLARES (como o Sol)', AZ, 12)
+    + _no(205, 72, 13, '#ffd23f', 'estrela tipo|Sol') + _sf(222, 72, 268, 72)
+    + _no(300, 72, 28, '#ff4f3a', 'gigante|vermelha', dy=42) + _sf(332, 72, 372, 72)
+    + _no(400, 72, 22, '#9fd4ff', 'nebulosa|planetária', trac=True) + _sf(426, 72, 476, 72)
+    + _no(490, 72, 7, '#fff', 'anã|branca', dy=22) + _sf(501, 72, 556, 72)
+    + _no(572, 72, 7, '#333', 'anã negra|(futuro)', dy=22, trac=True)
+    + txt(160, 276, 'MAIS DE 8 MASSAS SOLARES', VM, 12)
+    + _no(205, 200, 17, '#9fc3ff', 'estrela|massiva') + _sf(226, 200, 262, 200)
+    + _no(300, 200, 34, '#ff4f3a', 'supergigante|vermelha', dy=48) + _sf(338, 200, 372, 200)
+    + '<path d="M402 176l7 16l17-6l-9 15l15 10l-18 3l2 18l-14-12l-12 13l-2-18l-17-2l14-11l-9-15l17 6z" fill="#ffd23f" stroke="#111" stroke-width="2.5"/>'
+    + txt(402, 250, 'supernova', tam=11, anc='middle')
+    + _sf(432, 192, 474, 170) + _sf(432, 214, 474, 232)
+    + _no(490, 166, 6, '#9fc3ff', 'estrela de nêutrons', dy=-12) + _no(490, 234, 10, '#000', 'buraco negro', dy=24))
+
+FIG['restos'] = svg('0 0 240 200', 'Comparação de tamanhos: anã branca do tamanho da Terra e estrela de nêutrons do tamanho de uma cidade',
+    '<rect x="2" y="2" width="236" height="196" rx="18" fill="#e8f0ff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="60" cy="70" r="34" fill="#2d5bff" stroke="#111" stroke-width="3"/><path d="M40 60q14-14 30-4q-6 14-22 12z" fill="#3fb36b"/>'
+    + '<circle cx="170" cy="70" r="34" fill="#fff" stroke="#111" stroke-width="3"/>'
+    + txt(60, 124, 'Terra', PR, 13, anc='middle') + txt(170, 124, 'anã branca', PR, 13, anc='middle')
+    + txt(115, 74, '≈', '#ffd23f', 26, anc='middle')
+    + forma('M24 178v-16h10v-8h12v24zM50 178v-26h12v26zM66 178v-12h14v12z', '#9fd4ff')
+    + '<circle cx="170" cy="168" r="6" fill="#9fc3ff" stroke="#111" stroke-width="2"/>'
+    + txt(60, 194, 'cidade (~20 km)', PR, 11, anc='middle') + txt(170, 194, 'estrela de nêutrons', PR, 11, anc='middle')
+    + txt(115, 172, '≈', '#ffd23f', 22, anc='middle'))

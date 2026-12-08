@@ -162,7 +162,10 @@ window.CONTEUDOS = [
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/sistema-solar-mares-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/sistema-solar-mares-quadro.pdf" } ] } ]},
    { titulo: "Astronomia e Cosmologia", tri: "1º tri", topicos: [
-     { titulo: "Evolução estelar" },
+     { titulo: "Evolução estelar", aula: "aulas/2-serie/evolucao-estelar.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/evolucao-estelar-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/evolucao-estelar-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/evolucao-estelar-quadro.pdf" } ] },
      { titulo: "Fusão e fissão nuclear", ref: "Vol. 3, cap. 20" },
      { titulo: "Matéria e energia escura" },
      { titulo: "Modelos cosmológicos" } ]},

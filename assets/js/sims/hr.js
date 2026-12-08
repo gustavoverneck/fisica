@@ -34,11 +34,11 @@ document.querySelectorAll('[data-hr]').forEach(root=>{
   function pos(u){ const i=Math.min(kf.length-1,Math.floor(u)), f=u-i, a=kf[i], b=kf[Math.min(kf.length-1,i+1)];
     if(!b.T||!a.T) return {T:a.T,L:a.L,k:a}; const lt=Math.log10(a.T)+(Math.log10(b.T)-Math.log10(a.T))*f; return {T:Math.pow(10,lt),L:a.L+(b.L-a.L)*f,k:f>.5?b:a}; }
   function draw(){ const r=cv.getBoundingClientRect(), d=window.devicePixelRatio||1; cv.width=Math.max(1,Math.round(r.width*d)); cv.height=Math.max(1,Math.round(r.height*d));
-    const ctx=cv.getContext('2d'); ctx.setTransform(d,0,0,d,0,0); const w=r.width, h=r.height, fs=Math.max(11,w/62);
+    const ctx=cv.getContext('2d'); ctx.setTransform(d,0,0,d,0,0); const w=r.width, h=r.height, fs=Math.max(13,Math.min(16,w/42));
     ctx.fillStyle='#1b1f3b'; ctx.fillRect(0,0,w,h); ctx.font=`700 ${fs}px ${css('--font-body')}`;
     // faixa da sequência principal e regiões
     ctx.strokeStyle='rgba(255,255,255,.18)'; ctx.lineWidth=18; ctx.lineCap='round'; ctx.beginPath(); ctx.moveTo(X(36000,w),Y(5.3,h)); ctx.lineTo(X(5800,w),Y(0,h)); ctx.lineTo(X(3000,w),Y(-2.6,h)); ctx.stroke(); ctx.lineCap='butt';
-    ctx.fillStyle='rgba(255,255,255,.55)'; ctx.fillText('sequência principal',X(16000,w),Y(1.2,h)); ctx.fillText('gigantes',X(4200,w),Y(3.2,h)); ctx.fillText('anãs brancas',X(30000,w),Y(-3,h));
+    ctx.fillStyle='rgba(255,255,255,.8)'; ctx.fillText('sequência principal',X(16000,w),Y(1.2,h)); ctx.fillText('gigantes',X(4200,w),Y(3.2,h)); ctx.fillText('anãs brancas',X(30000,w),Y(-3,h));
     ctx.fillStyle='#ffd23f'; ctx.beginPath(); ctx.arc(X(5800,w),Y(0,h),5,0,7); ctx.fill(); ctx.fillText('Sol hoje',X(5800,w)+8,Y(0,h)+16);
     // eixos
     ctx.strokeStyle='#fff'; ctx.lineWidth=1.5; ctx.beginPath(); ctx.moveTo(50,10); ctx.lineTo(50,h-32); ctx.lineTo(w-10,h-32); ctx.stroke(); ctx.fillStyle='#fff';
@@ -52,8 +52,8 @@ document.querySelectorAll('[data-hr]').forEach(root=>{
     const p=pos(u), k=p.k;
     if(p.T){ const x=X(p.T,w),y=Y(p.L,h); if(k.sn){ ctx.fillStyle='rgba(255,255,255,.9)'; ctx.beginPath(); ctx.arc(x,y,26,0,7); ctx.fill(); }
       ctx.fillStyle=cor(p.T); ctx.strokeStyle='#111'; ctx.lineWidth=2.5; ctx.beginPath(); ctx.arc(x,y,9,0,7); ctx.fill(); ctx.stroke(); }
-    else { ctx.fillStyle='#000'; ctx.strokeStyle='#ff4f3a'; ctx.lineWidth=3; ctx.beginPath(); ctx.arc(w-60,40,16,0,7); ctx.fill(); ctx.stroke(); ctx.fillStyle='#fff'; ctx.textAlign='right'; ctx.fillText(k.n,w-84,45); ctx.textAlign='left'; }
-    q('leitura').innerHTML=`<span><strong>${k.n}</strong></span><span>${k.a}</span>`+(k.t!==undefined?`<span>idade: cerca de ${anos(k.t)}</span>`:''); }
+    else { ctx.fillStyle='#000'; ctx.strokeStyle='#ff4f3a'; ctx.lineWidth=3; ctx.beginPath(); const bx=w-40, by=Y(-3,h); ctx.arc(bx,by,16,0,7); ctx.fill(); ctx.stroke(); ctx.fillStyle='#fff'; ctx.textAlign='right'; ctx.fillText(k.n,bx-24,by+5); ctx.textAlign='left'; }
+    q('leitura').innerHTML=`<span><strong>${k.n}</strong></span><span>${k.a}</span>`+(k.t?`<span>idade: cerca de ${anos(k.t)}</span>`:''); }
   function loop(ts){ if(last===null) last=ts; const dt=Math.min(.05,(ts-last)/1000); last=ts;
     if(run && kf.length){ const i=Math.floor(u); const vel=(kf[i]&&kf[i].d)?1/kf[i].d:1/1.6; u=Math.min(kf.length-1,u+dt*vel); if(u>=kf.length-1){ run=false; q('play').textContent='↺ Recomeçar'; } }
     draw(); requestAnimationFrame(loop); }
