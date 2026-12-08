@@ -398,3 +398,42 @@ FIG['restos'] = svg('0 0 240 200', 'Comparação de tamanhos: anã branca do tam
     + '<circle cx="170" cy="168" r="6" fill="#9fc3ff" stroke="#111" stroke-width="2"/>'
     + txt(60, 194, 'cidade (~20 km)', PR, 11, anc='middle') + txt(170, 194, 'estrela de nêutrons', PR, 11, anc='middle')
     + txt(115, 172, '≈', '#ffd23f', 22, anc='middle'))
+
+# ---------- Fusão e fissão ----------
+def _nuc(x, y, r, cor, rot='', tam=12):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{cor}" stroke="#111" stroke-width="2.5"/>' + (txt(x, y + tam * .36, rot, tam=tam, anc='middle') if rot else '')
+
+def _brilho(x, y, r=14):
+    return forma(f'M{x} {y-r}l{r*.25} {r*.6}l{r*.6} {r*.05}l-{r*.5} {r*.35}l{r*.2} {r*.65}l-{r*.55}-{r*.4}l-{r*.55} {r*.4}l{r*.2}-{r*.65}l-{r*.5}-{r*.35}l{r*.6}-{r*.05}z', AM)
+
+FIG['sol_praia'] = svg('0 0 300 190', 'Pessoa na praia sob um Sol forte',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#9fd4ff" stroke="#111" stroke-width="4"/>'
+    + '<circle cx="220" cy="55" r="32" fill="#ffd23f" stroke="#111" stroke-width="4"/>'
+    + ''.join(seta(220 + 44 * math.cos(a), 55 + 44 * math.sin(a), 220 + 58 * math.cos(a), 55 + 58 * math.sin(a), '#ff9f43', 3) for a in [i * math.pi / 4 for i in range(8)] if not (0.2 < a < 2.9))
+    + '<path d="M2 120H298V140H2z" fill="#2d5bff"/>'
+    + '<path d="M2 136H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/>'
+    + forma('M50 150l30-46l30 46z', VM)
+    + pessoa(140, 172, PELES[4], VD, AZ, 'coque', braco_d=(24, -34), esc=.72))
+
+FIG['fusao_fig'] = svg('-22 0 290 110', 'Fusão: dois núcleos leves se juntam, formam um núcleo mais pesado e liberam energia',
+    _nuc(24, 55, 15, VM, '+', 16) + seta(42, 55, 62, 55, '#555', 3) + seta(118, 55, 98, 55, '#555', 3) + _nuc(136, 55, 15, VM, '+', 16)
+    + seta(156, 55, 186, 55, PR, 4) + _nuc(214, 55, 22, AM, 'He', 14) + _brilho(246, 24, 12)
+    + txt(24, 98, 'hidrogênio', tam=11, anc='middle') + txt(136, 98, 'hidrogênio', tam=11, anc='middle') + txt(214, 98, 'mais pesado', tam=11, anc='middle'))
+
+FIG['fissao_fig'] = svg('-14 0 284 120', 'Fissão: um nêutron atinge o urânio-235, que se parte em dois núcleos menores, solta nêutrons e libera energia',
+    '<circle cx="14" cy="60" r="6" fill="#fff" stroke="#111" stroke-width="2"/>' + seta(24, 60, 54, 60, '#555', 3)
+    + _nuc(82, 60, 24, AZ, 'U-235', 11) + seta(110, 60, 140, 60, PR, 4)
+    + _nuc(172, 30, 15, '#7ccf6a') + _nuc(172, 92, 15, '#c9b8ff') + _brilho(178, 61, 13)
+    + ''.join(f'<circle cx="{x}" cy="{y}" r="6" fill="#fff" stroke="#111" stroke-width="2"/>' + seta(x - 22, y - (y - 60) * .3, x - 9, y - (y - 60) * .1, '#555', 2.5) for x, y in [(240, 28), (246, 62), (240, 96)])
+    + txt(14, 84, 'nêutron', tam=11, anc='middle') + txt(82, 106, 'urânio', tam=11, anc='middle') + txt(244, 116, 'nêutrons', tam=11, anc='middle'))
+
+FIG['usina_nuclear'] = svg('0 0 300 190', 'Usina nuclear à beira-mar: prédio do reator em forma de cúpula, prédio da turbina e linhas de transmissão',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/>'
+    + '<path d="M2 70q40-30 80-10t90-6t126 4V130H2z" fill="#7ccf6a" stroke="#111" stroke-width="3"/>'
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#2d5bff" stroke="#111" stroke-width="3.5"/>'
+    + '<path d="M2 130H298V150H2z" fill="#bbb" stroke="#111" stroke-width="3"/>'
+    + forma('M40 130v-40a34 34 0 0 1 68 0v40z', '#f4f4f4') + txt(74, 120, 'reator', tam=12, anc='middle')
+    + forma('M118 130v-38h70v38z', AM) + txt(153, 120, 'turbina', tam=12, anc='middle')
+    + forma('M196 130v-26h30v26z', VM)
+    + '<path d="M240 130l10-60l10 60M244 100h12M236 82h28" fill="none" stroke="#111" stroke-width="3"/>'
+    + '<path d="M264 82q16 6 34 4" fill="none" stroke="#111" stroke-width="2"/>' + folha(276, 60, 20, esc=.8))

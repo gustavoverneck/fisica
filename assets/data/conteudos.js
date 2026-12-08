@@ -166,7 +166,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/evolucao-estelar-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/evolucao-estelar-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/evolucao-estelar-quadro.pdf" } ] },
-     { titulo: "Fusão e fissão nuclear", ref: "Vol. 3, cap. 20" },
+     { titulo: "Fusão e fissão nuclear", ref: "Vol. 3, cap. 20", aula: "aulas/2-serie/fusao-fissao.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/fusao-fissao-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/fusao-fissao-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/fusao-fissao-quadro.pdf" } ] },
      { titulo: "Matéria e energia escura" },
      { titulo: "Modelos cosmológicos" } ]},
    { titulo: "Termologia e Termodinâmica", tri: "2º tri", topicos: [

@@ -12,3 +12,12 @@
 - Tempo de vida t ≈ 10¹⁰ anos × M^-2,5: aproximação usual (L ∝ M^3,5), apresentada como estimativa. Valores calculados: 0,5 M☉ → 57 bi; 4 M☉ → 310 mi; 8 M☉ → 55 mi; 20 M☉ → 5,6 mi.
 - Colisão de estrelas de nêutrons observada por ondas gravitacionais e telescópios em 2017 (GW170817).
 - Duração: 1 período (cerca de 55 min); o slide "Física hoje" é opcional.
+
+## Fusão e fissão nuclear
+
+- Sol: núcleo a cerca de 15 milhões de graus; cerca de 600 milhões de toneladas de hidrogênio fundidas por segundo; cerca de 4 milhões de toneladas de massa convertidas em energia por segundo; 4 H → 1 He: NASA (Sun-Earth Day, ISTP outreach) e textos universitários de astronomia (OpenStax/UCF, cap. 16).
+- Angra 1: 640 MW; Angra 2: 1 350 MW; Angra 3: 1 405 MW previstos, obras paralisadas (Eletronuclear, apresentação na Câmara dos Deputados, 2024; notícia sobre o balanço de 2025).
+- Nuclear: 2,0% da geração elétrica do Brasil em 2025 (EPE, BEN 2026 Relatório Síntese, mesma fonte da aula de matriz energética).
+- Cálculos (rodados): 1 g → 9 × 10¹³ J; Angra 2 → 6,7 × 10⁴ s ≈ 18,5 h; 2 g → 1,8 × 10¹⁴ J; Angra 1 → 78 h; Sol: 4 × 10⁹ kg/s → 3,6 × 10²⁶ W.
+- Combustível de reator com pouco urânio-235 não explode como bomba: conceito geral, sem detalhes técnicos.
+- Duração: 1 período (cerca de 57 min estimados; a comparação fusão × fissão ficou na síntese e na tabela do quadro).

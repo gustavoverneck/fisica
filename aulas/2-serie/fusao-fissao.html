@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/fusao_fissao.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 55 min). Núcleo (prótons, nêutrons, força nuclear), E = mc² (pequena parte da massa vira energia),
+fusão (núcleos leves; Sol: cerca de 600 milhões de t de H por segundo, 4 milhões de t viram energia; 15 milhões de °C),
+fissão do urânio-235 e reação em cadeia controlada por barras de controle, comparação, usinas de Angra
+(640 MW e 1 350 MW; Angra 3 com obras paralisadas; cerca de 2% da eletricidade em 2025), vantagens e riscos.
+EM13CNT209, EM13CNT301FISc/ES, EM13CNT304FIS/ES (2ª série · 1º tri, Astronomia e Cosmologia). Pré-requisito: Evolução estelar.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fusão e fissão nuclear · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=52">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Astronomia e Cosmologia</p>
+  <h1>Fusão e<br>fissão nuclear</h1>
+  <p class="lead">Juntar ou partir núcleos: a energia do Sol e de Angra.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT209 · EM13CNT301FISc/ES · EM13CNT304FIS/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>De onde vem a energia do Sol?</h2>
+  <p><span style="display:block;max-width:230px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Pessoa na praia sob um Sol forte"><rect x="2" y="2" width="296" height="186" rx="18" fill="#9fd4ff" stroke="#111" stroke-width="4"/><circle cx="220" cy="55" r="32" fill="#ffd23f" stroke="#111" stroke-width="4"/><path d="M264.0 55.0L269.6 55.0" stroke="#ff9f43" stroke-width="3" fill="none"/><path d="M278.0 55.0L269.6 50.4L269.6 59.6z" fill="#ff9f43"/><path d="M176.0 55.0L170.4 55.0" stroke="#ff9f43" stroke-width="3" fill="none"/><path d="M162.0 55.0L170.4 59.6L170.4 50.4z" fill="#ff9f43"/><path d="M188.9 23.9L184.9 19.9" stroke="#ff9f43" stroke-width="3" fill="none"/><path d="M179.0 14.0L181.7 23.2L188.2 16.7z" fill="#ff9f43"/><path d="M220.0 11.0L220.0 5.4" stroke="#ff9f43" stroke-width="3" fill="none"/><path d="M220.0 -3.0L215.4 5.4L224.6 5.4z" fill="#ff9f43"/><path d="M251.1 23.9L255.1 19.9" stroke="#ff9f43" stroke-width="3" fill="none"/><path d="M261.0 14.0L251.8 16.7L258.3 23.2z" fill="#ff9f43"/><path d="M2 120H298V140H2z" fill="#2d5bff"/><path d="M2 136H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#ffd23f" stroke="#111" stroke-width="3.5"/><path d="M50 150l30-46l30 46z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M135.68 138.88 L131.36 169.12 l-5.76 0" fill="none" stroke="#111" stroke-width="16.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M135.68 138.88 L131.36 169.12 l-5.76 0" fill="none" stroke="#2d5bff" stroke-width="9.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M144.32 138.88 L148.64 169.12 l5.76 0" fill="none" stroke="#111" stroke-width="16.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M144.32 138.88 L148.64 169.12 l5.76 0" fill="none" stroke="#2d5bff" stroke-width="9.36" stroke-linecap="round" stroke-linejoin="round"/><path d="M124.16 141.76 C121.28 115.83999999999999 129.92 102.88 140 102.88 C151.52 102.88 158.72 115.83999999999999 155.84 141.76Z" fill="#11a36a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M128.48 110.08 Q114.79999999999998 123.03999999999999 109.75999999999999 131.68" fill="none" stroke="#111" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M128.48 110.08 Q114.79999999999998 123.03999999999999 109.75999999999999 131.68" fill="none" stroke="#5a3825" stroke-width="7.199999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M151.52 110.08 Q164.48000000000002 95.392 168.8 85.6" fill="none" stroke="#111" stroke-width="14.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M151.52 110.08 Q164.48000000000002 95.392 168.8 85.6" fill="none" stroke="#5a3825" stroke-width="7.199999999999999" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="92.8" r="8.64" fill="#5a3825" stroke="#111" stroke-width="3.5"/><circle cx="140" cy="82.0" r="4.8" fill="#111"/><path d="M131.36 91.8 q0 -11.232000000000001 8.64 -11.232000000000001 q8.64 0 8.64 11.232000000000001 q-3.4560000000000004 -5.184 -8.64 -5.184 q-5.184 0 -8.64 5.184z" fill="#111" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> De gás queimando, como numa fogueira.</button>
+    <button class="opt" data-correct><b>B</b> De núcleos de hidrogênio se juntando.</button>
+    <button class="opt"><b>C</b> De urânio se partindo.</button>
+    <button class="opt"><b>D</b> De eletricidade.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: energia do núcleo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A energia do núcleo</h2>
+  <div class="cols">
+   <div>
+    <p>O núcleo do átomo tem <mark>prótons</mark> (carga +) e <mark>nêutrons</mark>, presos pela força nuclear forte. Rearranjar núcleos libera muita energia.</p>
+    <ul class="points">
+     <li class="frag">Depois da reação, a massa total fica um pouco <strong>menor</strong>.</li>
+     <li class="frag">Essa massa "perdida" virou energia, como Einstein previu.</li>
+     <li class="frag">Por isso uma reação nuclear libera milhões de vezes mais energia que uma queima química com a mesma massa.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Equivalência massa-energia</p>
+     <div class="formula">\(E = m\,c^2\)</div>
+     <dl class="legend"><div><dt>\(m\)</dt><dd>massa que vira energia (kg)</dd></div><div><dt>\(c\)</dt><dd>velocidade da luz \(\approx 3{,}0\times10^8\) m/s</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: fusão">
+ <div class="inner">
+  <p class="kicker">Conceito · resposta da aposta: B</p>
+  <h2>Fusão: juntar núcleos leves</h2>
+  <div class="cols">
+   <div>
+    <p>Na <mark>fusão</mark>, núcleos leves se juntam e formam um núcleo mais pesado. É a fonte de energia do Sol: não é queima, é fusão.</p>
+    <ul class="points">
+     <li class="frag">Os núcleos têm carga positiva e se repelem: só se juntam se estiverem muito rápidos, a <strong>milhões de graus</strong>.</li>
+     <li class="frag">No centro do Sol (cerca de 15 milhões de °C), 4 núcleos de hidrogênio formam 1 de hélio.</li>
+     <li class="frag">A cada segundo, o Sol funde cerca de 600 milhões de toneladas de hidrogênio; cerca de 4 milhões de toneladas de massa viram energia.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="-22 0 290 110" role="img" aria-label="Fusão: dois núcleos leves se juntam, formam um núcleo mais pesado e liberam energia"><circle cx="24" cy="55" r="15" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><text x="24" y="60.76" font-size="16" font-weight="800" fill="#111" text-anchor="middle">+</text><path d="M42.0 55.0L53.6 55.0" stroke="#555" stroke-width="3" fill="none"/><path d="M62.0 55.0L53.6 50.4L53.6 59.6z" fill="#555"/><path d="M118.0 55.0L106.4 55.0" stroke="#555" stroke-width="3" fill="none"/><path d="M98.0 55.0L106.4 59.6L106.4 50.4z" fill="#555"/><circle cx="136" cy="55" r="15" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><text x="136" y="60.76" font-size="16" font-weight="800" fill="#111" text-anchor="middle">+</text><path d="M156.0 55.0L174.8 55.0" stroke="#111" stroke-width="4" fill="none"/><path d="M186.0 55.0L174.8 48.8L174.8 61.2z" fill="#111"/><circle cx="214" cy="55" r="22" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><text x="214" y="60.04" font-size="14" font-weight="800" fill="#111" text-anchor="middle">He</text><path d="M246 12l3.0 7.199999999999999l7.199999999999999 0.6000000000000001l-6.0 4.199999999999999l2.4000000000000004 7.800000000000001l-6.6000000000000005-4.800000000000001l-6.6000000000000005 4.800000000000001l2.4000000000000004-7.800000000000001l-6.0-4.199999999999999l7.199999999999999-0.6000000000000001z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="24" y="98" font-size="11" font-weight="800" fill="#111" text-anchor="middle">hidrogênio</text><text x="136" y="98" font-size="11" font-weight="800" fill="#111" text-anchor="middle">hidrogênio</text><text x="214" y="98" font-size="11" font-weight="800" fill="#111" text-anchor="middle">mais pesado</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: fusão">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Fusão: a temperatura importa</h2>
+  <div class="sim-ep" data-fusao>
+   <canvas class="card cena" style="height:clamp(260px,54vh,420px)" data-fu-cena aria-label="Núcleos de hidrogênio se movendo numa caixa; a temperatura alta permite a fusão"></canvas>
+   <div>
+    <div class="ctrl"><label>Temperatura: <output data-fu-o-temp></output></label><input type="range" min="0" max="2" step="1" value="0" data-fu-temp></div>
+    <div class="btns"><button class="btn" data-fu-reset>↺ Recomeçar</button></div>
+    <p class="pista-leitura" data-fu-leitura></p>
+    <p class="hint">Simplificado: aqui 2 núcleos se juntam. No Sol, 4 núcleos de hidrogênio formam 1 de hélio, em várias etapas.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: fissão">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Fissão: partir núcleos pesados</h2>
+  <div class="cols">
+   <div>
+    <p>Na <mark>fissão</mark>, um nêutron atinge um núcleo pesado, como o urânio-235, que se parte em dois núcleos menores.</p>
+    <ul class="points">
+     <li class="frag">Cada fissão solta energia e <strong>2 ou 3 nêutrons</strong>.</li>
+     <li class="frag">Esses nêutrons podem partir outros núcleos: é a <strong>reação em cadeia</strong>.</li>
+     <li class="frag">No reator, <strong>barras de controle</strong> absorvem nêutrons e mantêm a reação estável.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="-14 0 284 120" role="img" aria-label="Fissão: um nêutron atinge o urânio-235, que se parte em dois núcleos menores, solta nêutrons e libera energia"><circle cx="14" cy="60" r="6" fill="#fff" stroke="#111" stroke-width="2"/><path d="M24.0 60.0L45.6 60.0" stroke="#555" stroke-width="3" fill="none"/><path d="M54.0 60.0L45.6 55.4L45.6 64.6z" fill="#555"/><circle cx="82" cy="60" r="24" fill="#2d5bff" stroke="#111" stroke-width="2.5"/><text x="82" y="63.96" font-size="11" font-weight="800" fill="#111" text-anchor="middle">U-235</text><path d="M110.0 60.0L128.8 60.0" stroke="#111" stroke-width="4" fill="none"/><path d="M140.0 60.0L128.8 53.8L128.8 66.2z" fill="#111"/><circle cx="172" cy="30" r="15" fill="#7ccf6a" stroke="#111" stroke-width="2.5"/><circle cx="172" cy="92" r="15" fill="#c9b8ff" stroke="#111" stroke-width="2.5"/><path d="M178 48l3.25 7.8l7.8 0.65l-6.5 4.55l2.6 8.450000000000001l-7.15-5.2l-7.15 5.2l2.6-8.450000000000001l-6.5-4.55l7.8-0.65z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="240" cy="28" r="6" fill="#fff" stroke="#111" stroke-width="2"/><path d="M218.0 37.6L224.7 34.3" stroke="#555" stroke-width="2.5" fill="none"/><path d="M231.0 31.2L223.0 30.8L226.4 37.7z" fill="#555"/><circle cx="246" cy="62" r="6" fill="#fff" stroke="#111" stroke-width="2"/><path d="M224.0 61.4L230.0 61.6" stroke="#555" stroke-width="2.5" fill="none"/><path d="M237.0 61.8L230.1 57.7L229.9 65.4z" fill="#555"/><circle cx="240" cy="96" r="6" fill="#fff" stroke="#111" stroke-width="2"/><path d="M218.0 85.2L224.9 89.0" stroke="#555" stroke-width="2.5" fill="none"/><path d="M231.0 92.4L226.7 85.6L223.0 92.4z" fill="#555"/><text x="14" y="84" font-size="11" font-weight="800" fill="#111" text-anchor="middle">nêutron</text><text x="82" y="106" font-size="11" font-weight="800" fill="#111" text-anchor="middle">urânio</text><text x="244" y="116" font-size="11" font-weight="800" fill="#111" text-anchor="middle">nêutrons</text></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: fissão">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Fissão e reação em cadeia</h2>
+  <div class="sim-ep" data-fissao>
+   <canvas class="card cena" style="height:clamp(260px,54vh,420px)" data-fi-cena aria-label="Núcleos de urânio-235, nêutrons e barras de controle: reação em cadeia"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-fi-tiro>Lançar um nêutron</button><button class="btn" data-fi-reset>↺ Recomeçar</button></div>
+    <div class="ctrl"><label>Barras de controle: <output data-fi-o-barras></output></label><input type="range" min="0" max="100" step="10" value="0" data-fi-barras></div>
+    <p class="pista-leitura" data-fi-leitura></p>
+    <p class="hint">Teste sem barras e depois com as barras inseridas. No reator, as barras deixam a reação estável: nem cresce, nem apaga.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: usinas de Angra">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Usinas nucleares de Angra dos Reis (RJ)</h2>
+  <div class="cols">
+   <div>
+    <p>A fissão aquece água, o vapor gira uma <mark>turbina</mark> e a turbina gira um gerador: como numa termelétrica, mas sem queimar combustível.</p>
+    <ul class="points">
+     <li class="frag">Angra 1: cerca de 640 MW. Angra 2: cerca de 1 350 MW. Angra 3: obras paralisadas.</li>
+     <li class="frag">Em 2025, a energia nuclear gerou cerca de <strong>2%</strong> da eletricidade do Brasil.</li>
+     <li class="frag"><strong>A favor</strong>: não emite gás carbônico ao funcionar e gera dia e noite.</li>
+     <li class="frag"><strong>Contra</strong>: lixo radioativo que dura milhares de anos, risco de acidente e custo alto.</li>
+    </ul>
+   </div>
+   <div>
+    <svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Usina nuclear à beira-mar: prédio do reator em forma de cúpula, prédio da turbina e linhas de transmissão"><rect x="2" y="2" width="296" height="186" rx="18" fill="#dfefff" stroke="#111" stroke-width="4"/><path d="M2 70q40-30 80-10t90-6t126 4V130H2z" fill="#7ccf6a" stroke="#111" stroke-width="3"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#2d5bff" stroke="#111" stroke-width="3.5"/><path d="M2 130H298V150H2z" fill="#bbb" stroke="#111" stroke-width="3"/><path d="M40 130v-40a34 34 0 0 1 68 0v40z" fill="#f4f4f4" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="74" y="120" font-size="12" font-weight="800" fill="#111" text-anchor="middle">reator</text><path d="M118 130v-38h70v38z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><text x="153" y="120" font-size="12" font-weight="800" fill="#111" text-anchor="middle">turbina</text><path d="M196 130v-26h30v26z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M240 130l10-60l10 60M244 100h12M236 82h28" fill="none" stroke="#111" stroke-width="3"/><path d="M264 82q16 6 34 4" fill="none" stroke="#111" stroke-width="2"/><g transform="translate(276 60) rotate(20) scale(0.8)"><path d="M0 0 C14 -30 40 -30 46 -46 C40 -10 26 4 0 0z" fill="#7ccf6a" stroke="#111" stroke-width="3"/><path d="M0 0 L34 -32" stroke="#111" stroke-width="2.5"/></g></svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: E = mc²">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Quanta energia há em 1 grama?</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Se 1 g de massa virasse totalmente energia, quanto tempo Angra 2 (1 350 MW) levaria para gerar essa energia?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Massa:</strong> \(m = 1\ \text{g} = 1\times10^{-3}\ \text{kg}\)</div></li>
+    <li class="frag card"><div><strong>Energia:</strong> \(E = mc^2 = 10^{-3}\times(3\times10^8)^2 = 9\times10^{13}\ \text{J}\)</div></li>
+    <li class="frag card"><div><strong>Tempo:</strong> \(t = E/P = 9\times10^{13}/1{,}35\times10^9 \approx 6{,}7\times10^4\ \text{s}\)</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> cerca de <strong>18 horas</strong> de usina a plena potência, a partir de 1 grama.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Fusão e fissão são a mesma coisa.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Fusão <strong>junta</strong> núcleos leves (Sol); fissão <strong>parte</strong> núcleos pesados (usinas).</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Uma usina nuclear pode explodir como uma bomba atômica.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O combustível do reator tem pouco urânio-235 e não explode como uma bomba. O risco real é vazamento de material radioativo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Qual processo?</h2>
+  <p>Nas usinas de Angra dos Reis, a energia vem de:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> fusão de hidrogênio.</button>
+    <button class="opt" data-correct><b>B</b> fissão do urânio.</button>
+    <button class="opt"><b>C</b> queima de carvão.</button>
+    <button class="opt"><b>D</b> energia solar.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Angra usa a fissão do urânio-235 para aquecer água e gerar vapor.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>E = mc²</h3><p>Nas reações nucleares, um pouco de massa vira muita energia.</p></div>
+   <div class="card"><h3>Fusão</h3><p>Núcleos leves se juntam; precisa de milhões de graus. Sol e estrelas; ainda não gera eletricidade.</p></div>
+   <div class="card"><h3>Fissão</h3><p>Nêutron parte o urânio; reação em cadeia controlada por barras. Usinas de Angra.</p></div>
+   <div class="card"><h3>Debate</h3><p>Sem CO₂ ao funcionar, mas com lixo radioativo e riscos.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Fusão e fissão nuclear</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=52"></script>
+<script src="../../assets/js/sims/nucleo.js?v=52"></script>
+</body>
+</html>
