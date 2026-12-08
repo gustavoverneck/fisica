@@ -121,9 +121,11 @@ def fluxo(d, cor=AZ, lw=4, rev=False):
     return f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="{lw}" stroke-linecap="round" class="{"an-flui-r" if rev else "an-flui"}"/>'
 
 
-def no_caminho(d, peca, dur=4, atraso=0):
-    """Peça que percorre o caminho d em loop (SMIL animateMotion). A peça deve estar centrada em (0, 0)."""
-    return f'<g>{peca}<animateMotion dur="{dur}s" begin="{-atraso}s" repeatCount="indefinite" path="{d}"/></g>'
+def no_caminho(d, peca, dur=4, atraso=0, gira=False):
+    """Peça que percorre o caminho d em loop (SMIL animateMotion). A peça deve estar centrada em (0, 0).
+    gira=True: a peça vira junto com o caminho (eixo x local = sentido do movimento)."""
+    r = ' rotate="auto"' if gira else ''
+    return f'<g>{peca}<animateMotion dur="{dur}s" begin="{-atraso}s" repeatCount="indefinite" path="{d}"{r}/></g>'
 
 
 def eletron(r=6):

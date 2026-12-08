@@ -529,7 +529,9 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .illus .an-vaivem{animation:an-vaivem 2.6s ease-in-out infinite alternate}
 .illus .an-sobe{animation:an-sobe 2.4s ease-in-out infinite alternate}
 .illus .an-balanca{transform-box:fill-box;transform-origin:top center;animation:an-balanca 2.4s ease-in-out infinite alternate}
+.illus .an-vira{transform-box:fill-box;transform-origin:center;animation:an-vira 2.4s linear infinite}
 .illus .an-d1{animation-delay:-.6s}.illus .an-d2{animation-delay:-1.2s}.illus .an-d3{animation-delay:-1.8s}
+@keyframes an-vira{0%{transform:scaleX(1)}25%{transform:scaleX(.08)}50%{transform:scaleX(-1)}75%{transform:scaleX(-.08)}100%{transform:scaleX(1)}}
 @keyframes an-gira{to{transform:rotate(360deg)}}
 @keyframes an-pulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
 @keyframes an-pisca{0%,100%{opacity:1}50%{opacity:.25}}
