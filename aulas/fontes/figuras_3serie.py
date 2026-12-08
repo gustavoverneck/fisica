@@ -230,3 +230,11 @@ FIG['cano_ima'] = svg('0 0 300 190', 'Ímã caindo devagar dentro de um cano de 
     + seta(205, 70, 205, 92, VD, 3) + txt(232, 84, 'devagar', tam=12)
     + forma('M70 40h20v24H70z', VM) + txt(80, 57, 'N', '#fff', 12, anc='middle') + seta(80, 70, 80, 150, VM, 3) + txt(80, 172, 'rápido (fora)', tam=12, anc='middle')
     + txt(170, 185, 'cano de alumínio', tam=11, anc='middle'))
+
+FIG['usina_casa'] = svg('0 0 320 170', 'Caminho da energia: usina, transformador elevador, linha de alta tensão, transformador do poste e casa',
+    '<rect x="2" y="2" width="316" height="166" rx="18" fill="#e9fbe9" stroke="#111" stroke-width="4"/>'
+    + forma('M14 120h50v-40h-50z', '#ddd') + forma('M22 80l10-20 10 20z', AZ) + txt(39, 138, 'usina', tam=11, anc='middle')
+    + forma('M74 100h22v20H74z', AM) + txt(85, 138, '↑ tensão', tam=10, anc='middle')
+    + forma('M128 120l12-80 12 80z', '#999') + forma('M218 120l12-80 12 80z', '#999') + '<path d="M96 100L140 48L230 48L262 92" fill="none" stroke="#111" stroke-width="2.5"/>'
+    + txt(185, 40, 'alta tensão', tam=11, anc='middle') + forma('M254 92h16v14h-16z', AM) + txt(262, 138, '↓ tensão', tam=10, anc='middle')
+    + forma('M276 120v-24l16-14 16 14v24z', VM) + '<path d="M270 100h6" stroke="#111" stroke-width="2"/>' + txt(292, 155, 'casa', tam=11, anc='middle'))

@@ -318,6 +318,9 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/inducao-lei-lenz-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/inducao-lei-lenz-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/inducao-lei-lenz-quadro.pdf" } ] },
-     { titulo: "Geradores, transformadores e corrente alternada", ref: "Vol. 3, caps. 15 e 16" } ]}
+     { titulo: "Geradores, transformadores e corrente alternada", ref: "Vol. 3, caps. 15 e 16", aula: "aulas/3-serie/geradores-transformadores-ca.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/geradores-transformadores-ca-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/geradores-transformadores-ca-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/geradores-transformadores-ca-quadro.pdf" } ] } ]}
  ]}
 ];

@@ -108,3 +108,10 @@
 - Contas (rodadas): 3,0 × 10⁻⁴ Wb; 0,60 V; 6,0 V.
 - Simulação: fluxo no eixo modelado como o de um dipolo; galvanômetro em escala relativa.
 - Duração: 1 período (cerca de 52 min).
+
+## Geradores, transformadores e corrente alternada
+
+- Rede brasileira em 60 Hz e tomadas de 127 V ou 220 V conforme a cidade (padrão nacional, ANEEL/PRODIST). Escrito de forma geral, sem citar a tensão de cada cidade.
+- Exemplo de transmissão a 500 kV: nível comum nas linhas do sistema interligado nacional; mantido como exemplo numérico.
+- Contas (rodadas): 60 voltas; 0,11 A; 10 000 A e 200 A; perda 2 500 vezes menor; 55 V.
+- Duração: 1 período (cerca de 48 min). Fecha a unidade de Magnetismo.
