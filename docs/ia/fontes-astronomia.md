@@ -31,3 +31,12 @@
 - Terra ≈ 29,8 km/s; Netuno ≈ 5,4 km/s, a cerca de 30 UA (NASA Planetary Fact Sheet, já usado em fontes-gravitacao.md). Estimativa 30/√30 ≈ 5,5 km/s.
 - Curvas da simulação: modelo ilustrativo (disco exponencial + halo), calibrado para cerca de 200 km/s, como a Via Láctea; não são dados reais.
 - Duração: 1 período (cerca de 49 min).
+
+## Modelos cosmológicos
+
+- Lemaître (1927) e Hubble (1929); recomendação da IAU de chamar a lei de Hubble-Lemaître: comunicado iau1812 (29/10/2018).
+- Estado estacionário: Bondi, Gold e Hoyle, 1948; o termo "big bang" criado por Hoyle num programa de rádio em 1949: Britannica ("The steady state challenge"); AMNH Cosmic Horizons.
+- Radiação cósmica de fundo: Penzias e Wilson (medidas de 1964, publicação em 1965), 2,7 K, Nobel de 1978; decidiu contra o Estado estacionário: Nokia Bell Labs (página do Nobel de 1978), AMNH.
+- Einstein 1917 (modelo estático com constante cosmológica) e Friedmann 1922: fatos históricos clássicos (citados no material do Nobel de 2011, nobelprize.org).
+- H₀ ≈ 70 km/s/Mpc (valor arredondado; medições atuais ficam entre cerca de 67 e 73); 1 Mpc ≈ 3,26 milhões de anos-luz → ≈ 21 km/s por milhão de anos-luz; 1/H₀ ≈ 14,0 bilhões de anos (calculado). Idade de 13,8 bilhões de anos (Planck/NASA).
+- Duração: 1 período (cerca de 52 min). A 1ª série já trata do balão e da linha do tempo do Big Bang; aqui o foco é a história dos modelos e as evidências.

@@ -470,3 +470,29 @@ FIG['lente'] = svg('-30 0 330 150', 'Lente gravitacional: a luz de uma galáxia 
     + '<path d="M34 72Q150 10 272 72M34 78Q150 140 272 78" fill="none" stroke="#ffd23f" stroke-width="3"/>'
     + '<circle cx="280" cy="75" r="10" fill="#2d5bff" stroke="#111" stroke-width="2.5"/>'
     + txt(20, 102, 'galáxia distante', tam=11, anc='middle') + txt(150, 124, 'massa (com matéria escura)', tam=11, anc='middle') + txt(280, 102, 'Terra', tam=11, anc='middle'))
+
+# ---------- Modelos cosmológicos ----------
+FIG['observatorio'] = svg('0 0 300 190', 'Observatório com telescópio apontado para o céu estrelado e uma pessoa ao lado',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/>'
+    + bolinhas([(30, 30, 1.6), (80, 50, 1.4), (140, 22, 1.8), (260, 30, 1.6), (230, 70, 1.4), (110, 80, 1.2)], '#fff')
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555"/>'
+    + forma('M170 150v-40a46 46 0 0 1 92 0v40z', '#f4f4f4') + forma('M206 66h20v40h-20z', '#1b1f3b')
+    + forma('M210 100l36-50l10 6l-36 50z', AZ)
+    + pessoa(110, 152, PELES[3], AM, VM, 'bone', braco_d=(34, -30), esc=.8))
+
+def _marco(x, ano, texto, cor, y=70, cima=True):
+    ty = y - 22 if cima else y + 30
+    linhas = texto.split('|')
+    t = ''.join(txt(x, ty + 15 * i - (15 * (len(linhas) - 1) if cima else 0), l, tam=13, anc='middle') for i, l in enumerate(linhas))
+    return (f'<circle cx="{x}" cy="{y}" r="8" fill="{cor}" stroke="#111" stroke-width="2.5"/>'
+            + txt(x, y + (18 if cima else -14), ano, PR, 12, anc='middle') + t)
+
+FIG['linha_cosmologia'] = svg('-10 0 700 160', 'Linha do tempo dos modelos cosmológicos de 1917 a 1998',
+    '<path d="M20 75H660" stroke="#111" stroke-width="4"/>'
+    + _marco(50, '1917', 'Einstein:|universo estático', '#c9b8ff', 75, True)
+    + _marco(135, '1922', 'Friedmann: equações|permitem expansão', '#9fd4ff', 75, False)
+    + _marco(220, '1927', 'Lemaître: expansão|e "átomo primordial"', AM, 75, True)
+    + _marco(305, '1929', 'Hubble: galáxias|se afastam', VM, 75, False)
+    + _marco(395, '1948', 'Estado estacionário|(Bondi, Gold, Hoyle)', '#ddd', 75, True)
+    + _marco(490, '1965', 'Radiação de fundo|confirma o Big Bang', VD, 75, False)
+    + _marco(590, '1998', 'Expansão|acelerando', '#2d3561', 75, True))

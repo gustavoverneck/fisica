@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/modelos_cosmologicos.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Retoma a origem do Universo (1ª série) com foco nos modelos e nas evidências:
+Einstein (1917, estático), Friedmann (1922) e Lemaître (1927, expansão), Hubble (1929); lei de Hubble-Lemaître v = H·d
+(H ≈ 70 km/s por megaparsec ≈ 21 km/s por milhão de anos-luz; 1/H ≈ 14 bilhões de anos); Big Bang × Estado estacionário (1948)
+e a radiação de fundo (descoberta publicada em 1965, 2,7 K); modelo atual (13,8 bilhões de anos, expansão acelerada).
+Erro central: Big Bang como explosão num ponto; não há centro.
+EM13CNT201FIS/ES, EM13CNT204FISb/ES, EM13CNT301FISc/ES (2ª série · 1º tri, Astronomia e Cosmologia).
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelos cosmológicos · Física 2ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=54">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 2ª série · Astronomia e Cosmologia</p>
+  <h1>Modelos<br>cosmológicos</h1>
+  <p class="lead">Como sabemos que o Universo se expande e que teve um começo.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT201FIS/ES · EM13CNT204FISb/ES · EM13CNT301FISc/ES</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>As galáxias se afastam de nós. Estamos no centro do Universo?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Observatório com telescópio apontado para o céu estrelado e uma pessoa ao lado"><rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><circle cx="30" cy="30" r="1.6" fill="#fff"/><circle cx="80" cy="50" r="1.4" fill="#fff"/><circle cx="140" cy="22" r="1.8" fill="#fff"/><circle cx="260" cy="30" r="1.6" fill="#fff"/><circle cx="230" cy="70" r="1.4" fill="#fff"/><circle cx="110" cy="80" r="1.2" fill="#fff"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555"/><path d="M170 150v-40a46 46 0 0 1 92 0v40z" fill="#f4f4f4" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M206 66h20v40h-20z" fill="#1b1f3b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M210 100l36-50l10 6l-36 50z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M105.2 115.19999999999999 L100.4 148.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M105.2 115.19999999999999 L100.4 148.8 l-6.4 0" fill="none" stroke="#ff4f3a" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.8 115.19999999999999 L119.6 148.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.8 115.19999999999999 L119.6 148.8 l6.4 0" fill="none" stroke="#ff4f3a" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M92.4 118.39999999999999 C89.2 89.6 98.8 75.19999999999999 110 75.19999999999999 C122.8 75.19999999999999 130.8 89.6 127.6 118.39999999999999Z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M97.2 83.19999999999999 Q82.0 97.6 76.4 107.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M97.2 83.19999999999999 Q82.0 97.6 76.4 107.19999999999999" fill="none" stroke="#8d5524" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M122.8 83.19999999999999 Q141.20000000000002 68.79999999999998 150.0 59.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M122.8 83.19999999999999 Q141.20000000000002 68.79999999999998 150.0 59.19999999999999" fill="none" stroke="#8d5524" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="63.999999999999986" r="9.600000000000001" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M100.4 61.999999999999986 q2 -11.520000000000001 9.600000000000001 -11.520000000000001 q9.600000000000001 0 9.600000000000001 10.560000000000002z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M115.76 59.679999999999986h11.520000000000001" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Sim: tudo foge de nós.</button>
+    <button class="opt" data-correct><b>B</b> Não: de qualquer galáxia se vê o mesmo.</button>
+    <button class="opt"><b>C</b> Não: o centro é o Sol.</button>
+    <button class="opt"><b>D</b> Sim: o Big Bang foi aqui.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Linha do tempo dos modelos cosmológicos">
+ <div class="inner">
+  <p class="kicker">História</p>
+  <h2>Modelos do Universo no século 20</h2>
+  <div style="width:min(100%,130vh);margin:0 auto"><svg class="illus" style="width:100%;max-width:none;max-height:none;height:auto" viewBox="-10 0 700 160" role="img" aria-label="Linha do tempo dos modelos cosmológicos de 1917 a 1998"><path d="M20 75H660" stroke="#111" stroke-width="4"/><circle cx="50" cy="75" r="8" fill="#c9b8ff" stroke="#111" stroke-width="2.5"/><text x="50" y="93" font-size="12" font-weight="800" fill="#111" text-anchor="middle">1917</text><text x="50" y="38" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Einstein:</text><text x="50" y="53" font-size="13" font-weight="800" fill="#111" text-anchor="middle">universo estático</text><circle cx="135" cy="75" r="8" fill="#9fd4ff" stroke="#111" stroke-width="2.5"/><text x="135" y="61" font-size="12" font-weight="800" fill="#111" text-anchor="middle">1922</text><text x="135" y="105" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Friedmann: equações</text><text x="135" y="120" font-size="13" font-weight="800" fill="#111" text-anchor="middle">permitem expansão</text><circle cx="220" cy="75" r="8" fill="#ffd23f" stroke="#111" stroke-width="2.5"/><text x="220" y="93" font-size="12" font-weight="800" fill="#111" text-anchor="middle">1927</text><text x="220" y="38" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Lemaître: expansão</text><text x="220" y="53" font-size="13" font-weight="800" fill="#111" text-anchor="middle">e "átomo primordial"</text><circle cx="305" cy="75" r="8" fill="#ff4f3a" stroke="#111" stroke-width="2.5"/><text x="305" y="61" font-size="12" font-weight="800" fill="#111" text-anchor="middle">1929</text><text x="305" y="105" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Hubble: galáxias</text><text x="305" y="120" font-size="13" font-weight="800" fill="#111" text-anchor="middle">se afastam</text><circle cx="395" cy="75" r="8" fill="#ddd" stroke="#111" stroke-width="2.5"/><text x="395" y="93" font-size="12" font-weight="800" fill="#111" text-anchor="middle">1948</text><text x="395" y="38" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Estado estacionário</text><text x="395" y="53" font-size="13" font-weight="800" fill="#111" text-anchor="middle">(Bondi, Gold, Hoyle)</text><circle cx="490" cy="75" r="8" fill="#11a36a" stroke="#111" stroke-width="2.5"/><text x="490" y="61" font-size="12" font-weight="800" fill="#111" text-anchor="middle">1965</text><text x="490" y="105" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Radiação de fundo</text><text x="490" y="120" font-size="13" font-weight="800" fill="#111" text-anchor="middle">confirma o Big Bang</text><circle cx="590" cy="75" r="8" fill="#2d3561" stroke="#111" stroke-width="2.5"/><text x="590" y="93" font-size="12" font-weight="800" fill="#111" text-anchor="middle">1998</text><text x="590" y="38" font-size="13" font-weight="800" fill="#111" text-anchor="middle">Expansão</text><text x="590" y="53" font-size="13" font-weight="800" fill="#111" text-anchor="middle">acelerando</text></svg></div><p class="frag" style="margin-top:.6em">Um <strong>modelo cosmológico</strong> descreve o Universo inteiro: do que é feito, como muda e qual sua idade. Cada modelo é testado com observações.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: lei de Hubble-Lemaître">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>A lei de Hubble-Lemaître</h2>
+  <div class="cols">
+   <div>
+    <p>A luz das galáxias distantes chega "esticada" para o vermelho: elas estão se afastando. E quanto mais longe, mais rápido.</p>
+    <ul class="points">
+     <li class="frag">Lemaître previu (1927) e Hubble mediu (1929). Em 2018, a União Astronômica Internacional recomendou chamar de lei de Hubble-Lemaître.</li>
+     <li class="frag">Valor atual: cerca de 70 km/s por megaparsec, ou cerca de <strong>21 km/s a cada milhão de anos-luz</strong>.</li>
+     <li class="frag">Não é que as galáxias voem pelo espaço: o <mark>próprio espaço</mark> estica.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Lei de Hubble-Lemaître</p>
+     <div class="formula">\(v = H_0 \cdot d\)</div>
+     <dl class="legend"><div><dt>\(v\)</dt><dd>velocidade de afastamento</dd></div><div><dt>\(d\)</dt><dd>distância</dd></div><div><dt>\(H_0\)</dt><dd>constante de Hubble</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: expansão e ausência de centro">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>O espaço se expande</h2>
+  <div class="sim-ep" data-expansao>
+   <canvas class="card cena" style="height:clamp(260px,56vh,430px)" data-ex-cena aria-label="Galáxias num espaço que se estica, vistas a partir de uma galáxia escolhida"></canvas>
+   <div>
+    <p style="margin:0 0 .2em"><strong>Escolha a "nossa" galáxia:</strong></p>
+    <div class="btns"><button class="btn primary" data-ex-ref="0">A</button><button class="btn" data-ex-ref="1">B</button><button class="btn" data-ex-ref="2">C</button><button class="btn" data-ex-play>❚❚ Pausar</button></div>
+    <p class="pista-leitura" data-ex-leitura></p>
+    <canvas class="card graf" style="height:clamp(130px,26vh,200px)" data-ex-graf aria-label="Velocidade de afastamento pela distância: os pontos formam uma reta"></canvas>
+    <p class="hint">A grade é o próprio espaço esticando. As galáxias não voam pelo espaço: a distância entre elas cresce.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: lei de Hubble-Lemaître e idade">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Velocidade e idade do Universo</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Use \(H_0 \approx 21\) km/s a cada milhão de anos-luz.</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>Galáxia a 100 milhões de anos-luz:</strong> \(v = 21\times100 \approx 2\,100\) km/s</div></li>
+    <li class="frag card"><div><strong>Voltando o filme:</strong> se a velocidade fosse sempre a mesma, tudo estaria junto há \(t = d/v = 1/H_0\)</div></li>
+    <li class="frag card"><div><strong>Com \(H_0 = 70\) km/s/Mpc:</strong> \(t \approx 14\) bilhões de anos</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> muito perto da idade medida hoje: <strong>13,8 bilhões de anos</strong>.</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Comparação: Big Bang e Estado estacionário">
+ <div class="inner">
+  <p class="kicker">Duas ideias em disputa</p>
+  <h2>Big Bang × Estado estacionário</h2>
+  <table class="compare" style="font-size:.8em">
+ <thead><tr><th></th><th>Big Bang</th><th>Estado estacionário</th></tr></thead>
+ <tbody><tr><td>Quem defendia</td><td>Lemaître, Gamow e outros</td><td>Bondi, Gold e Hoyle (1948)</td></tr>
+ <tr><td>O Universo teve começo?</td><td>Sim: era quente e denso</td><td>Não: sempre existiu</td></tr>
+ <tr><td>Como lida com a expansão</td><td>Tudo se afasta e esfria</td><td>Matéria nova surge e mantém tudo igual</td></tr>
+ <tr><td>Previsão testável</td><td>Restou uma radiação fria em todas as direções</td><td>Não há essa radiação</td></tr>
+ <tr><td>Resultado</td><td colspan="2">Em 1965, a radiação de fundo (cerca de 2,7 K) foi detectada: vitória do Big Bang.</td></tr></tbody></table>
+ <p class="frag" style="font-size:.8em;margin-top:.5em">Curiosidade: o nome "Big Bang" foi dado por Hoyle, crítico da ideia, num programa de rádio em 1949.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: modelo atual">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O modelo aceito hoje</h2>
+  <div class="cols">
+   <div>
+    <p>O Universo começou muito quente e denso há cerca de <mark>13,8 bilhões de anos</mark> e vem se expandindo e esfriando desde então.</p>
+    <ul class="points">
+     <li class="frag">A radiação de fundo é a luz de quando o Universo ficou transparente, poucas centenas de milhares de anos após o início.</li>
+     <li class="frag">A expansão está <strong>acelerando</strong> (energia escura, 1998).</li>
+     <li class="frag">Se continuar assim, o Universo seguirá se expandindo e esfriando para sempre.</li>
+     <li class="frag">Ainda não sabemos o que aconteceu no instante inicial: é uma pergunta em aberto.</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>O Big Bang foi uma explosão num ponto, e as galáxias voam a partir dali.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Não foi uma explosão <strong>no</strong> espaço: foi a expansão <strong>do</strong> espaço, que acontece em todo lugar ao mesmo tempo.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Se tudo se afasta de nós, estamos no centro.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>De qualquer galáxia se vê a mesma coisa. Não há centro, assim como não há centro na superfície de um balão.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Pão de passas</h2>
+  <p>Um pão com passas cresce no forno e dobra de tamanho. Vista de uma passa, as outras passas…</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> ficam paradas.</button>
+    <button class="opt" data-correct><b>B</b> se afastam; as mais distantes se afastam mais rápido.</button>
+    <button class="opt"><b>C</b> se afastam todas com a mesma velocidade.</button>
+    <button class="opt"><b>D</b> se aproximam.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> Todas as distâncias dobram no mesmo tempo: quem estava mais longe percorre mais distância, logo é mais rápido. É a lei de Hubble-Lemaître.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>Não há centro</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> Como o espaço inteiro se expande, um observador em qualquer galáxia vê as outras se afastando, as mais distantes mais rápido.</p>
+    <p class="frag">A sensação de "estar no centro" aparece para todos; por isso ela não prova nada sobre um centro.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Observatório com telescópio apontado para o céu estrelado e uma pessoa ao lado"><rect x="2" y="2" width="296" height="186" rx="18" fill="#1b1f3b" stroke="#111" stroke-width="4"/><circle cx="30" cy="30" r="1.6" fill="#fff"/><circle cx="80" cy="50" r="1.4" fill="#fff"/><circle cx="140" cy="22" r="1.8" fill="#fff"/><circle cx="260" cy="30" r="1.6" fill="#fff"/><circle cx="230" cy="70" r="1.4" fill="#fff"/><circle cx="110" cy="80" r="1.2" fill="#fff"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555"/><path d="M170 150v-40a46 46 0 0 1 92 0v40z" fill="#f4f4f4" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M206 66h20v40h-20z" fill="#1b1f3b" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M210 100l36-50l10 6l-36 50z" fill="#2d5bff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M105.2 115.19999999999999 L100.4 148.8 l-6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M105.2 115.19999999999999 L100.4 148.8 l-6.4 0" fill="none" stroke="#ff4f3a" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.8 115.19999999999999 L119.6 148.8 l6.4 0" fill="none" stroke="#111" stroke-width="17.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M114.8 115.19999999999999 L119.6 148.8 l6.4 0" fill="none" stroke="#ff4f3a" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M92.4 118.39999999999999 C89.2 89.6 98.8 75.19999999999999 110 75.19999999999999 C122.8 75.19999999999999 130.8 89.6 127.6 118.39999999999999Z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M97.2 83.19999999999999 Q82.0 97.6 76.4 107.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M97.2 83.19999999999999 Q82.0 97.6 76.4 107.19999999999999" fill="none" stroke="#8d5524" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M122.8 83.19999999999999 Q141.20000000000002 68.79999999999998 150.0 59.19999999999999" fill="none" stroke="#111" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M122.8 83.19999999999999 Q141.20000000000002 68.79999999999998 150.0 59.19999999999999" fill="none" stroke="#8d5524" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="63.999999999999986" r="9.600000000000001" fill="#8d5524" stroke="#111" stroke-width="3.5"/><path d="M100.4 61.999999999999986 q2 -11.520000000000001 9.600000000000001 -11.520000000000001 q9.600000000000001 0 9.600000000000001 10.560000000000002z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M115.76 59.679999999999986h11.520000000000001" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Expansão</h3><p>O espaço estica; não há centro nem borda visível.</p></div>
+   <div class="card"><h3>Hubble-Lemaître</h3><p>v = H₀·d; voltar o filme dá cerca de 14 bilhões de anos.</p></div>
+   <div class="card"><h3>Evidência</h3><p>A radiação de fundo (1965) decidiu a favor do Big Bang.</p></div>
+   <div class="card"><h3>Hoje</h3><p>13,8 bilhões de anos e expansão acelerando.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 2ª série · Modelos cosmológicos</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=54"></script>
+<script src="../../assets/js/sims/expansao.js?v=54"></script>
+</body>
+</html>

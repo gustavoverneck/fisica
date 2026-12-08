@@ -174,7 +174,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/materia-energia-escura-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/materia-energia-escura-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/2-serie/materia-energia-escura-quadro.pdf" } ] },
-     { titulo: "Modelos cosmológicos" } ]},
+     { titulo: "Modelos cosmológicos", aula: "aulas/2-serie/modelos-cosmologicos.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/2-serie/modelos-cosmologicos-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/2-serie/modelos-cosmologicos-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/2-serie/modelos-cosmologicos-quadro.pdf" } ] } ]},
    { titulo: "Termologia e Termodinâmica", tri: "2º tri", topicos: [
      { titulo: "Temperatura e escalas termométricas", ref: "Vol. 2, caps. 1 e 2", aula: "aulas/2-serie/temperatura-escalas.html", materiais: [
        { titulo: "Lista de exercícios", url: "atividades/2-serie/temperatura-escalas-lista.pdf" },
