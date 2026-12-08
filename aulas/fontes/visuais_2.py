@@ -570,8 +570,4 @@ VIS['movimento-circular'] = {
     + no_caminho('M134 60A44 44 0 1 1 46 60A44 44 0 1 1 134 60', f'<circle r="7" fill="{VM}" stroke="#111" stroke-width="2"/>' + seta(8, 0, 36, 0, AZ, 3), 4, 0, True)
     + '<path d="M90 60L134 60" stroke="#111" stroke-width="2"/>' + txt(112, 54, 'R', tam=12, anc='middle')
     + txt(220, 50, 'v = 2πR/T', AZ, 13, anc='middle') + txt(220, 76, 'ω = 2π/T', tam=13, anc='middle')), 'm'),
- 'Força centrípeta': (svg('0 0 300 120', 'Bola girando presa a um fio: a tração aponta para o centro; a velocidade é tangente',
-    painel(2, 2, 296, 116) + '<circle cx="150" cy="60" r="44" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="150" cy="60" r="5" fill="#111"/>'
-    + no_caminho('M194 60A44 44 0 1 1 106 60A44 44 0 1 1 194 60', f'<path d="M0 0L0 44" stroke="#111" stroke-width="2"/><circle r="8" fill="{AM}" stroke="#111" stroke-width="2"/>' + seta(0, 8, 0, 30, VD, 3) + seta(8, 0, 36, 0, AZ, 3), 3, 0, True)
-    + txt(250, 50, 'verde: força', VD, 11, anc='middle') + txt(250, 66, '(para o centro)', VD, 11, anc='middle')), 'm'),
 }
