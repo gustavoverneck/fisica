@@ -115,3 +115,12 @@ FIG['baloes'] = svg('0 0 300 190', 'Dois balões esfregados no cabelo, pendurado
     + '<ellipse cx="98" cy="128" rx="26" ry="32" fill="#ff4f3a" stroke="#111" stroke-width="3"/><ellipse cx="202" cy="128" rx="26" ry="32" fill="#2d5bff" stroke="#111" stroke-width="3"/>'
     + txt(98, 134, '− −', '#fff', 16, anc='middle') + txt(202, 134, '− −', '#fff', 16, anc='middle')
     + seta(70, 128, 40, 128, VD, 4) + seta(230, 128, 260, 128, VD, 4))
+
+FIG['carro_raio'] = svg('0 0 300 190', 'Carro na estrada durante uma tempestade com raio; as pessoas dentro do carro ficam protegidas',
+    '<rect x="2" y="2" width="296" height="186" rx="18" fill="#2d3561" stroke="#111" stroke-width="4"/>'
+    + forma('M40 30q20-20 50-6q20-14 46 0q30-4 30 20H40z', '#999')
+    + forma('M120 46l-22 44h18l-16 40l40-54h-20l16-30z', AM)
+    + '<path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555" stroke="#111" stroke-width="3.5"/>'
+    + forma('M150 150v-24l20-24h70l20 24v24z', VM) + forma('M176 106h56l14 18h-84z', '#9fd4ff')
+    + '<circle cx="176" cy="152" r="12" fill="#111"/><circle cx="246" cy="152" r="12" fill="#111"/>'
+    + '<circle cx="200" cy="114" r="6" fill="#c68642" stroke="#111" stroke-width="2"/>')

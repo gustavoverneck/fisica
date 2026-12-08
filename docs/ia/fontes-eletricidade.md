@@ -21,3 +21,10 @@
 - Razão força elétrica/gravitacional no hidrogênio: calculada com e = 1,6 × 10⁻¹⁹ C, G = 6,67 × 10⁻¹¹, mp = 1,67 × 10⁻²⁷ kg, me = 9,11 × 10⁻³¹ kg → 2,3 × 10³⁹ ("cerca de 10³⁹").
 - Contas (rodadas): 0,60 N; 4,5 N; q = 1,0 × 10⁻⁵ C.
 - Duração: 1 período (cerca de 48 min).
+
+## Campo elétrico
+
+- Conteúdo clássico (E = F/q, carga puntiforme, linhas de campo, campo uniforme, blindagem eletrostática). Carro fechado como abrigo em tempestade: recomendação usual de segurança (lataria metálica conduz a descarga por fora), citada de forma geral.
+- Contas (rodadas): 9,0 × 10⁵ N/C; 1,8 × 10⁻³ N; 5,0 × 10⁵ N/C; 1,5 × 10⁻³ N.
+- Simulação campo.js: linhas integradas numericamente; placas representadas por fileiras de cargas.
+- Duração: 1 período (cerca de 48 min).

@@ -268,7 +268,10 @@ window.CONTEUDOS = [
        { titulo: "Lista de exercícios", url: "atividades/3-serie/lei-coulomb-lista.pdf" },
        { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/lei-coulomb-gabarito.pdf" },
        { titulo: "Conteúdo de quadro", url: "atividades/3-serie/lei-coulomb-quadro.pdf" } ] },
-     { titulo: "Campo elétrico", ref: "Vol. 3, cap. 2" } ]},
+     { titulo: "Campo elétrico", ref: "Vol. 3, cap. 2", aula: "aulas/3-serie/campo-eletrico.html", materiais: [
+       { titulo: "Lista de exercícios", url: "atividades/3-serie/campo-eletrico-lista.pdf" },
+       { titulo: "Gabarito com resolução (professor)", url: "atividades/3-serie/campo-eletrico-gabarito.pdf" },
+       { titulo: "Conteúdo de quadro", url: "atividades/3-serie/campo-eletrico-quadro.pdf" } ] } ]},
    { titulo: "Eletrodinâmica", tri: "2º tri", topicos: [
      { titulo: "Potencial elétrico e descargas atmosféricas", ref: "Vol. 3, cap. 3" },
      { titulo: "Corrente elétrica", ref: "Vol. 3, cap. 5" },

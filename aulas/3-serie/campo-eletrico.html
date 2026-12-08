@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--
+  Gerado por ferramentas/montar_aula.py a partir de aulas/fontes/campo_eletrico.py
+  (edite a fonte e monte de novo).
+  Cobertura: 1 período (cerca de 50 min). Campo como "mapa" da força por unidade de carga (E = F/q, N/C), campo de carga puntiforme
+(E = k|Q|/d²; afasta-se de +, aponta para −), linhas de campo (não são trajetórias; densidade = intensidade), campo uniforme entre
+placas, blindagem eletrostática (gaiola de Faraday: carro na tempestade). EM13CNT106, EM13CNT205FISd/ES, EM13CNT307 (3ª série · 1º tri).
+Pré-requisito: Lei de Coulomb.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campo elétrico · Física 3ª série</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/aula.css?v=67">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<main class="deck">
+
+<section class="slide s-cover" aria-label="Capa">
+ <div class="inner">
+  <p class="kicker">Física · 3ª série · Eletrostática</p>
+  <h1>Campo<br>elétrico</h1>
+  <p class="lead">O mapa da força elétrica em volta das cargas.</p>
+  <p class="meta">Prof. Gustavo · EEEFM Jesus Cristo Rei</p>
+  <p class="skills">Habilidades: EM13CNT106 · EM13CNT205FISd/ES · EM13CNT307</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Previsão">
+ <div class="inner">
+  <p class="kicker">Faça sua aposta</p>
+  <h2>Numa tempestade com raios, qual destes lugares é mais seguro?</h2>
+  <p><span style="display:block;max-width:220px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Carro na estrada durante uma tempestade com raio; as pessoas dentro do carro ficam protegidas"><rect x="2" y="2" width="296" height="186" rx="18" fill="#2d3561" stroke="#111" stroke-width="4"/><path d="M40 30q20-20 50-6q20-14 46 0q30-4 30 20H40z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M120 46l-22 44h18l-16 40l40-54h-20l16-30z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555" stroke="#111" stroke-width="3.5"/><path d="M150 150v-24l20-24h70l20 24v24z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M176 106h56l14 18h-84z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="176" cy="152" r="12" fill="#111"/><circle cx="246" cy="152" r="12" fill="#111"/><circle cx="200" cy="114" r="6" fill="#c68642" stroke="#111" stroke-width="2"/></svg></span></p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> Embaixo de uma árvore alta.</button>
+    <button class="opt" data-correct><b>B</b> Dentro de um carro fechado.</button>
+    <button class="opt"><b>C</b> Em pé, em campo aberto.</button>
+    <button class="opt"><b>D</b> Com guarda-chuva de metal.</button>
+   </div>
+  </div>
+  <p class="predict-note">Anote sua aposta. A resposta vem mais adiante.</p>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: campo elétrico">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>O que é campo elétrico</h2>
+  <div class="cols">
+   <div>
+    <p>Uma carga modifica o espaço em volta dela. Qualquer outra carga colocada ali sente uma força: dizemos que existe um <mark>campo elétrico</mark>.</p>
+    <ul class="points">
+     <li class="frag">O campo é a força por unidade de carga, medido com uma pequena carga de prova positiva.</li>
+     <li class="frag">Carga positiva no campo: força no <strong>mesmo sentido</strong> do campo. Negativa: sentido <strong>oposto</strong>.</li>
+     <li class="frag">Unidade: newton por coulomb (N/C).</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Definição</p>
+     <div class="formula">\(\vec{E} = \dfrac{\vec{F}}{q}\)</div>
+     <dl class="legend"><div><dt>\(q\)</dt><dd>carga de prova (C)</dd></div><div><dt>\(E\)</dt><dd>N/C</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: campo de carga puntiforme">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Campo de uma carga puntiforme</h2>
+  <div class="cols">
+   <div>
+    <p>Combinando com a lei de Coulomb:</p>
+    <ul class="points">
+     <li class="frag">\(E = k\,|Q|/d^2\): fica 4 vezes mais fraco quando a distância dobra.</li>
+     <li class="frag">Carga positiva: o campo aponta para <strong>fora</strong> (afastando-se dela).</li>
+     <li class="frag">Carga negativa: o campo aponta para <strong>dentro</strong> (para ela).</li>
+     <li class="frag">Com várias cargas, os campos se somam como vetores.</li>
+    </ul>
+   </div>
+   <div>
+    <div class="formula-card card">
+     <p class="label">Carga puntiforme</p>
+     <div class="formula">\(E = k\,\dfrac{|Q|}{d^2}\)</div>
+     <dl class="legend"><div><dt>\(k\)</dt><dd>\(9{,}0\times10^9\) N·m²/C²</dd></div></dl>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Simulação: linhas de campo">
+ <div class="inner">
+  <p class="kicker">Simulação</p>
+  <h2>Linhas de campo</h2>
+  <div class="sim-ep" data-campo>
+   <canvas class="card cena" style="height:clamp(250px,54vh,420px);touch-action:none" data-cp-cena aria-label="Linhas de campo elétrico de cargas e uma carga de prova com o vetor campo"></canvas>
+   <div>
+    <div class="btns"><button class="btn primary" data-cp-conf="pos">Carga +</button><button class="btn" data-cp-conf="neg">Carga −</button><button class="btn" data-cp-conf="dipolo">+ e −</button><button class="btn" data-cp-conf="duas">+ e +</button><button class="btn" data-cp-conf="placas">Placas</button></div>
+    <p class="pista-leitura" data-cp-leitura></p>
+    <p class="hint">Cargas de 2 µC; o quadro tem 1 m de largura. As linhas mostram a direção do campo, não o caminho de uma partícula.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Exemplo resolvido: campo e força">
+ <div class="inner">
+  <p class="kicker">Exemplo resolvido</p>
+  <h2>Campo e força</h2>
+  <div class="cols">
+   <div class="problem card">
+    <p>Uma carga \(Q = 4\ \mu\text{C}\) está fixa. (a) Qual o campo a 20 cm dela? (b) Qual a força numa carga de \(-2\) nC colocada ali?</p>
+    <p class="hint">Avance para revelar cada passo.</p>
+   </div>
+   <ol class="steps">
+    <li class="frag card"><div><strong>(a)</strong> \(E = 9\times10^9\cdot\dfrac{4\times10^{-6}}{0{,}20^2} = 9{,}0\times10^5\) N/C, para fora de Q</div></li>
+    <li class="frag card"><div><strong>(b)</strong> \(F = |q|\,E = 2\times10^{-9}\cdot9{,}0\times10^5 = 1{,}8\times10^{-3}\) N</div></li>
+    <li class="frag card"><div><strong>Sentido:</strong> a carga é negativa: força <strong>para Q</strong> (oposta ao campo)</div></li>
+    <li class="frag card final"><div><strong>Leitura:</strong> o campo existe com ou sem a carga de prova; ela só o \"revela\".</div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Conceito: linhas de campo">
+ <div class="inner">
+  <p class="kicker">Conceito</p>
+  <h2>Linhas de campo e campo uniforme</h2>
+  <div class="cols">
+   <div>
+    <p>Linhas de campo são um desenho do campo:</p>
+    <ul class="points">
+     <li class="frag">Saem das cargas positivas e chegam às negativas.</li>
+     <li class="frag">Em cada ponto, a linha é tangente ao campo; onde elas estão <strong>mais juntas</strong>, o campo é mais forte.</li>
+     <li class="frag">Entre duas placas paralelas com cargas opostas, as linhas são paralelas: campo <strong>uniforme</strong> (mesmo valor e direção).</li>
+     <li class="frag">Dentro de um condutor em equilíbrio, o campo é zero: é a <strong>blindagem eletrostática</strong> (gaiola de Faraday).</li>
+    </ul>
+   </div>
+   <div>
+    
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Erros comuns">
+ <div class="inner">
+  <p class="kicker">Cuidado</p>
+  <h2>Muita gente pensa que…</h2>
+  <div class="myth pair">
+   <div class="card wrong"><span class="tagline">Muita gente pensa</span><p>Linhas de campo são os caminhos que as cargas percorrem.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>Elas mostram a direção da força em cada ponto. Uma carga que se move pode sair da linha.</p></div>
+  </div>
+  <div class="myth pair">
+   <div class="card wrong frag"><span class="tagline">Muita gente pensa</span><p>Sem carga de prova, não há campo.</p></div>
+   <div class="card right frag"><span class="tagline">Na verdade</span><p>O campo existe em volta da carga; a carga de prova só serve para medi-lo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Pergunta para a turma">
+ <div class="inner">
+  <p class="kicker">Pergunta para a turma</p>
+  <h2>Sentido da força</h2>
+  <p>Num ponto, o campo elétrico aponta para a direita. Um elétron colocado ali sente força:</p>
+  <div class="quiz">
+   <div class="opts" role="group" aria-label="Alternativas">
+    <button class="opt"><b>A</b> para a direita.</button>
+    <button class="opt" data-correct><b>B</b> para a esquerda.</button>
+    <button class="opt"><b>C</b> para cima.</button>
+    <button class="opt"><b>D</b> nenhuma.</button>
+   </div>
+   <button class="btn primary reveal">Revelar resposta</button>
+   <div class="answer card frag"><strong>Resposta: B.</strong> O elétron é negativo: a força tem sentido oposto ao do campo.</div>
+  </div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Voltando à aposta">
+ <div class="inner">
+  <p class="kicker">Voltando à aposta</p>
+  <h2>O carro é uma gaiola de Faraday</h2>
+  <div class="cols"><div>
+    <p><strong>Resposta: B.</strong> A lataria metálica é condutora: as cargas se distribuem por fora, e o campo elétrico dentro fica praticamente nulo. A descarga passa pela carroceria até o chão.</p>
+    <p class="frag">O mesmo efeito explica por que o celular perde sinal dentro de elevadores metálicos.</p>
+   </div><div style="max-width:240px"><svg class="illus" viewBox="0 0 300 190" role="img" aria-label="Carro na estrada durante uma tempestade com raio; as pessoas dentro do carro ficam protegidas"><rect x="2" y="2" width="296" height="186" rx="18" fill="#2d3561" stroke="#111" stroke-width="4"/><path d="M40 30q20-20 50-6q20-14 46 0q30-4 30 20H40z" fill="#999" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M120 46l-22 44h18l-16 40l40-54h-20l16-30z" fill="#ffd23f" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M2 150H298V174a14 14 0 0 1-14 14H16a14 14 0 0 1-14-14z" fill="#555" stroke="#111" stroke-width="3.5"/><path d="M150 150v-24l20-24h70l20 24v24z" fill="#ff4f3a" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><path d="M176 106h56l14 18h-84z" fill="#9fd4ff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/><circle cx="176" cy="152" r="12" fill="#111"/><circle cx="246" cy="152" r="12" fill="#111"/><circle cx="200" cy="114" r="6" fill="#c68642" stroke="#111" stroke-width="2"/></svg></div></div>
+ </div>
+</section>
+
+<section class="slide" aria-label="Síntese">
+ <div class="inner">
+  <p class="kicker">Para o caderno</p>
+  <h2>O que levar desta aula</h2>
+  <div class="summary">
+   <div class="card"><h3>Campo</h3><p>E = F/q: força por unidade de carga (N/C).</p></div>
+   <div class="card"><h3>Puntiforme</h3><p>E = k|Q|/d²; sai do + e entra no −.</p></div>
+   <div class="card"><h3>Linhas</h3><p>Mais juntas, campo mais forte; não são trajetórias.</p></div>
+   <div class="card"><h3>Blindagem</h3><p>Campo nulo dentro de condutores: gaiola de Faraday.</p></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<nav class="ui" aria-label="Navegação">
+ <span class="tag">Física · 3ª série · Campo elétrico</span>
+ <a class="btn" href="../../index.html" aria-label="Página inicial" title="Página inicial">⌂</a>
+ <button class="btn" id="b-prev" aria-label="Anterior">◀</button>
+ <span class="count" id="count"></span>
+ <button class="btn" id="b-next" aria-label="Próximo">▶</button>
+ <button class="btn" id="b-full" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+</nav>
+
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/aula.js?v=67"></script>
+<script src="../../assets/js/sims/campo.js?v=67"></script>
+</body>
+</html>
