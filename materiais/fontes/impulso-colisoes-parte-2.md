@@ -1,26 +1,38 @@
-# Conteúdo de quadro · Quantidade de movimento e colisões · Parte 2
+# Conteúdo de quadro · Quadro 1 · Conservação e colisões
 
-## QUANTIDADE DE MOVIMENTO E COLISÕES (PARTE 2)
+## Sistema isolado
 
-**Sistema isolado:** $\vec Q_{antes} = \vec Q_{depois}$
+Se as forças externas são desprezíveis (ou se anulam), a quantidade de movimento total **se conserva**:
 
-$m_A v_A + m_B v_B = m_A v_A' + m_B v_B'$  (sinais: sentido escolhido positivo)
+$$\vec Q_{antes} = \vec Q_{depois}$$
 
-## COLISÕES
+$$m_A\,v_A + m_B\,v_B = m_A\,v_A' + m_B\,v_B'$$
 
-| Tipo | Q | Ec |
+- Escolha um sentido positivo; velocidades no sentido contrário entram **negativas**.
+- As forças entre os corpos são internas (ação e reação): não mudam o total.
+
+
+<svg viewBox="0 0 330 80" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="50" cy="30" r="12" stroke="#111" stroke-width="2" fill="none"/><text x="50" y="34" text-anchor="middle" font-size="10" font-weight="normal">A</text><path d="M64 30L100 30" stroke="#111" stroke-width="2"/><path d="M100 30L93.6 32.7L93.6 27.3z" fill="#111"/><circle cx="150" cy="30" r="12" stroke="#111" stroke-width="2" fill="none"/><text x="150" y="34" text-anchor="middle" font-size="10" font-weight="normal">B</text><text x="100" y="60" text-anchor="middle" font-size="10" font-weight="normal">antes: B parado</text><circle cx="220" cy="30" r="12" stroke="#111" stroke-width="2" fill="none"/><text x="220" y="34" text-anchor="middle" font-size="10" font-weight="normal">A</text><circle cx="244" cy="30" r="12" stroke="#111" stroke-width="2" fill="none"/><text x="244" y="34" text-anchor="middle" font-size="10" font-weight="normal">B</text><path d="M258 30L290 30" stroke="#111" stroke-width="2"/><path d="M290 30L283.6 32.7L283.6 27.3z" fill="#111"/><text x="255" y="60" text-anchor="middle" font-size="10" font-weight="normal">grudam: v menor</text><path d="M185 10L185 70" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/></svg>
+
+
+## Tipos de colisão
+
+| Tipo | Q total | Ec total |
 |---|---|---|
 | Elástica | conserva | conserva |
 | Inelástica | conserva | diminui |
 | Perfeitamente inelástica (grudam) | conserva | maior perda |
 
-## RECUO
+- Na perfeitamente inelástica: $m_A v_A + m_B v_B = (m_A + m_B)\,v'$.
+- A energia "perdida" vira deformação, calor e som.
 
-Começam parados: $Q = 0$ → saem em sentidos opostos ($m_A v_A = - m_B v_B$).
+## Recuo (explosão)
 
-## EXEMPLO
+Começam juntos e parados: $Q = 0$ antes, então depois $m_A v_A' = -\,m_B v_B'$: saem em **sentidos opostos**. Ex.: arma que recua, patinadores que se empurram.
 
-Caminhão 4 000 kg a 10 m/s + carro parado 1 000 kg, grudam: $v = 8{,}0$ m/s; Ec: 200 kJ → 160 kJ.
+**Exemplo.** Caminhão de 4 000 kg a 10 m/s bate num carro parado de 1 000 kg e eles grudam: $40\,000 = 5\,000\,v' \Rightarrow v' = 8{,}0$ m/s. Energia cinética: 200 kJ antes, 160 kJ depois (40 kJ viraram deformação e calor).
+
+**Atenção:** Q sempre se conserva em colisões de sistema isolado; Ec **nem sempre** · cuidado com o sinal das velocidades.
 
 
 ---

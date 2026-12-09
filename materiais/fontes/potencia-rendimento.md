@@ -1,24 +1,35 @@
-# Conteúdo de quadro · Potência e rendimento
+# Conteúdo de quadro · Quadro 1 · Potência e rendimento
 
-## POTÊNCIA E RENDIMENTO
+## Potência
 
-## POTÊNCIA
+Quanto de energia é transferida (ou quanto trabalho é feito) **por segundo**:
 
-$P = \dfrac{W}{\Delta t} = \dfrac{E}{\Delta t}$   (watt: $1\ \text{W} = 1\ \text{J/s}$; $1\ \text{kW} = 1\,000\ \text{W}$)
+$$P = \frac{W}{\Delta t} = \frac{E}{\Delta t}$$
 
-Mesmo trabalho em menos tempo → mais potência.
+- Unidade: **watt** (W): $1\ \text{W} = 1\ \text{J/s}$; $1\ \text{kW} = 1\,000$ W.
+- Mesmo trabalho em **menos tempo** → **mais potência**.
 
-## RENDIMENTO
+## Energia elétrica e kWh
 
-$P_{total} = P_{útil} + P_{dissipada}$
+$$E = P\,\Delta t$$
 
-$\eta = \dfrac{P_{útil}}{P_{total}}$  (sempre **menor que 100%**)
+- Na conta de luz, a energia vem em **quilowatt-hora**: $1\ \text{kWh} = 1\,000\ \text{W} \cdot 3\,600\ \text{s} = 3{,}6 \times 10^6$ J.
+- **Exemplo.** Chuveiro de 5 500 W ligado 15 min por dia: $5{,}5\ \text{kW} \cdot 0{,}25\ \text{h} \approx 1{,}4$ kWh por dia.
 
-Dissipação: atrito, aquecimento, ruído.
+## Rendimento
 
-## EXEMPLO
+Nenhuma máquina aproveita tudo o que recebe:
 
-Elevador de 800 kg sobe 15 m em 20 s: $P_{útil} = 6\,000$ W. Motor consome 8 000 W: $\eta = 75\%$; dissipa 2 000 W.
+$$P_{total} = P_{útil} + P_{dissipada} \qquad \eta = \frac{P_{útil}}{P_{total}}$$
+
+- $\eta$ (eta) sem unidade, em geral em %: **sempre menor que 100%**.
+- A parte dissipada vira calor, ruído, vibração (atrito, resistência elétrica).
+
+## Exemplo
+
+Elevador de 800 kg sobe 15 m em 20 s: $P_{útil} = \dfrac{800 \cdot 10 \cdot 15}{20} = 6\,000$ W. O motor consome 8 000 W: $\eta = 6\,000/8\,000 = 75\%$; dissipa 2 000 W.
+
+**Atenção:** kW é potência; kWh é **energia** · rendimento maior que 100% é impossível (criaria energia do nada).
 
 
 ---

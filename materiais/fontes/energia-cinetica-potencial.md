@@ -1,41 +1,70 @@
-# Conteúdo de quadro · Bloco 1 · Energia cinética
+# Conteúdo de quadro · Quadro 1 · Energia cinética (período 1)
 
-## ENERGIA CINÉTICA
+## Energia
 
-Energia do movimento:  $E_c = \dfrac{m \cdot v^2}{2}$  (J; $v$ em m/s)
+**Energia:** capacidade de realizar trabalho, de provocar mudanças. Unidade: joule (J). Ela **se transforma**, mas não some.
 
-Dobrar a velocidade → energia **4 vezes** maior.
+## Energia cinética
 
-## TEOREMA DA ENERGIA CINÉTICA
+Energia associada ao **movimento**:
 
-$W_{total} = \Delta E_c = E_{c,final} - E_{c,inicial}$
+$$E_c = \frac{m\,v^2}{2}$$
 
-## EXEMPLO
-
-Carro de 1 000 kg a 20 m/s: $E_c = 200\,000$ J. Freando com 8 000 N: $d = 200\,000 / 8\,000 = 25$ m.
-
-A 40 m/s: $E_c$ ×4 → $d = 100$ m.
+- $m$: massa (kg); $v$: velocidade (m/s); $E_c$ em J.
 
 
-# Conteúdo de quadro · Bloco 2 · Energias potenciais
+<svg viewBox="0 0 330 85" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 70L150 70" stroke="#111" stroke-width="2"/><path d="M150 70L143.6 72.7L143.6 67.3z" fill="#111"/><path d="M30 70L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="150" y="84" text-anchor="end" font-size="12" font-weight="normal">v</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">Ec</text><path d="M30 70Q90 68 150 15" stroke="#111" stroke-width="2.5" fill="none"/><text x="95" y="82" text-anchor="middle" font-size="9" font-weight="normal">parábola: v dobra, Ec × 4</text><path d="M190 70L320 70" stroke="#111" stroke-width="2"/><path d="M220 20h30v15h-30z" stroke="#111" stroke-width="2" fill="none"/><path d="M205 35L265 35" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><path d="M285 70L285 35" stroke="#111" stroke-width="1.5"/><path d="M285 35L287.7 41.4L282.3 41.4z" fill="#111"/><text x="290" y="55" text-anchor="start" font-size="11" font-weight="normal">h</text><text x="235" y="15" text-anchor="middle" font-size="10" font-weight="normal">m</text></svg>
 
-## ENERGIA POTENCIAL GRAVITACIONAL
 
-$E_{pg} = m \cdot g \cdot h$  ($h$ a partir de um nível de referência)
+- Dobrar a massa → $E_c$ dobra. Dobrar a **velocidade** → $E_c$ fica **4 vezes** maior.
+- Corpo parado: $E_c = 0$.
 
-Só as **diferenças** de $E_{pg}$ têm significado físico.
+## Teorema da energia cinética
 
-## ENERGIA POTENCIAL ELÁSTICA
+$$W_{total} = \Delta E_c = E_{c,final} - E_{c,inicial}$$
 
-$E_{pel} = \dfrac{k \cdot x^2}{2}$  (área do gráfico $F \times x$)
+- O trabalho de **todas** as forças é igual à variação da energia cinética.
 
-Dobrar a deformação → energia **4 vezes** maior.
+**Exemplo.** Carro de 1 000 kg a 20 m/s: $E_c = \dfrac{1\,000 \cdot 20^2}{2} = 200\,000$ J. Para parar com força de freio de 8 000 N: $8\,000 \cdot d = 200\,000 \Rightarrow d = 25$ m.
 
-## EXEMPLOS
+A 40 m/s, a energia fica 4 vezes maior e a distância de frenagem também: 100 m.
 
-Pessoa de 60 kg sobe 9 m: $E_{pg} = 5\,400$ J.
+**Atenção:** eleve a velocidade ao quadrado **antes** de multiplicar · converta km/h para m/s.
 
-Mola de 400 N/m comprimida 0,10 m: $E_{pel} = 2{,}0$ J.
+
+# Conteúdo de quadro · Quadro 2 · Energias potenciais (período 2)
+
+## Energia potencial gravitacional
+
+Energia "guardada" pela **posição** de um corpo em relação ao chão (ou a outro nível de referência):
+
+$$E_{pg} = m\,g\,h$$
+
+- $h$: altura acima do nível de referência (m). O nível zero é escolhido por nós; só as **diferenças** de energia têm significado físico.
+
+**Exemplo.** Pessoa de 60 kg sobe 9 m de escada: $E_{pg} = 60 \cdot 10 \cdot 9 = 5\,400$ J.
+
+## Energia potencial elástica
+
+Energia guardada numa mola ou elástico **deformado**:
+
+$$E_{pel} = \frac{k\,x^2}{2}$$
+
+- $k$: constante elástica (N/m); $x$: deformação (m).
+- É a **área** do gráfico $F \times x$ (triângulo).
+- Dobrar a deformação → energia **4 vezes** maior.
+
+**Exemplo.** Mola de 400 N/m comprimida 0,10 m: $E_{pel} = \dfrac{400 \cdot 0{,}10^2}{2} = 2{,}0$ J.
+
+## Resumo
+
+| Energia | Depende de | Fórmula |
+|---|---|---|
+| Cinética | massa e velocidade | $mv^2/2$ |
+| Potencial gravitacional | massa e altura | $mgh$ |
+| Potencial elástica | constante e deformação | $kx^2/2$ |
+
+**Atenção:** use $x$ em metros (10 cm = 0,10 m) · energia é escalar: não tem direção.
 
 
 ---

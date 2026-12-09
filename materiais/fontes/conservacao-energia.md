@@ -1,24 +1,38 @@
-# Conteúdo de quadro · Conservação da energia mecânica
+# Conteúdo de quadro · Quadro 1 · Conservação da energia
 
-## CONSERVAÇÃO DA ENERGIA MECÂNICA
+## Energia mecânica
 
-$E_{mec} = E_c + E_p$
+$$E_{mec} = E_c + E_p$$
 
-**Sem atrito/resistência do ar:**  $E_{c,A} + E_{p,A} = E_{c,B} + E_{p,B}$
+## Sem atrito nem resistência do ar
 
-Descendo: potencial → cinética. Subindo: cinética → potencial.
+A energia mecânica **se conserva**: só troca de forma.
 
-**Queda ou rampa lisa:** $m g h = \dfrac{m v^2}{2} \Rightarrow v = \sqrt{2 g h}$ (não depende da massa)
+$$E_{c,A} + E_{p,A} = E_{c,B} + E_{p,B}$$
 
-## COM ATRITO
 
-A mecânica **diminui**; aparece energia **térmica**.
+<svg viewBox="0 0 330 106" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 20C60 20 70 80 110 80S160 40 180 40S230 75 260 75S300 55 320 55" stroke="#111" stroke-width="2.5" fill="none"/><circle cx="22" cy="14" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="22" y="6" text-anchor="middle" font-size="10" font-weight="normal">A</text><text x="110" y="101" text-anchor="middle" font-size="9" font-weight="normal">Ec máx (ponto mais baixo)</text><text x="180" y="32" text-anchor="middle" font-size="10" font-weight="normal">B</text><path d="M10 86L320 86" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><text x="260" y="18" text-anchor="middle" font-size="11" font-weight="normal">Ec + Ep = constante</text><text x="260" y="32" text-anchor="middle" font-size="9" font-weight="normal">(sem atrito)</text></svg>
 
-A energia **total** se conserva: $E_{dissipada} = E_{mec,inicial} - E_{mec,final}$
 
-## EXEMPLO
+- **Descendo:** potencial → cinética (ganha velocidade).
+- **Subindo:** cinética → potencial (perde velocidade).
 
-Montanha-russa a 20 m, do repouso: embaixo $v = 20$ m/s; a 15 m, $v = 10$ m/s.
+**Queda ou rampa lisa a partir do repouso:**
+
+$$m\,g\,h = \frac{m\,v^2}{2} \quad\Rightarrow\quad v = \sqrt{2\,g\,h}$$
+
+- A velocidade final **não depende da massa** nem da forma da rampa, só da altura.
+
+**Exemplo.** Carrinho de montanha-russa solto a 20 m de altura: embaixo, $v = \sqrt{2 \cdot 10 \cdot 20} = 20$ m/s. A 15 m de altura: $v = \sqrt{2 \cdot 10 \cdot 5} = 10$ m/s.
+
+## Com atrito
+
+- A energia **mecânica diminui**: parte vira energia **térmica** (aquecimento) e som.
+- A energia **total** continua conservada:
+
+$$E_{dissipada} = E_{mec,inicial} - E_{mec,final}$$
+
+**Atenção:** "conservar" não é "ficar parado": as formas mudam, a soma fica · energia não "acaba", ela se transforma em formas menos aproveitáveis.
 
 
 ---

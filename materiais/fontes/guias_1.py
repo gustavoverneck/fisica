@@ -949,3 +949,527 @@ Pessoa de massa $m$ sobre a balança: $N - P = m\,a$ (positivo para cima).
  PLANO_B="Desenhe a máquina de Atwood e a mesa com polia (Quadro) e resolva o exemplo isolando cada bloco com cores diferentes de giz.",
  SAIDA="\"Num elevador que sobe com velocidade constante, a balança marca mais, menos ou o mesmo que parado?\" (O mesmo: N = P.)",
 )
+
+# ======================================================================= Energia e quantidade de movimento
+D_TRAB = d('0 0 330 90', l(20, 70, 300, 70, 2) + p('M60 45h50v25H60z', 2) + s(110, 57, 170, 25, 2.5) + t(175, 22, 'F', 'start', 11) + l(110, 57, 175, 57, 1, '3 3') + p('M135 57A25 25 0 0 0 132 46', 1.5) + t(140, 53, 'θ', 'start', 10)
+    + s(60, 82, 240, 82, 1.5) + t(150, 78, 'd', tam=10), 330)
+
+GUIAS['trabalho'] = dict(
+ OBJETIVO="Calcular o trabalho de uma força ($W = Fd\\cos\\theta$), interpretar seu sinal e usar a área do gráfico F × d.",
+ PRE_REQUISITOS="Forças; decomposição de vetores.",
+ QUADROS=[("Quadro 1 · Trabalho de uma força", r"""
+## Trabalho
+
+**Trabalho:** energia transferida por uma força quando o corpo se **desloca**.
+""" + D_TRAB + r"""
+$$W = F\,d\,\cos\theta$$
+
+- $W$: trabalho (joule, J; $1\ \text{J} = 1\ \text{N}\cdot\text{m}$); $F$: força (N); $d$: deslocamento (m)
+- $\theta$: ângulo entre a **força** e o **deslocamento**. Só a parte da força **na direção do movimento** realiza trabalho.
+
+## Sinal do trabalho
+
+- **Motor** ($W > 0$, $\theta < 90°$): força a favor do movimento; dá energia ao corpo.
+- **Resistente** ($W < 0$, $\theta > 90°$): força contra o movimento (atrito, freio); tira energia.
+- **Nulo** ($W = 0$): força perpendicular ao deslocamento (peso e normal num chão plano) ou sem deslocamento.
+
+## Trabalho do peso
+
+- Descendo uma altura $h$: $W_P = +m\,g\,h$. Subindo: $W_P = -m\,g\,h$.
+- Não depende do caminho: só da diferença de altura.
+
+## Gráfico F × d
+
+A **área** sob a linha do gráfico força × deslocamento é o trabalho (vale mesmo para força variável).
+
+## Exemplo
+
+Uma mala é puxada 10 m com 50 N a 60° do chão ($\cos 60° = 0{,}5$), com atrito de 15 N:
+
+- Força: $W = 50 \cdot 10 \cdot 0{,}5 = 250$ J.
+- Atrito: $W = -15 \cdot 10 = -150$ J.
+- Total: $W = 100$ J.
+
+**Atenção:** segurar um peso parado cansa, mas o trabalho físico é **zero** (sem deslocamento) · trabalho não é vetor.
+""")],
+ DUVIDAS=[
+  ("Segurar uma mochila parada não é trabalho?", "Na Física, não: sem deslocamento, $W = 0$. O cansaço vem dos músculos que se contraem e relaxam o tempo todo, gastando energia do corpo."),
+  ("Carregar a mochila andando no plano tem trabalho?", "A força que você faz é para cima e o deslocamento é horizontal: o trabalho dessa força é zero (θ = 90°)."),
+  ("Trabalho negativo existe?", "Sim: quando a força é contra o movimento, como o atrito. Ela retira energia do corpo."),
+  ("Subir uma rampa dá menos trabalho que subir na vertical?", "A força é menor, mas a distância é maior: o trabalho contra o peso é o mesmo (mgh). A rampa só facilita."),
+  ("Trabalho e energia têm a mesma unidade?", "Sim, joule. Trabalho é justamente energia sendo transferida."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Que trabalho é feito para levantar uma mochila de 5,0 kg do chão até 1,2 m de altura, devagar?",
+   "$W = m g h = 5{,}0 \\cdot 10 \\cdot 1{,}2 = 60$ J."),
+  ("Uma caixa é arrastada 5,0 m por uma força horizontal de 40 N. Qual o trabalho dessa força? E do peso?",
+   "Força: $40 \\cdot 5{,}0 = 200$ J. Peso: zero (perpendicular ao deslocamento)."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="A rampa economiza trabalho?",
+  tempo="1 período em grupos de 4",
+  pergunta="Levantar uma carga pela rampa exige menos força. Exige também menos trabalho?",
+  hipoteses="- \"Pela rampa o trabalho é menor.\"\n- \"A força é menor, mas a distância é maior.\"\n- \"O trabalho é o mesmo.\"",
+  materiais="Tábua ou pasta rígida (rampa de cerca de 1 m), livros para apoiar, carrinho de brinquedo ou estojo com rodinhas carregado, dinamômetro caseiro (mola calibrada) ou elástico com régua, trena.",
+  seguranca="Atividade segura. Rampa firme.",
+  procedimento="1. Meça o peso da carga com o dinamômetro (levantando na vertical).\n2. Monte a rampa até uma altura de 20 cm. Puxe a carga rampa acima devagar e com velocidade constante, paralelo à rampa, e anote a força e o comprimento da rampa.\n3. Repita com rampas mais inclinadas (mesma altura de 20 cm, rampa mais curta) e mais suaves.\n4. Calcule o trabalho em cada caso ($F \\cdot d$) e compare com $P \\cdot h$.",
+  tabela=(["Comprimento da rampa d (m)", "Força (N)", "W = F·d (J)", "P·h (J)"], 4),
+  analise="1. A força foi menor nas rampas mais longas?\n2. O trabalho F·d ficou parecido com P·h?\n3. Por que o trabalho medido costuma ser um pouco maior que P·h?\n4. Onde usamos rampas para facilitar o esforço?",
+  esperado="A força diminui com rampas mais longas, mas F·d fica próximo de P·h (um pouco maior, por causa do atrito). A rampa troca força por distância: não economiza trabalho.",
+  retomada="- $W = F d \\cos\\theta$.\n- Trabalho do peso: **não depende do caminho**.\n- Máquinas simples e atrito.",
+  sem_laboratorio="Use a simulação de trabalho da aula: puxe o bloco com ângulos de 0°, 30°, 60° e 90° e anote o trabalho; explique por que a 90° ele é nulo.",
+ ),
+ PLANO_B="Desenhe a mala com a força inclinada (Quadro) e resolva o exemplo com as três contas; peça exemplos de trabalho motor, resistente e nulo na sala.",
+ SAIDA="\"Você carrega a mochila andando no chão plano. A força que você faz para segurá-la realiza trabalho?\" (Não: é perpendicular ao deslocamento.)",
+)
+
+D_EC = d('0 0 330 85', eixos(30, 10, 120, 60, 'v', 'Ec') + p('M30 70Q90 68 150 15', 2.5) + t(95, 82, 'parábola: v dobra, Ec × 4', tam=9)
+    + l(190, 70, 320, 70, 2) + p('M220 20h30v15h-30z', 2) + l(205, 35, 265, 35, 1, '3 3') + s(285, 70, 285, 35, 1.5) + t(290, 55, 'h', 'start', 11) + t(235, 15, 'm', tam=10), 330)
+
+GUIAS['energia-cinetica-potencial'] = dict(
+ OBJETIVO="Calcular energia cinética, potencial gravitacional e potencial elástica e aplicar o teorema da energia cinética.",
+ PRE_REQUISITOS="Trabalho; potências (elevar ao quadrado).",
+ QUADROS=[
+  ("Quadro 1 · Energia cinética (período 1)", r"""
+## Energia
+
+**Energia:** capacidade de realizar trabalho, de provocar mudanças. Unidade: joule (J). Ela **se transforma**, mas não some.
+
+## Energia cinética
+
+Energia associada ao **movimento**:
+
+$$E_c = \frac{m\,v^2}{2}$$
+
+- $m$: massa (kg); $v$: velocidade (m/s); $E_c$ em J.
+""" + D_EC + r"""
+- Dobrar a massa → $E_c$ dobra. Dobrar a **velocidade** → $E_c$ fica **4 vezes** maior.
+- Corpo parado: $E_c = 0$.
+
+## Teorema da energia cinética
+
+$$W_{total} = \Delta E_c = E_{c,final} - E_{c,inicial}$$
+
+- O trabalho de **todas** as forças é igual à variação da energia cinética.
+
+**Exemplo.** Carro de 1 000 kg a 20 m/s: $E_c = \dfrac{1\,000 \cdot 20^2}{2} = 200\,000$ J. Para parar com força de freio de 8 000 N: $8\,000 \cdot d = 200\,000 \Rightarrow d = 25$ m.
+
+A 40 m/s, a energia fica 4 vezes maior e a distância de frenagem também: 100 m.
+
+**Atenção:** eleve a velocidade ao quadrado **antes** de multiplicar · converta km/h para m/s.
+"""),
+  ("Quadro 2 · Energias potenciais (período 2)", r"""
+## Energia potencial gravitacional
+
+Energia "guardada" pela **posição** de um corpo em relação ao chão (ou a outro nível de referência):
+
+$$E_{pg} = m\,g\,h$$
+
+- $h$: altura acima do nível de referência (m). O nível zero é escolhido por nós; só as **diferenças** de energia têm significado físico.
+
+**Exemplo.** Pessoa de 60 kg sobe 9 m de escada: $E_{pg} = 60 \cdot 10 \cdot 9 = 5\,400$ J.
+
+## Energia potencial elástica
+
+Energia guardada numa mola ou elástico **deformado**:
+
+$$E_{pel} = \frac{k\,x^2}{2}$$
+
+- $k$: constante elástica (N/m); $x$: deformação (m).
+- É a **área** do gráfico $F \times x$ (triângulo).
+- Dobrar a deformação → energia **4 vezes** maior.
+
+**Exemplo.** Mola de 400 N/m comprimida 0,10 m: $E_{pel} = \dfrac{400 \cdot 0{,}10^2}{2} = 2{,}0$ J.
+
+## Resumo
+
+| Energia | Depende de | Fórmula |
+|---|---|---|
+| Cinética | massa e velocidade | $mv^2/2$ |
+| Potencial gravitacional | massa e altura | $mgh$ |
+| Potencial elástica | constante e deformação | $kx^2/2$ |
+
+**Atenção:** use $x$ em metros (10 cm = 0,10 m) · energia é escalar: não tem direção.
+""")],
+ DUVIDAS=[
+  ("Por que a velocidade conta mais que a massa?", "Porque aparece ao quadrado. Por isso pequenos aumentos de velocidade no trânsito aumentam muito a energia de uma batida e a distância de frenagem."),
+  ("Um livro no chão tem energia potencial zero?", "Depende do nível de referência. Se o zero for o chão da sala, sim; se for o térreo e você estiver no 2º andar, não. As diferenças é que importam."),
+  ("Energia cinética pode ser negativa?", "Não: massa é positiva e v² também. Já a variação ΔEc pode ser negativa (o corpo freia)."),
+  ("Energia e força são a mesma coisa?", "Não. Força é uma interação (N); energia é uma grandeza que se transforma e se transfere (J). Força realizando trabalho transfere energia."),
+  ("Onde fica a energia da mola esticada?", "Na deformação do material: as partículas ficam fora da posição de equilíbrio e tendem a voltar."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma bola de 0,40 kg chutada a 10 m/s tem que energia cinética? E a 20 m/s?",
+   "$E_c = 0{,}40 \\cdot 10^2/2 = 20$ J; a 20 m/s: $0{,}40 \\cdot 400/2 = 80$ J (4 vezes mais)."),
+  ("Um estilingue tem k = 200 N/m e é esticado 0,20 m. Qual a energia armazenada?",
+   "$E_{pel} = 200 \\cdot 0{,}20^2/2 = 4{,}0$ J."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Crateras na farinha",
+  tempo="1 período em grupos de 4",
+  pergunta="Uma bolinha solta de alturas diferentes faz crateras diferentes. Como a profundidade depende da altura e da massa?",
+  hipoteses="- \"Dobrando a altura, a cratera dobra.\"\n- \"A bolinha mais pesada faz cratera maior.\"\n- \"A massa não importa, só a altura.\"",
+  materiais="Bandeja ou caixa de sapato com 5 cm de farinha (ou areia fina) alisada, 2 bolinhas de mesmo tamanho e massas diferentes (gude e bolinha de pingue-pongue com massinha, por exemplo), trena, palito e régua para medir a profundidade.",
+  seguranca="Atividade segura. Forre a mesa com jornal.",
+  procedimento="1. Alise a farinha. Solte a bolinha de 20 cm de altura e meça a profundidade e o diâmetro da cratera.\n2. Repita para 40, 60, 80 e 100 cm (alisando a cada vez).\n3. Repita a série com a outra bolinha.\n4. Calcule a energia potencial inicial $mgh$ de cada soltura (massa na balança de cozinha).",
+  tabela=(["h (m)", "mgh bolinha 1 (J)", "Profundidade 1 (cm)", "mgh bolinha 2 (J)", "Profundidade 2 (cm)"], 5),
+  analise="1. A profundidade aumentou com a altura? Dobrou quando a altura dobrou?\n2. Faça o gráfico profundidade × energia (mgh) das duas bolinhas juntas. Os pontos se alinham?\n3. Para onde foi a energia da bolinha?\n4. Por que a energia potencial vira cinética na queda?",
+  esperado="A cratera cresce com a altura e com a massa, mas não proporcionalmente (dobrar a altura aumenta menos que o dobro). Colocando no gráfico contra mgh, as duas bolinhas ficam numa mesma tendência: o que importa é a energia. A energia vira deformação, calor e som na farinha.",
+  retomada="- $E_{pg} = mgh$ e conversão em $E_c$.\n- O efeito depende da **energia**.\n- Gráficos para comparar variáveis.",
+  sem_laboratorio="Use a simulação de energias da aula: varie massa, altura e velocidade e registre cada energia; confira que dobrar v quadruplica Ec.",
+ ),
+ PLANO_B="Desenhe o gráfico Ec × v e o bloco na altura h (Quadro 1); calcule a distância de frenagem a 20 e 40 m/s e discuta velocidade no trânsito.",
+ SAIDA="\"Se um carro dobra a velocidade, o que acontece com a energia cinética?\" (Fica 4 vezes maior.)",
+)
+
+D_RUSSA = d('0 0 330 106', p('M20 20C60 20 70 80 110 80S160 40 180 40S230 75 260 75S300 55 320 55', 2.5) + c(22, 14, 5) + t(22, 6, 'A', tam=10) + t(110, 101, 'Ec máx (ponto mais baixo)', tam=9) + t(180, 32, 'B', tam=10)
+    + l(10, 86, 320, 86, 1, '3 3') + t(260, 18, 'Ec + Ep = constante', tam=11) + t(260, 32, '(sem atrito)', tam=9), 330)
+
+GUIAS['conservacao-energia'] = dict(
+ OBJETIVO="Aplicar a conservação da energia mecânica em quedas, rampas e montanhas-russas e calcular a energia dissipada quando há atrito.",
+ PRE_REQUISITOS="Energia cinética e potencial.",
+ QUADROS=[("Quadro 1 · Conservação da energia", r"""
+## Energia mecânica
+
+$$E_{mec} = E_c + E_p$$
+
+## Sem atrito nem resistência do ar
+
+A energia mecânica **se conserva**: só troca de forma.
+
+$$E_{c,A} + E_{p,A} = E_{c,B} + E_{p,B}$$
+""" + D_RUSSA + r"""
+- **Descendo:** potencial → cinética (ganha velocidade).
+- **Subindo:** cinética → potencial (perde velocidade).
+
+**Queda ou rampa lisa a partir do repouso:**
+
+$$m\,g\,h = \frac{m\,v^2}{2} \quad\Rightarrow\quad v = \sqrt{2\,g\,h}$$
+
+- A velocidade final **não depende da massa** nem da forma da rampa, só da altura.
+
+**Exemplo.** Carrinho de montanha-russa solto a 20 m de altura: embaixo, $v = \sqrt{2 \cdot 10 \cdot 20} = 20$ m/s. A 15 m de altura: $v = \sqrt{2 \cdot 10 \cdot 5} = 10$ m/s.
+
+## Com atrito
+
+- A energia **mecânica diminui**: parte vira energia **térmica** (aquecimento) e som.
+- A energia **total** continua conservada:
+
+$$E_{dissipada} = E_{mec,inicial} - E_{mec,final}$$
+
+**Atenção:** "conservar" não é "ficar parado": as formas mudam, a soma fica · energia não "acaba", ela se transforma em formas menos aproveitáveis.
+""")],
+ DUVIDAS=[
+  ("Se a energia se conserva, por que o balanço para sozinho?", "A energia mecânica vira térmica (atrito no eixo e resistência do ar). A energia total continua existindo, só não está mais na forma de movimento."),
+  ("Um corpo mais pesado chega mais rápido no fim da rampa?", "Sem atrito, não: $v = \\sqrt{2gh}$ não depende da massa."),
+  ("Por que o primeiro morro da montanha-russa é o mais alto?", "Porque o carrinho só tem a energia que ganhou ao ser levado até lá. Sem motor, não pode passar de uma altura maior que a inicial."),
+  ("A forma da rampa muda a velocidade final?", "Sem atrito, não: só a altura importa. Muda o tempo do percurso."),
+  ("Energia térmica é energia perdida?", "Não se perdeu: só deixou de ser útil para o movimento. A energia total do sistema é a mesma."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma bola cai de 5,0 m de altura, sem resistência do ar. Com que velocidade chega ao chão?",
+   "$v = \\sqrt{2 \\cdot 10 \\cdot 5{,}0} = 10$ m/s."),
+  ("Um carrinho de 2,0 kg é solto de 5,0 m e chega embaixo a 8,0 m/s. Quanta energia foi dissipada?",
+   "Inicial: $2{,}0 \\cdot 10 \\cdot 5{,}0 = 100$ J. Final: $2{,}0 \\cdot 8{,}0^2/2 = 64$ J. Dissipada: 36 J."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Altura e velocidade no pé da rampa",
+  tempo="1 período em grupos de 4",
+  pergunta="A velocidade no fim da rampa segue $v = \\sqrt{2gh}$? Quanto da energia se perde?",
+  hipoteses="- \"Dobrando a altura, a velocidade dobra.\"\n- \"A bolinha chega com a velocidade prevista.\"\n- \"Uma bolinha mais pesada chega mais rápido.\"",
+  materiais="Calha ou trilho com uma parte inclinada e um trecho plano de 50 cm no fim, bolinha de gude (e uma de aço ou maior), livros, trena, cronômetro (ou vídeo em câmera lenta do celular).",
+  seguranca="Atividade segura. Caixa no fim do trilho para segurar a bolinha.",
+  procedimento="1. Solte a bolinha do repouso de uma altura h = 5 cm (medida na vertical).\n2. Meça o tempo que ela leva para percorrer os 50 cm planos e calcule v.\n3. Repita para h = 10, 20 e 40 cm (3 medidas cada).\n4. Compare com $v = \\sqrt{2gh}$ e calcule a fração de energia que chegou: $v_{medida}^2/v_{prevista}^2$.\n5. Repita uma altura com a outra bolinha.",
+  tabela=(["h (m)", "t nos 50 cm (s)", "v medida (m/s)", "v prevista (m/s)", "Fração de energia"], 4),
+  analise="1. Quadruplicando a altura, a velocidade dobrou?\n2. A velocidade medida ficou menor que a prevista? Quanto?\n3. Para onde foi a energia que faltou?\n4. A massa da bolinha mudou o resultado?",
+  esperado="Quadruplicar a altura dobra a velocidade, como prevê $\\sqrt{2gh}$. A velocidade medida fica uns 10 a 20% abaixo, porque parte da energia vai para o giro da bolinha e para o atrito. Bolinhas de massas diferentes chegam com velocidades parecidas.",
+  retomada="- $mgh = mv^2/2$ e independência da massa.\n- Energia **dissipada** e rotação.\n- Comparação entre modelo e medida.",
+  sem_laboratorio="Use a simulação de montanha-russa da aula: veja as barras de energia, ligue o atrito e calcule a energia dissipada em uma volta.",
+ ),
+ PLANO_B="Faça um pêndulo com um estojo preso num barbante: solte encostado no nariz de um voluntário (sem empurrar) e mostre que ele não volta mais alto. Desenhe a montanha-russa (Quadro).",
+ SAIDA="\"Uma bola é solta de 20 m de altura. Com que velocidade chega ao chão, sem ar?\" (20 m/s.)",
+)
+
+GUIAS['potencia-rendimento'] = dict(
+ OBJETIVO="Calcular potência como rapidez de transferência de energia, usar o kWh e calcular rendimento de máquinas.",
+ PRE_REQUISITOS="Trabalho e energia.",
+ QUADROS=[("Quadro 1 · Potência e rendimento", r"""
+## Potência
+
+Quanto de energia é transferida (ou quanto trabalho é feito) **por segundo**:
+
+$$P = \frac{W}{\Delta t} = \frac{E}{\Delta t}$$
+
+- Unidade: **watt** (W): $1\ \text{W} = 1\ \text{J/s}$; $1\ \text{kW} = 1\,000$ W.
+- Mesmo trabalho em **menos tempo** → **mais potência**.
+
+## Energia elétrica e kWh
+
+$$E = P\,\Delta t$$
+
+- Na conta de luz, a energia vem em **quilowatt-hora**: $1\ \text{kWh} = 1\,000\ \text{W} \cdot 3\,600\ \text{s} = 3{,}6 \times 10^6$ J.
+- **Exemplo.** Chuveiro de 5 500 W ligado 15 min por dia: $5{,}5\ \text{kW} \cdot 0{,}25\ \text{h} \approx 1{,}4$ kWh por dia.
+
+## Rendimento
+
+Nenhuma máquina aproveita tudo o que recebe:
+
+$$P_{total} = P_{útil} + P_{dissipada} \qquad \eta = \frac{P_{útil}}{P_{total}}$$
+
+- $\eta$ (eta) sem unidade, em geral em %: **sempre menor que 100%**.
+- A parte dissipada vira calor, ruído, vibração (atrito, resistência elétrica).
+
+## Exemplo
+
+Elevador de 800 kg sobe 15 m em 20 s: $P_{útil} = \dfrac{800 \cdot 10 \cdot 15}{20} = 6\,000$ W. O motor consome 8 000 W: $\eta = 6\,000/8\,000 = 75\%$; dissipa 2 000 W.
+
+**Atenção:** kW é potência; kWh é **energia** · rendimento maior que 100% é impossível (criaria energia do nada).
+""")],
+ DUVIDAS=[
+  ("kW e kWh são a mesma coisa?", "Não. kW é potência (rapidez); kWh é energia (potência × tempo). A conta de luz cobra kWh."),
+  ("Um aparelho de potência maior gasta mais energia?", "Por segundo, sim. Mas a energia total depende também do tempo ligado: o chuveiro tem grande potência, mas a geladeira fica ligada o dia todo."),
+  ("Lâmpada LED gasta menos por quê?", "Ela tem rendimento maior: transforma mais da energia elétrica em luz e menos em calor. Para a mesma luz, precisa de menos potência."),
+  ("Existe máquina com 100% de rendimento?", "Não. Sempre há perdas por atrito, aquecimento e outras transformações."),
+  ("O cavalo-vapor ainda é usado?", "Sim, em motores de carro (cv). 1 cv equivale a cerca de 735 W."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma pessoa de 50 kg sobe uma escada de 3,0 m de altura em 4,0 s. Qual a potência útil?",
+   "$P = 50 \\cdot 10 \\cdot 3{,}0/4{,}0 = 375$ W, quase meio cavalo-vapor."),
+  ("Um motor recebe 2 000 W e tem rendimento de 80%. Qual a potência útil e a dissipada?",
+   "Útil: $0{,}80 \\cdot 2\\,000 = 1\\,600$ W; dissipada: 400 W."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="O rendimento da chaleira elétrica",
+  tempo="1 período (demonstração do professor com análise em grupos de 4)",
+  pergunta="Que fração da energia elétrica de uma chaleira vai de fato para a água?",
+  hipoteses="- \"Toda a energia vai para a água.\"\n- \"Metade se perde.\"\n- \"A chaleira com tampa é mais eficiente.\"",
+  materiais="Chaleira ou ebulidor elétrico com potência na etiqueta, 0,50 L de água (medida com copo medidor), termômetro culinário, cronômetro. Dado: a água precisa de cerca de 4 200 J para aquecer 1 kg em 1 °C.",
+  seguranca="Somente o professor manuseia a chaleira e a água quente. Aqueça só até cerca de **60 °C**. Mantenha a turma afastada da tomada e do fio.",
+  procedimento="1. Anote a potência da etiqueta e a temperatura inicial da água.\n2. Ligue a chaleira e dispare o cronômetro.\n3. Desligue quando a água chegar a cerca de 60 °C, mexa e anote a temperatura e o tempo.\n4. Calcule a energia que entrou: $E = P \\cdot \\Delta t$.\n5. Calcule a energia útil (aquecer a água): $E_{útil} = 0{,}50 \\cdot 4\\,200 \\cdot \\Delta T$.\n6. Repita com a tampa aberta, se possível.",
+  tabela=(["Situação", "P (W)", "Δt (s)", "E fornecida (J)", "ΔT (°C)", "E útil (J)", "η (%)"], 2),
+  analise="1. Qual o rendimento da chaleira?\n2. Para onde foi a energia que não aqueceu a água?\n3. Por que a tampa muda o resultado?\n4. Quanto custaria aquecer essa água se 1 kWh custa cerca de R$ 1,00?",
+  esperado="Rendimentos típicos de 70 a 90%: a energia restante aquece a própria chaleira e o ar. Sem tampa, o rendimento cai (mais perda para o ar). O custo é de poucos centavos.",
+  retomada="- $P = E/\\Delta t$ e kWh.\n- **Rendimento** sempre menor que 100%.\n- Economia de energia em casa.",
+  sem_laboratorio="Use as etiquetas de potência de aparelhos (fotos ou a tabela da aula): calcule o consumo mensal em kWh de chuveiro, geladeira, TV e carregador de celular e compare.",
+ ),
+ PLANO_B="Resolva o exemplo do elevador e calcule com a turma o consumo mensal do chuveiro; discuta a etiqueta do Procel.",
+ SAIDA="\"Dois guindastes levantam a mesma carga à mesma altura; um em 10 s, outro em 20 s. Qual tem maior potência?\" (O de 10 s, o dobro.)",
+)
+
+D_IMP = d('0 0 330 100', eixos(30, 10, 150, 70, 't', 'F') + p('M30 80Q60 0 90 80', 2.5) + t(60, 72, 'área = I', tam=9) + p('M30 80Q105 50 180 80', 2, 'none', '5 4') + t(180, 34, 'mais tempo,', 'end', 9) + t(180, 46, 'menos força', 'end', 9)
+    + c(240, 45, 12) + s(254, 45, 305, 45, 2.5) + t(280, 38, 'v', tam=11) + t(270, 75, 'Q = m·v (vetor)', tam=11), 330)
+
+GUIAS['impulso-colisoes-parte-1'] = dict(
+ OBJETIVO="Calcular quantidade de movimento e impulso e usar o teorema do impulso para explicar airbags, capacetes e amortecimento.",
+ PRE_REQUISITOS="2ª lei de Newton; vetores.",
+ QUADROS=[("Quadro 1 · Impulso e quantidade de movimento", r"""
+## Quantidade de movimento
+
+$$\vec Q = m\,\vec v$$
+
+- Grandeza **vetorial**, com a direção e o sentido da velocidade. Unidade: kg·m/s.
+- Mede o "quanto de movimento" o corpo tem: um caminhão lento pode ter mais $Q$ que uma bola rápida.
+
+## Impulso
+
+$$\vec I = \vec F\,\Delta t$$
+
+- Força agindo durante um intervalo de tempo. Unidade: N·s (= kg·m/s).
+- Força variável: o impulso é a **área** do gráfico $F \times t$.
+""" + D_IMP + r"""
+## Teorema do impulso
+
+$$\vec I = \Delta \vec Q = m\,\vec v_f - m\,\vec v_i \qquad F_{média} = \frac{\Delta Q}{\Delta t}$$
+
+- Para a mesma variação $\Delta Q$, **mais tempo** de contato → **menos força**.
+- É por isso que existem **airbag**, capacete com espuma, colchão no salto em altura e que dobramos os joelhos ao pular.
+
+**Exemplo.** Bola de 0,40 kg chutada do repouso a 25 m/s, contato de 0,010 s: $\Delta Q = 0{,}40 \cdot 25 = 10$ kg·m/s; $F = 10/0{,}010 = 1\,000$ N.
+
+**Atenção:** $Q = mv$ (vetor) não é energia cinética ($mv^2/2$, escalar) · se o corpo **volta**, a variação de velocidade soma os módulos (de +10 m/s para −10 m/s: $\Delta v = -20$ m/s).
+""")],
+ DUVIDAS=[
+  ("O airbag diminui a energia da batida?", "Não diminui a variação de quantidade de movimento, que é a mesma. Ele aumenta o tempo da parada, e assim a força sobre a pessoa fica muito menor."),
+  ("Por que dobramos os joelhos ao cair de um pulo?", "Aumenta o tempo de desaceleração e reduz a força nas articulações."),
+  ("Quantidade de movimento e energia cinética são a mesma coisa?", "Não. Q é vetor (mv) e pode ser cancelada por outra em sentido oposto; Ec é escalar (mv²/2) e nunca é negativa."),
+  ("Uma bola que bate e volta sofre mais impulso que uma que para?", "Sim. Se volta com a mesma velocidade, a variação de Q é o dobro da que teria se só parasse."),
+  ("Por que o vidro do celular quebra no chão e não no tapete?", "No tapete o tempo da parada é maior, então a força é menor."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma pessoa de 60 kg a 10 m/s para em 0,10 s ao bater num airbag. Qual a força média? E se parasse em 0,010 s, sem airbag?",
+   "$\\Delta Q = 600$ kg·m/s. Com airbag: $600/0{,}10 = 6\\,000$ N. Sem: $600/0{,}010 = 60\\,000$ N, dez vezes mais."),
+  ("Uma bola de 0,50 kg bate na parede a 10 m/s e volta a 10 m/s. O contato dura 0,020 s. Qual a força média?",
+   "$\\Delta Q = 0{,}50 \\cdot (10 - (-10)) = 10$ kg·m/s; $F = 10/0{,}020 = 500$ N."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Desafio do ovo",
+  tempo="1 período em grupos de 4 (montagem 20 min, testes 20 min, conclusão 10 min)",
+  pergunta="Que embalagem faz um ovo sobreviver a uma queda de 2 m? O que ela precisa fazer, fisicamente?",
+  hipoteses="- \"Basta uma caixa dura.\"\n- \"O importante é algo macio para o ovo parar devagar.\"\n- \"Um paraquedas resolve tudo.\"",
+  materiais="Por grupo: 1 ovo cru (em saquinho plástico fechado), 10 canudos, 1 folha de jornal, 30 cm de fita crepe, 2 balões, 1 copo plástico. Trena e lona ou sacos de lixo no chão.",
+  seguranca="Ovo sempre dentro de saquinho fechado. Quem tem alergia a ovo não manuseia. Faça a queda de uma cadeira firme, segurada por colegas, ou de uma janela do térreo.",
+  procedimento="1. Antes de montar, cada grupo escreve sua hipótese: o que fará o ovo sobreviver?\n2. Montem a embalagem em 20 min com os materiais dados.\n3. Soltem de 1 m. Se o ovo sobreviver, soltem de 2 m.\n4. Anotem o resultado e, se possível, filmem para estimar o tempo de parada.",
+  tabela=(["Grupo", "Estratégia principal", "1 m (sobreviveu?)", "2 m (sobreviveu?)"], 6),
+  analise="1. O que as embalagens vencedoras têm em comum?\n2. Use o teorema do impulso para explicar: o ΔQ do ovo muda com a embalagem? O que muda?\n3. Por que caixas duras costumam falhar?\n4. Cite três aplicações do mesmo princípio na vida real.",
+  esperado="Embalagens que deformam aos poucos (canudos dobrando, balões, jornal amassado) aumentam o tempo de parada e diminuem a força no ovo. O ΔQ é o mesmo para a mesma altura; o que muda é o Δt. Caixas duras param o ovo de repente.",
+  retomada="- $F = \\Delta Q/\\Delta t$.\n- **Amortecimento:** airbag, capacete, zona de deformação dos carros.\n- Projeto, teste e melhoria (engenharia).",
+  sem_laboratorio="Use a simulação de impulso da aula: mantenha a variação de velocidade e aumente o tempo de contato; anote a força média e faça o gráfico F × Δt.",
+ ),
+ PLANO_B="Jogue um ovo cru (em saquinho) num lençol esticado segurado por dois alunos: ele não quebra. Desenhe o gráfico F × t (Quadro).",
+ SAIDA="\"Por que o capacete tem espuma por dentro?\" (Aumenta o tempo de parada da cabeça e reduz a força do impacto.)",
+)
+
+D_COL = d('0 0 330 80', c(50, 30, 12) + t(50, 34, 'A', tam=10) + s(64, 30, 100, 30, 2) + c(150, 30, 12) + t(150, 34, 'B', tam=10) + t(100, 60, 'antes: B parado', tam=10)
+    + c(220, 30, 12) + t(220, 34, 'A', tam=10) + c(244, 30, 12) + t(244, 34, 'B', tam=10) + s(258, 30, 290, 30, 2) + t(255, 60, 'grudam: v menor', tam=10) + l(185, 10, 185, 70, 1, '3 3'), 330)
+
+GUIAS['impulso-colisoes-parte-2'] = dict(
+ OBJETIVO="Aplicar a conservação da quantidade de movimento em colisões e recuos e classificar colisões pela conservação da energia cinética.",
+ PRE_REQUISITOS="Quantidade de movimento e impulso (parte 1).",
+ QUADROS=[("Quadro 1 · Conservação e colisões", r"""
+## Sistema isolado
+
+Se as forças externas são desprezíveis (ou se anulam), a quantidade de movimento total **se conserva**:
+
+$$\vec Q_{antes} = \vec Q_{depois}$$
+
+$$m_A\,v_A + m_B\,v_B = m_A\,v_A' + m_B\,v_B'$$
+
+- Escolha um sentido positivo; velocidades no sentido contrário entram **negativas**.
+- As forças entre os corpos são internas (ação e reação): não mudam o total.
+""" + D_COL + r"""
+## Tipos de colisão
+
+| Tipo | Q total | Ec total |
+|---|---|---|
+| Elástica | conserva | conserva |
+| Inelástica | conserva | diminui |
+| Perfeitamente inelástica (grudam) | conserva | maior perda |
+
+- Na perfeitamente inelástica: $m_A v_A + m_B v_B = (m_A + m_B)\,v'$.
+- A energia "perdida" vira deformação, calor e som.
+
+## Recuo (explosão)
+
+Começam juntos e parados: $Q = 0$ antes, então depois $m_A v_A' = -\,m_B v_B'$: saem em **sentidos opostos**. Ex.: arma que recua, patinadores que se empurram.
+
+**Exemplo.** Caminhão de 4 000 kg a 10 m/s bate num carro parado de 1 000 kg e eles grudam: $40\,000 = 5\,000\,v' \Rightarrow v' = 8{,}0$ m/s. Energia cinética: 200 kJ antes, 160 kJ depois (40 kJ viraram deformação e calor).
+
+**Atenção:** Q sempre se conserva em colisões de sistema isolado; Ec **nem sempre** · cuidado com o sinal das velocidades.
+""")],
+ DUVIDAS=[
+  ("Se a energia cinética diminui, a quantidade de movimento não deveria diminuir também?", "Não. São grandezas diferentes. A Q é vetor e se conserva em sistemas isolados; a Ec pode virar outras formas de energia (calor, deformação)."),
+  ("Por que a espingarda dá um coice?", "Antes do tiro, Q = 0. A bala sai para frente com Q; a arma precisa ganhar Q igual para trás."),
+  ("Na sinuca, a bola branca para e a outra sai com a mesma velocidade. Por quê?", "Colisão quase elástica entre massas iguais: as velocidades se trocam."),
+  ("Atrito com o chão não estraga a conservação?", "Durante a colisão, que é muito curta, as forças internas são muito maiores que o atrito; por isso o modelo funciona bem nesse instante."),
+  ("Colisão perfeitamente elástica existe?", "Quase: bolas de sinuca e de aço chegam perto. Entre átomos, pode ser exata."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma arma de 4,0 kg dispara uma bala de 0,010 kg a 400 m/s. Qual a velocidade de recuo da arma?",
+   "$0 = 0{,}010 \\cdot 400 + 4{,}0\\,v \\Rightarrow v = -1{,}0$ m/s: 1,0 m/s para trás."),
+  ("Um carrinho de 2,0 kg a 3,0 m/s bate em outro de 1,0 kg parado e eles grudam. Qual a velocidade final e a perda de energia?",
+   "$6{,}0 = 3{,}0\\,v' \\Rightarrow v' = 2{,}0$ m/s. Ec: 9,0 J antes, 6,0 J depois; perda de 3,0 J."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Colisões de bolinhas de gude",
+  tempo="1 período em grupos de 4",
+  pergunta="O que acontece com as velocidades quando uma bolinha bate em outra parada? E quando elas grudam?",
+  hipoteses="- \"As duas saem juntas com metade da velocidade.\"\n- \"A primeira para e a segunda sai.\"\n- \"Se grudarem, a velocidade cai pela metade.\"",
+  materiais="Régua com canaleta (ou duas réguas paralelas formando um trilho), bolinhas de gude iguais e uma maior, massinha de modelar, livros para uma pequena rampa, celular para filmar (opcional), fita crepe.",
+  seguranca="Atividade segura. Cuidado com bolinhas no chão (escorregão).",
+  procedimento="1. Monte uma pequena rampa que solta a bolinha A sempre com a mesma velocidade no trilho.\n2. Coloque a bolinha B parada no trilho e solte A. Observe (filme se possível) quem se move depois e meça a distância que cada uma percorre em 1 s (ou o tempo em 30 cm).\n3. Repita com 2 bolinhas paradas encostadas, depois com uma bolinha maior parada.\n4. Cole massinha na frente de B (para grudarem) e repita.",
+  tabela=(["Situação", "v de A antes", "v de A depois", "v de B depois", "Q antes", "Q depois"], 4),
+  analise="1. Com bolinhas iguais, o que aconteceu com A? E com B?\n2. A soma m·v antes ficou parecida com a soma depois?\n3. Quando grudaram, qual foi a velocidade final comparada com a inicial?\n4. Em qual caso houve mais perda de energia cinética?",
+  esperado="Bolinhas iguais quase trocam de velocidade (A quase para, B sai). Com massinha, saem juntas com cerca de metade da velocidade (massas iguais): Q se conserva, mas metade da Ec se perde. As somas m·v antes e depois ficam próximas.",
+  retomada="- **Conservação de Q** em sistemas isolados.\n- Colisão **elástica** × **perfeitamente inelástica**.\n- Energia dissipada na deformação.",
+  sem_laboratorio="Use a simulação de colisões da aula: compare uma colisão elástica e uma perfeitamente inelástica com as mesmas massas e anote Q e Ec antes e depois.",
+ ),
+ PLANO_B="Faça a demonstração das moedas: numa mesa lisa, uma moeda deslizando bate numa fila de moedas encostadas e a última sai. Desenhe o antes e depois (Quadro).",
+ SAIDA="\"Dois patinadores parados se empurram. A soma das quantidades de movimento depois é quanto?\" (Zero: saem em sentidos opostos.)",
+)
+
+D_USINA = d('0 0 330 70', ''.join(p(f'M{10+80*k} 20h65v30h-65z', 1.5) for k in range(4)) + t(42, 39, 'água no alto', tam=9) + t(122, 39, 'água rápida', tam=9) + t(202, 39, 'turbina gira', tam=9) + t(282, 39, 'gerador', tam=9)
+    + ''.join(s(75 + 80 * k, 35, 90 + 80 * k, 35, 1.5) for k in range(3)) + t(42, 64, 'potencial', tam=9) + t(122, 64, 'cinética', tam=9) + t(202, 64, 'rotação', tam=9) + t(282, 64, 'elétrica', tam=9), 330)
+
+GUIAS['matriz-energetica'] = dict(
+ OBJETIVO="Descrever as cadeias de transformação de energia nas usinas, diferenciar matriz energética e elétrica e avaliar impactos e sustentabilidade das fontes.",
+ PRE_REQUISITOS="Formas de energia; potência e rendimento.",
+ QUADROS=[
+  ("Quadro 1 · Usinas e transformações (período 1)", r"""
+## Usinas: cadeias de transformação
+
+Quase toda usina faz uma **turbina girar** um **gerador**, que transforma energia de rotação em energia elétrica.
+""" + D_USINA + r"""
+- **Hidrelétrica:** potencial gravitacional da água → cinética → rotação → elétrica.
+- **Termelétrica:** química do combustível (carvão, gás, óleo, bagaço) → térmica → vapor → turbina → gerador.
+- **Nuclear:** energia nuclear (fissão do urânio) → térmica → vapor → turbina → gerador.
+- **Eólica:** cinética do vento → rotação das pás → gerador.
+- **Solar fotovoltaica:** luz → elétrica diretamente, **sem turbina**.
+
+Em toda transformação, parte da energia é dissipada: o rendimento é **sempre menor que 100%**.
+
+## Fontes
+
+- **Renováveis:** se repõem na escala de tempo humana (água, vento, Sol, biomassa).
+- **Não renováveis:** reservas que se esgotam (petróleo, gás natural, carvão, urânio).
+- Renovável **não** significa sem impacto.
+
+**Exemplo.** Numa hidrelétrica, 100 000 kg de água descem 50 m a cada segundo: $P = \dfrac{m g h}{\Delta t} = \dfrac{100\,000 \cdot 10 \cdot 50}{1} = 5{,}0 \times 10^7$ W $= 50$ MW. Com 90% de rendimento: 45 MW.
+"""),
+  ("Quadro 2 · Matriz e impactos (período 2)", r"""
+## Matriz energética × matriz elétrica
+
+- **Matriz energética:** **todas** as fontes de energia usadas por um país (combustíveis dos carros, lenha, gás de cozinha, eletricidade...).
+- **Matriz elétrica:** só as fontes usadas para **gerar eletricidade**.
+
+## Brasil em 2025 (EPE, Balanço Energético Nacional 2026)
+
+- Matriz **elétrica:** **86,8%** renovável (hidráulica cerca de 52%, eólica cerca de 15%, solar cerca de 11%).
+- Matriz **energética:** cerca de **49%** renovável (petróleo e derivados cerca de 34%).
+- No mundo (2023, IEA): cerca de 14,5% de renováveis na matriz energética.
+
+## Impactos
+
+| Tipo | Exemplos |
+|---|---|
+| Ambientais | emissão de gases, alagamento de áreas, uso de terra, rejeitos radioativos |
+| Sociais | comunidades deslocadas, saúde, empregos |
+| Econômicos | custo, disponibilidade, dependência de importação |
+
+## Sustentabilidade
+
+- **Diversificar** as fontes (não depender de uma só).
+- **Eficiência:** aparelhos com melhor rendimento, menos desperdício.
+- **Economia:** usar só o necessário.
+
+**Atenção:** matriz elétrica e energética são diferentes: o Brasil tem eletricidade muito renovável, mas ainda usa muito petróleo nos transportes.
+""")],
+ DUVIDAS=[
+  ("Se a eletricidade do Brasil é quase toda renovável, por que dizem que usamos muito petróleo?", "Porque a matriz energética inclui os transportes (gasolina, diesel), que usam muito petróleo. A matriz elétrica é só uma parte."),
+  ("Hidrelétrica não polui, então não tem impacto?", "Quase não emite gases na operação, mas alaga grandes áreas, muda rios, afeta peixes e pode deslocar comunidades."),
+  ("Por que não usamos só energia solar?", "Ela só gera de dia e varia com nuvens; precisa de armazenamento ou de outras fontes junto. Por isso se diversifica a matriz."),
+  ("Usina nuclear pode explodir como bomba?", "Não da mesma forma. O combustível de usina não tem a concentração de uma bomba. Os riscos são vazamento de radiação e o destino dos rejeitos."),
+  ("Energia renovável é infinita?", "A fonte se renova, mas a quantidade que podemos captar num lugar e momento é limitada (vento, sol, chuvas)."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma hidrelétrica recebe 200 m³ de água por segundo ($2{,}0 \\times 10^5$ kg/s), que cai 100 m. Qual a potência disponível? E com 90% de rendimento?",
+   "$P = 2{,}0 \\times 10^5 \\cdot 10 \\cdot 100 = 2{,}0 \\times 10^8$ W $= 200$ MW; útil: 180 MW."),
+  ("Um painel solar de 2,0 m² recebe 1 000 W/m² de luz e tem rendimento de 20%. Que potência gera? Quanta energia em 5 h?",
+   "$P = 0{,}20 \\cdot 2{,}0 \\cdot 1\\,000 = 400$ W; $E = 0{,}40\\ \\text{kW} \\cdot 5\\ \\text{h} = 2{,}0$ kWh."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="De onde vem e para onde vai a energia de casa?",
+  tempo="1 período em grupos de 4 (análise de dados)",
+  pergunta="Quais aparelhos mais consomem energia elétrica numa casa típica? Que fonte gerou essa energia?",
+  hipoteses="- \"A geladeira é a que mais consome.\"\n- \"O carregador de celular gasta muito.\"\n- \"O chuveiro é o vilão da conta.\"",
+  materiais="Tabela com potências típicas de aparelhos (chuveiro, geladeira, TV, ferro, lâmpadas LED, ventilador, carregador), uma conta de luz modelo (sem dados pessoais) mostrando kWh e tarifa, calculadora, dados da matriz elétrica (Quadro 2).",
+  seguranca="Atividade segura. Não traga contas com nome ou endereço; use o modelo do professor.",
+  procedimento="1. Para cada aparelho, estime o tempo de uso diário numa casa típica (discussão no grupo).\n2. Calcule o consumo mensal: $E = P \\cdot t$ (kWh) e o custo com a tarifa da conta modelo.\n3. Ordene os aparelhos do maior para o menor consumo.\n4. Use a matriz elétrica para estimar quantos kWh do total vieram de fonte hidráulica, eólica e solar.\n5. Proponha duas mudanças de hábito e calcule a economia.",
+  tabela=(["Aparelho", "P (W)", "Uso por dia (h)", "kWh por mês", "Custo (R$)"], 7),
+  analise="1. Qual aparelho mais consumiu? Era o que vocês esperavam?\n2. Por que a geladeira, de potência menor que o chuveiro, também pesa na conta?\n3. Quantos kWh do consumo mensal vieram de fontes renováveis?\n4. Qual mudança de hábito dá mais economia?",
+  esperado="O chuveiro elétrico costuma liderar (grande potência), seguido da geladeira (ligada o tempo todo); o carregador de celular consome muito pouco. Cerca de 87% da energia veio de fontes renováveis. Reduzir o tempo de banho é a medida de maior impacto.",
+  retomada="- Energia = potência × tempo (kWh).\n- Matriz elétrica brasileira.\n- Eficiência e economia como sustentabilidade.",
+  sem_laboratorio="Esta atividade já funciona sem laboratório; com projetor, use o painel da matriz elétrica da aula para comparar com outros países.",
+ ),
+ PLANO_B="Desenhe a cadeia da hidrelétrica (Quadro 1) e peça para a turma montar as cadeias de outras usinas; monte no quadro a tabela de impactos.",
+ SAIDA="\"Qual a diferença entre matriz energética e matriz elétrica?\" (A energética inclui todas as fontes; a elétrica, só as usadas para gerar eletricidade.)",
+)

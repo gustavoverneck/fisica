@@ -1,45 +1,58 @@
-# Conteúdo de quadro · Bloco 1 · Usinas e transformações
+# Conteúdo de quadro · Quadro 1 · Usinas e transformações (período 1)
 
-## USINAS: CADEIAS DE TRANSFORMAÇÃO
+## Usinas: cadeias de transformação
 
-- **Hidrelétrica:** potencial gravitacional → cinética → rotação (turbina) → elétrica (gerador)
-- **Termelétrica:** química → térmica → vapor → turbina → gerador
-- **Nuclear:** nuclear → térmica → vapor → turbina → gerador
-- **Eólica:** cinética do vento → rotação → gerador
-- **Solar fotovoltaica:** luz → elétrica (sem turbina)
-
-Rendimento sempre < 100%.
-
-## FONTES
-
-**Renováveis:** água, vento, Sol, biomassa. **Não renováveis:** petróleo, gás, carvão, urânio.
-
-Renovável ≠ sem impacto.
-
-## EXEMPLO
-
-100 000 kg de água descem 50 m por segundo: $5{,}0 \times 10^7$ W = 50 MW; com 90%: 45 MW.
+Quase toda usina faz uma **turbina girar** um **gerador**, que transforma energia de rotação em energia elétrica.
 
 
-# Conteúdo de quadro · Bloco 2 · Matriz e impactos
+<svg viewBox="0 0 330 70" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 20h65v30h-65z" stroke="#111" stroke-width="1.5" fill="none"/><path d="M90 20h65v30h-65z" stroke="#111" stroke-width="1.5" fill="none"/><path d="M170 20h65v30h-65z" stroke="#111" stroke-width="1.5" fill="none"/><path d="M250 20h65v30h-65z" stroke="#111" stroke-width="1.5" fill="none"/><text x="42" y="39" text-anchor="middle" font-size="9" font-weight="normal">água no alto</text><text x="122" y="39" text-anchor="middle" font-size="9" font-weight="normal">água rápida</text><text x="202" y="39" text-anchor="middle" font-size="9" font-weight="normal">turbina gira</text><text x="282" y="39" text-anchor="middle" font-size="9" font-weight="normal">gerador</text><path d="M75 35L90 35" stroke="#111" stroke-width="1.5"/><path d="M90 35L83.6 37.7L83.6 32.3z" fill="#111"/><path d="M155 35L170 35" stroke="#111" stroke-width="1.5"/><path d="M170 35L163.6 37.7L163.6 32.3z" fill="#111"/><path d="M235 35L250 35" stroke="#111" stroke-width="1.5"/><path d="M250 35L243.6 37.7L243.6 32.3z" fill="#111"/><text x="42" y="64" text-anchor="middle" font-size="9" font-weight="normal">potencial</text><text x="122" y="64" text-anchor="middle" font-size="9" font-weight="normal">cinética</text><text x="202" y="64" text-anchor="middle" font-size="9" font-weight="normal">rotação</text><text x="282" y="64" text-anchor="middle" font-size="9" font-weight="normal">elétrica</text></svg>
 
-## MATRIZ ENERGÉTICA × ELÉTRICA
 
-**Energética:** todas as fontes (combustíveis, lenha, eletricidade…).
+- **Hidrelétrica:** potencial gravitacional da água → cinética → rotação → elétrica.
+- **Termelétrica:** química do combustível (carvão, gás, óleo, bagaço) → térmica → vapor → turbina → gerador.
+- **Nuclear:** energia nuclear (fissão do urânio) → térmica → vapor → turbina → gerador.
+- **Eólica:** cinética do vento → rotação das pás → gerador.
+- **Solar fotovoltaica:** luz → elétrica diretamente, **sem turbina**.
 
-**Elétrica:** só a geração de eletricidade.
+Em toda transformação, parte da energia é dissipada: o rendimento é **sempre menor que 100%**.
 
-## BRASIL 2025 (EPE, BEN 2026)
+## Fontes
 
-- Elétrica: **86,8%** renovável (hidráulica ~52%, eólica ~15%, solar ~11%).
-- Energética: **cerca de 49%** renovável (petróleo e derivados ~34%).
-- Mundo (2023, IEA): 14,5% renovável na matriz energética.
+- **Renováveis:** se repõem na escala de tempo humana (água, vento, Sol, biomassa).
+- **Não renováveis:** reservas que se esgotam (petróleo, gás natural, carvão, urânio).
+- Renovável **não** significa sem impacto.
 
-## IMPACTOS
+**Exemplo.** Numa hidrelétrica, 100 000 kg de água descem 50 m a cada segundo: $P = \dfrac{m g h}{\Delta t} = \dfrac{100\,000 \cdot 10 \cdot 50}{1} = 5{,}0 \times 10^7$ W $= 50$ MW. Com 90% de rendimento: 45 MW.
 
-Ambientais (emissões, alagamento, uso de terra, rejeitos) · sociais (comunidades, saúde, empregos) · econômicos (custo, disponibilidade).
 
-Sustentabilidade: diversificar fontes, eficiência e economia.
+# Conteúdo de quadro · Quadro 2 · Matriz e impactos (período 2)
+
+## Matriz energética × matriz elétrica
+
+- **Matriz energética:** **todas** as fontes de energia usadas por um país (combustíveis dos carros, lenha, gás de cozinha, eletricidade...).
+- **Matriz elétrica:** só as fontes usadas para **gerar eletricidade**.
+
+## Brasil em 2025 (EPE, Balanço Energético Nacional 2026)
+
+- Matriz **elétrica:** **86,8%** renovável (hidráulica cerca de 52%, eólica cerca de 15%, solar cerca de 11%).
+- Matriz **energética:** cerca de **49%** renovável (petróleo e derivados cerca de 34%).
+- No mundo (2023, IEA): cerca de 14,5% de renováveis na matriz energética.
+
+## Impactos
+
+| Tipo | Exemplos |
+|---|---|
+| Ambientais | emissão de gases, alagamento de áreas, uso de terra, rejeitos radioativos |
+| Sociais | comunidades deslocadas, saúde, empregos |
+| Econômicos | custo, disponibilidade, dependência de importação |
+
+## Sustentabilidade
+
+- **Diversificar** as fontes (não depender de uma só).
+- **Eficiência:** aparelhos com melhor rendimento, menos desperdício.
+- **Economia:** usar só o necessário.
+
+**Atenção:** matriz elétrica e energética são diferentes: o Brasil tem eletricidade muito renovável, mas ainda usa muito petróleo nos transportes.
 
 
 ---

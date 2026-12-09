@@ -1,28 +1,42 @@
-# Conteúdo de quadro · Trabalho de uma força
+# Conteúdo de quadro · Quadro 1 · Trabalho de uma força
 
-## TRABALHO DE UMA FORÇA
+## Trabalho
 
-Trabalho = energia transferida por uma força ao longo de um deslocamento.
+**Trabalho:** energia transferida por uma força quando o corpo se **desloca**.
 
-$W = F \cdot d \cdot \cos\theta$   (joule: $1\ \text{J} = 1\ \text{N} \cdot \text{m}$)
 
-$\theta$: ângulo entre a força e o deslocamento.
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 70L300 70" stroke="#111" stroke-width="2"/><path d="M60 45h50v25H60z" stroke="#111" stroke-width="2" fill="none"/><path d="M110 57L170 25" stroke="#111" stroke-width="2.5"/><path d="M170 25L165.6 30.4L163.0 25.6z" fill="#111"/><text x="175" y="22" text-anchor="start" font-size="11" font-weight="normal">F</text><path d="M110 57L175 57" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><path d="M135 57A25 25 0 0 0 132 46" stroke="#111" stroke-width="1.5" fill="none"/><text x="140" y="53" text-anchor="start" font-size="10" font-weight="normal">θ</text><path d="M60 82L240 82" stroke="#111" stroke-width="1.5"/><path d="M240 82L233.6 84.7L233.6 79.3z" fill="#111"/><text x="150" y="78" text-anchor="middle" font-size="10" font-weight="normal">d</text></svg>
 
-## SINAL
 
-- **Motor** ($W > 0$): força a favor do movimento.
-- **Resistente** ($W < 0$): força contra (ex.: atrito).
-- **Nulo** ($W = 0$): força perpendicular (peso e normal no plano) ou sem deslocamento.
+$$W = F\,d\,\cos\theta$$
 
-**Peso:** descendo $W = + m g h$; subindo $W = - m g h$.
+- $W$: trabalho (joule, J; $1\ \text{J} = 1\ \text{N}\cdot\text{m}$); $F$: força (N); $d$: deslocamento (m)
+- $\theta$: ângulo entre a **força** e o **deslocamento**. Só a parte da força **na direção do movimento** realiza trabalho.
 
-## GRÁFICO
+## Sinal do trabalho
 
-Área do gráfico $F \times d$ = trabalho.
+- **Motor** ($W > 0$, $\theta < 90°$): força a favor do movimento; dá energia ao corpo.
+- **Resistente** ($W < 0$, $\theta > 90°$): força contra o movimento (atrito, freio); tira energia.
+- **Nulo** ($W = 0$): força perpendicular ao deslocamento (peso e normal num chão plano) ou sem deslocamento.
 
-## EXEMPLO
+## Trabalho do peso
 
-Mala: 50 N a 60°, 10 m → $W = 250$ J; atrito 15 N → $-150$ J; total 100 J.
+- Descendo uma altura $h$: $W_P = +m\,g\,h$. Subindo: $W_P = -m\,g\,h$.
+- Não depende do caminho: só da diferença de altura.
+
+## Gráfico F × d
+
+A **área** sob a linha do gráfico força × deslocamento é o trabalho (vale mesmo para força variável).
+
+## Exemplo
+
+Uma mala é puxada 10 m com 50 N a 60° do chão ($\cos 60° = 0{,}5$), com atrito de 15 N:
+
+- Força: $W = 50 \cdot 10 \cdot 0{,}5 = 250$ J.
+- Atrito: $W = -15 \cdot 10 = -150$ J.
+- Total: $W = 100$ J.
+
+**Atenção:** segurar um peso parado cansa, mas o trabalho físico é **zero** (sem deslocamento) · trabalho não é vetor.
 
 
 ---

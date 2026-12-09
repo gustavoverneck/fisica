@@ -1,24 +1,33 @@
-# Conteúdo de quadro · Impulso e quantidade de movimento · Parte 1
+# Conteúdo de quadro · Quadro 1 · Impulso e quantidade de movimento
 
-## IMPULSO E QUANTIDADE DE MOVIMENTO (PARTE 1)
+## Quantidade de movimento
 
-**Quantidade de movimento:** $\vec Q = m \cdot \vec v$  (vetor; kg·m/s)
+$$\vec Q = m\,\vec v$$
 
-**Impulso:** $\vec I = \vec F \cdot \Delta t$  (N·s = kg·m/s) = área do gráfico $F \times t$
+- Grandeza **vetorial**, com a direção e o sentido da velocidade. Unidade: kg·m/s.
+- Mede o "quanto de movimento" o corpo tem: um caminhão lento pode ter mais $Q$ que uma bola rápida.
 
-## TEOREMA DO IMPULSO
+## Impulso
 
-$\vec I = \Delta \vec Q$  →  $F_{média} = \dfrac{\Delta Q}{\Delta t}$
+$$\vec I = \vec F\,\Delta t$$
 
-Mesmo $\Delta Q$ + **mais tempo** → **menos força** (airbag, capacete, joelhos).
+- Força agindo durante um intervalo de tempo. Unidade: N·s (= kg·m/s).
+- Força variável: o impulso é a **área** do gráfico $F \times t$.
 
-## CUIDADO
 
-$Q = mv$ (vetor) ≠ $E_c = mv^2/2$ (escalar).
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 80L180 80" stroke="#111" stroke-width="2"/><path d="M180 80L173.6 82.7L173.6 77.3z" fill="#111"/><path d="M30 80L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="180" y="94" text-anchor="end" font-size="12" font-weight="normal">t</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">F</text><path d="M30 80Q60 0 90 80" stroke="#111" stroke-width="2.5" fill="none"/><text x="60" y="72" text-anchor="middle" font-size="9" font-weight="normal">área = I</text><path d="M30 80Q105 50 180 80" stroke="#111" stroke-width="2" fill="none" stroke-dasharray="5 4"/><text x="180" y="34" text-anchor="end" font-size="9" font-weight="normal">mais tempo,</text><text x="180" y="46" text-anchor="end" font-size="9" font-weight="normal">menos força</text><circle cx="240" cy="45" r="12" stroke="#111" stroke-width="2" fill="none"/><path d="M254 45L305 45" stroke="#111" stroke-width="2.5"/><path d="M305 45L298.6 47.7L298.6 42.3z" fill="#111"/><text x="280" y="38" text-anchor="middle" font-size="11" font-weight="normal">v</text><text x="270" y="75" text-anchor="middle" font-size="11" font-weight="normal">Q = m·v (vetor)</text></svg>
 
-## EXEMPLO
 
-Bola de 0,40 kg chutada a 25 m/s em 0,010 s: $\Delta Q = 10$ kg·m/s; $F = 1\,000$ N.
+## Teorema do impulso
+
+$$\vec I = \Delta \vec Q = m\,\vec v_f - m\,\vec v_i \qquad F_{média} = \frac{\Delta Q}{\Delta t}$$
+
+- Para a mesma variação $\Delta Q$, **mais tempo** de contato → **menos força**.
+- É por isso que existem **airbag**, capacete com espuma, colchão no salto em altura e que dobramos os joelhos ao pular.
+
+**Exemplo.** Bola de 0,40 kg chutada do repouso a 25 m/s, contato de 0,010 s: $\Delta Q = 0{,}40 \cdot 25 = 10$ kg·m/s; $F = 10/0{,}010 = 1\,000$ N.
+
+**Atenção:** $Q = mv$ (vetor) não é energia cinética ($mv^2/2$, escalar) · se o corpo **volta**, a variação de velocidade soma os módulos (de +10 m/s para −10 m/s: $\Delta v = -20$ m/s).
 
 
 ---
