@@ -22,6 +22,7 @@ $\vec F_{A \to B} = -\,\vec F_{B \to A}$
 
 Patinadores de 50 kg e 75 kg, empurrão de 150 N: $a = 3{,}0$ m/s² e $a = 2{,}0$ m/s².
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

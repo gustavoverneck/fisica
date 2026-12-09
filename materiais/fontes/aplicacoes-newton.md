@@ -24,6 +24,7 @@ $a = \dfrac{m_2\, g}{m_1 + m_2}$  ·  $T = m_1 \cdot a$
 
 Atwood 2 kg e 3 kg: $a = 2{,}0$ m/s²; $T = 24$ N.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

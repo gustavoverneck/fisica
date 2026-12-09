@@ -21,6 +21,7 @@ $v_x = v_0 \cos\theta$ (constante)  ·  $v_y = v_0 \operatorname{sen}\theta$ (pe
 
 Mesa de 1,25 m, bola a 2,0 m/s: $t = 0{,}5$ s; $x = 1{,}0$ m.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

@@ -22,6 +22,7 @@ Andar, frear, pneus, segurar objetos.
 
 Caixa de 40 kg; $\mu_e = 0{,}5$; $\mu_c = 0{,}3$: para começar, $F > 200$ N; deslizando, $F_{at} = 120$ N.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

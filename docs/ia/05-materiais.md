@@ -1,6 +1,6 @@
 # 05 · Materiais impressos
 
-Cada tema tem, no mínimo, três materiais em PDF na aba **Materiais** do site: lista de exercícios, gabarito e conteúdo de quadro. Atividades em grupo ganham também uma ficha.
+Cada tema tem, no mínimo, três materiais em PDF na aba **Materiais** do site: guia do professor (que inclui o conteúdo de quadro), lista de exercícios e gabarito. Atividades em grupo ganham também uma ficha.
 
 ## Regras gerais
 
@@ -26,7 +26,7 @@ A turma fica em branco porque o mesmo material serve a várias turmas da série.
 | --- | --- | --- |
 | Lista de exercícios | Tema, códigos e 10 questões em ordem crescente (7 objetivas com 5 alternativas, 3 discursivas com espaço para resposta) | `<slug>-lista.pdf` |
 | Gabarito | Resposta e resolução de todas as questões; critérios de correção das discursivas, com peso de cada parte | `<slug>-gabarito.pdf` |
-| Conteúdo de quadro | Título, definições, fórmulas, esquema em texto e um exemplo rápido. **Cabe em um quadro por bloco** (1 página por bloco; temas extensos podem ter várias páginas identificadas) | `<slug>-quadro.pdf` |
+| Guia do professor | Visão geral, roteiro slide a slide (automático), **conteúdo de quadro completo para o caderno**, exemplos (dos slides e extras), dúvidas comuns, perguntas de checagem (automático), atividade experimental investigativa, plano B e pergunta de saída | `<slug>-guia.pdf` |
 | Ficha de atividade em grupo | Instruções, perguntas com espaço e cartões para recortar | `<slug>-ficha-grupos.pdf` |
 
 Outros modelos, quando o professor pedir:
@@ -88,3 +88,23 @@ materiais: [
 ## Quadros para temas extensos
 
 Além do campo tradicional `QUADRO`, pode-se definir `QUADROS = [("Parte 1 · título", r"..."), ...]`. O gerador cria uma página por bloco, com cabeçalho e borda próprios, no mesmo PDF de quadro. Cada página precisa caber num quadro e estar ligada a uma pausa/parte da aula. A versão Markdown preserva todos os blocos. Mantenha no mínimo 10 questões por tópico, distribuídas pelos objetivos de suas partes; inclua exemplos e checagens em cada bloco da aula.
+
+
+## Guia do professor
+
+O guia substitui o antigo PDF de quadro. O conteúdo próprio de cada aula fica em `materiais/fontes/guias_<série>.py`
+(`GUIAS[slug] = dict(...)`) ou na própria fonte da aula; o gerador junta os dois. Campos:
+
+- `QUADROS`: lista de (título, texto). **O caderno precisa bastar para estudar sem os slides:** definições em frases
+  completas, cada símbolo com significado e unidade, um desenho de traço simples para copiar
+  (`materiais/fontes/desenhos_quadro.py`), exemplo resolvido passo a passo, linha "Atenção" com erros comuns e
+  aplicações. Em geral 2 quadros por período; o guia mostra o tempo estimado de cópia (cerca de 15 palavras por minuto).
+- `OBJETIVO`, `PRE_REQUISITOS`, `NOTAS` (dicas extras por slide, pelo aria-label).
+- `DUVIDAS`: 5 ou 6 pares (pergunta como o aluno faz, resposta curta para o professor).
+- `EXEMPLOS_EXTRA`: 2 exemplos novos com resolução (contas rodadas).
+- `EXPERIMENTO`: atividade experimental investigativa (Competência Específica 3 da BNCC): `titulo`, `tempo`,
+  `pergunta`, `hipoteses`, `materiais` (baixo custo), `seguranca`, `procedimento`, `tabela=(colunas, linhas)`,
+  `analise`, `esperado`, `retomada`, `sem_laboratorio`.
+- `PLANO_B` (sem projetor) e `SAIDA` (pergunta de saída com resposta esperada).
+
+Roteiro, exemplos dos slides, perguntas de checagem e ideias erradas são lidos da aula pronta: gere o guia depois de montar a aula.

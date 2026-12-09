@@ -9,14 +9,14 @@ Exemplo:
   python3 ferramentas/registrar_topico.py "Velocidade média" velocidade-media 1-serie
 
 Usa aulas/<serie>/<slug>.html (ou as partes <slug>-parte-1.html, -parte-2.html...) e os PDFs atividades/<serie>/<slug>-*.pdf
-(lista, gabarito, quadro, ficha-grupos e outros). Se o tópico já tiver aula ou
+(guia, lista, gabarito, ficha-grupos e outros). Se o tópico já tiver aula ou
 materiais, eles são substituídos. Lembre de rodar ferramentas/atualizar_versao.py.
 """
 import sys, re, pathlib
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 NOMES = {'lista': 'Lista de exercícios', 'gabarito': 'Gabarito com resolução (professor)',
-         'quadro': 'Conteúdo de quadro', 'ficha-grupos': 'Ficha da atividade em grupos'}
-ORDEM = ['lista', 'gabarito', 'quadro', 'ficha-grupos']
+         'guia': 'Guia do professor', 'ficha-grupos': 'Ficha da atividade em grupos'}
+ORDEM = ['guia', 'lista', 'gabarito', 'ficha-grupos']
 
 def main():
     if len(sys.argv) != 4: print(__doc__); sys.exit(1)

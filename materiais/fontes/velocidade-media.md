@@ -21,6 +21,7 @@ Velocidade média **não** é a média das velocidades (só se os tempos forem i
 60 km a 100 km/h (0,6 h) + parada de 30 min (0,5 h) + 40 km a 80 km/h (0,5 h):
 $v_m = \dfrac{100}{1{,}6} \approx 62{,}5$ km/h
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

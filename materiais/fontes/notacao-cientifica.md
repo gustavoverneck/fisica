@@ -37,6 +37,7 @@ Exemplo: massa da Terra $5{,}97 \times 10^{24}$ kg → OG $= 10^{25}$ kg
 
 Luz do Sol até a Terra: $t = \dfrac{1{,}5 \times 10^{11}}{3{,}0 \times 10^{8}} = 5{,}0 \times 10^{2} \text{ s} \approx 8 \text{ min}$
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

@@ -9,8 +9,7 @@ Uso:
 Saída (em atividades/<SERIE>/):
   <SLUG>-lista.pdf          lista do aluno (sem gabarito)
   <SLUG>-gabarito.pdf       gabarito com resolução e critérios
-  <SLUG>-quadro.pdf         conteúdo de quadro (uma página por bloco)
-  <SLUG>-guia.pdf           guia do professor: visão geral, roteiro slide a slide, quadro,
+  <SLUG>-guia.pdf           guia do professor (inclui o conteúdo de quadro para o caderno): visão geral, roteiro slide a slide, quadro,
                             exemplos, dúvidas comuns, perguntas de checagem, demonstração e plano B
   <SLUG>-ficha-grupos.pdf   ficha de atividade em grupo (só se FICHA existir)
 E em materiais/fontes/<SLUG>.md: tudo em Markdown editável (versão do professor).
@@ -33,7 +32,16 @@ PROFESSOR = 'Gustavo'
 
 def carregar(caminho):
     spec = importlib.util.spec_from_file_location('fonte', caminho)
-    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    # conteúdo do guia do professor pode vir de materiais/fontes/guias_<série>.py (GUIAS[slug] = dict(...))
+    n = m.SERIE.split('-')[0]
+    g = pathlib.Path(caminho).resolve().parent / f'guias_{n}.py'
+    if g.exists():
+        sg = importlib.util.spec_from_file_location(f'guias_{n}', g)
+        mg = importlib.util.module_from_spec(sg); sys.path.insert(0, str(g.parent)); sg.loader.exec_module(mg)
+        for k, v in getattr(mg, 'GUIAS', {}).get(m.SLUG, {}).items():
+            setattr(m, k, v)
+    return m
 
 def md2html(txt):
     """Markdown -> HTML protegendo as fórmulas $...$ (viram \\( \\) para o KaTeX)."""
@@ -299,7 +307,6 @@ def main():
     pasta = RAIZ / 'atividades' / F.SERIE; pasta.mkdir(parents=True, exist_ok=True)
     trabalhos = [(pagina(html_lista(F)), pasta / f'{F.SLUG}-lista.pdf'),
                  (pagina(html_gabarito(F)), pasta / f'{F.SLUG}-gabarito.pdf'),
-                 (pagina(html_quadro(F)), pasta / f'{F.SLUG}-quadro.pdf'),
                  (pagina(html_guia(F)), pasta / f'{F.SLUG}-guia.pdf')]
     if getattr(F, 'FICHA', None):
         trabalhos.append((pagina(html_ficha(F)), pasta / f'{F.SLUG}-ficha-grupos.pdf'))

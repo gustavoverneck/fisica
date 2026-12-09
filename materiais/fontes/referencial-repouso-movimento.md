@@ -25,6 +25,7 @@ Caminho formado pelas posições sucessivas. Também depende do referencial: bol
 
 Exemplo: km 20 → km 80 → km 50: $\Delta s = 30$ km; $d = 90$ km.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

@@ -24,6 +24,7 @@ Gráfico F × x: reta pela origem. Dinamômetro: mede força pela mola.
 
 Mola de 200 N/m, saco de 1,5 kg: $P = 15$ N; $x = 15/200 = 0{,}075$ m = 7,5 cm.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

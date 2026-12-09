@@ -24,6 +24,7 @@ No dia a dia, teoria é palpite. Na ciência, é uma **explicação testada muit
 
 Evidências · repetição por outras equipes · revisão por pares · honestidade sobre o que ainda não se sabe.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

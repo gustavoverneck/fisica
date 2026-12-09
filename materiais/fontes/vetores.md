@@ -21,6 +21,7 @@ $A_x = A \cdot \cos\theta$  ·  $A_y = A \cdot \operatorname{sen}\theta$  ($\the
 
 Barco a 4 m/s atravessando, rio a 3 m/s: $v = \sqrt{4^2 + 3^2} = 5$ m/s.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

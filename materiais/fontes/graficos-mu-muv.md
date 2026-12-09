@@ -24,6 +24,7 @@ MU: $a = 0$ · MUV: reta horizontal ($a$ constante)
 
 0 a 20 m/s em 4 s, depois 6 s a 20 m/s: $a = 5$ m/s²; $\Delta s = \dfrac{4 \cdot 20}{2} + 6 \cdot 20 = 160$ m.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

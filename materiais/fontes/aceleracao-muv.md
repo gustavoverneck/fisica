@@ -26,6 +26,7 @@ $\Delta s=\dfrac{(2\ \text{m/s}^2)(4\ \text{s})^2}{2}=16\ \text{m}$; $s=26\ \tex
 
 Marcas em 0 s, 1 s, 2 s, 3 s: posições 10 m, 11 m, 14 m, 19 m.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

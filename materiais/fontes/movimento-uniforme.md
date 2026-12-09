@@ -22,6 +22,7 @@ $s=40\ \text{m}+(-5\ \text{m/s})(6\ \text{s})=10\ \text{m}$.
 
 $\Delta s=-30\ \text{m}$; distância percorrida: 30 m. Esquema: 40 m → 10 m (sentido dos valores menores).
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

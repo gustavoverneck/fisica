@@ -1,15 +1,51 @@
-# Conteúdo de quadro · Lei de Coulomb
+# Conteúdo de quadro · Quadro 1 · Lei de Coulomb
 
-**Lei de Coulomb:** $F = k\,\dfrac{|q_1 q_2|}{d^2}$, com $k = 9{,}0 \times 10^9$ N·m²/C² (vácuo).
+## Lei de Coulomb
 
-- Sinais iguais: repulsão. Opostos: atração.
-- Forças **iguais e opostas** nas duas cargas (ação e reação).
+Duas cargas puntiformes se atraem ou se repelem com uma força que depende das cargas e da distância.
 
-**Inverso do quadrado:** $d \times 2$ → $F \div 4$; $d \times 3$ → $F \div 9$; $d \div 2$ → $F \times 4$.
 
-**Coulomb × gravitação:** mesma forma; a elétrica atrai ou repele e é muito mais forte; corpos grandes são quase neutros.
+<svg viewBox="0 0 330 80" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="80" cy="40" r="14" stroke="#111" stroke-width="2" fill="none"/><text x="80" y="44.5" text-anchor="middle" font-size="14" font-weight="bold">+</text><circle cx="250" cy="40" r="14" stroke="#111" stroke-width="2" fill="none"/><text x="250" y="44.5" text-anchor="middle" font-size="14" font-weight="bold">+</text><path d="M64 40L24 40" stroke="#111" stroke-width="2"/><path d="M24 40L30.4 37.3L30.4 42.7z" fill="#111"/><path d="M266 40L306 40" stroke="#111" stroke-width="2"/><path d="M306 40L299.6 42.7L299.6 37.3z" fill="#111"/><text x="165" y="32" text-anchor="middle" font-size="12" font-weight="normal">repulsão</text><path d="M80 66L250 66" stroke="#111" stroke-width="2"/><text x="165" y="78" text-anchor="middle" font-size="12" font-weight="normal">d</text></svg>
 
-**Exemplo:** $q_1 = 2\ \mu$C, $q_2 = 3\ \mu$C, $d = 0{,}30$ m → $F = 9 \times 10^9 \cdot 6 \times 10^{-12}/0{,}09 = 0{,}60$ N.
+
+$$F = k\,\frac{|q_1 \cdot q_2|}{d^2}$$
+
+- $F$: módulo da força elétrica, em newton (N)
+- $q_1, q_2$: cargas, em coulomb (C) (converta µC e nC!)
+- $d$: distância entre as cargas, em metro (m)
+- $k = 9{,}0 \times 10^{9}\ \text{N·m}^2/\text{C}^2$ (no vácuo e, aproximadamente, no ar)
+
+**Sentido:** sinais iguais → repulsão; sinais opostos → atração.
+
+**Ação e reação:** as duas cargas recebem forças **iguais em módulo e opostas**, mesmo que uma carga seja maior.
+
+**Exemplo.** $q_1 = 2\ \mu$C e $q_2 = 3\ \mu$C a 30 cm.
+
+1. SI: $2 \times 10^{-6}$ C, $3 \times 10^{-6}$ C, $0{,}30$ m
+2. $F = 9 \times 10^9 \cdot \dfrac{2 \times 10^{-6} \cdot 3 \times 10^{-6}}{0{,}30^2} = 0{,}60$ N (repulsão)
+
+
+# Conteúdo de quadro · Quadro 2 · Inverso do quadrado
+
+## Como a força muda com a distância
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 80L310 80" stroke="#111" stroke-width="2"/><path d="M310 80L303.6 82.7L303.6 77.3z" fill="#111"/><path d="M30 80L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="310" y="94" text-anchor="end" font-size="12" font-weight="normal">d</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">F</text><path d="M45 15Q70 70 140 74T300 79" stroke="#111" stroke-width="2.5" fill="none"/><text x="60" y="30" text-anchor="start" font-size="12" font-weight="normal">F</text><text x="120" y="60" text-anchor="start" font-size="12" font-weight="normal">F/4</text><text x="200" y="72" text-anchor="start" font-size="12" font-weight="normal">F/9</text></svg>
+
+
+A força é **inversamente proporcional ao quadrado** da distância:
+
+| distância | força |
+|---|---|
+| $d \times 2$ | $F \div 4$ |
+| $d \times 3$ | $F \div 9$ |
+| $d \div 2$ | $F \times 4$ |
+
+Se uma das cargas dobra, a força dobra (é diretamente proporcional a cada carga).
+
+**Coulomb e gravitação:** mesma forma matemática ($1/d^2$). Diferenças: a força elétrica pode **atrair ou repelir** e é **muito mais forte** (no átomo de hidrogênio, cerca de $10^{39}$ vezes). Corpos grandes quase não mostram força elétrica porque são praticamente neutros.
+
+**Atenção:** eleve a distância **ao quadrado** · use o módulo das cargas e decida atração ou repulsão pelos sinais.
 
 
 ---

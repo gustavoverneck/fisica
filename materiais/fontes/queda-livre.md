@@ -24,6 +24,7 @@ Pedra solta de 20 m: $0 = 20 - 5t^2 \Rightarrow t = 2$ s; $v = 10 \cdot 2 = 20$ 
 
 Mais pesado **não** cai mais rápido: a diferença do dia a dia vem da **resistência do ar**.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

@@ -23,6 +23,7 @@ $a_{cp} = \dfrac{v^2}{R}$
 
 Curva de raio 40 m a 20 m/s: $a_{cp} = 400 / 40 = 10$ m/s².
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

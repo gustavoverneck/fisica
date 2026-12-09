@@ -25,6 +25,7 @@ Aproximação: $f_o=450\cdot340/306\ \text{Hz}=500\ \text{Hz}$, maior que 450 Hz
 
 A fonte não precisa trocar de nota; o movimento altera os intervalos de chegada das frentes.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

@@ -19,6 +19,7 @@ Al-Tusi reformulou aspectos da astronomia ptolomaica. Maria Cunitz tornou cálcu
 
 Roteiro: hipótese → previsão → comparação com dados → revisão. Julgue um modelo no contexto de suas evidências e limitações.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

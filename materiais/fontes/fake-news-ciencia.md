@@ -26,6 +26,7 @@ Estudo de 1998 (12 crianças) sobre vacina e autismo: não confirmado por estudo
 
 Muralha da China vista da Lua: $\dfrac{6\ \text{m}}{3{,}84 \times 10^{8}\ \text{m}} \approx 1{,}6 \times 10^{-8}$, como um fio de cabelo visto a 6 km.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

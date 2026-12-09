@@ -22,6 +22,7 @@ A aceleração tem o sentido da resultante.
 
 Carrinho de 20 kg, empurrão de 60 N, atrito de 20 N: $F_R = 40$ N; $a = 40/20 = 2{,}0$ m/s².
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei

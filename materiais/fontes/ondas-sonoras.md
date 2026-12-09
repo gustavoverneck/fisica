@@ -19,6 +19,7 @@ $v=340\ \text{m/s}$ e $f=425\ \text{Hz}$: $\lambda=340/425\ \text{m}=0{,}80\ \te
 
 Pressão × tempo é um gráfico do sinal, não o caminho das partículas. Aumentar apenas a amplitude não muda a frequência fundamental.
 
+
 ---
 ```
 EEEFM Jesus Cristo Rei
