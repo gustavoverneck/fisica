@@ -1,25 +1,48 @@
-# Conteúdo de quadro · Fusão e fissão nuclear
+# Conteúdo de quadro · Quadro 1 · Energia do núcleo
 
-**Núcleo:** prótons (+) e nêutrons, presos pela força nuclear forte.
+## Energia nuclear
 
-**Energia nuclear:** um pouco de massa vira energia: $E = mc^2$, com $c = 3{,}0 \times 10^8$ m/s.
+**Núcleo:** prótons (+) e nêutrons, presos pela **força nuclear forte** (muito intensa, mas de alcance curtíssimo).
 
-**Fusão:** núcleos **leves se juntam** (H → He).
+Nas reações nucleares, a massa final é um pouco **menor** que a inicial. Essa massa "sumida" vira energia (Einstein):
 
-- Precisa de milhões de graus: os núcleos (+) se repelem.
-- Sol: cerca de 15 milhões de °C; 4 milhões de toneladas de massa viram energia por segundo.
-- Ainda não gera eletricidade (pesquisa).
+$$E = m\,c^2 \qquad c = 3{,}0 \times 10^8\ \text{m/s}$$
 
-**Fissão:** nêutron **parte** núcleo pesado (U-235) → 2 núcleos menores + 2 ou 3 nêutrons + energia.
+- $E$: energia (J); $m$: massa convertida (kg). Como $c^2$ é enorme, pouca massa dá muita energia.
 
-- Reação em cadeia; barras de controle absorvem nêutrons.
 
-**Angra (RJ):** fissão → calor → vapor → turbina → gerador. Angra 1: 640 MW; Angra 2: 1 350 MW; cerca de 2% da eletricidade do Brasil.
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="30" cy="40" r="8" stroke="#111" stroke-width="2" fill="none"/><text x="30" y="44.5" text-anchor="middle" font-size="14" font-weight="bold">+</text><circle cx="48" cy="40" r="8" stroke="#111" stroke-width="2" fill="none"/><text x="48" y="44.5" text-anchor="middle" font-size="14" font-weight="bold">+</text><path d="M62 40L90 40" stroke="#111" stroke-width="2"/><path d="M90 40L83.6 42.7L83.6 37.3z" fill="#111"/><circle cx="110" cy="40" r="12" stroke="#111" stroke-width="2" fill="none"/><text x="110" y="44" text-anchor="middle" font-size="9" font-weight="normal">He</text><text x="70" y="80" text-anchor="middle" font-size="12" font-weight="normal">fusão: leves se juntam</text><circle cx="190" cy="40" r="5" stroke="#111" stroke-width="2" fill="none"/><path d="M196 40L214 40" stroke="#111" stroke-width="2"/><path d="M214 40L207.6 42.7L207.6 37.3z" fill="#111"/><circle cx="235" cy="40" r="18" stroke="#111" stroke-width="2" fill="none"/><text x="235" y="44" text-anchor="middle" font-size="10" font-weight="normal">U</text><path d="M255 40L275 28" stroke="#111" stroke-width="2"/><path d="M275 28L270.9 33.7L268.1 29.0z" fill="#111"/><path d="M255 40L275 52" stroke="#111" stroke-width="2"/><path d="M275 52L268.1 51.0L270.9 46.3z" fill="#111"/><circle cx="285" cy="25" r="10" stroke="#111" stroke-width="2" fill="none"/><circle cx="285" cy="55" r="10" stroke="#111" stroke-width="2" fill="none"/><text x="250" y="80" text-anchor="middle" font-size="12" font-weight="normal">fissão: pesado se parte</text></svg>
 
-- A favor: sem CO₂ ao funcionar, gera dia e noite.
-- Contra: lixo radioativo, risco de acidente, custo.
 
-**Exemplo:** 1 g → $E = 10^{-3} \times 9 \times 10^{16} = 9 \times 10^{13}$ J ≈ 18 h de Angra 2.
+**Fusão:** núcleos **leves se juntam** (hidrogênio → hélio).
+
+- Precisa de temperaturas de milhões de graus (os núcleos são positivos e se repelem).
+- É a energia do **Sol** (centro a cerca de 15 milhões de °C) e das estrelas.
+- Em usinas, ainda está em pesquisa.
+
+**Exemplo.** 1 g convertido: $E = 10^{-3} \cdot (3 \times 10^8)^2 = 9 \times 10^{13}$ J.
+
+
+# Conteúdo de quadro · Quadro 2 · Fissão e usinas
+
+## Fissão nuclear
+
+Um **nêutron** atinge um núcleo pesado (urânio-235), que se **parte** em dois núcleos menores, liberando energia e **2 ou 3 nêutrons**.
+
+- Esses nêutrons podem partir outros núcleos: **reação em cadeia**.
+- Na usina, **barras de controle** absorvem nêutrons e mantêm a reação estável (na bomba, a cadeia é descontrolada).
+
+**Usina nuclear:** fissão → **calor** → água vira **vapor** → gira a **turbina** → **gerador** (indução). Mesmo princípio de uma termelétrica, com outro combustível.
+
+**Brasil:** usinas de Angra dos Reis (RJ). Angra 1: cerca de 640 MW; Angra 2: cerca de 1 350 MW; juntas, cerca de 2% da eletricidade do país.
+
+| A favor | Contra |
+|---|---|
+| não emite CO₂ ao funcionar | lixo radioativo que dura milhares de anos |
+| gera dia e noite, com pouco combustível | risco de acidente grave |
+| ocupa pouco espaço | custo alto e obras demoradas |
+
+**Atenção:** fusão junta, fissão parte · a usina nuclear não explode como bomba (o urânio não é enriquecido o suficiente).
 
 
 ---

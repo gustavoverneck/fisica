@@ -446,3 +446,290 @@ GUIAS['sistema-solar-mares'] = dict(
  PLANO_B="Desenhe a Terra com a Lua nas 4 posições e o Sol de um lado (Quadro 1); depois os dois bojos (Quadro 2). Use uma bola e uma lanterna para as fases.",
  SAIDA="\"Na Lua cheia, onde está a Lua em relação à Terra e ao Sol?\" (Do lado oposto ao Sol: a Terra fica entre os dois.)",
 )
+
+# ======================================================================= Universo
+D_EST = d('0 0 330 110', c(30, 55, 14) + t(30, 85, 'nuvem', 'middle', 10) + s(48, 55, 70, 55) + c(90, 55, 10) + t(90, 85, 'estrela', 'middle', 10) + s(104, 55, 124, 55)
+    + s(124, 55, 150, 30) + s(124, 55, 150, 80) + c(170, 28, 14) + t(170, 12, 'até 8 M☉: gigante vermelha', 'start', 9) + s(186, 28, 220, 28) + c(232, 28, 4) + t(242, 32, 'anã branca', 'start', 9)
+    + c(170, 82, 18) + t(170, 108, 'mais de 8 M☉: supergigante', 'middle', 9) + s(190, 82, 220, 82) + t(225, 78, 'supernova →', 'start', 9) + t(225, 92, 'nêutrons ou buraco negro', 'start', 9), 330)
+
+GUIAS['evolucao-estelar'] = dict(
+ OBJETIVO="Descrever o ciclo de vida das estrelas, relacionar a massa com o tempo de vida e o destino final, e explicar a origem dos elementos químicos.",
+ PRE_REQUISITOS="Gravitação; noção de energia nuclear (fusão).",
+ QUADROS=[
+  ("Quadro 1 · Vida de uma estrela", r"""
+## Evolução estelar
+
+**Nascimento:** uma nuvem de gás e poeira se contrai pela **gravidade** e esquenta → **protoestrela**. Quando o centro chega a milhões de graus, começa a **fusão** de hidrogênio em hélio: nasce a estrela.
+
+- Com menos de cerca de 0,08 massa solar, a fusão de hidrogênio não acende: **anã marrom**.
+
+**Equilíbrio:** a **gravidade** puxa para dentro; a **pressão** do gás quente empurra para fora.
+
+**Sequência principal:** fase mais longa da vida, queimando hidrogênio. **Mais massa → mais quente, mais brilhante e vida mais curta.**
+
+$$t \approx 10^{10}\ \text{anos} \cdot \left(\frac{M}{M_\odot}\right)^{-2{,}5}$$
+
+- $M_\odot$: massa do Sol. O Sol vive cerca de 10 bilhões de anos e já tem 4,6 bilhões.
+
+**Exemplo.** Estrela de 4 massas solares: $t \approx 10^{10}/4^{2{,}5} = 10^{10}/32 \approx 3 \times 10^8$ anos.
+"""),
+  ("Quadro 2 · O fim e a origem dos elementos", r"""
+## Dois destinos
+""" + D_EST + r"""
+- **Até cerca de 8 massas solares** (como o Sol): **gigante vermelha** → expulsa as camadas externas (**nebulosa planetária**) → o núcleo vira **anã branca** (do tamanho da Terra), que esfria devagar.
+- **Mais de 8 massas solares:** **supergigante** → explode em **supernova** → sobra uma **estrela de nêutrons** (cerca de 20 km de diâmetro, densidade enorme) ou um **buraco negro**.
+
+**Somos feitos de poeira de estrelas:**
+
+- Hidrogênio e hélio vieram do início do Universo.
+- Elementos até o **ferro** são fabricados por fusão no interior das estrelas.
+- Elementos mais pesados (como ouro e urânio) vêm de supernovas e de colisões de estrelas de nêutrons.
+- O carbono do nosso corpo e o ferro do sangue foram feitos em estrelas que morreram antes do Sol nascer.
+
+**Atenção:** estrela grande vive **menos**, não mais · o Sol não vai virar buraco negro.
+""")],
+ DUVIDAS=[
+  ("Estrela maior tem mais combustível. Por que vive menos?", "Porque queima muito mais rápido: a gravidade maior aquece o centro e acelera a fusão. É como um carro com tanque maior, mas que gasta muito mais por quilômetro."),
+  ("O Sol vai explodir em supernova?", "Não. Ele tem pouca massa para isso. Daqui a cerca de 5 bilhões de anos vai virar gigante vermelha e depois anã branca."),
+  ("Estrela de nêutrons é feita só de nêutrons?", "Principalmente. A densidade é tão grande que prótons e elétrons se combinam em nêutrons. O que existe no centro ainda é pesquisa atual."),
+  ("Buraco negro é um buraco no espaço?", "É uma região com tanta massa concentrada que nem a luz escapa. Não \"suga\" tudo do Universo: longe dele, a gravidade é a de qualquer massa igual."),
+  ("Como sabemos do que as estrelas são feitas se nunca fomos lá?", "Pela luz: cada elemento deixa marcas (linhas) próprias no espectro. Analisando o espectro, sabemos composição e temperatura."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Estime o tempo de vida de uma estrela de 2 massas solares.",
+   "$t \\approx 10^{10} \\cdot 2^{-2{,}5} = 10^{10}/5{,}66 \\approx 1{,}8 \\times 10^9$ anos (cerca de 1,8 bilhão de anos)."),
+  ("O Sol tem 4,6 bilhões de anos e deve viver cerca de 10 bilhões na sequência principal. Que fração já passou? Quanto falta?",
+   "Fração: $4{,}6/10 = 46\\%$. Faltam cerca de 5,4 bilhões de anos nessa fase."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Espectroscópio de CD",
+  tempo="1 período em grupos de 4",
+  pergunta="A luz de lâmpadas diferentes se separa nas mesmas cores? O que isso tem a ver com saber do que uma estrela é feita?",
+  hipoteses="- \"Toda luz branca tem as mesmas cores.\"\n- \"A lâmpada fluorescente dá um arco-íris contínuo.\"\n- \"Não dá para saber nada pela luz.\"",
+  materiais="CD ou DVD velho (cortado em pedaço), caixa de sapato ou tubo de papelão, fita isolante, estilete (uso do professor), lâmpada incandescente ou halógena (se houver), lâmpada fluorescente, lâmpada LED, celular para fotografar.",
+  seguranca="**Nunca** aponte para o Sol. O professor faz os cortes com estilete. O CD cortado tem bordas afiadas: cubra com fita.",
+  procedimento="1. Faça uma fenda fina (1 mm) numa ponta da caixa; na outra, cole o pedaço de CD inclinado e faça um furo de visão.\n2. Aponte a fenda para cada lâmpada e observe (ou fotografe) as cores.\n3. Desenhe o espectro de cada uma: contínuo (faixa sem falhas) ou com linhas separadas?\n4. Observe também o céu claro durante o dia (sem apontar para o Sol).",
+  tabela=(["Fonte de luz", "Espectro contínuo ou com linhas?", "Cores mais fortes", "Observações"], 5),
+  analise="1. Quais fontes deram espectro contínuo? Quais deram linhas?\n2. Por que a lâmpada fluorescente mostra linhas brilhantes? (Gás de mercúrio excitado.)\n3. Se cada elemento tem linhas próprias, como isso permite saber a composição de uma estrela?\n4. O céu (luz do Sol espalhada) se parece mais com qual lâmpada?",
+  esperado="Incandescente e céu: espectro contínuo (sólido ou gás denso quente). Fluorescente: linhas brilhantes separadas (verde, azul, laranja) do gás. LED branco: faixa azul forte e uma faixa larga amarela. Com espectroscópios melhores, o espectro do Sol mostra linhas escuras dos elementos de sua atmosfera.",
+  retomada="- **Espectro** como \"impressão digital\" dos elementos.\n- Composição e **temperatura** das estrelas medidas pela luz.\n- Ligação com a **origem dos elementos** nas estrelas.",
+  sem_laboratorio="Use a simulação do diagrama de estrelas: compare estrelas de massas diferentes (cor, brilho, tempo de vida) e preencha uma tabela com o destino de cada uma.",
+ ),
+ PLANO_B="Desenhe o ciclo de vida com os dois caminhos (Quadro 2). Calcule com a turma o tempo de vida de estrelas de 1, 2 e 10 massas solares.",
+ SAIDA="\"Uma estrela de 10 massas solares vive mais ou menos que o Sol? Como ela termina?\" (Menos; supernova, deixando estrela de nêutrons ou buraco negro.)",
+)
+
+D_FUS = d('0 0 330 90', c(30, 40, 8, '+') + c(48, 40, 8, '+') + s(62, 40, 90, 40) + c(110, 40, 12) + t(110, 44, 'He', tam=9) + t(70, 80, 'fusão: leves se juntam')
+    + c(190, 40, 5) + s(196, 40, 214, 40) + c(235, 40, 18) + t(235, 44, 'U', tam=10) + s(255, 40, 275, 28) + s(255, 40, 275, 52) + c(285, 25, 10) + c(285, 55, 10) + t(250, 80, 'fissão: pesado se parte'), 330)
+
+GUIAS['fusao-fissao'] = dict(
+ OBJETIVO="Diferenciar fusão e fissão nuclear, usar $E = mc^2$ e discutir vantagens e riscos da energia nuclear (Angra).",
+ PRE_REQUISITOS="Modelo atômico (núcleo); evolução estelar.",
+ QUADROS=[
+  ("Quadro 1 · Energia do núcleo", r"""
+## Energia nuclear
+
+**Núcleo:** prótons (+) e nêutrons, presos pela **força nuclear forte** (muito intensa, mas de alcance curtíssimo).
+
+Nas reações nucleares, a massa final é um pouco **menor** que a inicial. Essa massa "sumida" vira energia (Einstein):
+
+$$E = m\,c^2 \qquad c = 3{,}0 \times 10^8\ \text{m/s}$$
+
+- $E$: energia (J); $m$: massa convertida (kg). Como $c^2$ é enorme, pouca massa dá muita energia.
+""" + D_FUS + r"""
+**Fusão:** núcleos **leves se juntam** (hidrogênio → hélio).
+
+- Precisa de temperaturas de milhões de graus (os núcleos são positivos e se repelem).
+- É a energia do **Sol** (centro a cerca de 15 milhões de °C) e das estrelas.
+- Em usinas, ainda está em pesquisa.
+
+**Exemplo.** 1 g convertido: $E = 10^{-3} \cdot (3 \times 10^8)^2 = 9 \times 10^{13}$ J.
+"""),
+  ("Quadro 2 · Fissão e usinas", r"""
+## Fissão nuclear
+
+Um **nêutron** atinge um núcleo pesado (urânio-235), que se **parte** em dois núcleos menores, liberando energia e **2 ou 3 nêutrons**.
+
+- Esses nêutrons podem partir outros núcleos: **reação em cadeia**.
+- Na usina, **barras de controle** absorvem nêutrons e mantêm a reação estável (na bomba, a cadeia é descontrolada).
+
+**Usina nuclear:** fissão → **calor** → água vira **vapor** → gira a **turbina** → **gerador** (indução). Mesmo princípio de uma termelétrica, com outro combustível.
+
+**Brasil:** usinas de Angra dos Reis (RJ). Angra 1: cerca de 640 MW; Angra 2: cerca de 1 350 MW; juntas, cerca de 2% da eletricidade do país.
+
+| A favor | Contra |
+|---|---|
+| não emite CO₂ ao funcionar | lixo radioativo que dura milhares de anos |
+| gera dia e noite, com pouco combustível | risco de acidente grave |
+| ocupa pouco espaço | custo alto e obras demoradas |
+
+**Atenção:** fusão junta, fissão parte · a usina nuclear não explode como bomba (o urânio não é enriquecido o suficiente).
+""")],
+ DUVIDAS=[
+  ("Massa vira energia mesmo? Some matéria?", "Some uma fração pequena da massa, que aparece como energia (calor e radiação). O número de prótons e nêutrons se conserva; o que muda é a energia de ligação entre eles."),
+  ("Por que não usamos fusão nas usinas se é mais limpa?", "Manter um gás a milhões de graus confinado e produzir mais energia do que se gasta ainda é um desafio tecnológico. Há grandes experimentos em andamento."),
+  ("Uma usina nuclear pode explodir como uma bomba atômica?", "Não. O combustível de usina tem pouco urânio-235 e a reação é controlada. Acidentes graves (como Chernobyl e Fukushima) foram de superaquecimento, incêndio e vazamento, não explosão nuclear."),
+  ("A energia nuclear é renovável?", "Não: o urânio é um recurso mineral finito. Mas emite pouco CO₂ na operação, por isso entra no debate sobre clima."),
+  ("Por que o Sol não explode como uma bomba?", "A própria gravidade do Sol segura o gás; a fusão acontece de forma lenta e equilibrada no centro."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Na fusão do hidrogênio em hélio, cerca de 0,7% da massa vira energia. Quanta energia sai da fusão de 1 kg de hidrogênio?",
+   "Massa convertida: $0{,}007$ kg. $E = 0{,}007 \\cdot (3 \\times 10^8)^2 = 6{,}3 \\times 10^{14}$ J."),
+  ("Angra 1 gera cerca de 640 MW de potência elétrica. A energia elétrica de um dia corresponde a quanta massa em $E = mc^2$?",
+   "$E = 640 \\times 10^6 \\cdot 86\\,400 \\approx 5{,}5 \\times 10^{13}$ J; $m = E/c^2 \\approx 6 \\times 10^{-4}$ kg, cerca de 0,6 g. (A massa realmente convertida é maior, porque só parte do calor vira eletricidade.)"),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Reação em cadeia com dominós",
+  tempo="1 período em grupos de 4",
+  pergunta="Como a forma de arrumar as peças muda a rapidez de uma reação em cadeia? Como controlá-la?",
+  hipoteses="- \"Tanto faz o arranjo, o tempo é o mesmo.\"\n- \"Se cada peça derrubar duas, tudo cai bem mais rápido.\"\n- \"Tirar algumas peças para a reação toda.\"",
+  materiais="32 dominós (ou retângulos de papelão dobrado), mesa lisa, cronômetro do celular (ou vídeo em câmera lenta).",
+  seguranca="Atividade segura.",
+  procedimento="1. **Linha:** 16 peças em fila; derrube a primeira e cronometre até a última cair.\n2. **Árvore:** arrume 16 peças de modo que cada uma derrube duas (1, 2, 4, 8...). Cronometre.\n3. **Controle:** repita a árvore retirando algumas peças de um ramo (\"barras de controle\").\n4. Repita cada montagem 3 vezes.",
+  tabela=(["Arranjo", "Peças", "Tempo 1 (s)", "Tempo 2 (s)", "Tempo 3 (s)", "Média (s)", "Peças que caíram"], 4),
+  analise="1. Qual arranjo derrubou todas mais rápido? Por quê?\n2. Na árvore, quantas peças caem em cada \"geração\"? Que tipo de crescimento é esse?\n3. O que as peças retiradas representam numa usina?\n4. Qual arranjo lembra uma usina e qual lembra uma bomba?",
+  esperado="Na árvore, o número de peças caindo dobra a cada etapa e o tempo total é menor que na linha (crescimento exponencial). Retirar peças interrompe ramos, como as barras de controle absorvendo nêutrons. Usina: reação mantida estável (cada fissão provoca, em média, uma nova); bomba: crescimento descontrolado.",
+  retomada="- **Fissão** e **reação em cadeia** (cada fissão libera 2 ou 3 nêutrons).\n- **Barras de controle**.\n- Crescimento exponencial.",
+  sem_laboratorio="Use a simulação de fissão e fusão: dispare nêutrons com e sem controle e registre quantos núcleos se partem em 5 s; na fusão, aumente a temperatura até as reações começarem.",
+ ),
+ PLANO_B="Desenhe fusão e fissão lado a lado (Quadro 1) e a usina (Quadro 2). Monte com a turma a tabela de prós e contras e faça um debate rápido.",
+ SAIDA="\"Qual a diferença entre fusão e fissão? Qual delas acontece no Sol?\" (Fusão junta núcleos leves, fissão parte pesados; no Sol, fusão.)",
+)
+
+D_ROT = d('0 0 330 110', eixos(40, 10, 260, 80, 'distância ao centro', 'v') + p('M40 90Q70 20 110 30T300 70', 2, 'none', '6 4') + p('M40 90Q70 20 110 25T300 24', 2.5)
+    + t(290, 64, 'esperado', 'end', 10) + t(290, 18, 'medido', 'end', 10), 330)
+
+GUIAS['materia-energia-escura'] = dict(
+ OBJETIVO="Explicar como a velocidade das órbitas revela a massa, interpretar a curva de rotação das galáxias como evidência de matéria escura e conhecer a energia escura.",
+ PRE_REQUISITOS="Gravitação universal e satélites ($v = \\sqrt{GM/r}$).",
+ QUADROS=[
+  ("Quadro 1 · Pesando pela órbita", r"""
+## Como \"pesar\" um astro
+
+Para uma órbita circular, a gravidade é a força centrípeta:
+
+$$v = \sqrt{\frac{G\,M}{r}} \qquad \Rightarrow \qquad M = \frac{v^2\,r}{G}$$
+
+- $M$: massa **dentro** da órbita (kg); $v$: velocidade orbital (m/s); $r$: raio da órbita (m)
+- Medindo $v$ e $r$, descobrimos a massa sem precisar "ver" tudo.
+
+**Sistema Solar:** quase toda a massa está no Sol, então planetas mais distantes são **mais lentos** (Terra cerca de 30 km/s; Netuno cerca de 5 km/s).
+
+**Exemplo.** Terra: $v = 3 \times 10^4$ m/s e $r = 1{,}5 \times 10^{11}$ m → $M = \dfrac{(3 \times 10^4)^2 \cdot 1{,}5 \times 10^{11}}{6{,}67 \times 10^{-11}} \approx 2 \times 10^{30}$ kg (a massa do Sol).
+"""),
+  ("Quadro 2 · Matéria escura e energia escura", r"""
+## O que não vemos
+""" + D_ROT + r"""
+**Curva de rotação das galáxias** (Vera Rubin e Kent Ford, anos 1970): as estrelas na borda giram **quase tão rápido** quanto as do meio. Pelo que brilha, deveriam ser mais lentas. Conclusão: há **massa invisível**.
+
+**Matéria escura:** não emite, não reflete e não absorve luz (é invisível, não "preta"). É percebida **só pela gravidade**. Outras pistas: lentes gravitacionais, aglomerados de galáxias, radiação cósmica de fundo. Ainda não se sabe do que é feita.
+
+**Energia escura:** em 1998, medidas de supernovas mostraram que a **expansão do Universo está acelerando** (Nobel de 2011). A causa foi chamada de energia escura. Também não se sabe o que é.
+
+**Composição do Universo:** cerca de 5% matéria comum · 27% matéria escura · 68% energia escura.
+
+**Atenção:** matéria escura não é buraco negro nem poeira escura · "não sabemos" é uma resposta honesta e o começo de pesquisa.
+""")],
+ DUVIDAS=[
+  ("Matéria escura é só poeira ou gás escuro?", "Não. Poeira e gás absorvem ou emitem luz em algum tipo de radiação e já foram contados. A matéria escura não interage com a luz."),
+  ("Se ninguém viu, por que acreditar que existe?", "Várias medidas independentes (rotação de galáxias, lentes gravitacionais, radiação de fundo) apontam para a mesma massa extra. Mas é uma hipótese em teste: há quem proponha mudar a lei da gravidade em vez disso."),
+  ("Matéria escura e energia escura são a mesma coisa?", "Não. A matéria escura atrai (gravidade) e segura galáxias. A energia escura está ligada à expansão acelerada do Universo."),
+  ("A matéria escura está aqui na sala?", "Provavelmente sim, atravessando tudo sem interagir. Experimentos subterrâneos tentam detectá-la."),
+  ("Os cientistas já erraram assim antes?", "Sim, dos dois jeitos: anomalias na órbita de Urano levaram à descoberta de Netuno (1846); anomalias em Mercúrio levaram a supor um planeta, Vulcano, que nunca existiu (a resposta foi uma nova teoria da gravidade)."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma estrela gira em volta do centro de uma galáxia a 220 km/s, a $2{,}5 \\times 10^{20}$ m do centro. Qual a massa dentro da órbita (em massas solares de $2 \\times 10^{30}$ kg)?",
+   "$M = v^2 r/G = (2{,}2 \\times 10^5)^2 \\cdot 2{,}5 \\times 10^{20}/6{,}67 \\times 10^{-11} \\approx 1{,}8 \\times 10^{41}$ kg, cerca de $9 \\times 10^{10}$ massas solares."),
+  ("Na borda de uma galáxia, $v$ é a mesma a uma distância $r$ e a $5r$. Como se compara a massa interna?",
+   "$M = v^2 r/G$: com $v$ igual, $M$ é proporcional a $r$. A $5r$ há **5 vezes** mais massa, mesmo que quase não haja estrelas lá: é a matéria escura."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="A curva de rotação do Sistema Solar",
+  tempo="1 período em grupos de 4",
+  pergunta="Como a velocidade dos planetas cai com a distância? Como seria essa curva se houvesse massa escondida espalhada?",
+  hipoteses="- \"A velocidade cai em linha reta com a distância.\"\n- \"Planetas longe são mais rápidos porque a órbita é maior.\"\n- \"Se houvesse massa escondida, ninguém perceberia.\"",
+  materiais="Dados (valores médios): Mercúrio 0,39 UA, 47,4 km/s; Vênus 0,72, 35,0; Terra 1,00, 29,8; Marte 1,52, 24,1; Júpiter 5,20, 13,1; Saturno 9,54, 9,7; Urano 19,2, 6,8; Netuno 30,1, 5,4. Papel quadriculado, calculadora.",
+  seguranca="Atividade segura.",
+  procedimento="1. Faça o gráfico v × r com os 8 planetas.\n2. Calcule $v \\cdot \\sqrt{r}$ para cada planeta.\n3. Desenhe, no mesmo gráfico, como seria a curva se todos os planetas tivessem 30 km/s (curva \"plana\").\n4. Discuta que massa seria necessária para isso.",
+  tabela=(["Planeta", "r (UA)", "v (km/s)", "√r", "v · √r"], 8),
+  analise="1. A velocidade cai em linha reta? Que forma tem a curva?\n2. O produto $v\\sqrt{r}$ ficou constante? O que isso diz sobre onde está a massa?\n3. Se Netuno tivesse 30 km/s, haveria mais ou menos massa dentro da órbita dele? Quanto mais?\n4. Por que esse gráfico é diferente do de uma galáxia?",
+  esperado="A velocidade cai em curva, como $1/\\sqrt{r}$: $v\\sqrt{r}$ fica perto de 30 em todos (massa concentrada no Sol). Uma curva plana exigiria massa crescendo com $r$ (para Netuno a 30 km/s, cerca de 30 vezes a massa do Sol dentro da órbita). Nas galáxias a curva é quase plana: a massa continua aumentando longe do centro, onde quase não há estrelas.",
+  retomada="- $v = \\sqrt{GM/r}$ e $M = v^2 r/G$.\n- **Curva de rotação** como evidência de matéria escura.\n- Leitura de gráfico e teste de relações.",
+  sem_laboratorio="A atividade é de dados. Complemente com a simulação de curva de rotação da aula: ligue e desligue o halo de matéria escura e compare as curvas.",
+ ),
+ PLANO_B="Desenhe as duas curvas (esperada e medida) no quadro (Quadro 2) e faça a analogia do carrossel: se a borda gira tão rápido quanto o meio, alguém está segurando.",
+ SAIDA="\"Como os astrônomos sabem que existe matéria escura se ela é invisível?\" (Pela gravidade: as estrelas giram rápido demais para a massa que brilha.)",
+)
+
+D_BAL = d('0 0 330 100', c(80, 50, 30) + ''.join(c(80 + 18 * math.cos(a), 50 + 18 * math.sin(a), 2, '', '#111') for a in (0, 2, 4)) + c(80, 50, 2, '', '#111') + s(118, 50, 170, 50)
+    + c(240, 50, 45) + ''.join(c(240 + 27 * math.cos(a), 50 + 27 * math.sin(a), 2, '', '#111') for a in (0, 2, 4)) + c(240, 50, 2, '', '#111') + t(165, 96, 'enchendo: todos os pontos se afastam de todos'), 330)
+
+GUIAS['modelos-cosmologicos'] = dict(
+ OBJETIVO="Interpretar a lei de Hubble-Lemaître, comparar os modelos do Big Bang e do estado estacionário pelas evidências e estimar a idade do Universo.",
+ PRE_REQUISITOS="Matéria e energia escura; noção de ano-luz.",
+ QUADROS=[
+  ("Quadro 1 · O Universo em expansão", r"""
+## Modelos cosmológicos
+
+**Modelo cosmológico:** descrição do Universo como um todo (do que é feito, como muda, que idade tem), testada por observações.
+
+**Lei de Hubble-Lemaître:** as galáxias se afastam de nós com velocidade **proporcional à distância**:
+
+$$v = H_0 \cdot d$$
+
+- $H_0 \approx 70$ km/s por megaparsec $\approx 21$ km/s a cada milhão de anos-luz
+- Quem está mais longe se afasta mais rápido.
+""" + D_BAL + r"""
+- Não somos o centro: de **qualquer** galáxia se vê as outras se afastando. É o **espaço** que se estica (como pontos num balão enchendo).
+
+**Linha do tempo:** 1917 Einstein (Universo estático) · 1922 Friedmann e 1927 Lemaître (Universo em expansão) · 1929 Hubble (galáxias se afastando) · 1948 modelo do estado estacionário · 1965 radiação cósmica de fundo · 1998 expansão acelerando.
+"""),
+  ("Quadro 2 · Big Bang e idade do Universo", r"""
+## Big Bang × estado estacionário
+
+| | Big Bang | Estado estacionário |
+|---|---|---|
+| Ideia | começo quente e denso, há cerca de 13,8 bilhões de anos | Universo sempre igual, sem começo |
+| Expansão | sim | sim, com matéria sendo criada |
+| Previu radiação de fundo? | **sim** | não |
+
+**Radiação cósmica de fundo** (descoberta em 1965): micro-ondas vindas de todas as direções, a cerca de 2,7 K, "eco" do Universo quente do início. Foi a evidência que decidiu a favor do Big Bang.
+
+**Idade estimada:** voltando o "filme" da expansão, $t \approx 1/H_0 \approx 14$ bilhões de anos. Medidas atuais: **13,8 bilhões de anos**.
+
+**Exemplo.** Galáxia a 100 milhões de anos-luz: $v = 21 \cdot 100 = 2\,100$ km/s.
+
+**Hoje:** a expansão está **acelerando** (energia escura).
+
+**Atenção:** o Big Bang não foi uma explosão num ponto do espaço; foi a expansão do próprio espaço · "Big Bang" foi um apelido dado por um crítico do modelo.
+""")],
+ DUVIDAS=[
+  ("Se tudo se afasta de nós, estamos no centro do Universo?", "Não. Num espaço que se estica por igual, qualquer observador vê tudo se afastando de si. Faça o teste com pontos num balão."),
+  ("O que havia antes do Big Bang?", "A física atual não consegue responder: as teorias que temos deixam de valer nas condições do início. É uma pergunta em aberto."),
+  ("O Big Bang foi uma explosão?", "Não como uma bomba num lugar. Foi o início da expansão do próprio espaço, que estava muito quente e denso em toda parte."),
+  ("Se o Universo tem 13,8 bilhões de anos, o que está a 20 bilhões de anos-luz?", "Por causa da expansão, regiões cuja luz saiu há muito tempo estão hoje mais longe do que 13,8 bilhões de anos-luz. Distância e tempo de viagem da luz não são a mesma coisa num Universo em expansão."),
+  ("Nossa galáxia está se expandindo também?", "Não. Dentro das galáxias e dos aglomerados a gravidade domina. A expansão aparece nas grandes distâncias, entre grupos de galáxias."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Com $H_0 \\approx 21$ km/s por milhão de anos-luz, qual a velocidade de afastamento de uma galáxia a 300 milhões de anos-luz?",
+   "$v = 21 \\cdot 300 = 6\\,300$ km/s."),
+  ("Uma galáxia se afasta a 7 000 km/s. A que distância ela está?",
+   "$d = v/H_0 = 7\\,000/21 \\approx 330$ milhões de anos-luz."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="O balão que se expande",
+  tempo="1 período em grupos de 4",
+  pergunta="Num espaço que se estica por igual, como a velocidade de afastamento depende da distância?",
+  hipoteses="- \"Todos os pontos se afastam com a mesma velocidade.\"\n- \"Só os pontos perto da \\\"explosão\\\" se afastam.\"\n- \"Quem está mais longe se afasta mais rápido.\"",
+  materiais="Balão (bexiga) grande, caneta permanente, fita métrica de costura (ou barbante e régua), cronômetro.",
+  seguranca="Não encha demais o balão (pode estourar perto do rosto).",
+  procedimento="1. Encha o balão até uns 15 cm de diâmetro, sem amarrar (prenda com um prendedor).\n2. Desenhe 6 pontos (\"galáxias\") e escolha um como \"nossa galáxia\". Meça a distância (sobre a superfície) até cada outro ponto.\n3. Encha mais por 5 s e meça de novo.\n4. Calcule a \"velocidade\" de cada ponto: (distância final − inicial) ÷ 5 s.\n5. Repita escolhendo outro ponto como \"nossa galáxia\".",
+  tabela=(["Ponto", "Distância inicial (cm)", "Distância final (cm)", "Velocidade (cm/s)", "v ÷ d inicial"], 5),
+  analise="1. Faça o gráfico v × d. É uma reta pela origem?\n2. O valor de v ÷ d ficou constante? Que grandeza ele representa?\n3. Ao mudar a \"nossa galáxia\", o resultado mudou? O que isso diz sobre o centro?\n4. Os pontos desenhados cresceram? (Em que o modelo falha.)",
+  esperado="v cresce proporcionalmente a d (reta pela origem): é a lei de Hubble, e v ÷ d é a \"constante de Hubble\" do balão. Qualquer ponto escolhido vê o mesmo padrão: não há centro na superfície. Limitação: os pontos desenhados também esticam, mas galáxias reais não.",
+  retomada="- **Lei de Hubble-Lemaître:** $v = H_0\\,d$.\n- Expansão do **espaço**, sem centro.\n- **Modelos** físicos têm limites (o balão é 2D, as galáxias não crescem).",
+  sem_laboratorio="Use a simulação de expansão da aula: escolha galáxias a distâncias diferentes, anote as velocidades, faça o gráfico v × d e calcule $1/H_0$ como estimativa de idade.",
+ ),
+ PLANO_B="Desenhe pontos num círculo pequeno e num grande (Quadro 1) e mostre que todas as distâncias aumentaram. Monte a tabela Big Bang × estado estacionário (Quadro 2).",
+ SAIDA="\"Que observação de 1965 fez os cientistas preferirem o Big Bang ao estado estacionário?\" (A radiação cósmica de fundo.)",
+)

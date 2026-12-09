@@ -1,25 +1,36 @@
-# Conteúdo de quadro · Matéria e energia escura
+# Conteúdo de quadro · Quadro 1 · Pesando pela órbita
 
-**Pesar pela órbita:** $v = \sqrt{GM/r}$. Mais massa dentro da órbita → mais rápido.
+## Como \"pesar\" um astro
 
-- Sistema Solar: massa no Sol → planetas longe são lentos (Terra 30 km/s; Netuno 5 km/s).
+Para uma órbita circular, a gravidade é a força centrípeta:
 
-**Curva de rotação das galáxias** (Vera Rubin e Kent Ford, anos 1970):
+$$v = \sqrt{\frac{G\,M}{r}} \qquad \Rightarrow \qquad M = \frac{v^2\,r}{G}$$
 
-- previsto: borda mais lenta;
-- observado: borda quase tão rápida quanto o centro → **massa invisível**.
+- $M$: massa **dentro** da órbita (kg); $v$: velocidade orbital (m/s); $r$: raio da órbita (m)
+- Medindo $v$ e $r$, descobrimos a massa sem precisar "ver" tudo.
 
-**Matéria escura:** não emite, não reflete, não absorve luz (invisível, não preta). Percebida pela gravidade.
+**Sistema Solar:** quase toda a massa está no Sol, então planetas mais distantes são **mais lentos** (Terra cerca de 30 km/s; Netuno cerca de 5 km/s).
 
-- Outras pistas: lentes gravitacionais, aglomerados (Zwicky, 1933), radiação de fundo.
+**Exemplo.** Terra: $v = 3 \times 10^4$ m/s e $r = 1{,}5 \times 10^{11}$ m → $M = \dfrac{(3 \times 10^4)^2 \cdot 1{,}5 \times 10^{11}}{6{,}67 \times 10^{-11}} \approx 2 \times 10^{30}$ kg (a massa do Sol).
 
-**Energia escura:** expansão do Universo **acelerando** (supernovas, 1998; Nobel 2011). Não se sabe o que é.
 
-**Universo:** 5% matéria comum · 27% matéria escura · 68% energia escura.
+# Conteúdo de quadro · Quadro 2 · Matéria escura e energia escura
 
-**Ciência:** Netuno (1846) foi previsto antes de ser visto; Vulcano nunca existiu (nova teoria). Hipóteses são testadas.
+## O que não vemos
 
-**Exemplo:** $v$ igual em $r$ e $5r$ → massa interna 5 vezes maior ($M = v^2 r/G$).
+
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 90L300 90" stroke="#111" stroke-width="2"/><path d="M300 90L293.6 92.7L293.6 87.3z" fill="#111"/><path d="M40 90L40 10" stroke="#111" stroke-width="2"/><path d="M40 10L42.7 16.4L37.3 16.4z" fill="#111"/><text x="300" y="104" text-anchor="end" font-size="12" font-weight="normal">distância ao centro</text><text x="36" y="18" text-anchor="end" font-size="12" font-weight="normal">v</text><path d="M40 90Q70 20 110 30T300 70" stroke="#111" stroke-width="2" fill="none" stroke-dasharray="6 4"/><path d="M40 90Q70 20 110 25T300 24" stroke="#111" stroke-width="2.5" fill="none"/><text x="290" y="64" text-anchor="end" font-size="10" font-weight="normal">esperado</text><text x="290" y="18" text-anchor="end" font-size="10" font-weight="normal">medido</text></svg>
+
+
+**Curva de rotação das galáxias** (Vera Rubin e Kent Ford, anos 1970): as estrelas na borda giram **quase tão rápido** quanto as do meio. Pelo que brilha, deveriam ser mais lentas. Conclusão: há **massa invisível**.
+
+**Matéria escura:** não emite, não reflete e não absorve luz (é invisível, não "preta"). É percebida **só pela gravidade**. Outras pistas: lentes gravitacionais, aglomerados de galáxias, radiação cósmica de fundo. Ainda não se sabe do que é feita.
+
+**Energia escura:** em 1998, medidas de supernovas mostraram que a **expansão do Universo está acelerando** (Nobel de 2011). A causa foi chamada de energia escura. Também não se sabe o que é.
+
+**Composição do Universo:** cerca de 5% matéria comum · 27% matéria escura · 68% energia escura.
+
+**Atenção:** matéria escura não é buraco negro nem poeira escura · "não sabemos" é uma resposta honesta e o começo de pesquisa.
 
 
 ---

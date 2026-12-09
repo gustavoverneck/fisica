@@ -1,19 +1,44 @@
-# Conteúdo de quadro · Modelos cosmológicos
+# Conteúdo de quadro · Quadro 1 · O Universo em expansão
 
-**Modelo cosmológico:** descrição do Universo inteiro (do que é feito, como muda, idade), testada por observações.
+## Modelos cosmológicos
 
-**Linha do tempo:** 1917 Einstein (estático) · 1922 Friedmann · 1927 Lemaître (expansão) · 1929 Hubble (galáxias se afastam) · 1948 Estado estacionário · 1965 radiação de fundo · 1998 expansão acelerando.
+**Modelo cosmológico:** descrição do Universo como um todo (do que é feito, como muda, que idade tem), testada por observações.
 
-**Lei de Hubble-Lemaître:** $v = H_0 \cdot d$
+**Lei de Hubble-Lemaître:** as galáxias se afastam de nós com velocidade **proporcional à distância**:
 
-- $H_0 \approx 70$ km/s por megaparsec ≈ 21 km/s a cada milhão de anos-luz.
-- O **espaço** se estica; não há centro.
+$$v = H_0 \cdot d$$
 
-**Big Bang × Estado estacionário:** começo quente e denso × sempre igual. A radiação de fundo (cerca de 2,7 K) decidiu pelo Big Bang.
+- $H_0 \approx 70$ km/s por megaparsec $\approx 21$ km/s a cada milhão de anos-luz
+- Quem está mais longe se afasta mais rápido.
 
-**Hoje:** 13,8 bilhões de anos; expansão acelerando (energia escura).
 
-**Exemplo:** $d = 100$ milhões de anos-luz → $v = 21 \times 100 = 2\,100$ km/s. $1/H_0 \approx 14$ bilhões de anos.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="80" cy="50" r="30" stroke="#111" stroke-width="2" fill="none"/><circle cx="98.0" cy="50.0" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="72.50935694215144" cy="66.36735368286227" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="68.23441482445499" cy="36.37755508445729" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="80" cy="50" r="2" stroke="#111" stroke-width="2" fill="#111"/><path d="M118 50L170 50" stroke="#111" stroke-width="2"/><path d="M170 50L163.6 52.7L163.6 47.3z" fill="#111"/><circle cx="240" cy="50" r="45" stroke="#111" stroke-width="2" fill="none"/><circle cx="267.0" cy="50.0" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="228.76403541322716" cy="74.55103052429341" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="222.3516222366825" cy="29.566332626685938" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="240" cy="50" r="2" stroke="#111" stroke-width="2" fill="#111"/><text x="165" y="96" text-anchor="middle" font-size="12" font-weight="normal">enchendo: todos os pontos se afastam de todos</text></svg>
+
+
+- Não somos o centro: de **qualquer** galáxia se vê as outras se afastando. É o **espaço** que se estica (como pontos num balão enchendo).
+
+**Linha do tempo:** 1917 Einstein (Universo estático) · 1922 Friedmann e 1927 Lemaître (Universo em expansão) · 1929 Hubble (galáxias se afastando) · 1948 modelo do estado estacionário · 1965 radiação cósmica de fundo · 1998 expansão acelerando.
+
+
+# Conteúdo de quadro · Quadro 2 · Big Bang e idade do Universo
+
+## Big Bang × estado estacionário
+
+| | Big Bang | Estado estacionário |
+|---|---|---|
+| Ideia | começo quente e denso, há cerca de 13,8 bilhões de anos | Universo sempre igual, sem começo |
+| Expansão | sim | sim, com matéria sendo criada |
+| Previu radiação de fundo? | **sim** | não |
+
+**Radiação cósmica de fundo** (descoberta em 1965): micro-ondas vindas de todas as direções, a cerca de 2,7 K, "eco" do Universo quente do início. Foi a evidência que decidiu a favor do Big Bang.
+
+**Idade estimada:** voltando o "filme" da expansão, $t \approx 1/H_0 \approx 14$ bilhões de anos. Medidas atuais: **13,8 bilhões de anos**.
+
+**Exemplo.** Galáxia a 100 milhões de anos-luz: $v = 21 \cdot 100 = 2\,100$ km/s.
+
+**Hoje:** a expansão está **acelerando** (energia escura).
+
+**Atenção:** o Big Bang não foi uma explosão num ponto do espaço; foi a expansão do próprio espaço · "Big Bang" foi um apelido dado por um crítico do modelo.
 
 
 ---

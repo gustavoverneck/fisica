@@ -1,22 +1,41 @@
-# Conteúdo de quadro · Evolução estelar
+# Conteúdo de quadro · Quadro 1 · Vida de uma estrela
 
-**Nascimento:** nuvem de gás e poeira → gravidade contrai → **protoestrela** → fusão H → He: **estrela**.
-Menos de 0,08 massa solar: **anã marrom** (não acende).
+## Evolução estelar
 
-**Equilíbrio:** gravidade (para dentro) × pressão do gás quente (para fora).
+**Nascimento:** uma nuvem de gás e poeira se contrai pela **gravidade** e esquenta → **protoestrela**. Quando o centro chega a milhões de graus, começa a **fusão** de hidrogênio em hélio: nasce a estrela.
 
-**Sequência principal:** fase mais longa. Mais massa → mais quente, mais brilhante, **vida mais curta**.
+- Com menos de cerca de 0,08 massa solar, a fusão de hidrogênio não acende: **anã marrom**.
 
-$t \approx 10^{10}\ \text{anos} \times (M/M_\odot)^{-2,5}$ (Sol: cerca de 10 bilhões de anos; já tem 4,6 bilhões)
+**Equilíbrio:** a **gravidade** puxa para dentro; a **pressão** do gás quente empurra para fora.
 
-**Dois caminhos:**
+**Sequência principal:** fase mais longa da vida, queimando hidrogênio. **Mais massa → mais quente, mais brilhante e vida mais curta.**
 
-- até 8 M☉: gigante vermelha → nebulosa planetária → **anã branca** → anã negra (futuro)
-- mais de 8 M☉: supergigante → **supernova** → estrela de nêutrons ou buraco negro
+$$t \approx 10^{10}\ \text{anos} \cdot \left(\frac{M}{M_\odot}\right)^{-2{,}5}$$
 
-**Elementos químicos:** até o ferro, fusão nas estrelas; mais pesados, supernovas e colisões de estrelas de nêutrons.
+- $M_\odot$: massa do Sol. O Sol vive cerca de 10 bilhões de anos e já tem 4,6 bilhões.
 
-**Exemplo:** estrela de 4 M☉ → $t \approx 10^{10}/32 \approx 310$ milhões de anos.
+**Exemplo.** Estrela de 4 massas solares: $t \approx 10^{10}/4^{2{,}5} = 10^{10}/32 \approx 3 \times 10^8$ anos.
+
+
+# Conteúdo de quadro · Quadro 2 · O fim e a origem dos elementos
+
+## Dois destinos
+
+
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="30" cy="55" r="14" stroke="#111" stroke-width="2" fill="none"/><text x="30" y="85" text-anchor="middle" font-size="10" font-weight="normal">nuvem</text><path d="M48 55L70 55" stroke="#111" stroke-width="2"/><path d="M70 55L63.6 57.7L63.6 52.3z" fill="#111"/><circle cx="90" cy="55" r="10" stroke="#111" stroke-width="2" fill="none"/><text x="90" y="85" text-anchor="middle" font-size="10" font-weight="normal">estrela</text><path d="M104 55L124 55" stroke="#111" stroke-width="2"/><path d="M124 55L117.6 57.7L117.6 52.3z" fill="#111"/><path d="M124 55L150 30" stroke="#111" stroke-width="2"/><path d="M150 30L147.2 36.4L143.5 32.5z" fill="#111"/><path d="M124 55L150 80" stroke="#111" stroke-width="2"/><path d="M150 80L143.5 77.5L147.2 73.6z" fill="#111"/><circle cx="170" cy="28" r="14" stroke="#111" stroke-width="2" fill="none"/><text x="170" y="12" text-anchor="start" font-size="9" font-weight="normal">até 8 M☉: gigante vermelha</text><path d="M186 28L220 28" stroke="#111" stroke-width="2"/><path d="M220 28L213.6 30.7L213.6 25.3z" fill="#111"/><circle cx="232" cy="28" r="4" stroke="#111" stroke-width="2" fill="none"/><text x="242" y="32" text-anchor="start" font-size="9" font-weight="normal">anã branca</text><circle cx="170" cy="82" r="18" stroke="#111" stroke-width="2" fill="none"/><text x="170" y="108" text-anchor="middle" font-size="9" font-weight="normal">mais de 8 M☉: supergigante</text><path d="M190 82L220 82" stroke="#111" stroke-width="2"/><path d="M220 82L213.6 84.7L213.6 79.3z" fill="#111"/><text x="225" y="78" text-anchor="start" font-size="9" font-weight="normal">supernova →</text><text x="225" y="92" text-anchor="start" font-size="9" font-weight="normal">nêutrons ou buraco negro</text></svg>
+
+
+- **Até cerca de 8 massas solares** (como o Sol): **gigante vermelha** → expulsa as camadas externas (**nebulosa planetária**) → o núcleo vira **anã branca** (do tamanho da Terra), que esfria devagar.
+- **Mais de 8 massas solares:** **supergigante** → explode em **supernova** → sobra uma **estrela de nêutrons** (cerca de 20 km de diâmetro, densidade enorme) ou um **buraco negro**.
+
+**Somos feitos de poeira de estrelas:**
+
+- Hidrogênio e hélio vieram do início do Universo.
+- Elementos até o **ferro** são fabricados por fusão no interior das estrelas.
+- Elementos mais pesados (como ouro e urânio) vêm de supernovas e de colisões de estrelas de nêutrons.
+- O carbono do nosso corpo e o ferro do sangue foram feitos em estrelas que morreram antes do Sol nascer.
+
+**Atenção:** estrela grande vive **menos**, não mais · o Sol não vai virar buraco negro.
 
 
 ---
