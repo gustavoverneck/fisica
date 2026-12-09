@@ -1,19 +1,42 @@
-# Conteúdo de quadro · Matriz energética do ES e do Brasil
+# Conteúdo de quadro · Quadro 1 · Matriz elétrica do Brasil e do ES
 
-**Caminho:** geração → transmissão (alta tensão, Sistema Interligado Nacional) → distribuição (transformadores, 127/220 V). Perdas nos fios: $R\,i^2$.
+## Matriz elétrica
 
-**Brasil (EPE, 2025):** cerca de 87% da eletricidade é renovável. Hidráulica ≈ 51%; eólica ≈ 15%; solar ≈ 11%; biomassa ≈ 8%.
+**Matriz elétrica:** conjunto de fontes usadas para **gerar eletricidade** (é parte da matriz energética, que inclui combustíveis, transporte etc.).
 
-**ES (ARSP, set/2026):** cerca de 3 200 MW instalados.
+**Brasil (2025, EPE):** hidráulica cerca de 51%, eólica 15%, solar 11%, biomassa 8%. **Renováveis: cerca de 87%** (no mundo, bem menos).
 
-- Solar distribuída ≈ 43%; termelétricas ≈ 39%; hidrelétricas (UHE + PCH) ≈ 17%.
-- Em 2025: 61,7% gerada no estado; 38,3% importada (2014: 52,3% importada).
+**Espírito Santo:**
 
-**Alta tensão:** $P = U\,i$ → U alta, i pequena, menos perda.
+- Capacidade instalada de cerca de 3 200 MW (ARSP, set. 2026).
+- Maior fatia: **solar em telhados e terrenos** (geração distribuída), cerca de 43%.
+- **Termelétricas** a gás e óleo: cerca de 1 260 MW. Hidrelétricas e PCHs: cerca de 530 MW.
 
-**Impactos:** térmica (emissões), hidrelétrica (alagamento), solar (só de dia; descarte), linhas (faixas de terra).
 
-**Exemplo:** $0{,}383 \times 13\,380 \approx 5\,120$ GWh importados em 2025.
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 30h175v28H20z" stroke="#111" stroke-width="2" fill="#ddd"/><path d="M195 30h110v28H195z" stroke="#111" stroke-width="2" fill="none"/><text x="107" y="49" text-anchor="middle" font-size="12" font-weight="normal">gerado no ES: 61,7%</text><text x="250" y="49" text-anchor="middle" font-size="12" font-weight="normal">de fora: 38,3%</text><text x="165" y="20" text-anchor="middle" font-size="12" font-weight="normal">eletricidade consumida no ES em 2025</text><text x="165" y="80" text-anchor="middle" font-size="10" font-weight="normal">fonte: ARSP</text></svg>
+
+
+- O ES **importa** parte da eletricidade pelo sistema interligado nacional (SIN).
+
+
+# Conteúdo de quadro · Quadro 2 · Impactos e cálculo
+
+## Comparando fontes
+
+| Fonte | Vantagem | Impacto ou limite |
+|---|---|---|
+| Hidrelétrica | renovável, barata | alaga áreas, afeta rios e comunidades; depende de chuva |
+| Termelétrica | gera quando precisa | queima combustível, emite CO₂ e poluentes |
+| Eólica | renovável, sem emissão na operação | depende do vento; ruído e impacto em aves |
+| Solar | renovável, nos telhados | só de dia; precisa de baterias ou da rede |
+
+**Exemplo.** Em 2025 o ES consumiu cerca de 13 380 GWh, e 38,3% veio de fora.
+
+1. Importado: $0{,}383 \times 13\,380 \approx 5\,120$ GWh
+2. Em kWh: $5{,}1 \times 10^9$ kWh
+3. Uma casa que gasta 150 kWh/mês usa 1 800 kWh/ano: daria para cerca de 2,8 milhões de casas por um ano.
+
+**Atenção:** potência instalada (MW) não é energia gerada (MWh): usinas não funcionam o tempo todo · GWh $= 10^6$ kWh.
 
 
 ---

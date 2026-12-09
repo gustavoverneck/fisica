@@ -46,9 +46,14 @@ def carregar(caminho):
 def md2html(txt):
     """Markdown -> HTML protegendo as fórmulas $...$ (viram \\( \\) para o KaTeX)."""
     maths = []
-    def guarda(m): maths.append(m.group(1)); return f'@@M{len(maths)-1}@@'
+    def limpa(x):  # KaTeX não aceita "·" dentro de \text{...}: troca por \cdot fora do texto
+        while True:
+            y = re.sub(r'\\text\{([^{}]*)·([^{}]*)\}', r'\\text{\1}\\cdot\\text{\2}', x)
+            if y == x: return y
+            x = y
+    def guarda(m): maths.append(limpa(m.group(1))); return f'@@M{len(maths)-1}@@'
     disp = []
-    def guarda_d(m): disp.append(m.group(1)); return f'@@D{len(disp)-1}@@'
+    def guarda_d(m): disp.append(limpa(m.group(1))); return f'@@D{len(disp)-1}@@'
     txt = re.sub(r'\$\$(.+?)\$\$', guarda_d, txt, flags=re.S)
     h = markdown.markdown(re.sub(r'\$(.+?)\$', guarda, txt))
     h = re.sub(r'@@D(\d+)@@', lambda m: '\\[' + disp[int(m.group(1))] + '\\]', h)

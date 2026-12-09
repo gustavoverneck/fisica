@@ -1,18 +1,43 @@
-# Conteúdo de quadro · Campo magnético de correntes: Oersted, espira e solenoide
+# Conteúdo de quadro · Quadro 1 · Oersted e fio reto
 
-**Oersted (1820):** corrente elétrica cria campo magnético.
+## Corrente cria campo magnético
 
-**Fio reto:** linhas circulares; $B = \dfrac{\mu_0\,i}{2\pi d}$; regra da mão direita (polegar = corrente, dedos = campo). • saindo, × entrando.
+**Experiência de Oersted (1820):** uma bússola perto de um fio desvia quando passa corrente. Conclusão: **toda corrente elétrica cria campo magnético**. Foi o começo do eletromagnetismo.
 
-**Espira:** $B = \dfrac{\mu_0\,i}{2R}$ no centro.
+**Fio reto:** as linhas de campo são **círculos** em volta do fio.
 
-**Solenoide:** $B = \mu_0\,\dfrac{N\,i}{L}$ dentro (forte, uniforme); por fora parece ímã em barra.
 
-**Eletroímã:** bobina + núcleo de ferro: liga, desliga e ajusta (guindaste, campainha, relé, motor).
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="80" cy="50" r="8" stroke="#111" stroke-width="2" fill="none"/><circle cx="80" cy="50" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="80" cy="50" r="20" stroke="#111" stroke-width="1.5" fill="none"/><circle cx="80" cy="50" r="34" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 51L100 46" stroke="#111" stroke-width="2"/><path d="M100 46L102.7 52.4L97.3 52.4z" fill="#111"/><text x="80" y="96" text-anchor="middle" font-size="12" font-weight="normal">fio (•): campo em círculos</text><path d="M190 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M200 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M210 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M220 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M230 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M240 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M250 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M260 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M270 25a5 25 0 1 0 0 50a5 25 0 1 0 0 -50" stroke="#111" stroke-width="2" fill="none"/><path d="M180 40L290 40" stroke="#111" stroke-width="1"/><path d="M290 40L283.6 42.7L283.6 37.3z" fill="#111"/><path d="M180 50L290 50" stroke="#111" stroke-width="1"/><path d="M290 50L283.6 52.7L283.6 47.3z" fill="#111"/><text x="175" y="54" text-anchor="end" font-size="12" font-weight="normal">S</text><text x="300" y="54" text-anchor="start" font-size="12" font-weight="normal">N</text><text x="235" y="96" text-anchor="middle" font-size="12" font-weight="normal">solenoide: como um ímã</text></svg>
 
-$\mu_0 = 4\pi \times 10^{-7}$ T·m/A. Campo da Terra: algumas dezenas de microtesla.
 
-**Exemplo:** 10 A a 5 cm → $B = 4{,}0 \times 10^{-5}$ T; solenoide 500 voltas, 25 cm, 2 A → $B \approx 5{,}0 \times 10^{-3}$ T.
+- **Regra da mão direita:** polegar no sentido da corrente; os dedos dobrados mostram o sentido do campo.
+- Símbolos: • corrente saindo do quadro; × entrando.
+
+$$B = \frac{\mu_0\, i}{2\pi d} \qquad \mu_0 = 4\pi \times 10^{-7}\ \text{T·m/A}$$
+
+- $B$: campo (T); $i$: corrente (A); $d$: distância ao fio (m). Longe do fio, o campo enfraquece.
+
+**Exemplo.** 10 A a 5 cm: $B = \dfrac{4\pi \times 10^{-7} \cdot 10}{2\pi \cdot 0{,}05} = 4{,}0 \times 10^{-5}$ T (parecido com o campo da Terra).
+
+
+# Conteúdo de quadro · Quadro 2 · Espira, solenoide e eletroímã
+
+## Enrolando o fio
+
+- **Espira** (uma volta): no centro, $B = \dfrac{\mu_0\, i}{2R}$ ($R$: raio da espira).
+- **Solenoide** (bobina com muitas voltas): campo **forte e quase uniforme** dentro; por fora, parece um **ímã em barra**, com polos N e S.
+
+$$B = \mu_0\,\frac{N\,i}{L}$$
+
+- $N$: número de voltas; $L$: comprimento da bobina (m).
+
+**Exemplo.** 500 voltas, 25 cm, 2 A: $B = 4\pi \times 10^{-7} \cdot \dfrac{500 \cdot 2}{0{,}25} \approx 5{,}0 \times 10^{-3}$ T.
+
+**Eletroímã:** solenoide com **núcleo de ferro**. O ferro se imanta e o campo fica muito mais forte. Vantagem: **liga, desliga e ajusta** pela corrente.
+
+- Usos: guindaste de ferro-velho, campainha, fechadura elétrica, relé, motor, alto-falante.
+
+**Atenção:** as linhas do fio são círculos **em volta** dele, não apontam para o fio · dobrar $N$ e dobrar $i$ multiplica $B$ por 4.
 
 
 ---

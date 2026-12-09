@@ -1,19 +1,49 @@
-# Conteúdo de quadro · Resistores e Lei de Ohm
+# Conteúdo de quadro · Quadro 1 · 1ª lei de Ohm
 
-**Resistência:** dificuldade à passagem da corrente; ohm (Ω) = V/A.
+## Resistência elétrica
 
-**1ª lei de Ohm:** $U = R \cdot i$. Ôhmico: R constante, gráfico U × i é reta.
+**Resistência** ($R$) é a dificuldade que um material oferece à passagem da corrente. Unidade: ohm ($\Omega$) $=$ V/A. Símbolo do **resistor**: zigue-zague.
 
-**2ª lei de Ohm:** $R = \rho\,\dfrac{L}{A}$.
+**1ª lei de Ohm:**
 
-- Comprido → R maior; grosso → R menor.
-- Cobre: $\rho \approx 1{,}7 \times 10^{-8}\ \Omega\cdot$m (fios). Nicromo: $\approx 1{,}1 \times 10^{-6}\ \Omega\cdot$m (resistências).
+$$U = R \cdot i$$
 
-**Chuveiro:** U fixa; $P = U^2/R$; inverno = trecho menor = R menor = mais quente.
+- $U$: tensão (V); $R$: resistência ($\Omega$); $i$: corrente (A)
+- Para a mesma tensão, **mais resistência → menos corrente**.
 
-**Não ôhmicos:** lâmpada incandescente, LED. **Reostato:** R ajustável.
 
-**Exemplo:** nicromo, 1,0 m, 0,10 mm² → $R = 11\ \Omega$; com 12 V → $i \approx 1{,}1$ A.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 80L150 80" stroke="#111" stroke-width="2"/><path d="M150 80L143.6 82.7L143.6 77.3z" fill="#111"/><path d="M30 80L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="150" y="94" text-anchor="end" font-size="12" font-weight="normal">i</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">U</text><path d="M30 80L140 15" stroke="#111" stroke-width="2.5"/><text x="90" y="98" text-anchor="middle" font-size="12" font-weight="normal">ôhmico: reta</text><path d="M200 80L320 80" stroke="#111" stroke-width="2"/><path d="M320 80L313.6 82.7L313.6 77.3z" fill="#111"/><path d="M200 80L200 10" stroke="#111" stroke-width="2"/><path d="M200 10L202.7 16.4L197.3 16.4z" fill="#111"/><text x="320" y="94" text-anchor="end" font-size="12" font-weight="normal">i</text><text x="196" y="18" text-anchor="end" font-size="12" font-weight="normal">U</text><path d="M200 80Q290 75 315 15" stroke="#111" stroke-width="2.5" fill="none"/><text x="260" y="98" text-anchor="middle" font-size="12" font-weight="normal">lâmpada: curva</text></svg>
+
+
+- **Resistor ôhmico:** $R$ constante; o gráfico $U \times i$ é uma **reta** que passa pela origem.
+- **Não ôhmicos:** lâmpada de filamento (esquenta e $R$ aumenta), LED.
+
+**Exemplo.** Resistor de 11 $\Omega$ ligado a 12 V: $i = U/R = 12/11 \approx 1{,}1$ A.
+
+
+# Conteúdo de quadro · Quadro 2 · 2ª lei de Ohm e chuveiro
+
+## Do que depende a resistência
+
+
+<svg viewBox="0 0 330 70" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 15h200v10H20z" stroke="#111" stroke-width="2" fill="none"/><text x="270" y="24" text-anchor="middle" font-size="12" font-weight="normal">R maior</text><path d="M20 40h90v22H20z" stroke="#111" stroke-width="2" fill="none"/><text x="160" y="56" text-anchor="middle" font-size="12" font-weight="normal">R menor</text><text x="120" y="10" text-anchor="middle" font-size="10" font-weight="normal">longo e fino</text><text x="65" y="36" text-anchor="middle" font-size="10" font-weight="normal">curto e grosso</text></svg>
+
+
+$$R = \rho\,\frac{L}{A}$$
+
+- $\rho$: resistividade do material ($\Omega\cdot$m); $L$: comprimento (m); $A$: área da seção (m²)
+- **Mais comprido → $R$ maior; mais grosso → $R$ menor.** $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+- Cobre: $\rho \approx 1{,}7 \times 10^{-8}\ \Omega\cdot$m (fios). Nicromo: $\rho \approx 1{,}1 \times 10^{-6}\ \Omega\cdot$m (resistências).
+
+**Exemplo.** Nicromo, 1,0 m, 0,10 mm²: $R = 1{,}1 \times 10^{-6} \cdot \dfrac{1{,}0}{1{,}0 \times 10^{-7}} = 11\ \Omega$.
+
+**Chuveiro:** a tensão é fixa. Potência $P = U^2/R$: **menor $R$ → mais potência → água mais quente**.
+
+- **Inverno:** usa um trecho **menor** da resistência ($R$ menor). **Verão:** trecho maior.
+
+**Reostato:** resistor com $R$ ajustável (controle de volume antigo, dimmer).
+
+**Atenção:** no chuveiro, $R$ menor esquenta mais (porque $U$ é fixa) · converta mm² para m².
 
 
 ---

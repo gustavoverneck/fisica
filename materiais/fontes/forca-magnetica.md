@@ -1,16 +1,44 @@
-# Conteúdo de quadro · Força magnética
+# Conteúdo de quadro · Quadro 1 · Força na carga em movimento
 
-**Força magnética na carga:** $F = |q|\,v\,B\,\text{sen}\,\theta$; perpendicular a $v$ e a $B$.
+## Força magnética
 
-**Sem força:** carga parada ($v = 0$) ou paralela ao campo ($\theta = 0°$).
+Uma carga **em movimento** num campo magnético sofre força **perpendicular** à velocidade e ao campo.
 
-**Mão direita espalmada:** polegar = $v$, dedos = $B$, palma = $F$ (carga +). Carga −: oposto.
+$$F = |q|\,v\,B\,\text{sen}\,\theta$$
 
-**Círculo:** a força muda só a direção; $r = \dfrac{m\,v}{|q|\,B}$.
+- $q$: carga (C); $v$: velocidade (m/s); $B$: campo (T); $\theta$: ângulo entre $\vec v$ e $\vec B$
+- **Sem força:** carga **parada** ($v = 0$) ou movendo-se **paralela** ao campo ($\theta = 0°$).
+- Força máxima com $\theta = 90°$.
 
-**Fio com corrente:** $F = B\,i\,L\,\text{sen}\,\theta$ → motores e alto-falantes.
 
-**Exemplo:** próton a $10^6$ m/s em 0,10 T → $F = 1{,}6 \times 10^{-14}$ N, $r \approx 0{,}10$ m. Fio de 20 cm, 2,0 A, 0,50 T → $F = 0{,}20$ N.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><text x="30" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="66" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="102" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="138" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="174" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="210" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="246" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="282" y="20" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="30" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="66" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="102" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="138" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="174" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="210" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="246" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="282" y="46" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="30" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="66" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="102" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="138" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="174" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="210" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="246" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><text x="282" y="72" text-anchor="middle" font-size="12" font-weight="normal">×</text><circle cx="120" cy="70" r="8" stroke="#111" stroke-width="2" fill="none"/><text x="120" y="74.5" text-anchor="middle" font-size="14" font-weight="bold">+</text><path d="M130 70L175 70" stroke="#111" stroke-width="2"/><path d="M175 70L168.6 72.7L168.6 67.3z" fill="#111"/><path d="M120 60L120 25" stroke="#111" stroke-width="2"/><path d="M120 25L122.7 31.4L117.3 31.4z" fill="#111"/><text x="180" y="74" text-anchor="start" font-size="12" font-weight="normal">v</text><text x="128" y="30" text-anchor="start" font-size="12" font-weight="normal">F</text><text x="270" y="96" text-anchor="middle" font-size="12" font-weight="normal">× B entrando</text></svg>
+
+
+**Mão direita espalmada:** polegar na velocidade, demais dedos no campo; a palma empurra no sentido da força (carga **positiva**). Carga negativa: sentido oposto.
+
+**Movimento circular:** a força é sempre perpendicular à velocidade: muda a **direção**, não a rapidez. Com $\theta = 90°$, a carga faz um círculo de raio
+
+$$r = \frac{m\,v}{|q|\,B}$$
+
+
+# Conteúdo de quadro · Quadro 2 · Força no fio, motor e alto-falante
+
+## Força num fio com corrente
+
+$$F = B\,i\,L\,\text{sen}\,\theta$$
+
+- $i$: corrente (A); $L$: comprimento do fio dentro do campo (m); $\theta$: ângulo entre fio e campo
+
+**Exemplo.** Próton ($m = 1{,}67 \times 10^{-27}$ kg) a $1{,}0 \times 10^6$ m/s, perpendicular a 0,10 T:
+
+1. $F = 1{,}6 \times 10^{-19} \cdot 10^6 \cdot 0{,}10 = 1{,}6 \times 10^{-14}$ N
+2. $r = \dfrac{1{,}67 \times 10^{-27} \cdot 10^6}{1{,}6 \times 10^{-19} \cdot 0{,}10} \approx 0{,}10$ m
+
+**Motor elétrico:** uma espira com corrente entre ímãs recebe forças opostas nos dois lados e **gira**. Um comutador inverte a corrente a cada meia volta para o giro continuar.
+
+**Alto-falante:** a corrente do som varia numa bobina presa ao cone, perto de um ímã; a força muda junto e o cone **vibra**.
+
+**Atenção:** a força magnética não aponta na direção do campo · ímã não atrai carga parada.
 
 
 ---

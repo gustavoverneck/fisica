@@ -1,16 +1,51 @@
-# Conteúdo de quadro · Potência e energia elétrica
+# Conteúdo de quadro · Quadro 1 · Potência e energia
 
-**Potência elétrica:** $P = U \cdot i$ (W = J/s). Resistor: $P = R\,i^2 = U^2/R$.
+## Potência elétrica
 
-**Energia:** $E = P \cdot \Delta t$. Com kW e h → **kWh**. 1 kWh $= 3{,}6 \times 10^6$ J.
+**Potência** é a energia transformada por segundo. Unidade: watt (W) $=$ J/s.
 
-**Conta de luz:** cobra energia (kWh) × tarifa. Potência e tempo importam.
+$$P = U \cdot i \qquad \text{no resistor: } P = R\,i^2 = \frac{U^2}{R}$$
 
-**Eficiência:** etiqueta do Inmetro (classe e consumo); selo Procel; LED; banho curto; standby.
+- $P$: potência (W); $U$: tensão (V); $i$: corrente (A)
+- A etiqueta do aparelho informa a potência: lâmpada LED 9 W, TV 100 W, chuveiro 5 500 W.
 
-**Corrente:** $i = P/U$. Chuveiro 5 500 W: 25 A em 220 V; cerca de 43 A em 127 V → fios grossos e disjuntor.
+**Energia consumida:**
 
-**Exemplo:** 5 500 W, 15 min/dia, 30 dias → $5{,}5 \times 7{,}5 \approx 41$ kWh.
+$$E = P \cdot \Delta t$$
+
+- Em joule: $P$ em W e $\Delta t$ em s. Na conta de luz: $P$ em **kW** e $\Delta t$ em **h** → **kWh**.
+
+
+<svg viewBox="0 0 330 70" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 10h110v50H20z" stroke="#111" stroke-width="2" fill="none"/><path d="M30 18h90v18H30z" stroke="#111" stroke-width="2" fill="none"/><text x="75" y="32" text-anchor="middle" font-size="11" font-weight="normal">0 0 4 7 kWh</text><circle cx="75" cy="50" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="230" y="30" text-anchor="middle" font-size="12" font-weight="normal">1 000 W × 1 h</text><text x="230" y="52" text-anchor="middle" font-size="14" font-weight="bold">= 1 kWh</text></svg>
+
+
+- $1\ \text{kWh} = 1\,000\ \text{W} \cdot 3\,600\ \text{s} = 3{,}6 \times 10^6$ J
+
+**Exemplo.** Chuveiro de 5 500 W, 15 min por dia, 30 dias:
+
+1. Tempo: $0{,}25\ \text{h} \cdot 30 = 7{,}5$ h
+2. Energia: $5{,}5\ \text{kW} \cdot 7{,}5\ \text{h} \approx 41$ kWh
+
+
+# Conteúdo de quadro · Quadro 2 · Conta de luz, corrente e segurança
+
+## Usando a energia com cuidado
+
+**Conta de luz:** a distribuidora cobra a **energia** (kWh) $\times$ a tarifa (R$/kWh). O que pesa é **potência × tempo de uso**.
+
+**Corrente e fios:** $i = P/U$.
+
+- Chuveiro de 5 500 W: em 220 V, $i = 25$ A; em 127 V, $i \approx 43$ A.
+- Corrente maior exige **fio mais grosso** (menos resistência, menos aquecimento).
+- **Disjuntor:** desliga o circuito se a corrente passar do limite (evita superaquecimento e incêndio).
+
+**Economia:**
+
+- Etiqueta de eficiência (classe A = mais eficiente) e selo de economia.
+- Trocar lâmpadas comuns por LED (mesma luz com bem menos potência).
+- Banho mais curto; desligar aparelhos em espera; geladeira longe do fogão.
+
+**Atenção:** kW é potência, kWh é energia · converta minutos para horas antes de multiplicar · "gastar 100 W" não faz sentido: o aparelho **tem** 100 W de potência.
 
 
 ---

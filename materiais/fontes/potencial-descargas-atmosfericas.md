@@ -1,21 +1,48 @@
-# Conteúdo de quadro · Potencial elétrico e descargas atmosféricas
+# Conteúdo de quadro · Quadro 1 · Potencial e tensão
 
-**Potencial elétrico:** energia potencial por carga, $V = E_p/q$ (volt = J/C).
+## Potencial elétrico e tensão
 
-- Carga puntiforme: $V = kQ/d$ (com sinal; é escalar).
+**Analogia:** uma bola no alto tem energia potencial gravitacional; uma carga num campo elétrico tem **energia potencial elétrica**.
 
-**ddp (tensão):** $U = V_A - V_B$; trabalho $W = qU$; campo uniforme $U = E\,d$.
+**Potencial elétrico** ($V$): energia potencial por unidade de carga num ponto.
 
-- Pilha 1,5 V · bateria 12 V · tomada 127 ou 220 V.
-- Equipotencial: mover carga não exige trabalho.
+$$V = \frac{E_p}{q} \qquad \text{unidade: volt (V)} = \text{J/C}$$
 
-**Raios:** gelo e granizo separam cargas; base da nuvem em geral negativa; ar isola até cerca de 3 milhões de V/m. Brasil: cerca de 78 milhões de raios/ano (ELAT/INPE).
+- Carga puntiforme: $V = k\,\dfrac{Q}{d}$ (com o sinal de $Q$; potencial é escalar, sem direção).
 
-**Poder das pontas:** campo maior nas pontas → para-raios ligado à terra.
+**Diferença de potencial (ddp) ou tensão:** $U = V_A - V_B$. É a "ladeira" que faz as cargas andarem.
 
-**Segurança:** evitar áreas abertas, árvores isoladas e água; abrigo em casa ou carro fechado.
+$$W = q\,U \qquad\qquad U = E \cdot d \ \ (\text{campo uniforme})$$
 
-**Exemplo:** $q = 2\ \mu$C, $U = 12$ V → $W = 2{,}4 \times 10^{-5}$ J.
+- $W$: trabalho da força elétrica (J); $q$: carga (C); $E$: campo (V/m = N/C); $d$: distância ao longo do campo (m)
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 20h10v60H20z" stroke="#111" stroke-width="2" fill="none"/><text x="25" y="15" text-anchor="middle" font-size="12" font-weight="normal">+</text><path d="M300 20h10v60h-10z" stroke="#111" stroke-width="2" fill="none"/><text x="305" y="15" text-anchor="middle" font-size="12" font-weight="normal">−</text><path d="M34 30L296 30" stroke="#111" stroke-width="1.5"/><path d="M296 30L289.6 32.7L289.6 27.3z" fill="#111"/><path d="M34 50L296 50" stroke="#111" stroke-width="1.5"/><path d="M296 50L289.6 52.7L289.6 47.3z" fill="#111"/><path d="M34 70L296 70" stroke="#111" stroke-width="1.5"/><path d="M296 70L289.6 72.7L289.6 67.3z" fill="#111"/><path d="M90 20L90 80" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M160 20L160 80" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M230 20L230 80" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/><text x="90" y="96" text-anchor="middle" font-size="12" font-weight="normal">9 V</text><text x="160" y="96" text-anchor="middle" font-size="12" font-weight="normal">6 V</text><text x="230" y="96" text-anchor="middle" font-size="12" font-weight="normal">3 V</text></svg>
+
+
+- **Equipotenciais** (tracejado): pontos de mesmo potencial; mover uma carga sobre elas não exige trabalho.
+- Valores comuns: pilha 1,5 V · bateria de carro 12 V · tomada 127 V ou 220 V.
+
+**Exemplo.** Carga de 2 µC atravessa 12 V: $W = 2 \times 10^{-6} \cdot 12 = 2{,}4 \times 10^{-5}$ J.
+
+
+# Conteúdo de quadro · Quadro 2 · Raios e para-raios
+
+## Descargas atmosféricas
+
+
+<svg viewBox="0 0 330 120" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 40a20 20 0 0 1 30-18a25 25 0 0 1 46 4a18 18 0 0 1 10 30H44a16 16 0 0 1-4-16z" stroke="#111" stroke-width="2" fill="none"/><text x="60" y="52" text-anchor="middle" font-size="12" font-weight="normal">−</text><text x="78" y="52" text-anchor="middle" font-size="12" font-weight="normal">−</text><text x="96" y="52" text-anchor="middle" font-size="12" font-weight="normal">−</text><text x="114" y="52" text-anchor="middle" font-size="12" font-weight="normal">−</text><path d="M86 58l-10 22h10l-10 24" stroke="#111" stroke-width="2.5" fill="none"/><path d="M10 110L320 110" stroke="#111" stroke-width="2"/><text x="50" y="106" text-anchor="middle" font-size="12" font-weight="normal">+</text><text x="70" y="106" text-anchor="middle" font-size="12" font-weight="normal">+</text><text x="90" y="106" text-anchor="middle" font-size="12" font-weight="normal">+</text><text x="110" y="106" text-anchor="middle" font-size="12" font-weight="normal">+</text><path d="M230 110V60h40v50" stroke="#111" stroke-width="2" fill="none"/><path d="M250 60L250 30" stroke="#111" stroke-width="2.5"/><path d="M246 34l4-10 4 10z" stroke="#111" stroke-width="2" fill="#111"/><path d="M270 70h30v40" stroke="#111" stroke-width="1.5" fill="none"/><text x="300" y="50" text-anchor="end" font-size="12" font-weight="normal">para-raios</text></svg>
+
+
+- Nas nuvens de tempestade, choques entre gelo e granizo **separam cargas**; em geral a base da nuvem fica **negativa** e o solo, por indução, **positivo**.
+- O ar é isolante até cerca de **3 milhões de V/m**. Acima disso, ele conduz: é o **raio**.
+- O Brasil é o país com mais raios no mundo: cerca de 78 milhões por ano (ELAT/INPE).
+
+**Poder das pontas:** num condutor carregado, o campo é mais intenso nas **pontas**. O **para-raios** é uma ponta metálica no alto, ligada à **terra** por um cabo: oferece um caminho seguro para a descarga.
+
+**Segurança em tempestade:** fique em casa ou dentro de carro fechado; evite campo aberto, árvores isoladas, piscinas, rios e mar, e objetos metálicos compridos.
+
+**Atenção:** tensão é diferença de potencial, medida **entre dois pontos** · volt = joule por coulomb.
 
 
 ---

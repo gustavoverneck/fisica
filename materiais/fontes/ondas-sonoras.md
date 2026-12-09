@@ -1,23 +1,41 @@
-# Conteúdo de quadro · Ondas sonoras e qualidades do som
+# Conteúdo de quadro · Quadro 1 · O que é o som
 
-## 1. Natureza do som
-Onda mecânica: precisa de meio material. No ar é longitudinal: partículas oscilam localmente na direção da propagação. Não se propaga no vácuo.
+## Som: uma onda mecânica
 
-## 2. Qualidades
-- Altura: grave/agudo, ligada principalmente à frequência (Hz).
-- Forte/fraco: sensação ligada à intensidade e à audição. No mesmo meio e frequência, $I\propto A^2$.
-- Timbre: composição e evolução do sinal; ajuda a distinguir instrumentos.
-- Duração: tempo durante o qual o sinal é emitido (s).
+- O som é uma **onda mecânica**: precisa de um **meio material** (ar, água, sólidos). **Não se propaga no vácuo.**
+- No ar, é **longitudinal**: as partículas oscilam na **mesma direção** da propagação, formando **compressões** e **rarefações**.
+- As partículas não viajam com o som; elas vibram no lugar e passam a energia adiante.
 
-## 3. Relações
-$v=\lambda f$; $T=1/f$. v em m/s; comprimento de onda λ em m; frequência f em Hz; período T em s.
 
-No mesmo meio e nas mesmas condições, maior f implica menor λ, sem mudar v.
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 15L20 55" stroke="#111" stroke-width="1.5"/><path d="M25 15L25 55" stroke="#111" stroke-width="1.5"/><path d="M30 15L30 55" stroke="#111" stroke-width="1.5"/><path d="M35 15L35 55" stroke="#111" stroke-width="1.5"/><path d="M40 15L40 55" stroke="#111" stroke-width="1.5"/><path d="M60 15L60 55" stroke="#111" stroke-width="1.5"/><path d="M80 15L80 55" stroke="#111" stroke-width="1.5"/><path d="M100 15L100 55" stroke="#111" stroke-width="1.5"/><path d="M105 15L105 55" stroke="#111" stroke-width="1.5"/><path d="M110 15L110 55" stroke="#111" stroke-width="1.5"/><path d="M115 15L115 55" stroke="#111" stroke-width="1.5"/><path d="M120 15L120 55" stroke="#111" stroke-width="1.5"/><path d="M140 15L140 55" stroke="#111" stroke-width="1.5"/><path d="M160 15L160 55" stroke="#111" stroke-width="1.5"/><path d="M180 15L180 55" stroke="#111" stroke-width="1.5"/><path d="M185 15L185 55" stroke="#111" stroke-width="1.5"/><path d="M190 15L190 55" stroke="#111" stroke-width="1.5"/><path d="M195 15L195 55" stroke="#111" stroke-width="1.5"/><path d="M200 15L200 55" stroke="#111" stroke-width="1.5"/><path d="M220 15L220 55" stroke="#111" stroke-width="1.5"/><path d="M240 15L240 55" stroke="#111" stroke-width="1.5"/><path d="M260 15L260 55" stroke="#111" stroke-width="1.5"/><path d="M265 15L265 55" stroke="#111" stroke-width="1.5"/><path d="M270 15L270 55" stroke="#111" stroke-width="1.5"/><path d="M275 15L275 55" stroke="#111" stroke-width="1.5"/><path d="M280 15L280 55" stroke="#111" stroke-width="1.5"/><path d="M300 15L300 55" stroke="#111" stroke-width="1.5"/><text x="30" y="72" text-anchor="middle" font-size="12" font-weight="normal">compressão</text><text x="80" y="72" text-anchor="middle" font-size="12" font-weight="normal">rarefação</text><path d="M120 84L220 84" stroke="#111" stroke-width="2"/><path d="M220 84L213.6 86.7L213.6 81.3z" fill="#111"/><text x="170" y="80" text-anchor="middle" font-size="10" font-weight="normal">propagação</text></svg>
 
-## 4. Exemplo
-$v=340\ \text{m/s}$ e $f=425\ \text{Hz}$: $\lambda=340/425\ \text{m}=0{,}80\ \text{m}$.
 
-Pressão × tempo é um gráfico do sinal, não o caminho das partículas. Aumentar apenas a amplitude não muda a frequência fundamental.
+**Velocidade do som:** no ar, cerca de 340 m/s (a 20 °C, aproximadamente); na água, cerca de 1 500 m/s; em sólidos, ainda maior.
+
+$$v = \lambda\,f \qquad T = \frac{1}{f}$$
+
+- $v$: velocidade (m/s); $\lambda$: comprimento de onda (m); $f$: frequência (Hz); $T$: período (s)
+- No mesmo meio, $v$ é a mesma: frequência maior → comprimento de onda menor.
+
+**Exemplo.** $f = 425$ Hz no ar: $\lambda = 340/425 = 0{,}80$ m.
+
+
+# Conteúdo de quadro · Quadro 2 · Qualidades do som
+
+## Altura, intensidade e timbre
+
+| Qualidade | O que é | Depende de |
+|---|---|---|
+| **Altura** | grave ou agudo | **frequência** (maior $f$ → mais agudo) |
+| **Intensidade** | forte ou fraco ("volume") | **amplitude** (energia que chega por segundo) |
+| **Timbre** | o que distingue instrumentos e vozes | **forma da onda** (mistura de frequências) |
+
+- Audição humana: de cerca de **20 Hz a 20 000 Hz**. Abaixo: **infrassom**; acima: **ultrassom** (morcegos, exames de imagem).
+- Nível sonoro em **decibéis (dB)**: exposição longa acima de cerca de 85 dB pode lesar a audição (fones no máximo, shows).
+
+**Gráfico pressão × tempo:** mostra como o som varia num ponto; não é o caminho das partículas.
+
+**Atenção:** "alto" em Física quer dizer **agudo**, não forte · aumentar o volume muda a amplitude, não a frequência.
 
 
 ---

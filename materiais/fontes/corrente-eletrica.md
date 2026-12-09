@@ -1,20 +1,48 @@
-# Conteúdo de quadro · Corrente elétrica
+# Conteúdo de quadro · Quadro 1 · Corrente elétrica
 
-**Corrente elétrica:** movimento ordenado de cargas (nos metais, elétrons livres).
+## Corrente elétrica
 
-- Precisa de **ddp** e **circuito fechado**.
-- $i = \dfrac{\Delta Q}{\Delta t}$ → ampere (A) = C/s; $\Delta Q = n\,e$.
+**Corrente elétrica** é o movimento **ordenado** de cargas. Nos metais, quem anda são os **elétrons livres**.
 
-**Sentido real:** elétrons, do − para o +. **Convencional:** do + para o − (usado nos circuitos).
+Para haver corrente é preciso: uma **ddp** (pilha, tomada) e um **circuito fechado** (caminho sem interrupção).
 
-**Gráfico i × t:** carga = área.
 
-**Deriva:** elétrons andam devagar (décimos de mm/s), mas o campo se espalha rápido: a lâmpada acende na hora.
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 20H290V90H40z" stroke="#111" stroke-width="3" fill="none"/><path d="M28 51L52 51" stroke="#111" stroke-width="2.5"/><path d="M34 59L46 59" stroke="#111" stroke-width="4"/><text x="58" y="53" text-anchor="start" font-size="12" font-weight="normal">+</text><text x="58" y="65" text-anchor="start" font-size="12" font-weight="normal">−</text><circle cx="290" cy="55" r="10" stroke="#111" stroke-width="2" fill="none"/><path d="M283 48L297 62" stroke="#111" stroke-width="2"/><path d="M297 48L283 62" stroke="#111" stroke-width="2"/><path d="M120 12L200 12" stroke="#111" stroke-width="2"/><path d="M200 12L193.6 14.7L193.6 9.3z" fill="#111"/><text x="160" y="8" text-anchor="middle" font-size="11" font-weight="normal">convencional: + → −</text><path d="M200 104L120 104" stroke="#111" stroke-width="2"/><path d="M120 104L126.4 101.3L126.4 106.7z" fill="#111"/><text x="160" y="100" text-anchor="middle" font-size="11" font-weight="normal">elétrons: − → +</text></svg>
 
-**Efeitos:** térmico, luminoso, magnético, químico, fisiológico (choque).
-**CC** (pilha) × **CA** (tomada, 60 Hz no Brasil).
 
-**Exemplo:** 2,0 A por 1 h → $\Delta Q = 2{,}0 \times 3\,600 = 7\,200$ C.
+$$i = \frac{\Delta Q}{\Delta t} \qquad \Delta Q = n \cdot e$$
+
+- $i$: corrente, em ampère (A) $=$ C/s; $\Delta Q$: carga que passa (C); $\Delta t$: tempo (s)
+- $1\ \text{mA} = 10^{-3}$ A · $1\ \text{h} = 3\,600$ s
+
+**Sentido real:** dos elétrons, do polo **−** para o **+** por fora da pilha. **Sentido convencional:** do **+** para o **−** (é o usado nos desenhos de circuito). Os dois descrevem a mesma corrente.
+
+**Exemplo.** 2,0 A durante 1 h: $\Delta Q = 2{,}0 \cdot 3\,600 = 7\,200$ C; $n = 7\,200 / 1{,}6 \times 10^{-19} = 4{,}5 \times 10^{22}$ elétrons.
+
+
+# Conteúdo de quadro · Quadro 2 · Gráfico, velocidade e efeitos
+
+## Mais sobre a corrente
+
+**Gráfico $i \times t$:** a carga que passou é a **área** sob a curva.
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 80L300 80" stroke="#111" stroke-width="2"/><path d="M300 80L293.6 82.7L293.6 77.3z" fill="#111"/><path d="M40 80L40 10" stroke="#111" stroke-width="2"/><path d="M40 10L42.7 16.4L37.3 16.4z" fill="#111"/><text x="300" y="94" text-anchor="end" font-size="12" font-weight="normal">t (s)</text><text x="36" y="18" text-anchor="end" font-size="12" font-weight="normal">i (A)</text><path d="M40 40H200V80" stroke="#111" stroke-width="2.5" fill="none"/><path d="M40 40H200V80H40z" stroke="#111" stroke-width="0" fill="#ddd"/><path d="M40 40H200V80" stroke="#111" stroke-width="2.5" fill="none"/><text x="120" y="66" text-anchor="middle" font-size="12" font-weight="normal">área = carga</text></svg>
+
+
+**Os elétrons andam devagar** (menos de 1 mm/s no fio), mas o fio já está cheio deles: ao ligar, o "empurrão" (campo elétrico) se espalha quase à velocidade da luz e a lâmpada acende na hora.
+
+**Efeitos da corrente:**
+
+- **Térmico** (efeito Joule): chuveiro, ferro de passar.
+- **Luminoso:** lâmpadas, LED.
+- **Magnético:** motores, eletroímãs.
+- **Químico:** carregar bateria, eletrólise.
+- **Fisiológico:** choque elétrico (perigoso no corpo).
+
+**Corrente contínua (CC):** sempre no mesmo sentido (pilha, bateria). **Corrente alternada (CA):** muda de sentido (tomada, 60 vezes por segundo no Brasil).
+
+**Atenção:** corrente não "se gasta" na lâmpada: a mesma corrente que entra, sai · converta horas e minutos para segundos.
 
 
 ---

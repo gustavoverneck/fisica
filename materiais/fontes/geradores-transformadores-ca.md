@@ -1,19 +1,43 @@
-# Conteúdo de quadro · Geradores, transformadores e corrente alternada
+# Conteúdo de quadro · Quadro 1 · Gerador e corrente alternada
 
-**Gerador:** bobina girando em campo magnético → fluxo varia → tensão **alternada** (senoide).
+## Gerador de corrente alternada
 
-**CA x CC:** tomada = CA, 60 Hz (127 V ou 220 V); pilha e bateria = CC.
+Numa usina, a turbina (água, vapor, vento) faz **bobinas girarem num campo magnético** (ou ímãs girarem dentro de bobinas).
 
-**Transformador:** primário e secundário no mesmo núcleo de ferro. Só com CA.
+- O ângulo muda → o **fluxo varia** → aparece tensão por **indução** (Faraday).
+- A tensão muda de sinal a cada meia volta: **corrente alternada (CA)**, em forma de senoide.
 
-$$\frac{V_s}{V_p} = \frac{N_s}{N_p} \qquad V_p\,i_p \approx V_s\,i_s$$
 
-Mais voltas no secundário: elevador. Menos: abaixador.
+<svg viewBox="0 0 330 80" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 65L310 65" stroke="#111" stroke-width="2"/><path d="M310 65L303.6 67.7L303.6 62.3z" fill="#111"/><path d="M20 65L20 5" stroke="#111" stroke-width="2"/><path d="M20 5L22.7 11.4L17.3 11.4z" fill="#111"/><text x="310" y="79" text-anchor="end" font-size="12" font-weight="normal">t</text><text x="16" y="13" text-anchor="end" font-size="12" font-weight="normal">U</text><path d="M20.0 35.0 L23.0 31.6 L26.0 28.3 L29.0 25.1 L32.0 22.1 L35.1 19.4 L38.1 16.9 L41.1 14.7 L44.1 12.9 L47.1 11.6 L50.1 10.6 L53.1 10.1 L56.1 10.0 L59.1 10.4 L62.2 11.3 L65.2 12.6 L68.2 14.2 L71.2 16.3 L74.2 18.7 L77.2 21.4 L80.2 24.4 L83.2 27.5 L86.2 30.8 L89.2 34.2 L92.3 37.5 L95.3 40.9 L98.3 44.1 L101.3 47.1 L104.3 50.0 L107.3 52.5 L110.3 54.8 L113.3 56.7 L116.3 58.1 L119.4 59.2 L122.4 59.8 L125.4 60.0 L128.4 59.7 L131.4 59.0 L134.4 57.8 L137.4 56.2 L140.4 54.2 L143.4 51.9 L146.5 49.3 L149.5 46.4 L152.5 43.3 L155.5 40.0 L158.5 36.7 L161.5 33.3 L164.5 30.0 L167.5 26.7 L170.5 23.6 L173.5 20.7 L176.6 18.1 L179.6 15.8 L182.6 13.8 L185.6 12.2 L188.6 11.0 L191.6 10.3 L194.6 10.0 L197.6 10.2 L200.6 10.8 L203.7 11.9 L206.7 13.3 L209.7 15.2 L212.7 17.5 L215.7 20.0 L218.7 22.9 L221.7 25.9 L224.7 29.1 L227.7 32.5 L230.8 35.8 L233.8 39.2 L236.8 42.5 L239.8 45.6 L242.8 48.6 L245.8 51.3 L248.8 53.7 L251.8 55.8 L254.8 57.4 L257.8 58.7 L260.9 59.6 L263.9 60.0 L266.9 59.9 L269.9 59.4 L272.9 58.4 L275.9 57.1 L278.9 55.3 L281.9 53.1 L284.9 50.6 L288.0 47.9 L291.0 44.9 L294.0 41.7 L297.0 38.4 L300.0 35.0" stroke="#111" stroke-width="2.5" fill="none"/><text x="160" y="78" text-anchor="middle" font-size="12" font-weight="normal">tensão alternada (senoide)</text></svg>
 
-**Transmissão:** perda $= R\,i^2$; alta tensão → corrente baixa → menos perda.
-Usina (↑ tensão) → linhas → subestação e poste (↓ tensão) → casa.
 
-**Exemplo:** 220 V, 1 100 voltas → 60 voltas dão 12 V; 2,0 A no secundário → 0,11 A no primário.
+- **CC** (pilha, bateria): sempre no mesmo sentido. **CA** (tomada): muda de sentido.
+- No Brasil, a rede tem **60 Hz** (60 ciclos por segundo) e a tomada tem 127 V ou 220 V, conforme a cidade.
+
+**Transformações de energia na usina:** hidrelétrica (potencial da água → movimento → elétrica); termelétrica (química → térmica → movimento → elétrica); eólica (vento → movimento → elétrica).
+
+
+# Conteúdo de quadro · Quadro 2 · Transformador e transmissão
+
+## Transformador
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M110 15h110v70H110z" stroke="#111" stroke-width="6" fill="none"/><path d="M100 25h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 32h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 39h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 46h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 53h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 60h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 67h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M100 74h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M210 35h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M210 42h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M210 49h20" stroke="#111" stroke-width="1.5" fill="none"/><path d="M210 56h20" stroke="#111" stroke-width="1.5" fill="none"/><text x="60" y="45" text-anchor="middle" font-size="12" font-weight="normal">primário</text><text x="60" y="60" text-anchor="middle" font-size="12" font-weight="normal">Np, Vp</text><text x="275" y="45" text-anchor="middle" font-size="12" font-weight="normal">secundário</text><text x="275" y="60" text-anchor="middle" font-size="12" font-weight="normal">Ns, Vs</text><text x="165" y="98" text-anchor="middle" font-size="12" font-weight="normal">núcleo de ferro</text></svg>
+
+
+Duas bobinas no mesmo **núcleo de ferro**. A CA no primário cria fluxo variável, que induz tensão no secundário.
+
+$$\frac{V_s}{V_p} = \frac{N_s}{N_p} \qquad V_p\,i_p \approx V_s\,i_s \ (\text{ideal})$$
+
+- Mais voltas no secundário: **elevador**. Menos: **abaixador**.
+- Se a tensão sobe, a corrente cai (a potência não aumenta).
+- **Com corrente contínua não funciona:** o fluxo não varia.
+
+**Exemplo.** 220 V e 1 100 voltas no primário; para 12 V: $N_s = 1\,100 \cdot 12/220 = 60$ voltas. Com 2,0 A no secundário: $i_p = 24/220 \approx 0{,}11$ A.
+
+**Transmissão em alta tensão:** a perda nos fios é $R\,i^2$. Para a mesma potência ($P = Ui$), tensão alta → corrente baixa → **perda muito menor**. A usina eleva a tensão; subestações e postes a abaixam.
+
+**Atenção:** transformador não cria energia · não funciona com pilha.
 
 
 ---

@@ -1,16 +1,40 @@
-# Conteúdo de quadro · Ímãs, bússola e campo magnético da Terra
+# Conteúdo de quadro · Quadro 1 · Ímãs e campo magnético
 
-**Ímã:** polos **N** e **S**, inseparáveis (partir → dois ímãs). Iguais repelem; diferentes atraem.
+## Ímãs
 
-**Ferromagnéticos:** ferro, níquel, cobalto (atraídos; podem se imantar).
+- Todo ímã tem **dois polos**: **norte (N)** e **sul (S)**.
+- **Polos iguais se repelem; polos diferentes se atraem.**
+- **Não existe polo isolado:** partindo um ímã, cada pedaço vira um ímã completo, com N e S.
+- Ímãs atraem **ferro, níquel e cobalto** (materiais ferromagnéticos), não alumínio, cobre ou plástico.
 
-**Campo magnético:** linhas saem do N e entram no S (por fora); mais juntas = campo mais forte. Limalha mostra as linhas.
+**Campo magnético** ($\vec B$): região em volta do ímã onde outro ímã ou uma bússola sente força. Unidade: **tesla (T)**.
 
-**Bússola:** pequeno ímã que se alinha com o campo.
 
-**Terra:** grande ímã; polo **sul magnético** perto do **norte geográfico**; polos magnéticos se deslocam; campo desvia partículas do Sol (auroras).
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M130 45h70v20h-70z" stroke="#111" stroke-width="2" fill="none"/><path d="M165.0 45L165.0 65" stroke="#111" stroke-width="2"/><text x="147.5" y="60" text-anchor="middle" font-size="12" font-weight="normal">N</text><text x="182.5" y="60" text-anchor="middle" font-size="12" font-weight="normal">S</text><path d="M130 55C90 20 240 20 200 55" stroke="#111" stroke-width="1.5" fill="none"/><path d="M130 55C90 90 240 90 200 55" stroke="#111" stroke-width="1.5" fill="none"/><path d="M130 55C50 -15 280 -15 200 55" stroke="#111" stroke-width="1.5" fill="none"/><path d="M130 55C50 125 280 125 200 55" stroke="#111" stroke-width="1.5" fill="none"/><circle cx="165" cy="20" r="10" stroke="#111" stroke-width="2" fill="none"/><path d="M157.0 20.0L165.0 17.5L165.0 22.5z" fill="#111"/><circle cx="165" cy="92" r="10" stroke="#111" stroke-width="2" fill="none"/><path d="M157.0 92.0L165.0 89.5L165.0 94.5z" fill="#111"/><circle cx="95" cy="55" r="10" stroke="#111" stroke-width="2" fill="none"/><path d="M87.0 55.0L95.0 52.5L95.0 57.5z" fill="#111"/><circle cx="235" cy="55" r="10" stroke="#111" stroke-width="2" fill="none"/><path d="M227.0 55.0L235.0 52.5L235.0 57.5z" fill="#111"/><text x="40" y="108" text-anchor="start" font-size="11" font-weight="normal">linhas: saem do N e entram no S</text></svg>
 
-**Usos:** bússola, ímãs de fecho, alto-falantes, motores, geradores, ressonância magnética.
+
+- **Linhas de campo** saem do polo **N** e entram no polo **S** (por fora do ímã).
+- Linhas mais juntas → campo mais forte (perto dos polos).
+- A **bússola** é um pequeno ímã: sua ponta norte aponta no sentido das linhas.
+
+
+# Conteúdo de quadro · Quadro 2 · O campo da Terra
+
+## A Terra é um grande ímã
+
+- A Terra tem campo magnético, gerado por correntes de ferro líquido no núcleo externo.
+- A ponta **norte** da bússola aponta para perto do **norte geográfico**. Como polos opostos se atraem, lá fica um **polo sul magnético**.
+- O polo magnético não coincide com o geográfico e se move lentamente: a diferença de direção é a **declinação magnética**.
+- O campo da Terra é fraco: algumas dezenas de microtesla ($1\ \mu\text{T} = 10^{-6}$ T). No Brasil, cerca de 20 a 30 µT.
+
+**Para que serve:**
+
+- Orientação (bússola; animais como tartarugas e aves).
+- Proteção: desvia partículas carregadas vindas do Sol; perto dos polos, elas geram as **auroras**.
+
+**Usos de ímãs:** motores, alto-falantes, fechos, geladeira, ressonância magnética, discos rígidos.
+
+**Atenção:** o polo norte da bússola é atraído por um polo **sul** magnético · ímã não atrai qualquer metal (alumínio e cobre não).
 
 
 ---

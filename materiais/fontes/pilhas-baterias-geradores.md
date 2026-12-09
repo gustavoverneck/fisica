@@ -1,19 +1,46 @@
-# Conteúdo de quadro · Pilhas, baterias e geradores elétricos
+# Conteúdo de quadro · Quadro 1 · Gerador e força eletromotriz
 
-**Gerador:** transforma outra energia em elétrica. Pilha/bateria (química), usina (mecânica), painel (luz).
+## Geradores elétricos
 
-**fem** $\varepsilon$: energia por carga fornecida pelo gerador (V).
+**Gerador** transforma outra energia em energia elétrica e mantém a ddp no circuito:
 
-**Gerador real:** $U = \varepsilon - r\,i$.
+- Pilha e bateria: química → elétrica · usina: movimento → elétrica · painel solar: luz → elétrica.
 
-- Aberto: $U = \varepsilon$. Curto: $i_{cc} = \varepsilon/r$, $U = 0$.
-- Com carga R: $i = \dfrac{\varepsilon}{R + r}$. Rendimento: $\eta = U/\varepsilon$.
+**Força eletromotriz** ($\varepsilon$): energia que o gerador fornece por coulomb. Unidade: volt. É a tensão **sem corrente** (gerador desligado do circuito).
 
-**Associação em série:** fem somam (2 × 1,5 V = 3 V).
+**Gerador real** tem **resistência interna** $r$: parte da energia vira calor dentro dele.
 
-**Capacidade:** mAh (carga); energia ≈ V × Ah (Wh). Recarregáveis: reação reversível. **Descarte em pontos de coleta.**
 
-**Exemplo:** $\varepsilon = 12$ V, $r = 0{,}5\ \Omega$, $R = 5{,}5\ \Omega$ → $i = 2{,}0$ A, $U = 11$ V, $\eta \approx 92\%$.
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 15h120v60H30z" stroke="#111" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path d="M48 41L72 41" stroke="#111" stroke-width="2.5"/><path d="M54 49L66 49" stroke="#111" stroke-width="4"/><text x="78" y="43" text-anchor="start" font-size="12" font-weight="normal">+</text><text x="78" y="55" text-anchor="start" font-size="12" font-weight="normal">−</text><path d="M90 45l4.0 -8l4.0 8l4.0 -8l4.0 8l4.0 -8l4.0 8l4.0 -8l4.0 8l4.0 -8l4.0 0" stroke="#111" stroke-width="2" fill="none"/><text x="110" y="30" text-anchor="middle" font-size="12" font-weight="normal">r</text><text x="60" y="86" text-anchor="middle" font-size="12" font-weight="normal">ε</text><path d="M130 45L160 45" stroke="#111" stroke-width="2"/><path d="M72 45L90 45" stroke="#111" stroke-width="2"/><text x="90" y="10" text-anchor="middle" font-size="10" font-weight="normal">gerador real</text><path d="M160 45H300V80H30V75" stroke="#111" stroke-width="2" fill="none"/><path d="M250 80l4.0 -8l4.0 8l4.0 -8l4.0 8l4.0 -8l4.0 8l4.0 -8l4.0 8l4.0 -8l4.0 0" stroke="#111" stroke-width="2" fill="none"/><text x="270" y="70" text-anchor="middle" font-size="12" font-weight="normal">R</text></svg>
+
+
+$$U = \varepsilon - r\,i \qquad\qquad i = \frac{\varepsilon}{R + r}$$
+
+- $U$: tensão útil nos terminais (V); $i$: corrente (A); $R$: resistência externa ($\Omega$)
+- Quanto maior a corrente, maior a "perda" $r\,i$ e menor a tensão útil.
+
+**Rendimento:** $\eta = \dfrac{U}{\varepsilon}$ (em %).
+
+
+# Conteúdo de quadro · Quadro 2 · Exemplo e associação de pilhas
+
+## Exemplo e baterias
+
+**Exemplo.** Bateria com $\varepsilon = 12$ V e $r = 0{,}5\ \Omega$ ligada a $R = 5{,}5\ \Omega$.
+
+1. $i = \dfrac{12}{5{,}5 + 0{,}5} = 2{,}0$ A
+2. $U = 12 - 0{,}5 \cdot 2{,}0 = 11$ V
+3. $\eta = 11/12 \approx 92\%$ (1 V "se perde" dentro da bateria, virando calor)
+
+**Pilhas em série:** as fem se somam. Duas de 1,5 V → 3,0 V (controle remoto).
+
+**Curto-circuito:** ligar os polos com um fio ($R \approx 0$): corrente máxima $i = \varepsilon/r$; a bateria esquenta e pode estragar ou pegar fogo.
+
+**Bateria de celular:** 3,7 V; capacidade em mAh (carga que fornece). 4 000 mAh = 4 A durante 1 h, ou 0,4 A durante 10 h.
+
+**Descarte:** pilhas e baterias têm metais tóxicos: entregue em **pontos de coleta**, nunca no lixo comum.
+
+**Atenção:** $\varepsilon$ é a tensão sem corrente; com corrente, a tensão nos terminais é menor · mAh mede carga, não energia nem potência.
 
 
 ---

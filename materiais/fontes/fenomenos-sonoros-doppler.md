@@ -1,29 +1,48 @@
-# Conteúdo de quadro · Fenômenos sonoros e efeito Doppler
+# Conteúdo de quadro · Quadro 1 · Fenômenos sonoros
 
-## 1. Fenômenos
-- Reflexão: retorno; eco separado ou reverberação por muitas reflexões.
-- Absorção: parte da energia passa ao material.
-- Difração: espalhamento em aberturas e obstáculos.
-- Refração: propagação em regiões com velocidades diferentes; f se mantém em interface parada.
-- Interferência: superposição. Batimentos: $f_b=|f_1-f_2|$ (Hz).
-- Ressonância: resposta favorecida perto de uma frequência natural.
+## O som e os obstáculos
 
-## 2. Eco
-Emissor e receptor juntos: $d=c\Delta t/2$. d em m; c em m/s; Δt em s (ida e volta).
+- **Reflexão:** o som volta ao bater numa superfície.
+  - **Eco:** reflexão que chega separada do som original (obstáculo longe, a mais de cerca de 17 m).
+  - **Reverberação:** muitas reflexões que se misturam (igreja, quadra vazia).
+- **Absorção:** parte da energia fica no material (cortinas, espuma, estofados).
+- **Difração:** o som contorna obstáculos e se espalha em aberturas (você ouve quem está atrás da porta).
+- **Refração:** o som muda de velocidade e direção ao passar de uma região para outra.
+- **Interferência:** sons se somam. **Batimentos:** duas frequências próximas fazem o volume oscilar: $f_b = |f_1 - f_2|$.
+- **Ressonância:** um objeto vibra muito quando recebe som na sua **frequência natural** (taça que quebra, caixa do violão).
 
-## 3. Doppler (caso desta aula)
-Fonte móvel subsônica, observador parado, ar parado e movimento colinear:
+**Eco e distância** (emissor e receptor juntos):
 
-Aproximação: $f_o=f\dfrac{c}{c-v_f}$. Afastamento: $f_o=f\dfrac{c}{c+v_f}$.
+$$d = \frac{v\,\Delta t}{2}$$
 
-$f_o,f$: frequências recebida e emitida (Hz). c: velocidade do som no ar (m/s); $v_f$: módulo da velocidade da fonte (m/s).
+- $\Delta t$: tempo de ida e volta; dividir por 2 porque o som vai e volta. Usado no sonar e no ultrassom.
 
-## 4. Exemplo e checagem
-$f=450\ \text{Hz}$, $v_f=34\ \text{m/s}$, $c=340\ \text{m/s}$.
 
-Aproximação: $f_o=450\cdot340/306\ \text{Hz}=500\ \text{Hz}$, maior que 450 Hz.
+# Conteúdo de quadro · Quadro 2 · Efeito Doppler
 
-A fonte não precisa trocar de nota; o movimento altera os intervalos de chegada das frentes.
+## Efeito Doppler
+
+Quando a fonte se move, as frentes de onda ficam **mais juntas na frente** e **mais espaçadas atrás**.
+
+
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="130" cy="45" r="12" stroke="#111" stroke-width="2" fill="none"/><circle cx="136" cy="45" r="24" stroke="#111" stroke-width="2" fill="none"/><circle cx="142" cy="45" r="36" stroke="#111" stroke-width="2" fill="none"/><circle cx="148" cy="45" r="48" stroke="#111" stroke-width="2" fill="none"/><circle cx="154" cy="45" r="60" stroke="#111" stroke-width="2" fill="none"/><circle cx="160" cy="45" r="4" stroke="#111" stroke-width="2" fill="#111"/><path d="M160 45L185 45" stroke="#111" stroke-width="2"/><path d="M185 45L178.6 47.7L178.6 42.3z" fill="#111"/><text x="60" y="86" text-anchor="middle" font-size="10" font-weight="normal">atrás: frentes espaçadas (grave)</text><text x="270" y="86" text-anchor="middle" font-size="10" font-weight="normal">na frente: juntas (agudo)</text></svg>
+
+
+- **Aproximando:** o observador recebe frequência **maior** (mais agudo).
+- **Afastando:** frequência **menor** (mais grave).
+- A fonte **não muda de nota**: muda o intervalo de chegada das frentes.
+
+Fonte móvel, observador parado, ar parado:
+
+$$\text{aproximação: } f_o = f\,\frac{v}{v - v_f} \qquad \text{afastamento: } f_o = f\,\frac{v}{v + v_f}$$
+
+- $f$: frequência emitida; $f_o$: percebida (Hz); $v$: velocidade do som (m/s); $v_f$: velocidade da fonte (m/s)
+
+**Exemplo.** Sirene de 450 Hz se aproxima a 34 m/s ($v = 340$ m/s): $f_o = 450 \cdot \dfrac{340}{306} = 500$ Hz.
+
+**Usos:** radar de velocidade, exames de fluxo de sangue, astronomia (galáxias se afastando).
+
+**Atenção:** confira o resultado: aproximando, $f_o > f$ · no eco, divida o tempo por 2.
 
 
 ---
