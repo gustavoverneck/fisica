@@ -1,17 +1,43 @@
-# Conteúdo de quadro · Espectro eletromagnético
+# Conteúdo de quadro · Quadro 1 · Ondas eletromagnéticas
 
-**Onda eletromagnética:** campos elétrico e magnético oscilando; propaga no vácuo; $c \approx 3{,}0 \times 10^8$ m/s.
+## Espectro eletromagnético
 
-**Equação:** $c = \lambda \cdot f$ (maior $f$, menor $\lambda$).
+**Onda eletromagnética:** campos elétrico e magnético que oscilam juntos e se propagam, **inclusive no vácuo**. São ondas **transversais**.
 
-**Espectro (frequência crescente):** rádio → micro-ondas → infravermelho → **visível (400 a 700 nm)** → ultravioleta → raios X → raios gama.
+- Todas andam no vácuo com a mesma velocidade: $c = 3{,}0 \times 10^8$ m/s (velocidade da luz).
 
-**Usos:** rádio/TV/celular · forno e Wi-Fi · controle remoto · visão · esterilização · radiografia · radioterapia.
+$$c = \lambda \cdot f$$
 
-**Ionizante** (UV, X, gama): pode danificar células → proteção e dose controlada.
-**Não ionizante** (rádio, micro-ondas, IV, visível): efeito principal é aquecer.
+- Frequência maior → comprimento de onda menor → **mais energia** por "pacote" de luz (fóton).
 
-**Exemplo:** forno de 2,45 GHz → $\lambda = 3{,}0 \times 10^8 / 2{,}45 \times 10^9 \approx 12$ cm.
+
+<svg viewBox="0 0 330 80" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 20h48v26h-48z" stroke="#111" stroke-width="1.5" fill="none"/><text x="44" y="38" text-anchor="middle" font-size="10" font-weight="normal">rádio</text><path d="M68 20h48v26h-48z" stroke="#111" stroke-width="1.5" fill="none"/><text x="92" y="38" text-anchor="middle" font-size="10" font-weight="normal">micro</text><path d="M116 20h48v26h-48z" stroke="#111" stroke-width="1.5" fill="none"/><text x="140" y="38" text-anchor="middle" font-size="10" font-weight="normal">IV</text><path d="M164 20h48v26h-48z" stroke="#111" stroke-width="1.5" fill="none"/><text x="188" y="38" text-anchor="middle" font-size="10" font-weight="normal">luz</text><path d="M212 20h48v26h-48z" stroke="#111" stroke-width="1.5" fill="none"/><text x="236" y="38" text-anchor="middle" font-size="10" font-weight="normal">UV</text><path d="M260 20h48v26h-48z" stroke="#111" stroke-width="1.5" fill="none"/><text x="284" y="38" text-anchor="middle" font-size="10" font-weight="normal">X e γ</text><path d="M20 60L308 60" stroke="#111" stroke-width="2"/><path d="M308 60L301.6 62.7L301.6 57.3z" fill="#111"/><text x="164" y="76" text-anchor="middle" font-size="10" font-weight="normal">frequência e energia aumentam →</text><path d="M212 14L212 52" stroke="#111" stroke-width="2" stroke-dasharray="4 3"/><text x="250" y="10" text-anchor="middle" font-size="10" font-weight="normal">ionizante</text></svg>
+
+
+| Faixa | Usos |
+|---|---|
+| Rádio | rádio, TV, celular |
+| Micro-ondas | forno, wi-fi, radar |
+| Infravermelho (IV) | controle remoto, câmera térmica, calor do Sol |
+| Luz visível | visão (do vermelho ao violeta) |
+| Ultravioleta (UV) | bronzeado, esterilização |
+| Raios X e gama | radiografia, tratamento de câncer |
+
+
+# Conteúdo de quadro · Quadro 2 · Radiação ionizante
+
+## Riscos e cuidados
+
+**Radiação ionizante** (a partir do ultravioleta, especialmente raios X e gama): tem energia para **arrancar elétrons** dos átomos e pode danificar o DNA.
+
+- **UV:** queimaduras de sol e câncer de pele → protetor solar, roupas, evitar o sol entre 10 h e 16 h.
+- **Raios X:** exames com a menor dose possível; avental de chumbo; profissionais protegidos.
+
+**Não ionizante** (rádio, micro-ondas, IV, luz): não arranca elétrons; o efeito principal é **aquecer**. Celular e wi-fi ficam nessa faixa, com potência baixa.
+
+**Exemplo.** Forno de micro-ondas, 2,45 GHz: $\lambda = 3{,}0 \times 10^8 / 2{,}45 \times 10^9 \approx 0{,}12$ m (12 cm). Luz verde, $\lambda \approx 550$ nm: $f = 3{,}0 \times 10^8 / 5{,}5 \times 10^{-7} \approx 5{,}5 \times 10^{14}$ Hz.
+
+**Atenção:** "radiação" não é sinônimo de perigo: a luz também é radiação · o que define o risco é a energia (frequência) e a dose.
 
 
 ---

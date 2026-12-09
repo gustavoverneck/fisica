@@ -733,3 +733,668 @@ $$v = H_0 \cdot d$$
  PLANO_B="Desenhe pontos num círculo pequeno e num grande (Quadro 1) e mostre que todas as distâncias aumentaram. Monte a tabela Big Bang × estado estacionário (Quadro 2).",
  SAIDA="\"Que observação de 1965 fez os cientistas preferirem o Big Bang ao estado estacionário?\" (A radiação cósmica de fundo.)",
 )
+
+# ======================================================================= Ondas e óptica
+D_ONDA = d('0 0 330 100', l(20, 50, 310, 50, 1, '3 3') + onda(20, 50, 290, 30, 120, 2.5) + l(50, 15, 170, 15, 1.5) + l(50, 10, 50, 20) + l(170, 10, 170, 20) + t(110, 10, 'λ')
+    + s(260, 50, 260, 22, 1.5) + t(266, 38, 'A', 'start') + t(50, 96, 'crista', 'middle', 10) + t(110, 96, 'vale', 'middle', 10), 330)
+
+GUIAS['elementos-ondas'] = dict(
+ OBJETIVO="Identificar amplitude, comprimento de onda, período e frequência, usar $v = \\lambda f$ e diferenciar ondas mecânicas e eletromagnéticas, transversais e longitudinais.",
+ PRE_REQUISITOS="MCU (período e frequência).",
+ QUADROS=[
+  ("Quadro 1 · O que é uma onda", r"""
+## Ondas
+
+**Onda** é uma perturbação que se propaga **transportando energia, sem transportar matéria**. (A rolha na água sobe e desce, mas não vai com a onda.)
+
+**Quanto à natureza:**
+
+- **Mecânicas:** precisam de meio material (som, ondas do mar, corda).
+- **Eletromagnéticas:** propagam-se também no vácuo (luz, rádio, micro-ondas).
+
+**Quanto à direção de vibração:**
+
+- **Transversal:** o meio vibra **perpendicular** à propagação (corda, luz).
+- **Longitudinal:** o meio vibra **na mesma direção** da propagação (som no ar, mola empurrada).
+""" + D_ONDA + r"""
+- **Amplitude** ($A$): altura da crista em relação ao meio. Ligada à **energia** da onda.
+- **Comprimento de onda** ($\lambda$): distância entre duas cristas seguidas (m).
+"""),
+  ("Quadro 2 · Frequência e velocidade", r"""
+## Equação fundamental
+
+- **Período** ($T$): tempo de uma oscilação completa (s).
+- **Frequência** ($f$): oscilações por segundo, em hertz (Hz). $f = 1/T$.
+
+$$v = \lambda \cdot f$$
+
+- $v$: velocidade de propagação (m/s)
+
+**Quem decide o quê:**
+
+- A **fonte** decide a **frequência** (quem balança a corda).
+- O **meio** decide a **velocidade** (corda mais esticada ou mais leve → onda mais rápida).
+- O comprimento de onda se ajusta: $\lambda = v/f$.
+- Ao passar para outro meio, **$f$ não muda**; mudam $v$ e $\lambda$.
+
+**Exemplo.** Rádio FM de 100 MHz: $\lambda = 3{,}0 \times 10^8 / 1{,}0 \times 10^8 = 3{,}0$ m. Som de 340 Hz no ar (340 m/s): $\lambda = 1{,}0$ m.
+
+**Atenção:** amplitude não muda a velocidade · balançar mais rápido aumenta $f$ e diminui $\lambda$, mas não muda $v$ no mesmo meio.
+""")],
+ DUVIDAS=[
+  ("Se eu balançar a corda mais rápido, a onda anda mais rápido?", "Não. Você aumenta a frequência; a velocidade depende da corda (tensão e massa). O que muda é o comprimento de onda, que diminui."),
+  ("A onda do mar leva a água até a praia?", "Longe da praia, a água principalmente sobe e desce (e gira um pouco). O que viaja é a energia. Perto da praia a onda \"quebra\" e aí a água avança."),
+  ("Qual a diferença entre amplitude e comprimento de onda?", "Amplitude é a altura (para cima e para baixo); comprimento de onda é a distância horizontal entre duas cristas."),
+  ("Luz é onda igual ao som?", "As duas são ondas, mas a luz é eletromagnética (não precisa de meio, transversal) e o som é mecânica (precisa de meio, longitudinal no ar)."),
+  ("Hz é o mesmo que \"por segundo\"?", "Sim: 1 Hz = 1 oscilação por segundo = 1/s."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Numa corda, uma onda tem frequência de 5,0 Hz e comprimento de onda de 0,40 m. Qual a velocidade?",
+   "$v = \\lambda f = 0{,}40 \\cdot 5{,}0 = 2{,}0$ m/s."),
+  ("Ondas do mar chegam a cada 8,0 s e a distância entre cristas é de 100 m. Ache a frequência e a velocidade.",
+   "$f = 1/T = 1/8{,}0 = 0{,}125$ Hz; $v = \\lambda f = 100 \\cdot 0{,}125 = 12{,}5$ m/s (cerca de 45 km/h)."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Ondas na mola",
+  tempo="1 período em grupos de 4 (corredor ou pátio)",
+  pergunta="A velocidade de uma onda depende de como a mola está esticada? E da força do movimento da mão?",
+  hipoteses="- \"Mexer mais forte deixa a onda mais rápida.\"\n- \"Esticar mais a mola deixa a onda mais rápida.\"\n- \"A velocidade é sempre a mesma na mesma mola.\"",
+  materiais="Mola maluca (slinky) de plástico ou metal, ou corda grossa de 5 m, fita crepe, trena, cronômetro (ou vídeo do celular).",
+  seguranca="Não solte a mola esticada (ela volta com força). Faça no chão liso.",
+  procedimento="1. Dois alunos esticam a mola no chão a 3,0 m. Marque as pontas com fita.\n2. Um aluno dá um pulso lateral rápido. Cronometre o tempo do pulso ir e voltar. Repita 3 vezes.\n3. Dê pulsos pequenos e grandes (amplitude). Cronometre.\n4. Estique a 4,0 m e repita.\n5. Calcule $v = 2L/t$ (ida e volta).\n6. Faça ondas contínuas com a mão, devagar e depois rápido, e conte quantas cristas cabem na mola.",
+  tabela=(["Comprimento L (m)", "Amplitude", "Tempo ida e volta (s)", "v = 2L/t (m/s)"], 6),
+  analise="1. A amplitude mudou a velocidade?\n2. Esticar mais mudou a velocidade? Para mais ou para menos?\n3. Com a mão mais rápida (frequência maior), o comprimento de onda aumentou ou diminuiu?\n4. Qual hipótese da turma os dados derrubaram?",
+  esperado="A amplitude quase não muda a velocidade. Esticando mais (mais tensão), o pulso fica mais rápido. Aumentando a frequência da mão, cabem mais cristas: o comprimento de onda diminui, como prevê $\\lambda = v/f$.",
+  retomada="- **O meio** decide a velocidade; **a fonte**, a frequência.\n- $v = \\lambda f$.\n- Onda transporta energia, não matéria (a mola não sai do lugar).",
+  sem_laboratorio="Use a simulação de corda: mude frequência, amplitude e tensão, uma de cada vez, e registre o que acontece com $\\lambda$ e com a velocidade.",
+ ),
+ PLANO_B="Faça a \"ola\" com a turma (cada aluno levanta e senta) para mostrar que a onda anda e as pessoas ficam. Desenhe a onda com A e λ (Quadro 1).",
+ SAIDA="\"Se você balançar uma corda com o dobro da frequência, o que acontece com o comprimento de onda?\" (Cai pela metade; a velocidade não muda.)",
+)
+
+D_FEN = d('0 0 330 100', ''.join(l(15 + 10 * k, 15, 15 + 10 * k, 85, 1.5) for k in range(5)) + p('M70 10h6v35h-6zM70 55h6v35h-6z', 2, '#111')
+    + ''.join(p(f'M76 {50-r}a{r} {r} 0 0 1 0 {2*r}', 1.5) for r in (12, 24, 36)) + t(70, 98, 'difração na fenda', 'middle', 10)
+    + c(210, 30, 3, '', '#111') + c(210, 70, 3, '', '#111') + ''.join(c(210, 30, r) + c(210, 70, r) for r in (15, 30)) + t(250, 98, 'interferência de 2 fontes', 'middle', 10), 330)
+
+GUIAS['fenomenos-ondulatorios'] = dict(
+ OBJETIVO="Reconhecer reflexão, refração, difração, interferência, ressonância e polarização em situações do dia a dia.",
+ PRE_REQUISITOS="Elementos de uma onda e $v = \\lambda f$.",
+ QUADROS=[
+  ("Quadro 1 · Reflexão, refração e difração", r"""
+## Fenômenos ondulatórios
+
+**Reflexão:** a onda bate num obstáculo e **volta** para o mesmo meio. Ângulo de incidência = ângulo de reflexão. Ex.: eco, espelho.
+
+**Refração:** a onda **muda de meio** e muda de **velocidade** (e muitas vezes de direção).
+
+- A **frequência não muda**; mudam $v$ e $\lambda$.
+- Ex.: ondas do mar entrando em água rasa ficam mais lentas e com cristas mais juntas.
+
+**Difração:** a onda **contorna obstáculos** e se espalha ao passar por aberturas.
+
+- É mais forte quando a abertura é **do tamanho do comprimento de onda** ou menor.
+- Ex.: ouvimos quem está atrás da parede (som tem $\lambda$ de centímetros a metros); a luz ($\lambda$ muito pequeno) quase não contorna.
+""" + D_FEN + r"""
+"""),
+  ("Quadro 2 · Interferência, ressonância e polarização", r"""
+## Ondas que se encontram
+
+**Interferência:** duas ondas no mesmo lugar se **somam**.
+
+- **Construtiva:** crista com crista → amplitude maior.
+- **Destrutiva:** crista com vale → as ondas se cancelam (fones com cancelamento de ruído).
+- Depois de se cruzarem, cada onda segue como antes.
+
+**Ressonância:** um sistema vibra com amplitude muito grande quando recebe estímulos na sua **frequência natural**. Ex.: empurrar o balanço no ritmo certo; taça que quebra com som; ponte que balança com o vento.
+
+**Polarização:** só ondas **transversais** podem ser polarizadas. Um filtro polarizador deixa passar a vibração numa só direção. Ex.: óculos de sol polarizados (cortam o reflexo da água), telas de celular. O som no ar não pode ser polarizado.
+
+**Atenção:** na refração a frequência é a mesma · difração não é "a onda dobrar por ser refletida": é a onda se espalhando ao passar pela borda.
+""")],
+ DUVIDAS=[
+  ("Por que ouço a pessoa atrás da porta mas não a vejo?", "O som tem comprimento de onda parecido com o tamanho da porta e difrata bastante. A luz tem comprimento de onda muito menor e quase não contorna."),
+  ("Duas ondas que se cancelam somem para sempre?", "Não. Elas se anulam só naquele ponto e instante. Depois de se cruzarem, cada uma continua; a energia vai para os pontos de interferência construtiva."),
+  ("Por que o soldado não marcha sobre a ponte?", "Para evitar ressonância: passos no ritmo da frequência natural da ponte poderiam fazê-la oscilar muito."),
+  ("Óculos polarizados escurecem tudo igual?", "Não. Eles cortam muito a luz refletida por superfícies como água e asfalto, que fica polarizada, e reduzem o ofuscamento."),
+  ("Na refração a onda muda de cor (de frequência)?", "Não. A frequência é dada pela fonte e se mantém. Por isso a cor da luz não muda ao entrar na água."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Duas fontes em fase produzem ondas de $\\lambda = 2{,}0$ cm. Um ponto está a 10 cm de uma e a 13 cm da outra. A interferência é construtiva ou destrutiva?",
+   "Diferença de caminho: 3,0 cm $= 1{,}5\\,\\lambda$ (meio comprimento a mais). Chega crista com vale: **destrutiva**."),
+  ("Ondas de 4,0 Hz andam a 0,32 m/s na água funda e a 0,20 m/s na rasa. Qual o comprimento de onda em cada parte?",
+   "Funda: $\\lambda = 0{,}32/4{,}0 = 0{,}080$ m (8,0 cm). Rasa: $\\lambda = 0{,}20/4{,}0 = 0{,}050$ m (5,0 cm). A frequência não mudou."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Cuba de ondas caseira",
+  tempo="1 período em grupos de 4",
+  pergunta="Como o tamanho de uma abertura muda o espalhamento das ondas que passam por ela?",
+  hipoteses="- \"Abertura maior espalha mais.\"\n- \"A onda só passa em linha reta.\"\n- \"Abertura pequena bloqueia a onda.\"",
+  materiais="Travessa de vidro transparente, água (1 a 2 cm), folha branca embaixo, lanterna do celular por cima, régua (para gerar ondas retas), 2 réguas ou blocos para formar uma fenda, um objeto para obstáculo.",
+  seguranca="Não deixe celulares perto da água. Seque a mesa ao final.",
+  procedimento="1. Com a lanterna acima, veja as sombras das ondas no papel.\n2. Gere ondas retas batendo a régua na água num ritmo constante.\n3. **Reflexão:** coloque um bloco inclinado e observe a onda refletida.\n4. **Difração:** monte uma fenda com aberturas de 4 cm, 2 cm e 1 cm. Desenhe a forma das ondas depois da fenda.\n5. Bata a régua mais rápido (λ menor) com a fenda de 2 cm e compare.",
+  tabela=(["Abertura (cm)", "Ritmo da régua", "Ondas depois da fenda: retas ou circulares?", "Espalham muito ou pouco?"], 6),
+  analise="1. Com que abertura as ondas mais se espalharam?\n2. O que muda quando o comprimento de onda fica menor?\n3. Formule uma regra comparando abertura e comprimento de onda.\n4. Use a regra para explicar por que o som passa pela porta e a luz quase não difrata.",
+  esperado="Abertura grande: as ondas passam quase retas, com bordas pouco curvas. Abertura pequena (próxima do comprimento de onda): saem quase circulares, espalhando muito. Diminuindo λ (batendo mais rápido) com a mesma fenda, espalha menos. Regra: difração forte quando a abertura é comparável ou menor que λ.",
+  retomada="- **Difração** depende da razão abertura/λ.\n- **Reflexão** com ângulos iguais.\n- Por que som e luz se comportam diferente nas mesmas portas.",
+  sem_laboratorio="Use a simulação de cuba de ondas: varie a largura da fenda e o comprimento de onda e registre o espalhamento; ative duas fontes e localize linhas de interferência destrutiva.",
+ ),
+ PLANO_B="Desenhe a fenda com ondas retas virando circulares e as duas fontes com círculos se cruzando (Quadro 1). Demonstre ressonância com dois pêndulos de barbante presos num mesmo fio.",
+ SAIDA="\"Por que ouvimos alguém falando no corredor mesmo sem vê-lo?\" (O som difrata ao passar pela porta; a luz, com λ muito pequeno, quase não.)",
+)
+
+D_ESP = d('0 0 330 80', ''.join(p(f'M{20+48*k} 20h48v26h-48z', 1.5) + t(44 + 48 * k, 38, n, 'middle', 10) for k, n in enumerate(['rádio', 'micro', 'IV', 'luz', 'UV', 'X e γ']))
+    + s(20, 60, 308, 60) + t(164, 76, 'frequência e energia aumentam →', 'middle', 10) + l(212, 14, 212, 52, 2, '4 3') + t(250, 10, 'ionizante', 'middle', 10), 330)
+
+GUIAS['espectro-eletromagnetico'] = dict(
+ OBJETIVO="Ordenar as faixas do espectro eletromagnético, usar $c = \\lambda f$ e distinguir radiação ionizante e não ionizante com seus usos e riscos.",
+ PRE_REQUISITOS="Elementos de uma onda.",
+ QUADROS=[
+  ("Quadro 1 · Ondas eletromagnéticas", r"""
+## Espectro eletromagnético
+
+**Onda eletromagnética:** campos elétrico e magnético que oscilam juntos e se propagam, **inclusive no vácuo**. São ondas **transversais**.
+
+- Todas andam no vácuo com a mesma velocidade: $c = 3{,}0 \times 10^8$ m/s (velocidade da luz).
+
+$$c = \lambda \cdot f$$
+
+- Frequência maior → comprimento de onda menor → **mais energia** por "pacote" de luz (fóton).
+""" + D_ESP + r"""
+| Faixa | Usos |
+|---|---|
+| Rádio | rádio, TV, celular |
+| Micro-ondas | forno, wi-fi, radar |
+| Infravermelho (IV) | controle remoto, câmera térmica, calor do Sol |
+| Luz visível | visão (do vermelho ao violeta) |
+| Ultravioleta (UV) | bronzeado, esterilização |
+| Raios X e gama | radiografia, tratamento de câncer |
+"""),
+  ("Quadro 2 · Radiação ionizante", r"""
+## Riscos e cuidados
+
+**Radiação ionizante** (a partir do ultravioleta, especialmente raios X e gama): tem energia para **arrancar elétrons** dos átomos e pode danificar o DNA.
+
+- **UV:** queimaduras de sol e câncer de pele → protetor solar, roupas, evitar o sol entre 10 h e 16 h.
+- **Raios X:** exames com a menor dose possível; avental de chumbo; profissionais protegidos.
+
+**Não ionizante** (rádio, micro-ondas, IV, luz): não arranca elétrons; o efeito principal é **aquecer**. Celular e wi-fi ficam nessa faixa, com potência baixa.
+
+**Exemplo.** Forno de micro-ondas, 2,45 GHz: $\lambda = 3{,}0 \times 10^8 / 2{,}45 \times 10^9 \approx 0{,}12$ m (12 cm). Luz verde, $\lambda \approx 550$ nm: $f = 3{,}0 \times 10^8 / 5{,}5 \times 10^{-7} \approx 5{,}5 \times 10^{14}$ Hz.
+
+**Atenção:** "radiação" não é sinônimo de perigo: a luz também é radiação · o que define o risco é a energia (frequência) e a dose.
+""")],
+ DUVIDAS=[
+  ("O celular dá câncer por emitir radiação?", "O celular emite ondas de rádio, que são não ionizantes e de baixa potência. Os estudos não mostram relação causal clara; o efeito conhecido é um leve aquecimento."),
+  ("Por que o forno de micro-ondas esquenta a comida?", "As micro-ondas fazem as moléculas de água girarem para lá e para cá; esse movimento vira calor. A grade da porta tem furos menores que o comprimento de onda e segura as micro-ondas dentro."),
+  ("A luz e o raio X são a mesma coisa?", "São o mesmo tipo de onda (eletromagnética), com frequências muito diferentes. O raio X tem energia suficiente para atravessar tecidos moles e ionizar."),
+  ("Por que o protetor solar é importante mesmo em dia nublado?", "Parte do ultravioleta atravessa as nuvens. A pele recebe UV mesmo sem sentir o calor."),
+  ("O controle remoto emite luz?", "Emite infravermelho, que nossos olhos não veem. A câmera de muitos celulares consegue mostrar essa luz."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma rádio FM transmite em 98,1 MHz. Qual o comprimento de onda?",
+   "$\\lambda = c/f = 3{,}0 \\times 10^8/98{,}1 \\times 10^6 \\approx 3{,}1$ m."),
+  ("Um raio X tem $\\lambda = 1{,}0 \\times 10^{-10}$ m. Qual a frequência? Compare com a luz verde.",
+   "$f = 3{,}0 \\times 10^8/1{,}0 \\times 10^{-10} = 3{,}0 \\times 10^{18}$ Hz, cerca de 5 500 vezes a frequência da luz verde ($5{,}5 \\times 10^{14}$ Hz)."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Vendo o infravermelho",
+  tempo="1 período em grupos de 4",
+  pergunta="O controle remoto emite luz? Que materiais bloqueiam essa luz e quais deixam passar?",
+  hipoteses="- \"O controle funciona por som.\"\n- \"O que é opaco para a luz é opaco para o infravermelho.\"\n- \"Nada bloqueia o controle.\"",
+  materiais="Controle remoto de TV, câmera de celular (a frontal costuma funcionar melhor), TV ou aparelho que responda ao controle, materiais: folha de papel, saco plástico preto, papel-alumínio, copo de vidro, copo com água, tecido, mão.",
+  seguranca="Atividade segura. Não aponte o controle para os olhos de perto por longo tempo.",
+  procedimento="1. Olhe o LED do controle pela câmera do celular e aperte um botão: o que aparece?\n2. Coloque cada material na frente do controle e veja pela câmera se a luz passa.\n3. Teste também se a TV responde com o material na frente.\n4. Aponte o controle para uma parede ou espelho e tente acionar a TV pela reflexão.",
+  tabela=(["Material", "Luz visível passa?", "IV passa (câmera)?", "TV responde?"], 8),
+  analise="1. O que a câmera mostrou que o olho não vê?\n2. Algum material bloqueia a luz visível mas deixa passar o IV? Qual?\n3. O IV reflete na parede ou no espelho? Que propriedade de onda é essa?\n4. Por que o IV não faz mal, mas o UV pode fazer?",
+  esperado="A câmera mostra o LED piscando (lilás ou branco). Papel-alumínio e a mão bloqueiam; vidro e plástico transparente deixam passar; o saco plástico preto pode deixar passar parte do IV mesmo sendo opaco à luz visível. O sinal reflete em paredes e espelhos (reflexão).",
+  retomada="- O **espectro** vai além do que vemos.\n- Ondas eletromagnéticas **refletem** e podem ser **absorvidas** de modo diferente em cada faixa.\n- **Ionizante × não ionizante**.",
+  sem_laboratorio="Use a simulação do espectro: percorra as faixas registrando λ e f de um exemplo de cada, e confira $c = \\lambda f$ em três delas.",
+ ),
+ PLANO_B="Desenhe a faixa do espectro com os usos (Quadro 1). Se houver controle remoto, faça só a parte da câmera do celular, na frente da turma.",
+ SAIDA="\"Por que o raio X é perigoso e a onda de rádio não, se as duas são ondas eletromagnéticas?\" (O raio X tem frequência e energia muito maiores: é ionizante.)",
+)
+
+D_SOMBRA = d('0 0 330 90', c(30, 45, 6, '', '#111') + l(30, 45, 300, 15, 1) + l(30, 45, 300, 75, 1) + c(130, 45, 12, '', '#111') + p('M142 41L300 30V60L142 49z', 1, '#555') + l(300, 10, 300, 80, 3)
+    + t(30, 70, 'fonte', 'middle', 10) + t(130, 76, 'objeto', 'middle', 10) + t(265, 88, 'sombra', 'middle', 10), 330)
+
+GUIAS['luz-sombra-cor'] = dict(
+ OBJETIVO="Usar a propagação retilínea da luz para explicar sombra, penumbra, câmara escura e eclipses, e explicar a cor dos objetos.",
+ PRE_REQUISITOS="Espectro eletromagnético (luz visível).",
+ QUADROS=[
+  ("Quadro 1 · Luz, sombra e câmara escura", r"""
+## Princípios da óptica
+
+- **Fonte primária:** produz luz (Sol, lâmpada). **Secundária:** reflete luz (Lua, mesa).
+- **Propagação retilínea:** num meio homogêneo, a luz anda em **linha reta** (raio de luz).
+- **Independência:** raios que se cruzam continuam sem se perturbar.
+- **Meios:** transparente (vidro), translúcido (papel vegetal), opaco (madeira).
+""" + D_SOMBRA + r"""
+- **Sombra:** região que não recebe luz da fonte. **Penumbra:** recebe luz de **parte** da fonte (fonte grande).
+- **Eclipses** são sombra e penumbra no espaço.
+
+**Câmara escura:** caixa com um furinho. Os raios cruzam no furo e formam imagem **invertida**. Por semelhança de triângulos:
+
+$$\frac{i}{o} = \frac{p'}{p}$$
+
+- $i$, $o$: alturas da imagem e do objeto; $p'$, $p$: distâncias da imagem e do objeto ao furo.
+
+**Exemplo.** Prédio de 15 m a 30 m do furo, caixa de 20 cm: $i = 15 \cdot 0{,}20/30 = 0{,}10$ m (10 cm, invertida).
+"""),
+  ("Quadro 2 · Cor", r"""
+## Por que vemos cores
+
+- A **luz branca** é a mistura de todas as cores (o prisma separa: vermelho, laranja, amarelo, verde, azul, anil, violeta).
+- A **cor de um objeto** é a cor da luz que ele **reflete**; as outras ele absorve.
+  - Camisa vermelha sob luz branca: reflete o vermelho, absorve o resto.
+  - Camisa vermelha sob luz verde: não há vermelho para refletir → parece **preta**.
+- **Branco** reflete todas; **preto** absorve todas (e esquenta mais ao sol).
+
+**Telas** (celular, TV) misturam luz **vermelha, verde e azul** (RGB): vermelho + verde = amarelo; as três = branco.
+
+**Tintas** funcionam ao contrário: cada pigmento absorve cores; misturando muitas, fica escuro.
+
+**Atenção:** a cor não está "dentro" do objeto: depende da luz que chega · sombra não é a mesma coisa que penumbra.
+""")],
+ DUVIDAS=[
+  ("Por que a imagem da câmara escura sai de cabeça para baixo?", "Os raios do topo descem e os da base sobem, cruzando no furinho. Por isso a imagem fica invertida."),
+  ("Se eu aumentar o furo, a imagem melhora?", "Fica mais clara, mas mais borrada: cada ponto do objeto vira uma mancha do tamanho do furo."),
+  ("Por que o céu é azul?", "A luz do Sol espalha nas moléculas do ar, e o azul se espalha muito mais que o vermelho. No pôr do sol, a luz atravessa mais ar e sobra o avermelhado."),
+  ("Roupa preta esquenta mais por quê?", "Porque absorve todas as cores da luz (e o infravermelho), transformando em calor; a branca reflete a maior parte."),
+  ("Misturar tinta azul e amarela dá verde, mas luz azul e amarela não. Por quê?", "Luz se soma (síntese aditiva). Tintas absorvem cores (síntese subtrativa): o que sobra das duas é o verde."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um poste de 6,0 m projeta uma sombra de 4,0 m. No mesmo instante, qual a sombra de uma pessoa de 1,5 m?",
+   "Os raios do Sol são paralelos: triângulos semelhantes. Sombra $= 1{,}5 \\cdot 4{,}0/6{,}0 = 1{,}0$ m."),
+  ("Que cor parece uma bandeira verde e amarela iluminada só por luz vermelha?",
+   "O verde absorve o vermelho → parece **preto**. O amarelo reflete vermelho e verde → sob luz vermelha parece **vermelho**."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Câmara escura de caixa de sapato",
+  tempo="1 período em grupos de 4 (dia claro, perto de uma janela)",
+  pergunta="Como o tamanho da imagem numa câmara escura depende da distância do objeto e do comprimento da caixa?",
+  hipoteses="- \"A imagem tem sempre o mesmo tamanho.\"\n- \"Objeto mais longe, imagem menor.\"\n- \"A imagem fica de cabeça para cima.\"",
+  materiais="Caixa de sapato (ou tubo de papelão), papel vegetal (tela), papel-alumínio, agulha, fita, régua, trena, um objeto iluminado (janela, lâmpada acesa ou cartaz grande com letras).",
+  seguranca="Nunca aponte a câmara para o Sol. O professor faz os cortes com estilete.",
+  procedimento="1. Corte uma janela num lado da caixa e cubra com papel-alumínio; faça um furinho com a agulha.\n2. Do lado oposto, cole o papel vegetal como tela e cubra a cabeça com um pano para ver a imagem.\n3. Meça a altura do objeto ($o$) e o comprimento da caixa ($p'$).\n4. Afaste-se do objeto a 2, 4 e 6 m ($p$) e meça a altura da imagem ($i$).\n5. Repita com um furo maior.",
+  tabela=(["p (m)", "p' (m)", "i medida (cm)", "i prevista = o·p'/p (cm)"], 6),
+  analise="1. A imagem é direita ou invertida? Por quê?\n2. Como $i$ mudou ao se afastar? Compare com a previsão.\n3. O que o furo maior fez com o brilho e a nitidez?\n4. Que relação há entre a câmara escura e o olho humano?",
+  esperado="A imagem sai invertida e diminui com a distância, seguindo $i = o\\,p'/p$ com erro de alguns milímetros. Furo maior deixa a imagem mais clara e mais borrada. O olho funciona como uma câmara escura com lente: a imagem na retina também é invertida.",
+  retomada="- **Propagação retilínea** e semelhança de triângulos.\n- **Imagem invertida** (raios se cruzam).\n- Ligação com o **olho** e a máquina fotográfica.",
+  sem_laboratorio="Use a simulação de sombra e cor: varie o tamanho da fonte e veja a penumbra; depois ilumine objetos coloridos com luzes de cores diferentes e registre a cor percebida.",
+ ),
+ PLANO_B="Desenhe a fonte, o objeto e a sombra (Quadro 1). Com uma lanterna pequena e uma grande, mostre na parede a diferença entre sombra e penumbra.",
+ SAIDA="\"Uma camisa azul iluminada só com luz vermelha parece de que cor? Por quê?\" (Preta: não há luz azul para ela refletir.)",
+)
+
+D_EPL = d('0 0 330 100', l(165, 10, 165, 90, 4) + c(80, 50, 8) + c(250, 50, 8) + l(80, 50, 165, 25, 1.5) + l(165, 25, 60, 10, 1.5) + l(165, 25, 250, 50, 1, '4 4')
+    + t(80, 75, 'objeto', 'middle', 10) + t(250, 75, 'imagem', 'middle', 10) + l(80, 92, 165, 92, 1) + l(165, 92, 250, 92, 1) + t(122, 88, 'd', 'middle', 10) + t(208, 88, 'd', 'middle', 10), 330)
+
+GUIAS['espelhos-planos'] = dict(
+ OBJETIVO="Aplicar as leis da reflexão, construir a imagem num espelho plano e calcular o número de imagens em espelhos associados.",
+ PRE_REQUISITOS="Propagação retilínea da luz.",
+ QUADROS=[
+  ("Quadro 1 · Reflexão e imagem", r"""
+## Reflexão da luz
+
+**Leis da reflexão:**
+
+1. O raio incidente, o raio refletido e a **normal** (reta perpendicular ao espelho) estão no mesmo plano.
+2. **Ângulo de incidência = ângulo de reflexão** (medidos a partir da normal).
+
+- **Reflexão regular:** superfície lisa (espelho) → raios saem organizados → imagem.
+- **Reflexão difusa:** superfície rugosa (papel, parede) → raios espalham → vemos o objeto, sem imagem.
+
+**Imagem no espelho plano:**
+""" + D_EPL + r"""
+- **Virtual** (formada pelos prolongamentos dos raios, atrás do espelho).
+- **Direita** e do **mesmo tamanho** que o objeto.
+- **Simétrica:** à mesma distância do espelho que o objeto.
+- **Troca esquerda e direita** (reversa): por isso "AMBULÂNCIA" vem escrito ao contrário.
+"""),
+  ("Quadro 2 · Translação e associação", r"""
+## Espelhos em movimento e associados
+
+**Translação:** se você se afasta $x$ do espelho, a imagem se afasta $x$ do espelho e **$2x$ de você**.
+
+- Se o **espelho** anda $x$, a imagem anda $2x$.
+
+**Espelho mínimo:** para se ver de corpo inteiro, basta um espelho com **metade da sua altura** (começando na metade da altura dos olhos), a qualquer distância.
+
+**Espelhos associados** (formando um ângulo $\alpha$):
+
+$$n = \frac{360°}{\alpha} - 1$$
+
+- $n$: número de imagens (fórmula exata quando $360/\alpha$ é inteiro e par; nos outros casos, depende de onde está o objeto).
+- Ex.: $90°$ → 3 imagens; $60°$ → 5; espelhos paralelos ($\alpha \to 0$) → infinitas imagens (provador de loja, elevador).
+
+**Exemplo.** Pessoa de 1,70 m, olhos a 1,60 m: espelho de $1{,}65 - 0{,}80 = 0{,}85$ m, começando a 0,80 m do chão.
+
+**Atenção:** a imagem não está "na superfície" do espelho, está atrás dele · se afastar do espelho não faz você caber mais nele.
+""")],
+ DUVIDAS=[
+  ("Se eu me afastar do espelho, consigo me ver inteiro?", "Não muda: a imagem diminui na mesma proporção que o espelho \"parece\" diminuir. O que importa é o espelho ter metade da sua altura."),
+  ("Por que o espelho troca esquerda e direita, mas não cima e baixo?", "Na verdade ele troca frente e trás (a imagem fica de frente para você). Como imaginamos a imagem como uma pessoa que se virou, chamamos isso de troca de esquerda e direita."),
+  ("Onde está a imagem: na superfície do espelho?", "Atrás do espelho, à mesma distância que você está dele. Por isso é preciso focar o olho \"longe\" para ver a imagem nítida."),
+  ("Por que a parede branca não forma imagem se reflete muita luz?", "A superfície é rugosa: a reflexão é difusa, os raios se espalham em todas as direções."),
+  ("Por que o provador da loja mostra infinitas imagens?", "Com dois espelhos frente a frente, cada imagem vira objeto para o outro espelho, várias vezes; as imagens vão ficando mais escuras e distantes."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Quantas imagens se formam entre dois espelhos planos a 60°?",
+   "$n = 360/60 - 1 = 5$ imagens."),
+  ("Uma pessoa está a 2,0 m de um espelho e se afasta 1,0 m. A que distância ela fica da própria imagem?",
+   "Fica a 3,0 m do espelho, e a imagem a 3,0 m atrás dele: distância pessoa–imagem $= 6{,}0$ m (antes era 4,0 m)."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Espelhos que multiplicam",
+  tempo="1 período em grupos de 4",
+  pergunta="Como o número de imagens entre dois espelhos depende do ângulo entre eles?",
+  hipoteses="- \"Ângulo menor, menos imagens.\"\n- \"O número de imagens é sempre o mesmo.\"\n- \"Há uma regra que liga ângulo e número de imagens.\"",
+  materiais="2 espelhos planos pequenos (de bolsa ou ladrilho espelhado), fita adesiva (como dobradiça), transferidor desenhado numa folha, uma moeda ou boneco pequeno.",
+  seguranca="Espelhos sem bordas cortantes (cubra com fita). Se quebrar, chame o professor.",
+  procedimento="1. Una os espelhos pela borda com fita, formando uma dobradiça.\n2. Coloque-os de pé sobre o transferidor com ângulos de 120°, 90°, 72°, 60°, 45° e 30°.\n3. Ponha a moeda entre eles e conte as imagens.\n4. Para 90°, mude a moeda de lugar e veja se o número muda.",
+  tabela=(["Ângulo α", "Imagens contadas", "360/α", "360/α − 1"], 6),
+  analise="1. Compare as imagens contadas com 360/α − 1. A regra funciona?\n2. Em quais ângulos a contagem foi mais difícil? Por quê?\n3. O que aconteceria com os espelhos quase paralelos?\n4. Onde esse efeito é usado (caleidoscópio, provador)?",
+  esperado="Contagens: 120° → 2; 90° → 3; 72° → 4; 60° → 5; 45° → 7; 30° → 11, de acordo com 360/α − 1. Em ângulos pequenos é difícil contar (imagens escuras e sobrepostas). Quase paralelos: muitas imagens.",
+  retomada="- **Imagem** de imagem em espelhos associados.\n- **Simetria** da imagem no espelho plano.\n- Teste de uma **regra matemática** com dados.",
+  sem_laboratorio="Use a simulação de espelho plano: mova o objeto e o observador e trace os raios até o olho; verifique que a imagem fica à mesma distância atrás do espelho.",
+ ),
+ PLANO_B="Desenhe a construção da imagem com dois raios (Quadro 1). Escreva \"AMBULÂNCIA\" invertido no quadro e peça a um aluno para ler com o espelho do celular.",
+ SAIDA="\"Você está a 1 m do espelho. A que distância está da sua imagem?\" (2 m.)",
+)
+
+D_CONC = d('0 0 330 100', l(10, 55, 320, 55, 1) + p('M300 10Q280 55 300 100', 3) + c(200, 55, 3, '', '#111') + c(100, 55, 3, '', '#111') + t(200, 72, 'F', 'middle', 11) + t(100, 72, 'C', 'middle', 11) + t(300, 72, 'V', 'start', 11)
+    + s(30, 55, 30, 25, 2.5) + l(30, 25, 296, 25, 1.5) + l(296, 25, 141, 73, 1.5) + s(141, 55, 141, 72, 2) + t(30, 96, 'objeto', 'middle', 10) + t(141, 96, 'imagem', 'middle', 10), 330)
+
+GUIAS['espelhos-esfericos'] = dict(
+ OBJETIVO="Construir imagens em espelhos côncavos e convexos, usar a equação de Gauss e o aumento linear, e reconhecer aplicações.",
+ PRE_REQUISITOS="Reflexão e espelho plano.",
+ QUADROS=[
+  ("Quadro 1 · Espelhos côncavo e convexo", r"""
+## Espelhos esféricos
+
+**Côncavo:** superfície refletora "por dentro" (como uma colher olhando a parte funda). **Convexo:** "por fora" (parte de trás da colher).
+
+**Elementos:** vértice (V), centro de curvatura (C), **foco** (F), no meio entre V e C: $f = R/2$.
+
+**Raios notáveis:**
+
+- Raio **paralelo** ao eixo → reflete passando pelo **foco** (côncavo) ou parecendo vir dele (convexo).
+- Raio que passa pelo **foco** → reflete paralelo.
+- Raio pelo **centro** → volta sobre si mesmo.
+""" + D_CONC + r"""
+**Côncavo:**
+
+- Objeto **longe** (além de C): imagem **real, invertida e menor** (entre F e C).
+- Objeto **entre F e o espelho:** imagem **virtual, direita e maior** (espelho de maquiagem).
+
+**Convexo:** imagem sempre **virtual, direita e menor**, com campo de visão maior (retrovisor, espelho de garagem).
+"""),
+  ("Quadro 2 · Equação de Gauss", r"""
+## Cálculos
+
+$$\frac{1}{f} = \frac{1}{p} + \frac{1}{p'} \qquad A = \frac{i}{o} = -\frac{p'}{p}$$
+
+- $f$: distância focal (**positiva** no côncavo, **negativa** no convexo)
+- $p$: distância do objeto ao espelho; $p'$: da imagem (**positiva = real**, na frente; **negativa = virtual**, atrás)
+- $A$: aumento (**negativo = invertida**; $|A| > 1$ = maior)
+
+**Exemplo.** Côncavo, $f = 10$ cm:
+
+1. $p = 30$ cm: $\dfrac{1}{p'} = \dfrac{1}{10} - \dfrac{1}{30} = \dfrac{2}{30} \Rightarrow p' = 15$ cm; $A = -0{,}5$ → real, invertida, metade do tamanho.
+2. $p = 5$ cm: $\dfrac{1}{p'} = \dfrac{1}{10} - \dfrac{1}{5} \Rightarrow p' = -10$ cm; $A = +2$ → virtual, direita, duas vezes maior.
+
+**Aplicações:** farol e lanterna (lâmpada no foco do côncavo → feixe paralelo); antena parabólica; espelho de dentista; retrovisor e espelho de loja (convexo).
+
+**Atenção:** no convexo, $f$ entra **negativo** · confira o sinal de $p'$ antes de dizer se é real ou virtual.
+""")],
+ DUVIDAS=[
+  ("Por que no retrovisor está escrito que os objetos estão mais perto do que parecem?", "O espelho convexo forma imagens menores, e o cérebro interpreta \"menor\" como \"mais longe\"."),
+  ("Imagem real e virtual: qual a diferença na prática?", "A real é formada pelos próprios raios e pode ser projetada numa tela. A virtual é formada pelos prolongamentos: só se vê olhando o espelho."),
+  ("Por que na colher eu apareço de cabeça para baixo?", "A parte funda é um espelho côncavo e você está longe do foco: a imagem é real e invertida. Pela parte de trás (convexa), aparece direita e menor."),
+  ("Para que serve o sinal negativo?", "Ele carrega informação: $p'$ negativo = imagem virtual; $A$ negativo = imagem invertida; $f$ negativo = espelho convexo."),
+  ("Objeto exatamente no foco do côncavo forma imagem onde?", "Os raios saem paralelos e não se encontram: a imagem fica \"no infinito\" (é o princípio do farol, ao contrário)."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Espelho côncavo com $f = 20$ cm e objeto a 60 cm. Ache a imagem.",
+   "$\\dfrac{1}{p'} = \\dfrac{1}{20} - \\dfrac{1}{60} = \\dfrac{2}{60} \\Rightarrow p' = 30$ cm; $A = -30/60 = -0{,}5$: real, invertida, metade do tamanho."),
+  ("Espelho convexo com $f = -30$ cm e objeto a 30 cm. Ache a imagem.",
+   "$\\dfrac{1}{p'} = -\\dfrac{1}{30} - \\dfrac{1}{30} \\Rightarrow p' = -15$ cm; $A = +15/30 = +0{,}5$: virtual, direita, metade do tamanho."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="O foco do espelho de maquiagem",
+  tempo="1 período em grupos de 4 (sala com janela iluminada ou lâmpada)",
+  pergunta="A equação de Gauss prevê onde se forma a imagem real de um espelho côncavo?",
+  hipoteses="- \"A imagem sempre fica no foco.\"\n- \"Objeto mais perto, imagem mais longe.\"\n- \"A imagem real é sempre invertida.\"",
+  materiais="Espelho côncavo de maquiagem (lado de aumento), folha branca como tela, trena, uma lâmpada acesa (ou vela com supervisão), fita.",
+  seguranca="Não reflita a luz do Sol nos olhos de ninguém nem em papel (pode queimar). Vela só com o professor.",
+  procedimento="1. **Foco:** aponte o espelho para uma janela distante e mova a folha até a imagem ficar nítida. A distância espelho–folha é $f$.\n2. Coloque a lâmpada a 3 distâncias $p$ maiores que $f$ (por exemplo 2f, 3f, 4f).\n3. Para cada uma, ache a posição da tela com imagem nítida e meça $p'$.\n4. Anote se a imagem é direita ou invertida, maior ou menor.",
+  tabela=(["p (cm)", "p' medido (cm)", "p' previsto por Gauss (cm)", "Imagem: invertida? maior?"], 4),
+  analise="1. Compare $p'$ medido com o previsto. Qual a diferença em %?\n2. O que acontece com $p'$ quando o objeto se aproxima do foco?\n3. Por que, com o objeto entre F e o espelho, não se consegue projetar a imagem?\n4. Onde fica a lâmpada num farol de carro?",
+  esperado="O foco de espelhos de maquiagem costuma ficar entre 10 e 25 cm. Os $p'$ medidos ficam a poucos centímetros do previsto. Ao aproximar o objeto do foco, a imagem se afasta e cresce; dentro do foco a imagem é virtual e não se projeta. No farol, a lâmpada fica no foco.",
+  retomada="- **Equação de Gauss** e aumento.\n- **Imagem real** (projetável) × **virtual**.\n- Aplicações: farol, espelho de maquiagem.",
+  sem_laboratorio="Use a simulação de banco óptico: mova o objeto ao longo do eixo do espelho côncavo e anote a natureza da imagem em 5 posições; repita com o convexo.",
+ ),
+ PLANO_B="Use uma colher de inox: a turma olha o próprio reflexo nos dois lados. Desenhe os raios notáveis (Quadro 1) e resolva os dois casos do Quadro 2.",
+ SAIDA="\"Por que o retrovisor do lado do passageiro é convexo?\" (Mostra uma região maior; as imagens ficam menores e direitas.)",
+)
+
+D_SNELL = d('0 0 330 100', p('M10 50H320V98H10z', 1, '#ddd') + l(10, 50, 320, 50, 2) + l(165, 5, 165, 98, 1, '4 4') + s(100, 8, 165, 50, 2) + s(165, 50, 200, 95, 2)
+    + t(140, 30, 'θ₁', 'middle', 11) + t(178, 80, 'θ₂', 'middle', 11) + t(260, 30, 'ar: n₁', 'middle', 11) + t(260, 80, 'água: n₂', 'middle', 11), 330)
+
+GUIAS['refracao-snell'] = dict(
+ OBJETIVO="Calcular o índice de refração, aplicar a lei de Snell e explicar reflexão total, dispersão e efeitos do dia a dia.",
+ PRE_REQUISITOS="Reflexão; velocidade da luz.",
+ QUADROS=[
+  ("Quadro 1 · Índice de refração e Snell", r"""
+## Refração da luz
+
+**Refração:** a luz muda de **meio** e de **velocidade**. Se entra inclinada, muda de **direção**.
+
+**Índice de refração:**
+
+$$n = \frac{c}{v}$$
+
+- $c = 3{,}0 \times 10^8$ m/s (vácuo); $v$: velocidade da luz no meio. $n$ não tem unidade e é $\ge 1$.
+- Ar ≈ 1,00 · água ≈ 1,33 · vidro ≈ 1,5 · diamante ≈ 2,4.
+""" + D_SNELL + r"""
+**Lei de Snell:**
+
+$$n_1\,\text{sen}\,\theta_1 = n_2\,\text{sen}\,\theta_2$$
+
+- Ângulos medidos a partir da **normal**.
+- Entrando num meio **mais refringente** ($n$ maior): a luz **se aproxima da normal**. Saindo: se afasta.
+- Raio perpendicular à superfície ($\theta_1 = 0$): passa sem desviar.
+
+**Exemplo.** Ar → água, $\theta_1 = 45°$: $\text{sen}\,\theta_2 = 0{,}707/1{,}33 \approx 0{,}53 \Rightarrow \theta_2 \approx 32°$.
+"""),
+  ("Quadro 2 · Reflexão total e dispersão", r"""
+## Efeitos da refração
+
+**Reflexão total:** saindo de um meio **mais** refringente para um **menos** refringente, acima do **ângulo limite** a luz não sai: reflete toda.
+
+$$\text{sen}\,L = \frac{n_{menor}}{n_{maior}}$$
+
+- Água → ar: $L \approx 49°$ · vidro → ar: $\approx 42°$ · diamante: $\approx 24°$ (por isso brilha tanto).
+- **Fibra óptica:** a luz fica presa no vidro por reflexões totais sucessivas (internet, exames de endoscopia).
+
+**Dispersão:** cada cor tem um índice um pouco diferente → o **prisma** separa a luz branca; o **arco-íris** vem da refração e reflexão nas gotas de chuva.
+
+**No dia a dia:**
+
+- Lápis "quebrado" no copo; piscina parece mais rasa do que é.
+- Miragem no asfalto quente (ar quente com $n$ menor desvia a luz do céu).
+
+**Atenção:** o ângulo é com a **normal**, não com a superfície · reflexão total só acontece do meio de $n$ maior para o de $n$ menor.
+""")],
+ DUVIDAS=[
+  ("Por que a luz muda de direção se só muda de velocidade?", "Pense num carro que sai do asfalto para a areia na diagonal: uma roda chega antes na areia e freia primeiro, e o carro vira. Com a frente de onda da luz acontece algo parecido."),
+  ("A piscina parece mais rasa. Quanto?", "Olhando de cima, a profundidade aparente é a real dividida por cerca de 1,33. Uma piscina de 2,0 m parece ter cerca de 1,5 m. Por isso é perigoso pular sem conhecer a profundidade."),
+  ("Por que o arco-íris aparece de costas para o Sol?", "A luz entra na gota, reflete no fundo dela e volta, separando as cores. Só vemos o arco olhando para o lado oposto ao Sol."),
+  ("Índice de refração pode ser menor que 1?", "Para a luz em materiais comuns, não: nada que conhecemos deixa a luz andar mais rápido que no vácuo."),
+  ("O que é a miragem na estrada?", "O ar perto do asfalto quente tem índice menor e curva a luz do céu para cima: parece uma poça refletindo o céu."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um raio passa do ar para o vidro ($n = 1{,}50$) com 30° de incidência. Qual o ângulo de refração?",
+   "$1{,}00 \\cdot \\text{sen}\\,30° = 1{,}50 \\cdot \\text{sen}\\,\\theta_2 \\Rightarrow \\text{sen}\\,\\theta_2 = 0{,}50/1{,}50 \\approx 0{,}33 \\Rightarrow \\theta_2 \\approx 19{,}5°$."),
+  ("Qual a velocidade da luz na água ($n = 1{,}33$)?",
+   "$v = c/n = 3{,}0 \\times 10^8/1{,}33 \\approx 2{,}3 \\times 10^8$ m/s."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="A moeda que sobe",
+  tempo="1 período em grupos de 4",
+  pergunta="Quanto mais raso parece o fundo de um copo com água? A razão profundidade real/aparente é sempre a mesma?",
+  hipoteses="- \"A água não muda a posição aparente.\"\n- \"Parece mais raso só um pouquinho.\"\n- \"A razão é igual ao índice de refração.\"",
+  materiais="Copo alto transparente de lados retos (ou pote), água, moeda, régua, um clipe preso a um palito como marcador, fita.",
+  seguranca="Atividade segura. Seque a mesa.",
+  procedimento="1. Coloque a moeda no fundo e encha com 4 cm de água.\n2. Olhando de cima, bem na vertical, deslize o marcador por fora do copo até ele parecer estar na mesma altura da moeda (sem paralaxe: mexa a cabeça e veja se continuam alinhados).\n3. Meça a profundidade aparente (da superfície da água ao marcador) e a real (4 cm).\n4. Repita com 8 e 12 cm de água.",
+  tabela=(["Profundidade real (cm)", "Profundidade aparente (cm)", "real ÷ aparente"], 3),
+  analise="1. A moeda pareceu mais rasa? Quanto?\n2. A razão real ÷ aparente ficou constante? Perto de que valor?\n3. Compare com o índice de refração da água.\n4. Por que é perigoso pular de cabeça em rio ou piscina desconhecida?",
+  esperado="A moeda parece mais perto da superfície. A razão real ÷ aparente fica perto de 1,3 (o índice da água, 1,33), com erro de alguns décimos pela dificuldade de alinhar. A água engana a nossa noção de profundidade.",
+  retomada="- **Refração** na superfície água–ar.\n- **Profundidade aparente** ≈ real/n (olhando de cima).\n- **Medida sem paralaxe**.",
+  sem_laboratorio="Use a simulação de Snell: para ar → água, varie o ângulo de incidência de 10° em 10°, anote o refratado e confira $n_1\\,\\text{sen}\\,\\theta_1 = n_2\\,\\text{sen}\\,\\theta_2$; inverta os meios e encontre o ângulo limite.",
+ ),
+ PLANO_B="Faça o truque da moeda no copo opaco: a turma se afasta até não ver a moeda; ao colocar água, ela \"aparece\". Desenhe os raios (Quadro 1).",
+ SAIDA="\"Ao entrar na água, a luz se aproxima ou se afasta da normal? Por quê?\" (Aproxima: a água tem índice maior, a luz fica mais lenta.)",
+)
+
+D_LENTE = d('0 0 330 100', l(10, 50, 320, 50, 1) + p('M165 10Q180 50 165 90Q150 50 165 10z', 2) + c(110, 50, 3, '', '#111') + c(220, 50, 3, '', '#111') + t(110, 66, 'F', 'middle', 11) + t(220, 66, 'F', 'middle', 11)
+    + s(40, 50, 40, 22, 2.5) + l(40, 22, 165, 22, 1.5) + l(165, 22, 263, 72, 1.5) + l(40, 22, 263, 72, 1, '3 3') + s(263, 50, 263, 71, 2) + t(40, 92, 'objeto', 'middle', 10) + t(263, 96, 'imagem real', 'middle', 10), 330)
+
+GUIAS['lentes-esfericas'] = dict(
+ OBJETIVO="Construir imagens em lentes convergentes e divergentes, usar Gauss e a vergência (dioptria) e reconhecer usos de lentes.",
+ PRE_REQUISITOS="Refração; equação de Gauss nos espelhos.",
+ QUADROS=[
+  ("Quadro 1 · Lentes convergentes e divergentes", r"""
+## Lentes esféricas
+
+**Lente:** peça transparente que **refrata** a luz em duas superfícies curvas.
+
+- **Convergente** (bordas finas, no ar): junta os raios paralelos num **foco real**. Ex.: lupa, câmera, projetor.
+- **Divergente** (bordas grossas): espalha os raios; eles parecem vir de um **foco virtual**. Ex.: óculos de miopia.
+
+**Raios notáveis:**
+
+- Paralelo ao eixo → sai passando pelo foco (ou parecendo vir dele, na divergente).
+- Pelo **centro óptico** → passa sem desviar.
+- Pelo foco → sai paralelo.
+""" + D_LENTE + r"""
+**Convergente:** objeto além de $2f$ → imagem **real, invertida, menor** (câmera, olho). Objeto entre $f$ e a lente → imagem **virtual, direita, maior** (lupa).
+
+**Divergente:** imagem sempre **virtual, direita, menor**.
+"""),
+  ("Quadro 2 · Gauss e vergência", r"""
+## Cálculos
+
+$$\frac{1}{f} = \frac{1}{p} + \frac{1}{p'} \qquad A = -\frac{p'}{p} \qquad V = \frac{1}{f}$$
+
+- $f$: positivo na **convergente**, negativo na **divergente**
+- $p' > 0$: imagem real (do outro lado da lente); $p' < 0$: virtual (do mesmo lado do objeto)
+- **Vergência** $V$ em **dioptrias** (di) $=$ 1/m, com $f$ em **metros**. É o "grau" dos óculos.
+
+**Exemplo (lupa).** $f = 5$ cm, formiga a 4 cm:
+
+1. $\dfrac{1}{p'} = \dfrac{1}{5} - \dfrac{1}{4} = -\dfrac{1}{20} \Rightarrow p' = -20$ cm (virtual)
+2. $A = -\dfrac{-20}{4} = +5$: direita e 5 vezes maior
+
+**Exemplo (óculos).** Lente de $-2{,}0$ di: $f = 1/(-2{,}0) = -0{,}50$ m, divergente.
+
+**Usos:** óculos e lentes de contato, câmera do celular, projetor, microscópio, luneta.
+
+**Atenção:** dioptria exige $f$ em **metros** · lupa só aumenta com o objeto **dentro** da distância focal.
+""")],
+ DUVIDAS=[
+  ("Lupa pode queimar papel? Por quê?", "Pode: ela concentra os raios do Sol (quase paralelos) no foco, num ponto pequeno e muito quente. Por isso não se deve deixar lupas ao sol nem fazer isso sem supervisão."),
+  ("O que quer dizer \"3 graus\" nos óculos?", "É a vergência: 3 dioptrias, ou seja, distância focal de 1/3 m (cerca de 33 cm). Positivo para convergente, negativo para divergente."),
+  ("Uma lente convergente sempre aumenta?", "Não. Com o objeto longe, a imagem é real e menor (é o que acontece no olho e na câmera). Só aumenta (como lupa) com o objeto entre o foco e a lente."),
+  ("Por que a lente de óculos de miopia deixa os olhos da pessoa menores na foto?", "É divergente: forma imagens menores. As de hipermetropia, convergentes, aumentam os olhos."),
+  ("Lente de vidro dentro da água continua convergente?", "Continua, mas fraca, porque o vidro e a água têm índices mais próximos. Por isso enxergamos mal debaixo d'água sem máscara."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Lente convergente com $f = 10$ cm e objeto a 30 cm. Onde fica a imagem e como ela é?",
+   "$\\dfrac{1}{p'} = \\dfrac{1}{10} - \\dfrac{1}{30} \\Rightarrow p' = 15$ cm (real, do outro lado); $A = -0{,}5$: invertida e com metade do tamanho."),
+  ("Uma lente tem vergência de +2,5 di. Qual a distância focal? É convergente ou divergente?",
+   "$f = 1/V = 1/2{,}5 = 0{,}40$ m = 40 cm; vergência positiva: **convergente**."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Medindo uma lupa",
+  tempo="1 período em grupos de 4",
+  pergunta="Qual a distância focal de uma lupa? A equação de Gauss prevê onde a imagem se forma?",
+  hipoteses="- \"A imagem se forma sempre no foco.\"\n- \"Objeto mais longe, imagem mais longe.\"\n- \"Toda imagem de lupa é aumentada.\"",
+  materiais="Lupa (lente convergente), folha branca como tela, trena, lâmpada acesa ou janela iluminada, fita.",
+  seguranca="**Nunca** aponte a lupa para o Sol com papel ou pele no foco (queima). Não olhe o Sol pela lupa.",
+  procedimento="1. **Foco:** projete na folha a imagem de uma janela distante; a distância lente–folha é $f$. Calcule a vergência em di.\n2. Coloque a lâmpada a 3 distâncias $p$ maiores que $f$ e ache $p'$ (imagem nítida na tela).\n3. Anote se a imagem é direita ou invertida, maior ou menor.\n4. Olhe um texto pela lupa com ela a menos de $f$ do papel: como é a imagem?",
+  tabela=(["p (cm)", "p' medido (cm)", "p' previsto (cm)", "Imagem (invertida? maior?)"], 4),
+  analise="1. Qual a vergência da sua lupa?\n2. Os valores de $p'$ batem com Gauss?\n3. Por que a imagem do texto (objeto dentro do foco) não aparece na tela?\n4. Que tipo de imagem se forma na retina do olho? E no sensor do celular?",
+  esperado="Lupas comuns têm f entre 5 e 15 cm (cerca de +7 a +20 di). As imagens projetadas são reais e invertidas, com $p'$ próximo do previsto. Com o texto dentro do foco, a imagem é virtual, direita e maior: só se vê olhando pela lente. No olho e na câmera, as imagens são reais, invertidas e menores.",
+  retomada="- **Gauss** e **vergência**.\n- **Imagem real × virtual**.\n- A lente do olho e da câmera.",
+  sem_laboratorio="Use a simulação de banco óptico com a lente: registre a imagem para objeto em 3f, 2f, 1,5f e 0,5f; repita com a lente divergente.",
+ ),
+ PLANO_B="Desenhe as duas lentes com os raios (Quadro 1). Use uma garrafa PET com água como lente para mostrar texto aumentado ou invertido.",
+ SAIDA="\"Óculos de −2 graus: a lente é convergente ou divergente? Qual a distância focal?\" (Divergente; 0,5 m.)",
+)
+
+D_OLHO = d('0 0 330 100', c(200, 50, 40) + p('M162 35q-6 15 0 30', 2) + p('M170 50a5 16 0 1 0 0.1 0', 1.5) + p('M238 25q10 25 0 50', 3) + t(250, 20, 'retina', 'start', 10) + t(160, 96, 'cristalino (lente)', 'middle', 10)
+    + l(20, 35, 165, 35, 1) + l(20, 65, 165, 65, 1) + l(165, 35, 238, 50, 1) + l(165, 65, 238, 50, 1) + t(60, 25, 'luz', 'middle', 10), 330)
+
+GUIAS['olho-defeitos-visao'] = dict(
+ OBJETIVO="Explicar o olho como sistema óptico, a acomodação, os defeitos de visão e o tipo de lente que corrige cada um, calculando o grau.",
+ PRE_REQUISITOS="Lentes esféricas e vergência.",
+ QUADROS=[
+  ("Quadro 1 · O olho", r"""
+## O olho humano
+""" + D_OLHO + r"""
+- **Córnea e cristalino** funcionam como uma lente **convergente**.
+- A imagem se forma na **retina**: real, invertida e menor (o cérebro "desvira").
+- **Íris:** controla a abertura da **pupila** (quantidade de luz).
+- **Acomodação:** músculos mudam a curvatura do cristalino para focalizar perto ou longe.
+  - **Ponto remoto:** o mais longe que se vê nítido (olho normal: "infinito").
+  - **Ponto próximo:** o mais perto (olho normal jovem: cerca de 25 cm).
+"""),
+  ("Quadro 2 · Defeitos e correção", r"""
+## Defeitos de visão
+
+| Defeito | O que acontece | Vê mal | Correção |
+|---|---|---|---|
+| **Miopia** | imagem se forma **antes** da retina (olho longo) | de longe | lente **divergente** ($-$) |
+| **Hipermetropia** | imagem **depois** da retina (olho curto) | de perto | lente **convergente** ($+$) |
+| **Presbiopia** | cristalino perde a acomodação (idade) | de perto | convergente ($+$), óculos de leitura |
+| **Astigmatismo** | córnea com curvaturas diferentes | imagens distorcidas | lente cilíndrica |
+
+**Grau da miopia:** a lente deve levar um objeto no infinito para o ponto remoto: $f = -(\text{ponto remoto})$.
+
+**Exemplo.** Míope com ponto remoto de 50 cm: $f = -0{,}50$ m → $V = -2{,}0$ di.
+
+**Cuidados:** exame com oftalmologista; luz adequada para ler; pausas nas telas (olhar longe a cada 20 minutos); óculos de sol com proteção UV.
+
+**Atenção:** quem é míope usa grau **negativo** · óculos não "curam", só corrigem enquanto estão no rosto.
+""")],
+ DUVIDAS=[
+  ("Se a imagem na retina é invertida, por que vemos tudo direito?", "O cérebro interpreta os sinais e já aprendeu a montar a imagem certa. Não há nada \"de cabeça para baixo\" para nós."),
+  ("Usar óculos piora a vista?", "Não. A lente corrige o foco; a mudança de grau com o tempo vem do crescimento do olho ou da idade, não dos óculos."),
+  ("Ficar muito no celular causa miopia?", "Pesquisas associam muito tempo de visão de perto e pouco tempo ao ar livre a mais miopia em crianças e jovens. Pausas e atividades ao ar livre ajudam."),
+  ("Por que os mais velhos afastam o livro para ler?", "É a presbiopia: o cristalino fica menos flexível e o ponto próximo se afasta."),
+  ("Óculos de outra pessoa servem?", "Não é recomendado. O grau, o astigmatismo e a distância entre os olhos variam; usar o grau errado causa dor de cabeça e cansaço."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um hipermetrope tem ponto próximo a 1,0 m e quer ler a 25 cm. Que lente precisa?",
+   "A lente deve formar, de um objeto a 0,25 m, uma imagem virtual a 1,0 m: $V = \\dfrac{1}{0{,}25} - \\dfrac{1}{1{,}0} = 4 - 1 = +3{,}0$ di (convergente)."),
+  ("Um míope tem ponto remoto a 2,0 m. Qual o grau da lente?",
+   "$f = -2{,}0$ m → $V = 1/f = -0{,}5$ di (divergente)."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Ponto próximo e ponto cego",
+  tempo="1 período em duplas (dados juntados na turma, sem nomes)",
+  pergunta="Qual é o ponto próximo dos olhos da turma? Todo mundo tem um ponto cego?",
+  hipoteses="- \"Todos enxergam nítido a 10 cm.\"\n- \"O ponto próximo é igual para todos.\"\n- \"Ponto cego só existe em quem tem problema de visão.\"",
+  materiais="Régua de 30 cm (ou trena), cartão com texto pequeno impresso, cartão com uma cruz e um ponto a 8 cm de distância.",
+  seguranca="Atividade segura. Quem usa óculos faz com os óculos. Participação voluntária; registre os dados **sem nomes**.",
+  procedimento="1. **Ponto próximo:** feche um olho e aproxime o texto até começar a borrar. O colega mede a distância até o olho. Repita 2 vezes.\n2. **Ponto cego:** feche o olho esquerdo, olhe fixo para a cruz com o direito e aproxime o cartão devagar. Meça a distância em que o ponto desaparece.\n3. Junte os dados da turma no quadro.",
+  tabela=(["Dupla (número)", "Ponto próximo 1 (cm)", "Ponto próximo 2 (cm)", "Ponto cego some a (cm)", "Usa óculos? (s/n)"], 8),
+  analise="1. Qual a média e a variação do ponto próximo da turma?\n2. Todos encontraram o ponto cego? Por que não o percebemos no dia a dia?\n3. Como seria o ponto próximo de um adulto de 50 anos? Por quê?\n4. Que tipo de lente ajudaria quem tem ponto próximo muito longe?",
+  esperado="Em jovens, o ponto próximo costuma ficar entre 8 e 15 cm, com variação entre pessoas. Todos têm ponto cego (onde o nervo óptico sai da retina, sem células de luz); o cérebro \"preenche\" a falha e usamos os dois olhos. Com a idade o ponto próximo se afasta (presbiopia), corrigido com lente convergente.",
+  retomada="- **Acomodação** e ponto próximo.\n- **Retina** e ponto cego.\n- **Presbiopia** e hipermetropia: lente convergente.",
+  sem_laboratorio="A atividade não precisa de laboratório. Complemente com a simulação do olho: escolha miopia ou hipermetropia, ponha a lente certa e ajuste o grau até a imagem cair na retina.",
+ ),
+ PLANO_B="Desenhe o olho com a imagem antes e depois da retina e as lentes de correção (Quadros 1 e 2). Faça o teste do ponto cego com a turma usando um desenho no quadro.",
+ SAIDA="\"Um míope enxerga mal de perto ou de longe? Que lente ele usa?\" (De longe; divergente, grau negativo.)",
+)

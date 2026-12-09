@@ -1,21 +1,43 @@
-# Conteúdo de quadro · Introdução à óptica: luz, sombra e cor
+# Conteúdo de quadro · Quadro 1 · Luz, sombra e câmara escura
 
-**Ver:** a luz que sai do objeto chega ao olho (o olho só recebe).
+## Princípios da óptica
 
-- Fonte primária (produz luz) × secundária (reflete).
-- Meios: transparente, translúcido, opaco.
-- Princípios: propagação retilínea, independência dos raios, reversibilidade.
+- **Fonte primária:** produz luz (Sol, lâmpada). **Secundária:** reflete luz (Lua, mesa).
+- **Propagação retilínea:** num meio homogêneo, a luz anda em **linha reta** (raio de luz).
+- **Independência:** raios que se cruzam continuam sem se perturbar.
+- **Meios:** transparente (vidro), translúcido (papel vegetal), opaco (madeira).
 
-**Sombra:** fonte pontual → sombra nítida; fonte extensa → sombra + **penumbra**.
 
-**Câmara escura:** imagem invertida; $\dfrac{i}{o} = \dfrac{p'}{p}$.
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="30" cy="45" r="6" stroke="#111" stroke-width="2" fill="#111"/><path d="M30 45L300 15" stroke="#111" stroke-width="1"/><path d="M30 45L300 75" stroke="#111" stroke-width="1"/><circle cx="130" cy="45" r="12" stroke="#111" stroke-width="2" fill="#111"/><path d="M142 41L300 30V60L142 49z" stroke="#111" stroke-width="1" fill="#555"/><path d="M300 10L300 80" stroke="#111" stroke-width="3"/><text x="30" y="70" text-anchor="middle" font-size="10" font-weight="normal">fonte</text><text x="130" y="76" text-anchor="middle" font-size="10" font-weight="normal">objeto</text><text x="265" y="88" text-anchor="middle" font-size="10" font-weight="normal">sombra</text></svg>
 
-**Cor:** luz branca = mistura de cores. O objeto reflete algumas cores e absorve as outras.
 
-- Vermelha sob luz azul → escura. Branco reflete tudo; preto absorve quase tudo.
-- Telas: vermelho + verde = amarelo; vermelho + verde + azul = branco.
+- **Sombra:** região que não recebe luz da fonte. **Penumbra:** recebe luz de **parte** da fonte (fonte grande).
+- **Eclipses** são sombra e penumbra no espaço.
 
-**Exemplo:** prédio de 15 m a 30 m, caixa de 20 cm → $i = 15 \times 0{,}20/30 = 0{,}10$ m (invertida).
+**Câmara escura:** caixa com um furinho. Os raios cruzam no furo e formam imagem **invertida**. Por semelhança de triângulos:
+
+$$\frac{i}{o} = \frac{p'}{p}$$
+
+- $i$, $o$: alturas da imagem e do objeto; $p'$, $p$: distâncias da imagem e do objeto ao furo.
+
+**Exemplo.** Prédio de 15 m a 30 m do furo, caixa de 20 cm: $i = 15 \cdot 0{,}20/30 = 0{,}10$ m (10 cm, invertida).
+
+
+# Conteúdo de quadro · Quadro 2 · Cor
+
+## Por que vemos cores
+
+- A **luz branca** é a mistura de todas as cores (o prisma separa: vermelho, laranja, amarelo, verde, azul, anil, violeta).
+- A **cor de um objeto** é a cor da luz que ele **reflete**; as outras ele absorve.
+  - Camisa vermelha sob luz branca: reflete o vermelho, absorve o resto.
+  - Camisa vermelha sob luz verde: não há vermelho para refletir → parece **preta**.
+- **Branco** reflete todas; **preto** absorve todas (e esquenta mais ao sol).
+
+**Telas** (celular, TV) misturam luz **vermelha, verde e azul** (RGB): vermelho + verde = amarelo; as três = branco.
+
+**Tintas** funcionam ao contrário: cada pigmento absorve cores; misturando muitas, fica escuro.
+
+**Atenção:** a cor não está "dentro" do objeto: depende da luz que chega · sombra não é a mesma coisa que penumbra.
 
 
 ---

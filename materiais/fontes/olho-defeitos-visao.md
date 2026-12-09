@@ -1,19 +1,37 @@
-# Conteúdo de quadro · O olho humano e os defeitos da visão
+# Conteúdo de quadro · Quadro 1 · O olho
 
-**Olho:** córnea + cristalino = lente convergente → imagem **real, invertida e menor** na retina. Pupila = diafragma.
+## O olho humano
 
-**Acomodação:** o cristalino muda de curvatura. Ponto remoto (normal: infinito); ponto próximo (referência: cerca de 25 cm).
 
-**Defeitos:**
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="200" cy="50" r="40" stroke="#111" stroke-width="2" fill="none"/><path d="M162 35q-6 15 0 30" stroke="#111" stroke-width="2" fill="none"/><path d="M170 50a5 16 0 1 0 0.1 0" stroke="#111" stroke-width="1.5" fill="none"/><path d="M238 25q10 25 0 50" stroke="#111" stroke-width="3" fill="none"/><text x="250" y="20" text-anchor="start" font-size="10" font-weight="normal">retina</text><text x="160" y="96" text-anchor="middle" font-size="10" font-weight="normal">cristalino (lente)</text><path d="M20 35L165 35" stroke="#111" stroke-width="1"/><path d="M20 65L165 65" stroke="#111" stroke-width="1"/><path d="M165 35L238 50" stroke="#111" stroke-width="1"/><path d="M165 65L238 50" stroke="#111" stroke-width="1"/><text x="60" y="25" text-anchor="middle" font-size="10" font-weight="normal">luz</text></svg>
 
-- **Miopia**: converge demais; foco antes da retina; vê mal de longe → lente **divergente** (−).
-- **Hipermetropia**: converge de menos; foco depois da retina; vê mal de perto → lente **convergente** (+).
-- **Presbiopia**: perde acomodação com a idade → convergente para ler.
-- **Astigmatismo**: córnea irregular → lente cilíndrica.
 
-**Grau:** $V = 1/f$ (dioptrias). Miopia: $f = -PR$.
+- **Córnea e cristalino** funcionam como uma lente **convergente**.
+- A imagem se forma na **retina**: real, invertida e menor (o cérebro "desvira").
+- **Íris:** controla a abertura da **pupila** (quantidade de luz).
+- **Acomodação:** músculos mudam a curvatura do cristalino para focalizar perto ou longe.
+  - **Ponto remoto:** o mais longe que se vê nítido (olho normal: "infinito").
+  - **Ponto próximo:** o mais perto (olho normal jovem: cerca de 25 cm).
 
-**Exemplo:** PR = 50 cm → $f = -0{,}50$ m → $V = -2{,}0$ di.
+
+# Conteúdo de quadro · Quadro 2 · Defeitos e correção
+
+## Defeitos de visão
+
+| Defeito | O que acontece | Vê mal | Correção |
+|---|---|---|---|
+| **Miopia** | imagem se forma **antes** da retina (olho longo) | de longe | lente **divergente** ($-$) |
+| **Hipermetropia** | imagem **depois** da retina (olho curto) | de perto | lente **convergente** ($+$) |
+| **Presbiopia** | cristalino perde a acomodação (idade) | de perto | convergente ($+$), óculos de leitura |
+| **Astigmatismo** | córnea com curvaturas diferentes | imagens distorcidas | lente cilíndrica |
+
+**Grau da miopia:** a lente deve levar um objeto no infinito para o ponto remoto: $f = -(\text{ponto remoto})$.
+
+**Exemplo.** Míope com ponto remoto de 50 cm: $f = -0{,}50$ m → $V = -2{,}0$ di.
+
+**Cuidados:** exame com oftalmologista; luz adequada para ler; pausas nas telas (olhar longe a cada 20 minutos); óculos de sol com proteção UV.
+
+**Atenção:** quem é míope usa grau **negativo** · óculos não "curam", só corrigem enquanto estão no rosto.
 
 
 ---

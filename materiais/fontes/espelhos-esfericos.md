@@ -1,20 +1,47 @@
-# Conteúdo de quadro · Espelhos esféricos
+# Conteúdo de quadro · Quadro 1 · Espelhos côncavo e convexo
 
-**Espelhos esféricos:** côncavo (reflete por dentro) e convexo (por fora). Elementos: V, F, C; $f = R/2$.
+## Espelhos esféricos
 
-**Raios notáveis:** paralelo → passa por F; por F → sai paralelo; por C → volta; no vértice → simétrico.
+**Côncavo:** superfície refletora "por dentro" (como uma colher olhando a parte funda). **Convexo:** "por fora" (parte de trás da colher).
+
+**Elementos:** vértice (V), centro de curvatura (C), **foco** (F), no meio entre V e C: $f = R/2$.
+
+**Raios notáveis:**
+
+- Raio **paralelo** ao eixo → reflete passando pelo **foco** (côncavo) ou parecendo vir dele (convexo).
+- Raio que passa pelo **foco** → reflete paralelo.
+- Raio pelo **centro** → volta sobre si mesmo.
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 55L320 55" stroke="#111" stroke-width="1"/><path d="M300 10Q280 55 300 100" stroke="#111" stroke-width="3" fill="none"/><circle cx="200" cy="55" r="3" stroke="#111" stroke-width="2" fill="#111"/><circle cx="100" cy="55" r="3" stroke="#111" stroke-width="2" fill="#111"/><text x="200" y="72" text-anchor="middle" font-size="11" font-weight="normal">F</text><text x="100" y="72" text-anchor="middle" font-size="11" font-weight="normal">C</text><text x="300" y="72" text-anchor="start" font-size="11" font-weight="normal">V</text><path d="M30 55L30 25" stroke="#111" stroke-width="2.5"/><path d="M30 25L32.7 31.4L27.3 31.4z" fill="#111"/><path d="M30 25L296 25" stroke="#111" stroke-width="1.5"/><path d="M296 25L141 73" stroke="#111" stroke-width="1.5"/><path d="M141 55L141 72" stroke="#111" stroke-width="2"/><path d="M141 72L138.3 65.6L143.7 65.6z" fill="#111"/><text x="30" y="96" text-anchor="middle" font-size="10" font-weight="normal">objeto</text><text x="141" y="96" text-anchor="middle" font-size="10" font-weight="normal">imagem</text></svg>
+
 
 **Côncavo:**
 
-- objeto além de F → imagem **real e invertida** (menor, igual ou maior);
-- objeto em F → imprópria (faróis);
-- objeto entre F e V → **virtual, direita e maior** (maquiagem).
+- Objeto **longe** (além de C): imagem **real, invertida e menor** (entre F e C).
+- Objeto **entre F e o espelho:** imagem **virtual, direita e maior** (espelho de maquiagem).
 
-**Convexo:** sempre virtual, direita e menor; campo visual maior (garagem, retrovisor).
+**Convexo:** imagem sempre **virtual, direita e menor**, com campo de visão maior (retrovisor, espelho de garagem).
 
-**Gauss:** $\dfrac{1}{f} = \dfrac{1}{p} + \dfrac{1}{p'}$; $A = -\dfrac{p'}{p}$ ($f > 0$ côncavo; $f < 0$ convexo; $p' > 0$ real).
 
-**Exemplo:** $f = 10$ cm, $p = 30$ cm → $p' = 15$ cm, $A = -0{,}5$ (real, invertida, metade).
+# Conteúdo de quadro · Quadro 2 · Equação de Gauss
+
+## Cálculos
+
+$$\frac{1}{f} = \frac{1}{p} + \frac{1}{p'} \qquad A = \frac{i}{o} = -\frac{p'}{p}$$
+
+- $f$: distância focal (**positiva** no côncavo, **negativa** no convexo)
+- $p$: distância do objeto ao espelho; $p'$: da imagem (**positiva = real**, na frente; **negativa = virtual**, atrás)
+- $A$: aumento (**negativo = invertida**; $|A| > 1$ = maior)
+
+**Exemplo.** Côncavo, $f = 10$ cm:
+
+1. $p = 30$ cm: $\dfrac{1}{p'} = \dfrac{1}{10} - \dfrac{1}{30} = \dfrac{2}{30} \Rightarrow p' = 15$ cm; $A = -0{,}5$ → real, invertida, metade do tamanho.
+2. $p = 5$ cm: $\dfrac{1}{p'} = \dfrac{1}{10} - \dfrac{1}{5} \Rightarrow p' = -10$ cm; $A = +2$ → virtual, direita, duas vezes maior.
+
+**Aplicações:** farol e lanterna (lâmpada no foco do côncavo → feixe paralelo); antena parabólica; espelho de dentista; retrovisor e espelho de loja (convexo).
+
+**Atenção:** no convexo, $f$ entra **negativo** · confira o sinal de $p'$ antes de dizer se é real ou virtual.
 
 
 ---

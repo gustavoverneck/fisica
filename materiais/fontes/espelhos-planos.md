@@ -1,22 +1,47 @@
-# Conteúdo de quadro · Reflexão e espelhos planos
+# Conteúdo de quadro · Quadro 1 · Reflexão e imagem
 
-**Leis da reflexão:** raio incidente, normal e refletido no mesmo plano; $\hat{i} = \hat{r}$ (a partir da normal).
+## Reflexão da luz
 
-- Regular (superfície lisa) × difusa (áspera: é como vemos os objetos).
+**Leis da reflexão:**
 
-**Espelho plano — imagem:**
+1. O raio incidente, o raio refletido e a **normal** (reta perpendicular ao espelho) estão no mesmo plano.
+2. **Ângulo de incidência = ângulo de reflexão** (medidos a partir da normal).
 
-- virtual (prolongamentos), direita, mesmo tamanho;
-- simétrica: mesma distância atrás do espelho;
-- troca esquerda e direita (AMBULÂNCIA).
+- **Reflexão regular:** superfície lisa (espelho) → raios saem organizados → imagem.
+- **Reflexão difusa:** superfície rugosa (papel, parede) → raios espalham → vemos o objeto, sem imagem.
 
-**Corpo inteiro:** espelho com **metade da altura**, borda de baixo na metade da altura dos olhos; não depende da distância.
+**Imagem no espelho plano:**
 
-**Translação:** afastar 1 m → distância até a imagem aumenta 2 m.
 
-**Associação:** $N = \dfrac{360^\circ}{\alpha} - 1$ (90° → 3; 60° → 5).
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M165 10L165 90" stroke="#111" stroke-width="4"/><circle cx="80" cy="50" r="8" stroke="#111" stroke-width="2" fill="none"/><circle cx="250" cy="50" r="8" stroke="#111" stroke-width="2" fill="none"/><path d="M80 50L165 25" stroke="#111" stroke-width="1.5"/><path d="M165 25L60 10" stroke="#111" stroke-width="1.5"/><path d="M165 25L250 50" stroke="#111" stroke-width="1" stroke-dasharray="4 4"/><text x="80" y="75" text-anchor="middle" font-size="10" font-weight="normal">objeto</text><text x="250" y="75" text-anchor="middle" font-size="10" font-weight="normal">imagem</text><path d="M80 92L165 92" stroke="#111" stroke-width="1"/><path d="M165 92L250 92" stroke="#111" stroke-width="1"/><text x="122" y="88" text-anchor="middle" font-size="10" font-weight="normal">d</text><text x="208" y="88" text-anchor="middle" font-size="10" font-weight="normal">d</text></svg>
 
-**Exemplo:** 1,70 m, olhos a 1,60 m → espelho de 0,85 m, começando a 0,80 m do chão.
+
+- **Virtual** (formada pelos prolongamentos dos raios, atrás do espelho).
+- **Direita** e do **mesmo tamanho** que o objeto.
+- **Simétrica:** à mesma distância do espelho que o objeto.
+- **Troca esquerda e direita** (reversa): por isso "AMBULÂNCIA" vem escrito ao contrário.
+
+
+# Conteúdo de quadro · Quadro 2 · Translação e associação
+
+## Espelhos em movimento e associados
+
+**Translação:** se você se afasta $x$ do espelho, a imagem se afasta $x$ do espelho e **$2x$ de você**.
+
+- Se o **espelho** anda $x$, a imagem anda $2x$.
+
+**Espelho mínimo:** para se ver de corpo inteiro, basta um espelho com **metade da sua altura** (começando na metade da altura dos olhos), a qualquer distância.
+
+**Espelhos associados** (formando um ângulo $\alpha$):
+
+$$n = \frac{360°}{\alpha} - 1$$
+
+- $n$: número de imagens (fórmula exata quando $360/\alpha$ é inteiro e par; nos outros casos, depende de onde está o objeto).
+- Ex.: $90°$ → 3 imagens; $60°$ → 5; espelhos paralelos ($\alpha \to 0$) → infinitas imagens (provador de loja, elevador).
+
+**Exemplo.** Pessoa de 1,70 m, olhos a 1,60 m: espelho de $1{,}65 - 0{,}80 = 0{,}85$ m, começando a 0,80 m do chão.
+
+**Atenção:** a imagem não está "na superfície" do espelho, está atrás dele · se afastar do espelho não faz você caber mais nele.
 
 
 ---

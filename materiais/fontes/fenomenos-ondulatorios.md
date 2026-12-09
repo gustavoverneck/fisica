@@ -1,21 +1,40 @@
-# Conteúdo de quadro · Fenômenos ondulatórios
+# Conteúdo de quadro · Quadro 1 · Reflexão, refração e difração
 
-**Reflexão:** volta ao mesmo meio; ângulo de incidência = ângulo de reflexão. Eco, sonar.
+## Fenômenos ondulatórios
 
-**Refração:** muda de meio → muda $v$ e $\lambda$; **$f$ constante**. Mar mais lento na água rasa.
+**Reflexão:** a onda bate num obstáculo e **volta** para o mesmo meio. Ângulo de incidência = ângulo de reflexão. Ex.: eco, espelho.
 
-**Difração:** contorna obstáculos e se espalha após aberturas; forte quando abertura ≈ $\lambda$.
+**Refração:** a onda **muda de meio** e muda de **velocidade** (e muitas vezes de direção).
 
-- Ouvimos atrás do muro (λ do som grande), mas não vemos (λ da luz minúsculo).
+- A **frequência não muda**; mudam $v$ e $\lambda$.
+- Ex.: ondas do mar entrando em água rasa ficam mais lentas e com cristas mais juntas.
 
-**Interferência:** ondas se somam no encontro.
+**Difração:** a onda **contorna obstáculos** e se espalha ao passar por aberturas.
 
-- Construtiva: crista + crista. Destrutiva: crista + vale (cancelamento de ruído).
-- Depois, cada onda segue igual.
+- É mais forte quando a abertura é **do tamanho do comprimento de onda** ou menor.
+- Ex.: ouvimos quem está atrás da parede (som tem $\lambda$ de centímetros a metros); a luz ($\lambda$ muito pequeno) quase não contorna.
 
-**Polarização:** filtro deixa passar uma direção de vibração; só ondas transversais (luz sim, som não).
 
-**Exemplo:** som de 500 Hz: ar $\lambda = 340/500 = 0{,}68$ m; água $\lambda = 1\,500/500 = 3{,}0$ m.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M15 15L15 85" stroke="#111" stroke-width="1.5"/><path d="M25 15L25 85" stroke="#111" stroke-width="1.5"/><path d="M35 15L35 85" stroke="#111" stroke-width="1.5"/><path d="M45 15L45 85" stroke="#111" stroke-width="1.5"/><path d="M55 15L55 85" stroke="#111" stroke-width="1.5"/><path d="M70 10h6v35h-6zM70 55h6v35h-6z" stroke="#111" stroke-width="2" fill="#111"/><path d="M76 38a12 12 0 0 1 0 24" stroke="#111" stroke-width="1.5" fill="none"/><path d="M76 26a24 24 0 0 1 0 48" stroke="#111" stroke-width="1.5" fill="none"/><path d="M76 14a36 36 0 0 1 0 72" stroke="#111" stroke-width="1.5" fill="none"/><text x="70" y="98" text-anchor="middle" font-size="10" font-weight="normal">difração na fenda</text><circle cx="210" cy="30" r="3" stroke="#111" stroke-width="2" fill="#111"/><circle cx="210" cy="70" r="3" stroke="#111" stroke-width="2" fill="#111"/><circle cx="210" cy="30" r="15" stroke="#111" stroke-width="2" fill="none"/><circle cx="210" cy="70" r="15" stroke="#111" stroke-width="2" fill="none"/><circle cx="210" cy="30" r="30" stroke="#111" stroke-width="2" fill="none"/><circle cx="210" cy="70" r="30" stroke="#111" stroke-width="2" fill="none"/><text x="250" y="98" text-anchor="middle" font-size="10" font-weight="normal">interferência de 2 fontes</text></svg>
+
+
+
+
+# Conteúdo de quadro · Quadro 2 · Interferência, ressonância e polarização
+
+## Ondas que se encontram
+
+**Interferência:** duas ondas no mesmo lugar se **somam**.
+
+- **Construtiva:** crista com crista → amplitude maior.
+- **Destrutiva:** crista com vale → as ondas se cancelam (fones com cancelamento de ruído).
+- Depois de se cruzarem, cada onda segue como antes.
+
+**Ressonância:** um sistema vibra com amplitude muito grande quando recebe estímulos na sua **frequência natural**. Ex.: empurrar o balanço no ritmo certo; taça que quebra com som; ponte que balança com o vento.
+
+**Polarização:** só ondas **transversais** podem ser polarizadas. Um filtro polarizador deixa passar a vibração numa só direção. Ex.: óculos de sol polarizados (cortam o reflexo da água), telas de celular. O som no ar não pode ser polarizado.
+
+**Atenção:** na refração a frequência é a mesma · difração não é "a onda dobrar por ser refletida": é a onda se espalhando ao passar pela borda.
 
 
 ---

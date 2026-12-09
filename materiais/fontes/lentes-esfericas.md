@@ -1,20 +1,47 @@
-# Conteúdo de quadro · Lentes esféricas
+# Conteúdo de quadro · Quadro 1 · Lentes convergentes e divergentes
 
-**Lentes (no ar):** convergente (bordas finas) × divergente (bordas grossas).
+## Lentes esféricas
 
-**Raios notáveis:** paralelo → sai pelo foco (ou parece vir dele); pelo centro → não desvia; pelo foco → sai paralelo.
+**Lente:** peça transparente que **refrata** a luz em duas superfícies curvas.
 
-**Convergente:**
+- **Convergente** (bordas finas, no ar): junta os raios paralelos num **foco real**. Ex.: lupa, câmera, projetor.
+- **Divergente** (bordas grossas): espalha os raios; eles parecem vir de um **foco virtual**. Ex.: óculos de miopia.
 
-- objeto longe → real, invertida, menor (câmera, olho);
-- entre F e 2F → real, invertida, maior (projetor);
-- entre F e a lente → virtual, direita, maior (lupa).
+**Raios notáveis:**
 
-**Divergente:** sempre virtual, direita e menor.
+- Paralelo ao eixo → sai passando pelo foco (ou parecendo vir dele, na divergente).
+- Pelo **centro óptico** → passa sem desviar.
+- Pelo foco → sai paralelo.
 
-**Gauss:** $\dfrac{1}{f} = \dfrac{1}{p} + \dfrac{1}{p'}$; $A = -\dfrac{p'}{p}$. **Vergência:** $V = 1/f$ (f em m) em dioptrias = "grau".
 
-**Exemplo:** lupa de $f = 5$ cm a 4 cm da formiga → $p' = -20$ cm, $A = 5$.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 50L320 50" stroke="#111" stroke-width="1"/><path d="M165 10Q180 50 165 90Q150 50 165 10z" stroke="#111" stroke-width="2" fill="none"/><circle cx="110" cy="50" r="3" stroke="#111" stroke-width="2" fill="#111"/><circle cx="220" cy="50" r="3" stroke="#111" stroke-width="2" fill="#111"/><text x="110" y="66" text-anchor="middle" font-size="11" font-weight="normal">F</text><text x="220" y="66" text-anchor="middle" font-size="11" font-weight="normal">F</text><path d="M40 50L40 22" stroke="#111" stroke-width="2.5"/><path d="M40 22L42.7 28.4L37.3 28.4z" fill="#111"/><path d="M40 22L165 22" stroke="#111" stroke-width="1.5"/><path d="M165 22L263 72" stroke="#111" stroke-width="1.5"/><path d="M40 22L263 72" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><path d="M263 50L263 71" stroke="#111" stroke-width="2"/><path d="M263 71L260.3 64.6L265.7 64.6z" fill="#111"/><text x="40" y="92" text-anchor="middle" font-size="10" font-weight="normal">objeto</text><text x="263" y="96" text-anchor="middle" font-size="10" font-weight="normal">imagem real</text></svg>
+
+
+**Convergente:** objeto além de $2f$ → imagem **real, invertida, menor** (câmera, olho). Objeto entre $f$ e a lente → imagem **virtual, direita, maior** (lupa).
+
+**Divergente:** imagem sempre **virtual, direita, menor**.
+
+
+# Conteúdo de quadro · Quadro 2 · Gauss e vergência
+
+## Cálculos
+
+$$\frac{1}{f} = \frac{1}{p} + \frac{1}{p'} \qquad A = -\frac{p'}{p} \qquad V = \frac{1}{f}$$
+
+- $f$: positivo na **convergente**, negativo na **divergente**
+- $p' > 0$: imagem real (do outro lado da lente); $p' < 0$: virtual (do mesmo lado do objeto)
+- **Vergência** $V$ em **dioptrias** (di) $=$ 1/m, com $f$ em **metros**. É o "grau" dos óculos.
+
+**Exemplo (lupa).** $f = 5$ cm, formiga a 4 cm:
+
+1. $\dfrac{1}{p'} = \dfrac{1}{5} - \dfrac{1}{4} = -\dfrac{1}{20} \Rightarrow p' = -20$ cm (virtual)
+2. $A = -\dfrac{-20}{4} = +5$: direita e 5 vezes maior
+
+**Exemplo (óculos).** Lente de $-2{,}0$ di: $f = 1/(-2{,}0) = -0{,}50$ m, divergente.
+
+**Usos:** óculos e lentes de contato, câmera do celular, projetor, microscópio, luneta.
+
+**Atenção:** dioptria exige $f$ em **metros** · lupa só aumenta com o objeto **dentro** da distância focal.
 
 
 ---

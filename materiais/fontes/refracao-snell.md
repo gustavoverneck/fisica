@@ -1,19 +1,50 @@
-# Conteúdo de quadro · Refração e Lei de Snell
+# Conteúdo de quadro · Quadro 1 · Índice de refração e Snell
 
-**Índice de refração:** $n = c/v$. Ar 1,00 · água 1,33 · vidro ≈ 1,5 · diamante 2,42.
+## Refração da luz
 
-**Lei de Snell:** $n_1 \,\text{sen}\,\theta_1 = n_2 \,\text{sen}\,\theta_2$ (ângulos com a normal).
+**Refração:** a luz muda de **meio** e de **velocidade**. Se entra inclinada, muda de **direção**.
 
-- Para $n$ maior: aproxima da normal. Para $n$ menor: afasta.
-- Incidência normal: não desvia. A frequência não muda.
+**Índice de refração:**
 
-**Reflexão total:** de $n$ maior para menor, com $\theta > L$; $\text{sen}\,L = n_{menor}/n_{maior}$.
+$$n = \frac{c}{v}$$
 
-- Água–ar ≈ 49°; vidro–ar ≈ 42°; diamante–ar ≈ 24°. Fibras ópticas, brilho do diamante.
+- $c = 3{,}0 \times 10^8$ m/s (vácuo); $v$: velocidade da luz no meio. $n$ não tem unidade e é $\ge 1$.
+- Ar ≈ 1,00 · água ≈ 1,33 · vidro ≈ 1,5 · diamante ≈ 2,4.
 
-**Dia a dia:** lápis quebrado; piscina mais rasa ($h_{ap} \approx h/1{,}33$); dispersão (arco-íris).
 
-**Exemplo:** ar → água, 45°: $\text{sen}\,\theta_2 = 0{,}707/1{,}33 = 0{,}53$ → $\theta_2 \approx 32^\circ$.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 50H320V98H10z" stroke="#111" stroke-width="1" fill="#ddd"/><path d="M10 50L320 50" stroke="#111" stroke-width="2"/><path d="M165 5L165 98" stroke="#111" stroke-width="1" stroke-dasharray="4 4"/><path d="M100 8L165 50" stroke="#111" stroke-width="2"/><path d="M165 50L158.1 48.8L161.1 44.2z" fill="#111"/><path d="M165 50L200 95" stroke="#111" stroke-width="2"/><path d="M200 95L193.9 91.6L198.2 88.2z" fill="#111"/><text x="140" y="30" text-anchor="middle" font-size="11" font-weight="normal">θ₁</text><text x="178" y="80" text-anchor="middle" font-size="11" font-weight="normal">θ₂</text><text x="260" y="30" text-anchor="middle" font-size="11" font-weight="normal">ar: n₁</text><text x="260" y="80" text-anchor="middle" font-size="11" font-weight="normal">água: n₂</text></svg>
+
+
+**Lei de Snell:**
+
+$$n_1\,\text{sen}\,\theta_1 = n_2\,\text{sen}\,\theta_2$$
+
+- Ângulos medidos a partir da **normal**.
+- Entrando num meio **mais refringente** ($n$ maior): a luz **se aproxima da normal**. Saindo: se afasta.
+- Raio perpendicular à superfície ($\theta_1 = 0$): passa sem desviar.
+
+**Exemplo.** Ar → água, $\theta_1 = 45°$: $\text{sen}\,\theta_2 = 0{,}707/1{,}33 \approx 0{,}53 \Rightarrow \theta_2 \approx 32°$.
+
+
+# Conteúdo de quadro · Quadro 2 · Reflexão total e dispersão
+
+## Efeitos da refração
+
+**Reflexão total:** saindo de um meio **mais** refringente para um **menos** refringente, acima do **ângulo limite** a luz não sai: reflete toda.
+
+$$\text{sen}\,L = \frac{n_{menor}}{n_{maior}}$$
+
+- Água → ar: $L \approx 49°$ · vidro → ar: $\approx 42°$ · diamante: $\approx 24°$ (por isso brilha tanto).
+- **Fibra óptica:** a luz fica presa no vidro por reflexões totais sucessivas (internet, exames de endoscopia).
+
+**Dispersão:** cada cor tem um índice um pouco diferente → o **prisma** separa a luz branca; o **arco-íris** vem da refração e reflexão nas gotas de chuva.
+
+**No dia a dia:**
+
+- Lápis "quebrado" no copo; piscina parece mais rasa do que é.
+- Miragem no asfalto quente (ar quente com $n$ menor desvia a luz do céu).
+
+**Atenção:** o ângulo é com a **normal**, não com a superfície · reflexão total só acontece do meio de $n$ maior para o de $n$ menor.
 
 
 ---
