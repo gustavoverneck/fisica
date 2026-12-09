@@ -133,14 +133,12 @@ Desenhe compressões e rarefações (Quadro 1) e a tabela das qualidades (Quadro
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Ondas sonoras e qualidades do som
-
-Habilidades: EM13CNT104FIS/ES (3ª série Integral, 1º trimestre; 2ª série Técnico, 3º trimestre)
 
 **1.** Uma caixa de som faz o ar vibrar numa sala. No modelo de propagação sonora no ar:
 

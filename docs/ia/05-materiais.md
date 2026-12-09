@@ -13,12 +13,12 @@ Cada tema tem, no mínimo, três materiais em PDF na aba **Materiais** do site: 
 ## Cabeçalho (gerado automaticamente)
 
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________
+Escola: __________________________________________        [ Nota ]
+Professor(a): ____________________  Disciplina: Física  Turma: ______
+Aluno(a): ________________________________  Data: ___/___/______
 ```
 
-A turma fica em branco porque o mesmo material serve a várias turmas da série.
+O cabeçalho é **geral**, para qualquer escola e professor: não traga o nome da escola nem do professor. Na ficha de grupo, "Aluno(a)" vira "Grupo". A lista **não mostra os códigos de habilidade** (eles ficam no guia do professor). O título ("Lista de exercícios · Tema") fica numa única linha: o gerador reduz a fonte até caber.
 
 ## Modelos
 

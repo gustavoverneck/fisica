@@ -135,14 +135,12 @@ Desenhe os dois circuitos (Quadro 1) e faça a turma "ser" a corrente: pergunte 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Circuitos em série, paralelo e misto
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 (3ª série · Integral · 2º tri)
 
 **1.** Em uma associação em série, todos os resistores têm a mesma:
 

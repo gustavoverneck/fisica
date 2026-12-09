@@ -129,14 +129,12 @@ Desenhe o ciclo da investigação (Quadro) e discuta o caso de Plutão: que evid
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · A ciência como construção humana
-
-Habilidades: EM13CNT201/ES · EM13CNT208/ES · EM13CNT303/ES (1ª série · Integral e Técnico)
 
 **1.** Qual afirmação descreve melhor a ciência?
 

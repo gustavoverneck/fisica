@@ -150,14 +150,12 @@ Desenhe a Terra com a Lua nas 4 posições e o Sol de um lado (Quadro 1); depois
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Sistema Solar, eclipses e marés
-
-Habilidades: EM13CNT204 · EM13CNT209FIS/ES · EM13CNT302 (2ª série · Integral e Técnico · 1º tri)
 
 **1.** As fases da Lua acontecem porque:
 

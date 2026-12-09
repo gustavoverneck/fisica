@@ -140,14 +140,12 @@ Desenhe o gerador real (Quadro 1) e resolva o exemplo. Traga pilhas novas e usad
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Pilhas, baterias e geradores elétricos
-
-Habilidades: EM13CNT107 · EM13CNT103FIS/ES (3ª série · Integral · 2º tri)
 
 **1.** Um gerador elétrico:
 

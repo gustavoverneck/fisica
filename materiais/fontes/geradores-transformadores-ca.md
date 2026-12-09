@@ -138,14 +138,12 @@ Desenhe a senoide e o transformador (Quadros 1 e 2) e faça com a turma a tabela
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Geradores, transformadores e corrente alternada
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT309FIS/ES (3ª série · Integral · 3º tri)
 
 **1.** Um gerador de usina produz energia elétrica por meio de:
 

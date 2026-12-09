@@ -134,14 +134,12 @@ Desenhe o ciclo de vida com os dois caminhos (Quadro 2). Calcule com a turma o t
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Evolução estelar
-
-Habilidades: EM13CNT201FIS/ES · EM13CNT209 · EM13CNT301FISc/ES (2ª série · Integral e Técnico · 1º tri)
 
 **1.** Uma estrela nasce quando:
 

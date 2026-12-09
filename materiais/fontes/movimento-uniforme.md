@@ -134,14 +134,12 @@ Desenhe os dois gráficos (Quadro) e resolva o problema de encontro com a turma,
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Movimento Uniforme
-
-Habilidades: EM13CNT301FISa/ES (Integral e Técnico, 1º trimestre); EM13CNT204FISa/ES (Integral, 1º trimestre)
 
 **1.** Em uma pista reta orientada para a direita, qual observação é compatível com MU durante todo o intervalo?
 

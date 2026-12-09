@@ -138,14 +138,12 @@ Desenhe o gráfico de atrito × força aplicada (Quadro) e faça a turma empurra
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Força de atrito
-
-Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES (1ª série · Integral)
 
 **1.** A força de atrito entre duas superfícies é:
 

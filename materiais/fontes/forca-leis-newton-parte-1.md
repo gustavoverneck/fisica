@@ -129,14 +129,12 @@ Faça a demonstração da moeda no copo e desenhe o bloco com as forças (Quadro
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Força e as Leis de Newton · Parte 1 (inércia e 2ª lei)
-
-Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES (1ª série · Integral)
 
 **1.** A unidade de força no Sistema Internacional é:
 

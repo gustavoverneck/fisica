@@ -127,14 +127,12 @@ Resolva o exemplo do elevador e calcule com a turma o consumo mensal do chuveiro
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Potência e rendimento
-
-Habilidades: EM13CNT101FIS/ES · EM13CNT106FIS/ES · EM13CNT107FIS/ES (1ª série · Integral · 2º tri)
 
 **1.** A unidade de potência no SI é:
 

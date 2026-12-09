@@ -139,14 +139,12 @@ Desenhe a elipse com o Sol no foco e as áreas iguais (Quadro 1). Monte a tabela
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Leis de Kepler
-
-Habilidades: EM13CNT201FIS/ES · EM13CNT204 · EM13CNT209FIS/ES (2ª série · Integral e Técnico · 1º tri)
 
 **1.** Segundo a 1ª lei de Kepler, as órbitas dos planetas são:
 

@@ -143,14 +143,12 @@ Desenhe o gráfico T × Q e o calorímetro (Quadro 1) e resolva a mistura do Qua
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Calor sensível
-
-Habilidades: EM13CNT102FIS/ES · EM13CNT203FIS/ES (2ª Integral e Técnico · 2º tri)
 
 **1.** Calor, em termodinâmica, designa:
 

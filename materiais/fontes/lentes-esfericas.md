@@ -139,14 +139,12 @@ Desenhe as duas lentes com os raios (Quadro 1). Use uma garrafa PET com água co
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Lentes esféricas
-
-Habilidades: EM13CNT205FISc/ES · EM13CNT308 (2ª série · Integral · 3º tri)
 
 **1.** No ar, uma lente de vidro com bordas finas é:
 

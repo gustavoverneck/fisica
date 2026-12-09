@@ -133,14 +133,12 @@ Desenhe o bloco com peso e normal e a mola com a carga (Quadro); faça a turma c
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Peso, normal e força elástica
-
-Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES (1ª série · Integral)
 
 **1.** Sobre massa e peso, é correto afirmar:
 

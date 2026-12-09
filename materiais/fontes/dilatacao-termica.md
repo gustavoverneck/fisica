@@ -136,14 +136,12 @@ Desenhe a barra fria e quente (Quadro 1) e uma junta de dilatação de ponte. Mo
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Dilatação térmica
-
-Habilidades: EM13CNT102FIS/ES · EM13CNT203FIS/ES (2ª Integral e Técnico · 2º tri)
 
 **1.** Uma barra livre é aquecida, com coeficiente de dilatação positivo. No modelo microscópico adequado:
 

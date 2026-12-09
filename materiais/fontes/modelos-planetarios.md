@@ -136,14 +136,12 @@ Desenhe os três arranjos (Quadro 1) e o Vênus em volta do Sol com suas fases (
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Modelos planetários
-
-Habilidades: EM13CNT201FIS/ES · EM13CNT204 · EM13CNT209FIS/ES · EM13CNT302 (2ª série, Integral e Técnico, 1º trimestre)
 
 **1.** Numa descrição geocêntrica clássica, qual papel é atribuído à Terra?
 

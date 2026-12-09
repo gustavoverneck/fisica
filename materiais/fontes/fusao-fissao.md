@@ -140,14 +140,12 @@ Desenhe fusão e fissão lado a lado (Quadro 1) e a usina (Quadro 2). Monte com 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Fusão e fissão nuclear
-
-Habilidades: EM13CNT209 · EM13CNT301FISc/ES · EM13CNT304FIS/ES (2ª série · Integral e Técnico · 1º tri)
 
 **1.** A energia do Sol vem principalmente:
 

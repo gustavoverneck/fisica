@@ -173,14 +173,12 @@ Desenhe o ciclo p × V e o esquema da máquina térmica (Quadro 3). Use a bomba 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Leis da Termodinâmica, máquinas térmicas e entropia
-
-Habilidades: EM13CNT301FISb/ES (2ª Integral e Técnico · 2º tri); EM13CNT102 (2ª Integral · 2º tri)
 
 **1.** Um gás recebe Q = 600 J e realiza W = 200 J. Com ΔU = Q − W:
 

@@ -138,14 +138,12 @@ Faça a experiência de Oersted com uma pilha, um fio e uma bússola sobre a mes
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Campo magnético de correntes: Oersted, espira e solenoide
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 (3ª série · Integral · 3º tri)
 
 **1.** A experiência de Oersted mostrou que:
 

@@ -141,14 +141,12 @@ Desenhe as frentes de onda da fonte em movimento (Quadro 2) e imite uma sirene p
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Fenômenos sonoros e efeito Doppler
-
-Habilidades: EM13CNT104FIS/ES (3ª série Integral, 1º trimestre; 2ª série Técnico, 3º trimestre)
 
 **1.** Uma pessoa emite um som diante de uma parede distante e ouve um retorno separado. O fenômeno principal é:
 

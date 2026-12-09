@@ -134,14 +134,12 @@ Desenhe o satélite com as setas de velocidade e gravidade (Quadro 1) e o canhã
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Satélites, órbitas e velocidade de escape
-
-Habilidades: EM13CNT204 · EM13CNT209FIS/ES · EM13CNT302 (2ª série · Integral e Técnico · 1º tri)
 
 **1.** Num satélite em órbita circular, a força que faz o papel de centrípeta é:
 

@@ -139,14 +139,12 @@ Use uma colher de inox: a turma olha o próprio reflexo nos dois lados. Desenhe 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Espelhos esféricos
-
-Habilidades: EM13CNT205FISc/ES · EM13CNT308 (2ª série · Integral · 3º tri)
 
 **1.** Num espelho esférico, a distância focal é:
 

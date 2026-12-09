@@ -142,14 +142,12 @@ Gire um balde com um pouco de água (ou uma bolinha num barbante) e desenhe as s
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Movimento circular e força centrípeta
-
-Habilidades: EM13CNT204 · EM13CNT201FIS/ES (2ª série · Integral e Técnico · 1º tri)
 
 **1.** Uma roda dá 4 voltas por segundo. Seu período é:
 

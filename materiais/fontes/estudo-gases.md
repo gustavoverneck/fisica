@@ -157,14 +157,12 @@ Desenhe o pistão com as partículas e a isoterma (Quadro 1). Faça a demonstra�
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Estudo dos gases
-
-Habilidades: EM13CNT301FISb/ES (2ª Integral e Técnico · 2º tri); EM13CNT102 (2ª Integral · 2º tri)
 
 **1.** Ao usar pV = nRT, deve-se empregar:
 

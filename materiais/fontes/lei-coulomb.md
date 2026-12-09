@@ -144,14 +144,12 @@ Monte no quadro a tabela distância × força (Quadro 2) a partir de $F = 0{,}60
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Lei de Coulomb
-
-Habilidades: EM13CNT106 · EM13CNT205FISd/ES · EM13CNT307 (3ª série · Integral · 1º tri)
 
 **1.** Pela lei de Coulomb, a força entre duas cargas é:
 

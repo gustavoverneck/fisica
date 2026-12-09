@@ -126,14 +126,12 @@ Peça a dois alunos em cadeiras de rodinha (ou de skate, com cuidado) que se emp
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Força e as Leis de Newton · Parte 2 (ação e reação)
-
-Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES (1ª série · Integral)
 
 **1.** Pela 3ª lei de Newton, as forças de ação e reação:
 

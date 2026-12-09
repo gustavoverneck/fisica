@@ -150,14 +150,12 @@ Desenhe a curva de aquecimento (Quadro 2) e resolva o exemplo em etapas. Discuta
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Calor latente e mudanças de fase
-
-Habilidades: EM13CNT102FIS/ES · EM13CNT203FIS/ES (2ª Integral e Técnico · 2º tri)
 
 **1.** Durante a fusão de uma substância pura em equilíbrio a pressão constante:
 

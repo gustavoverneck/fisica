@@ -131,14 +131,12 @@ Desenhe a máquina de Atwood e a mesa com polia (Quadro) e resolva o exemplo iso
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Aplicações das Leis de Newton: blocos, polias e Máquina de Atwood
-
-Habilidades: EM13CNT303FISa/ES · EM13CNT205FISb/ES (1ª série · Integral)
 
 **1.** Num fio ideal que passa por uma polia ideal, a tração:
 

@@ -143,14 +143,12 @@ Desenhe os dois gráficos U × i (Quadro 1) e os dois fios (Quadro 2). Se houver
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Resistores e Lei de Ohm
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT205FISd/ES (3ª série · Integral)
 
 **1.** A unidade de resistência elétrica é:
 

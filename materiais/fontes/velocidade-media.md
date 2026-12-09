@@ -125,14 +125,12 @@ Resolva no quadro a viagem em três trechos e peça para cada aluno estimar a ve
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Velocidade média
-
-Habilidades: EM13CNT301FISa/ES · EM13CNT204FISa/ES · EM13CNT205FISb/ES (1ª série · Integral); EM13CNT301FISa/ES (1ª série · Técnico)
 
 **1.** Um ônibus percorre 150 km em 2 h. Sua velocidade média foi:
 

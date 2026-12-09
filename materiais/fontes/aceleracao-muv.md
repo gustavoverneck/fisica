@@ -133,14 +133,12 @@ Desenhe as marcas da bolinha em tempos iguais (Quadro) e resolva o carro freando
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Aceleração e MUV
-
-Habilidades: EM13CNT301FISa/ES (Integral e Técnico, 1º trimestre); EM13CNT204FISa/ES (Integral, 1º trimestre)
 
 **1.** Um ônibus mantém 60 km/h em um trecho reto. Nesse intervalo, sua aceleração é:
 

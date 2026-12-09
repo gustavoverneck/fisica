@@ -134,14 +134,12 @@ Desenhe a mala com a força inclinada (Quadro) e resolva o exemplo com as três 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Trabalho de uma força
-
-Habilidades: EM13CNT101FIS/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES (1ª série · Integral · 2º tri)
 
 **1.** A unidade de trabalho no Sistema Internacional é:
 

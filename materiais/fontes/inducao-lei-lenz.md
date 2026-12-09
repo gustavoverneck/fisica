@@ -145,14 +145,12 @@ Em um papel: "Por que um ímã parado dentro de uma bobina não acende uma lâmp
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Indução eletromagnética e Lei de Lenz
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT309FIS/ES (3ª série · Integral · 3º tri)
 
 **1.** Há corrente induzida numa bobina quando:
 

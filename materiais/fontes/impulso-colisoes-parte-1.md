@@ -127,14 +127,12 @@ Jogue um ovo cru (em saquinho) num lençol esticado segurado por dois alunos: el
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Impulso e quantidade de movimento · Parte 1
-
-Habilidades: EM13CNT101FIS/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES (1ª série · Integral · 2º tri)
 
 **1.** A quantidade de movimento de um corpo é definida como:
 

@@ -140,14 +140,12 @@ Desenhe o circuito com os dois sentidos (Quadro 1) e faça a analogia da manguei
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Corrente elétrica
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 (3ª série · Integral · 2º tri)
 
 **1.** Corrente elétrica é:
 

@@ -136,14 +136,12 @@ Desenhe a barra 61,7% × 38,3% (Quadro 1) e monte com a turma a tabela de vantag
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Matriz energética do ES e do Brasil
-
-Habilidades: EM13CNT309FIS/ES · EM13CNT103FIS/ES · EM13CNT107 (3ª série · Integral · 2º tri)
 
 **1.** A ordem correta do caminho da energia elétrica é:
 

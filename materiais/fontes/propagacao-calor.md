@@ -134,14 +134,12 @@ Desenhe os três processos (Quadro 1) e a garrafa térmica (Quadro 2). Peça par
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Propagação do calor
-
-Habilidades: EM13CNT102FIS/ES · EM13CNT203FIS/ES (2ª Integral e Técnico · 2º tri)
 
 **1.** Através de uma região de vácuo, qual mecanismo ainda pode transferir energia?
 

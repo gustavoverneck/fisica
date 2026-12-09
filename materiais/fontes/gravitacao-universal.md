@@ -135,14 +135,12 @@ Desenhe as duas massas com forças iguais (Quadro 1) e o canhão de Newton. Comp
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Lei da Gravitação Universal
-
-Habilidades: EM13CNT201FIS/ES · EM13CNT204 · EM13CNT209FIS/ES (2ª série · Integral e Técnico · 1º tri)
 
 **1.** Pela lei da gravitação universal, a força entre dois corpos é:
 

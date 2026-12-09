@@ -147,14 +147,12 @@ Faça a conta do chuveiro no quadro (Quadro 1) e monte com a turma uma tabela de
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Potência e energia elétrica
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 (3ª série · Integral · 2º tri)
 
 **1.** A potência elétrica de um aparelho é dada por:
 

@@ -133,14 +133,12 @@ Desenhe os gráficos (Quadro) e resolva o exemplo com triângulo e retângulo; p
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Gráficos do MU e do MUV
-
-Habilidades: EM13CNT205FISb/ES · EM13CNT301FISa/ES · EM13CNT204FISa/ES (1ª série · Integral); EM13CNT301FISa/ES (1ª série · Técnico)
 
 **1.** Num gráfico posição × tempo, uma reta horizontal indica que o corpo:
 

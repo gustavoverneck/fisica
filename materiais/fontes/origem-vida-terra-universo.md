@@ -131,14 +131,12 @@ Desenhe o calendário cósmico numa linha ocupando todo o quadro e peça para a 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Origem da Vida, da Terra e do Universo
-
-Habilidades: EM13CNT201/ES · EM13CNT208/ES · EM13CNT303/ES (1ª série · Integral e Técnico)
 
 **1.** Os iorubás contam que o orixá Obatalá fez surgir a terra firme sobre as águas, em Ilé-Ifẹ̀. Os Guarani Mbyá contam que Ñamandu, o Pai Primeiro, criou a palavra antes da Terra. Sobre essas narrativas de origem, é correto afirmar que:
 

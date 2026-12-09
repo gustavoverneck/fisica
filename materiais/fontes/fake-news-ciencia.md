@@ -130,14 +130,12 @@ Escreva no quadro as 5 perguntas e faça a conta da Muralha da China com a turma
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Fake news na ciência
-
-Habilidades: EM13CNT201/ES · EM13CNT208/ES · EM13CNT303/ES (1ª série · Integral e Técnico)
 
 **1.** Uma postagem diz: "Pesquisa comprova que beber água gelada engorda". Não há nome de pesquisador, de instituição nem link para o estudo. A atitude mais adequada é:
 

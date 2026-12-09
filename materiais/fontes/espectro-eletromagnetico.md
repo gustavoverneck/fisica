@@ -139,14 +139,12 @@ Desenhe a faixa do espectro com os usos (Quadro 1). Se houver controle remoto, f
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Espectro eletromagnético
-
-Habilidades: EM13CNT303FISb/ES · EM13CNT103 (2ª série · Integral · 3º tri)
 
 **1.** As ondas eletromagnéticas:
 

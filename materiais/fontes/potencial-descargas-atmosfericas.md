@@ -145,14 +145,12 @@ Use a analogia da ladeira: desenhe uma rampa com bolinhas (gravidade) ao lado da
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Potencial elétrico e descargas atmosféricas
-
-Habilidades: EM13CNT103FIS/ES (3ª série · Integral · 2º tri)
 
 **1.** A unidade de potencial elétrico, o volt, equivale a:
 

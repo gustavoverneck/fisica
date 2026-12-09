@@ -163,14 +163,12 @@ Desenhe o gráfico Ec × v e o bloco na altura h (Quadro 1); calcule a distânci
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Energia cinética e energia potencial
-
-Habilidades: EM13CNT101/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES (1ª série · Integral · 2º tri)
 
 **1.** Um corpo de 4 kg se move a 3 m/s. Sua energia cinética é:
 

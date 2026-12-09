@@ -154,14 +154,12 @@ Desenhe a cadeia da hidrelétrica (Quadro 1) e peça para a turma montar as cade
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Matriz energética e usinas
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT309FIS/ES · EM13CNT203 (1ª série · Integral · 2º tri)
 
 **1.** Na maior parte das usinas (hidrelétricas, termelétricas, nucleares e eólicas), a energia elétrica é obtida por:
 

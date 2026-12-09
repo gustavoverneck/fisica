@@ -140,14 +140,12 @@ Desenhe a régua de potências de 10 (Quadro) e faça um jogo de estimativas: a 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Notação científica e ordem de grandeza
-
-Habilidades: EM13CNT301FISa/ES · EM13CNT204FISa/ES (1ª série · Integral); EM13CNT301FISa/ES (1ª série · Técnico)
 
 **1.** A distância média entre a Terra e a Lua é de cerca de 384 000 km. Em notação científica, essa distância é:
 

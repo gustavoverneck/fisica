@@ -135,14 +135,12 @@ Desenhe os três termômetros lado a lado (Quadro 2). Faça o teste do metal e d
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Temperatura e escalas termométricas
-
-Habilidades: EM13CNT102FIS/ES · EM13CNT203FIS/ES (2ª Integral e Técnico · 2º tri)
 
 **1.** Metal e madeira estão há horas na mesma sala em equilíbrio térmico. Ao tocar, o metal parece mais frio. A melhor interpretação é:
 

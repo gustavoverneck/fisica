@@ -141,14 +141,12 @@ Faça o truque da moeda no copo opaco: a turma se afasta até não ver a moeda; 
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Refração e Lei de Snell
-
-Habilidades: EM13CNT205FISc/ES · EM13CNT308 (2ª série · Integral · 3º tri)
 
 **1.** O índice de refração de um meio é a razão entre:
 

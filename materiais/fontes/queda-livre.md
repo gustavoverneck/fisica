@@ -131,14 +131,12 @@ Faça a demonstração da folha de papel e da folha amassada caindo juntas; dese
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Queda livre e lançamento vertical
-
-Habilidades: EM13CNT301FISa/ES · EM13CNT204FISa/ES · EM13CNT205FISb/ES (1ª série · Integral); EM13CNT301FISa/ES (1ª série · Técnico)
 
 **1.** No vácuo, uma bola de ferro e uma pena são soltas da mesma altura, no mesmo instante. Então:
 

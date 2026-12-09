@@ -132,14 +132,12 @@ Desenhe as duas curvas (esperada e medida) no quadro (Quadro 2) e faça a analog
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Matéria e energia escura
-
-Habilidades: EM13CNT201FIS/ES · EM13CNT209 · EM13CNT301FISc/ES (2ª série · Integral e Técnico · 1º tri)
 
 **1.** A velocidade de um corpo em órbita circular depende:
 

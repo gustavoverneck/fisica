@@ -138,14 +138,12 @@ Desenhe pontos num círculo pequeno e num grande (Quadro 1) e mostre que todas a
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Modelos cosmológicos
-
-Habilidades: EM13CNT201FIS/ES · EM13CNT204FISb/ES · EM13CNT301FISc/ES (2ª série · Integral e Técnico · 1º tri)
 
 **1.** Em 1917, o primeiro modelo do Universo feito com a relatividade (Einstein) descrevia um Universo:
 

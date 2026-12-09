@@ -132,14 +132,12 @@ Desenhe o olho com a imagem antes e depois da retina e as lentes de correção (
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · O olho humano e os defeitos da visão
-
-Habilidades: EM13CNT205FISc/ES · EM13CNT308 (2ª série · Integral · 3º tri)
 
 **1.** No olho humano, a imagem de um objeto distante se forma na retina e é:
 

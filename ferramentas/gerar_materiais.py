@@ -27,8 +27,6 @@ from playwright.async_api import async_playwright
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = (RAIZ / 'assets').as_uri()
 L = 'ABCDE'
-ESCOLA = 'EEEFM Jesus Cristo Rei'
-PROFESSOR = 'Gustavo'
 
 def carregar(caminho):
     spec = importlib.util.spec_from_file_location('fonte', caminho)
@@ -62,9 +60,15 @@ def md2html(txt):
 CSS = '''
 @page{size:A4;margin:16mm}
 body{font-family:'Archivo',Arial,sans-serif;font-size:11pt;line-height:1.4;color:#111}
-.cab{border:2px solid #111;border-radius:6px;padding:8px 12px;font-size:10.5pt;line-height:1.9}
-.cab b{font-size:11.5pt}
+.cab{position:relative;border:2px solid #111;border-radius:8px;padding:6px 86px 6px 12px;font-size:10pt;line-height:1.25}
+.cab-l{display:flex;gap:14px;align-items:flex-end;margin:6px 0}
+.campo{display:flex;align-items:flex-end;gap:5px;white-space:nowrap}
+.campo b{font-weight:700}
+.campo i{flex:1;border-bottom:1.2px solid #111;min-width:30px;height:1.05em}
+.campo.g{flex:1}.campo.p{flex:0 0 auto}.campo.p i{width:70px;flex:none}.campo.pp i{width:38px;flex:none}
+.nota{position:absolute;top:6px;right:8px;bottom:6px;width:68px;border:1.5px solid #111;border-radius:6px;font-size:9pt;text-align:center;padding-top:2px}
 h1{font-family:'Archivo Black',Arial,sans-serif;text-transform:uppercase;font-size:15pt;margin:14px 0 2px}
+h1.uma-linha{max-width:170mm;font-family:'Archivo',Arial,sans-serif;font-weight:800;text-transform:none;font-size:13pt;white-space:nowrap;overflow:hidden;margin:12px 0 6px;letter-spacing:-.01em}
 h2{font-family:'Archivo Black',Arial,sans-serif;text-transform:uppercase;font-size:12pt;margin:14px 0 4px;border-bottom:2px solid #111;padding-bottom:2px}
 .cod{font-size:9pt;color:#444;margin:0 0 10px}
 .q{break-inside:avoid;margin:0 0 12px} .q p{margin:3px 0}
@@ -97,15 +101,19 @@ def pagina(corpo):
 <link rel="stylesheet" href="{ASSETS}/fonts/fonts.css"><link rel="stylesheet" href="{ASSETS}/vendor/katex/katex.min.css">
 <style>{CSS}</style></head><body>{corpo}
 <script src="{ASSETS}/vendor/katex/katex.min.js"></script><script src="{ASSETS}/vendor/katex/auto-render.min.js"></script>
-<script>renderMathInElement(document.body,{{delimiters:[{{left:'\\\\(',right:'\\\\)',display:false}},{{left:'\\\\[',right:'\\\\]',display:true}}],throwOnError:false}});document.body.dataset.ok=1</script>
+<script>renderMathInElement(document.body,{{delimiters:[{{left:'\\\\(',right:'\\\\)',display:false}},{{left:'\\\\[',right:'\\\\]',display:true}}],throwOnError:false}});document.fonts.ready.then(function(){{document.querySelectorAll('.uma-linha').forEach(function(h){{var t=13;while(h.scrollWidth>h.clientWidth&&t>8.5){{t-=.25;h.style.fontSize=t+'pt';}}}});document.body.dataset.ok=1}})</script>
 </body></html>'''
 
 def cabecalho(rotulo='Aluno(a)'):
-    return (f'<div class="cab"><b>{ESCOLA}</b><br>Disciplina: Física &nbsp;&nbsp; Turma: ____________ &nbsp;&nbsp; '
-            f'Data: ___/___/______<br>Professor(a): {PROFESSOR} &nbsp;&nbsp; {rotulo}: __________________________________________</div>')
+    """Cabeçalho geral, para qualquer escola e professor: todos os campos em branco, exceto a disciplina."""
+    c = lambda r, larg='': f'<span class="campo{(" " + larg) if larg else ""}"><b>{r}:</b><i></i></span>'
+    return ('<div class="cab"><div class="cab-l">' + c('Escola', 'g') + '</div>'
+            '<div class="cab-l">' + c('Professor(a)', 'g') + '<span class="campo p"><b>Disciplina:</b> Física</span>' + c('Turma', 'p') + '</div>'
+            '<div class="cab-l">' + c(rotulo, 'g') + '<span class="campo p"><b>Data:</b> ____/____/______</span></div>'
+            '<div class="nota"><b>Nota</b></div></div>')
 
 def html_lista(F):
-    b = [cabecalho(), f'<h1>Lista de exercícios · {F.TEMA}</h1>', f'<p class="cod">Habilidades: {F.CODIGOS}</p>']
+    b = [cabecalho(), f'<h1 class="uma-linha">Lista de exercícios · {F.TEMA}</h1>']
     for i, (enun, alts, resp, res) in enumerate(F.Q, 1):
         if alts:
             cls = 'alts c3' if max(len(x) for x in alts) < 32 else 'alts'
@@ -287,10 +295,10 @@ def html_guia(F):
 
 
 def html_ficha(F):
-    return cabecalho('Grupo') + f'<h1>{F.FICHA_TITULO} · {F.TEMA}</h1><div class="ficha">{md2html(F.FICHA)}</div>'
+    return cabecalho('Grupo') + f'<h1 class="uma-linha">{F.FICHA_TITULO} · {F.TEMA}</h1><div class="ficha">{md2html(F.FICHA)}</div>'
 
 def markdown_professor(F):
-    cab = f"```\n{ESCOLA}\nDisciplina: Física  Turma: ________  Data: ___/___/____\nProfessor(a): {PROFESSOR}  Aluno(a): ________________________\n```"
+    cab = "```\nEscola: ______________________________________________\nProfessor(a): ______________________  Disciplina: Física  Turma: ______\nAluno(a): __________________________________  Data: ___/___/______\n```"
     out = []
     out += [f'# Guia do professor · {F.TEMA}', '']
     for campo, rot in (('OBJETIVO', 'Objetivo'), ('PRE_REQUISITOS', 'Pré-requisitos')):
@@ -325,7 +333,7 @@ def markdown_professor(F):
     for campo, rot in (('DEMONSTRACAO', 'Demonstração com material simples'), ('PLANO_B', 'Sem projetor (plano B)'), ('SAIDA', 'Pergunta de saída')):
         if getattr(F, campo, None):
             out += [f'## {rot}', '', getattr(F, campo), '']
-    out += ['---', cab, '', f'# Lista de exercícios · {F.TEMA}', '', f'Habilidades: {F.CODIGOS}', '']
+    out += ['---', cab, '', f'# Lista de exercícios · {F.TEMA}', '']
     for i, (enun, alts, resp, res) in enumerate(F.Q, 1):
         out += [f'**{i}.** {enun}', '']
         out += ([f'{L[k]}) {a}  ' for k, a in enumerate(alts)] + [''] if alts else ['_Espaço para a resolução._', ''])

@@ -131,14 +131,12 @@ Desenhe o ímã com as linhas e as bússolas (Quadro 1) e a Terra com o polo sul
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Ímãs, bússola e campo magnético da Terra
-
-Habilidades: EM13CNT103FIS/ES · EM13CNT107 · EM13CNT309FIS/ES (3ª série · Integral · 3º tri)
 
 **1.** Dois ímãs se aproximam pelos polos norte. Eles:
 

@@ -144,14 +144,12 @@ Faça a "ola" com a turma (cada aluno levanta e senta) para mostrar que a onda a
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Elementos e classificação das ondas
-
-Habilidades: EM13CNT303FISb/ES · EM13CNT103 (2ª série · Integral · 3º tri)
 
 **1.** Uma onda é uma perturbação que se propaga transportando:
 

@@ -130,14 +130,12 @@ Faça a demonstração das moedas: numa mesa lisa, uma moeda deslizando bate num
 
 ---
 ```
-EEEFM Jesus Cristo Rei
-Disciplina: Física  Turma: ________  Data: ___/___/____
-Professor(a): Gustavo  Aluno(a): ________________________
+Escola: ______________________________________________
+Professor(a): ______________________  Disciplina: Física  Turma: ______
+Aluno(a): __________________________________  Data: ___/___/______
 ```
 
 # Lista de exercícios · Quantidade de movimento e colisões · Parte 2
-
-Habilidades: EM13CNT101FIS/ES · EM13CNT205FISa/ES · EM13CNT301FISa/ES (1ª série · Integral · 2º tri)
 
 **1.** A quantidade de movimento total de um sistema se conserva quando:
 
