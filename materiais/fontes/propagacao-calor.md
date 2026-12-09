@@ -1,21 +1,42 @@
-# Conteúdo de quadro · Condução e convecção · bloco 1 de 2
-## Condução
-Transferência por interações microscópicas, sem transporte macroscópico de matéria.
-Parede plana em regime estacionário: $P=Q/\Delta t=kA\Delta T/L$.
-P em W; k em W/(m·K); A em m²; L em m; ΔT em K. Com outros fatores fixos: P cresce com k, A e ΔT e diminui com L.
-Exemplo: k = 0,04; A = 2 m²; ΔT = 20 K; L = 0,08 m: P = 20 W.
-## Convecção
-Movimento macroscópico do fluido transporta energia. Na convecção natural, diferenças de densidade e empuxo podem estabelecer correntes. “Calor sobe” não é uma regra geral.
+# Conteúdo de quadro · Quadro 1 · Três processos (período 1)
 
-# Conteúdo de quadro · Radiação e isolamento · bloco 2 de 2
-## Radiação térmica
-Ondas eletromagnéticas; pode atravessar o vácuo. Emissão e absorção podem ocorrer simultaneamente.
-Corpo cinzento em ambiente grande uniforme:
-$P_{liq}=\varepsilon\sigma A(T^4-T_a^4)$; temperaturas em K.
-σ ≈ 5,67 × 10⁻⁸ W/(m²·K⁴); 0 < ε ≤ 1. Em T = Ta, fluxo líquido zero, com emissão e absorção.
-## Isolamento
-Garrafa térmica combina: região evacuada, baixa emissividade, tampa e apoios de baixa condutividade. Nenhum recurso elimina sozinho todos os caminhos.
-Cobertor dificulta perdas, não cria energia por si só. Resistências térmicas em série: some L/(kA) nas hipóteses de condução estacionária.
+## Propagação do calor
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 30h80v50H20z" stroke="#111" stroke-width="1.5" fill="none"/><path d="M30 55L95 55" stroke="#111" stroke-width="1.5"/><path d="M95 55L88.6 57.7L88.6 52.3z" fill="#111"/><text x="60" y="95" text-anchor="middle" font-size="10" font-weight="normal">condução</text><text x="60" y="22" text-anchor="middle" font-size="9" font-weight="normal">contato</text><path d="M130 80h80" stroke="#111" stroke-width="1.5" fill="none"/><path d="M150 75q-10-20 0-40q10-20 0-30" stroke="#111" stroke-width="1.5" fill="none"/><path d="M190 75q10-20 0-40q-10-20 0-30" stroke="#111" stroke-width="1.5" fill="none"/><path d="M170 70L170 25" stroke="#111" stroke-width="1.5"/><path d="M170 25L172.7 31.4L167.3 31.4z" fill="#111"/><text x="170" y="95" text-anchor="middle" font-size="10" font-weight="normal">convecção</text><text x="170" y="18" text-anchor="middle" font-size="9" font-weight="normal">fluido se move</text><circle cx="250" cy="50" r="12" stroke="#111" stroke-width="2" fill="none"/><path d="M266 40L310 32" stroke="#111" stroke-width="1.5"/><path d="M310 32L304.1 35.8L303.2 30.5z" fill="#111"/><path d="M266 50L310 50" stroke="#111" stroke-width="1.5"/><path d="M310 50L303.6 52.7L303.6 47.3z" fill="#111"/><path d="M266 60L310 68" stroke="#111" stroke-width="1.5"/><path d="M310 68L303.2 69.5L304.1 64.2z" fill="#111"/><text x="285" y="95" text-anchor="middle" font-size="10" font-weight="normal">radiação</text><text x="285" y="18" text-anchor="middle" font-size="9" font-weight="normal">até no vácuo</text></svg>
+
+
+**Condução:** a energia passa de partícula em partícula, **por contato**, sem o material se deslocar. Boa em metais; ruim em ar, isopor, lã (isolantes).
+
+$$P = \frac{Q}{\Delta t} = \frac{k\,A\,\Delta T}{L}$$
+
+- $P$: fluxo de calor (W); $k$: condutividade térmica (W/(m·K)); $A$: área (m²); $\Delta T$: diferença de temperatura entre as faces (K); $L$: espessura (m)
+- Parede **mais grossa** ou material de $k$ **menor** → menos calor por segundo.
+
+**Exemplo.** Isolante com $k = 0{,}04$, $A = 2{,}0$ m², $\Delta T = 20$ K, $L = 0{,}08$ m: $P = \dfrac{0{,}04 \cdot 2{,}0 \cdot 20}{0{,}08} = 20$ W.
+
+
+# Conteúdo de quadro · Quadro 2 · Convecção, radiação e isolamento (período 2)
+
+## Mais dois processos
+
+**Convecção:** o próprio **fluido** (líquido ou gás) se move: a parte quente, menos densa, **sobe**; a fria **desce**, formando correntes.
+
+- Ex.: água fervendo na panela, brisa do mar, ar-condicionado no alto da parede, congelador em cima na geladeira.
+
+**Radiação:** energia por **ondas eletromagnéticas** (infravermelho). **Não precisa de meio**: é assim que o calor do Sol chega pelo espaço.
+
+- Todo corpo emite radiação; quanto mais quente, mais emite.
+- Superfícies **escuras** absorvem e emitem mais; **claras e espelhadas** refletem.
+
+**Garrafa térmica** fecha os três caminhos:
+
+- **Tampa:** impede convecção e evaporação.
+- **Vácuo** entre as paredes: impede condução e convecção.
+- Paredes **espelhadas:** reduzem a radiação.
+
+**Atenção:** agasalho não "dá" calor: diminui a perda · condução precisa de contato; radiação não.
+
 
 ---
 ```

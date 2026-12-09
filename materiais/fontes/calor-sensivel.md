@@ -1,24 +1,51 @@
-# Conteúdo de quadro · Q, massa e temperatura · bloco 1 de 2
-## Calor sensível
-Calor é transferência de energia por diferença de temperatura; não é energia armazenada.
-$Q=mc\Delta T$; $C=mc$; $Q=C\Delta T$.
-Q em J; m em kg; c em J/(kg·K); C em J/K; ΔT em K ou °C.
-Sem mudança de fase, com c aproximadamente constante. Q > 0 aquece; Q < 0 esfria nesse modelo.
-## Gráfico T × Q
-$T=T_0+Q/(mc)$. Inclinação = 1/(mc). Mesma Q: maior m ou c, menor ΔT.
-## Exemplo
-0,50 kg, c = 4200 J/(kg·K), Q = 84 kJ: ΔT = 40 K. Se T0 = 20 °C, Tf = 60 °C.
+# Conteúdo de quadro · Quadro 1 · Calor sensível (período 1)
 
-# Conteúdo de quadro · Calorimetria · bloco 2 de 2
-## Balanço no sistema isolado
-$\sum Q=0$. Para cada corpo: $Q_i=m_ic_i(T_f-T_i)$.
-Quem esfria tem Q negativo; quem aquece, positivo. Não some módulos sem analisar sinais.
-Recipiente: $Q_{cal}=C_{cal}(T_f-T_{cal,i})$. Se houver perdas, inclua o ambiente.
-## Exemplo
-0,20 kg de água a 80 °C + 0,30 kg a 20 °C, recipiente desprezível:
-$0{,}20c(T_f-80)+0{,}30c(T_f-20)=0$; Tf = 44 °C.
-## Energia e potência
-$Q=P\Delta t$ se P absorvida for constante. 1 cal = 4,184 J. Se houver mudança de fase, separe as etapas.
+## Calor sensível
+
+**Calor sensível:** calor que **muda a temperatura** do corpo (sem mudar de fase).
+
+$$Q = m\,c\,\Delta T$$
+
+- $Q$: calor (J); $m$: massa (kg); $\Delta T$: variação de temperatura (K ou °C)
+- $c$: **calor específico** (J/(kg·K)): energia para aquecer 1 kg em 1 K. Água: 4 200 (alto!); areia: cerca de 800; ferro: cerca de 450.
+- $Q > 0$: o corpo **recebe** calor (esquenta). $Q < 0$: **cede** (esfria).
+
+**Capacidade térmica:** $C = m\,c$ (J/K), energia para aquecer o **corpo inteiro** em 1 K.
+
+**Por que a areia da praia queima e a água do mar não?** Com a mesma energia do Sol, a areia (c menor) esquenta mais.
+
+**Unidade antiga:** caloria (cal), $1\ \text{cal} = 4{,}184$ J. Rótulos de alimentos usam "Calorias" = kcal.
+
+
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 70L150 70" stroke="#111" stroke-width="2"/><path d="M150 70L143.6 72.7L143.6 67.3z" fill="#111"/><path d="M30 70L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="150" y="84" text-anchor="end" font-size="12" font-weight="normal">Q</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">T</text><path d="M30 70L140 20" stroke="#111" stroke-width="2.5"/><text x="100" y="30" text-anchor="start" font-size="10" font-weight="normal">reta</text><path d="M200 15h100v60H200z" stroke="#111" stroke-width="2" fill="none"/><path d="M210 25h80v40h-80z" stroke="#111" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/><text x="250" y="48" text-anchor="middle" font-size="10" font-weight="normal">água</text><text x="250" y="88" text-anchor="middle" font-size="10" font-weight="normal">calorímetro isolado</text></svg>
+
+
+**Exemplo.** 0,50 kg de água recebe 84 kJ: $\Delta T = \dfrac{84\,000}{0{,}50 \cdot 4\,200} = 40$ K. De 20 °C vai a 60 °C.
+
+
+# Conteúdo de quadro · Quadro 2 · Calorimetria (período 2)
+
+## Trocas de calor
+
+Num recipiente **isolado** (calorímetro), o calor que um corpo cede é o que o outro recebe:
+
+$$\sum Q = 0 \qquad \text{cada corpo: } Q_i = m_i\,c_i\,(T_f - T_i)$$
+
+- Quem esfria tem $Q$ negativo; quem esquenta, positivo. Escreva $T_f - T_i$ para todos e a soma dá zero.
+- Se o recipiente participa: $Q_{cal} = C_{cal}\,(T_f - T_{cal})$.
+
+**Exemplo.** 0,20 kg de água a 80 °C + 0,30 kg de água a 20 °C (sem perdas):
+
+$$0{,}20\,c\,(T_f - 80) + 0{,}30\,c\,(T_f - 20) = 0$$
+
+$$0{,}50\,T_f = 16 + 6 \Rightarrow T_f = 44\ °\text{C}$$
+
+- O resultado fica **entre** as duas temperaturas e **mais perto** da de maior massa (ou maior capacidade térmica).
+
+**Potência:** se uma fonte fornece potência constante $P$: $Q = P\,\Delta t$.
+
+**Atenção:** a temperatura final não é a média simples (só se as capacidades térmicas forem iguais) · calor não é algo que o corpo "contém".
+
 
 ---
 ```

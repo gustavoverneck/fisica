@@ -1,24 +1,44 @@
-# Conteúdo de quadro · Comprimento e modelo · bloco 1 de 2
-## Dilatação linear livre
-$\Delta L=L_0\alpha\Delta T$; $L_f=L_0+\Delta L$.
-L e ΔL em m; α em K⁻¹; ΔT em K ou °C (intervalos iguais).
-Material e faixa de temperatura importam. Modelo de pequenas deformações e α constante.
-## Relações
-Dobrar L0, α ou ΔT, mantendo os outros, dobra ΔL. Esfriar com α positivo dá ΔL negativo.
-## Exemplo
-L0 = 2 m; α = 12 × 10⁻⁶ K⁻¹; ΔT = 50 K: ΔL = 1,2 mm.
-Os átomos não crescem. Mudam as distâncias médias. Peças presas podem desenvolver tensões: expansão livre não calcula sozinha essas forças.
+# Conteúdo de quadro · Quadro 1 · Dilatação linear (período 1)
 
-# Conteúdo de quadro · Área, volume e exceções · bloco 2 de 2
-## Material isotrópico, pequenas deformações
-$\Delta A\approx A_0\beta\Delta T$; $\beta\approx2\alpha$.
-$\Delta V\approx V_0\gamma\Delta T$; $\gamma\approx3\alpha$.
-Coeficientes em K⁻¹. Áreas em m²; volumes em m³ (ou unidades consistentes).
-Furos de chapas livres se expandem como uma região preenchida pelo mesmo material.
-## Expansão aparente de líquido
-Recipiente inicialmente cheio: $\Delta V_{apar}\approx V_0(\gamma_l-\gamma_r)\Delta T$. Considere os dois materiais.
-## Água
-Perto de 1 atm, a densidade da água líquida é máxima em torno de 4 °C. De 0 °C a 4 °C, aquecer pode reduzir o volume.
+## Dilatação térmica
+
+Ao esquentar, as partículas **vibram mais** e ficam, em média, **mais afastadas**: o corpo aumenta de tamanho. (Os átomos não crescem.)
+
+
+<svg viewBox="0 0 330 80" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 15h220v18H20z" stroke="#111" stroke-width="2" fill="none"/><text x="130" y="10" text-anchor="middle" font-size="10" font-weight="normal">L₀ (fria)</text><path d="M20 45h250v18H20z" stroke="#111" stroke-width="2" fill="#ddd"/><text x="145" y="76" text-anchor="middle" font-size="10" font-weight="normal">L = L₀ + ΔL (quente)</text><path d="M240 40L240 68" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><text x="255" y="40" text-anchor="middle" font-size="10" font-weight="normal">ΔL</text></svg>
+
+
+$$\Delta L = L_0\,\alpha\,\Delta T \qquad L = L_0 + \Delta L$$
+
+- $\Delta L$: aumento de comprimento (m); $L_0$: comprimento inicial (m); $\Delta T$: variação de temperatura (K ou °C)
+- $\alpha$: **coeficiente de dilatação linear** (K⁻¹), depende do material. Aço ≈ $12 \times 10^{-6}$; alumínio ≈ $23 \times 10^{-6}$; vidro comum ≈ $9 \times 10^{-6}$ K⁻¹.
+- Dobrar $L_0$, $\alpha$ ou $\Delta T$ dobra $\Delta L$. Esfriando, $\Delta L$ é negativo (contração).
+
+**Exemplo.** Barra de aço de 2,0 m aquecida 50 K: $\Delta L = 2{,}0 \cdot 12 \times 10^{-6} \cdot 50 = 1{,}2 \times 10^{-3}$ m = 1,2 mm.
+
+**Dilatação impedida:** se a peça não pode crescer, surgem forças enormes (trilho entortado, piso que estufa). Por isso existem **juntas de dilatação** em pontes, trilhos, calçadas e prédios.
+
+
+# Conteúdo de quadro · Quadro 2 · Área, volume e a água (período 2)
+
+## Superfícies e volumes
+
+$$\Delta A = A_0\,\beta\,\Delta T \quad (\beta \approx 2\alpha) \qquad \Delta V = V_0\,\gamma\,\Delta T \quad (\gamma \approx 3\alpha)$$
+
+- Uma chapa cresce em duas direções; um bloco, em três.
+- **Furo numa chapa** aumenta junto, como se fosse feito do mesmo material (por isso a tampa metálica emperrada solta com água quente).
+
+**Líquidos:** dilatam mais que sólidos e precisam de recipiente. **Dilatação aparente** (o que transborda) = dilatação do líquido − dilatação do frasco.
+
+**A água é diferente:** entre 0 °C e 4 °C, ao **aquecer** ela **contrai**. Sua densidade é máxima perto de **4 °C**.
+
+- Consequência: em lagos muito frios, a água a 4 °C fica no fundo e o gelo (menos denso) flutua por cima, isolando: a vida no fundo sobrevive.
+- Garrafa cheia de água no congelador estoura (o gelo ocupa mais volume).
+
+**Exemplo.** Placa de 1,0 m² com $\alpha = 10 \times 10^{-6}$ K⁻¹ aquecida 50 K: $\Delta A = 1{,}0 \cdot 20 \times 10^{-6} \cdot 50 = 1{,}0 \times 10^{-3}$ m².
+
+**Atenção:** use $\beta \approx 2\alpha$ e $\gamma \approx 3\alpha$, nunca $\alpha$ direto para área ou volume.
+
 
 ---
 ```

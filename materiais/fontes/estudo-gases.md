@@ -1,31 +1,65 @@
-# Conteúdo de quadro · Parte 1 de 3 · Estado do gás
-## Grandezas e modelo
-Pressão absoluta p, volume V, temperatura absoluta T e quantidade de matéria n.
-$pV=nRT$; R = 8,314 J/(mol·K).
-SI: p em Pa, V em m³. Também funciona p em kPa e V em L, pois 1 kPa·L = 1 J. n em mol; T em K.
-$p_{abs}=p_{man}+p_{atm}$.
-## Exemplo
-1 mol, 300 K, 10 L: p = 249,42 kPa.
-Pressão relaciona-se às colisões com paredes. Partículas e movimentos dos desenhos são esquemáticos.
+# Conteúdo de quadro · Quadro 1 · Variáveis e equação de estado (período 1)
 
-# Conteúdo de quadro · Parte 2 de 3 · Transformações
-## Quantidade de gás fixa
-Isotérmica: T constante; pV = constante; curva hiperbólica em p × V.
-Isobárica: p constante; V/T = constante; horizontal em p × V.
-Isocórica: V constante; p/T = constante; vertical em p × V.
-## Comparações
-Em 300 K → 450 K, a pressão constante, Vf/Vi = 1,5.
-Se V dobra a T constante, p cai à metade. Se T dobra em K a V constante, p dobra.
-Sempre identifique os eixos. Em V × T, isobárica é uma reta; a extrapolação para T = 0 é matemática e ultrapassa a validade física do gás ideal real.
+## Gases ideais
 
-# Conteúdo de quadro · Parte 3 de 3 · Estados e gráficos
-## Dois estados de gás fechado ideal
-$p_iV_i/T_i=p_fV_f/T_f$. Isso não determina sozinho o caminho.
-Exemplo: 100 kPa, 10 L, 300 K → 200 kPa, 450 K: Vf = 7,5 L.
-## Energia interna
-Somente para gás ideal monoatômico no modelo: $U=\frac32nRT$ e $\Delta U=\frac32nR\Delta T$.
-## Limites
-Alta densidade e proximidade de mudanças de fase podem invalidar a aproximação ideal. Não dobre valores Celsius: 20 °C → 40 °C corresponde a 293,15 K → 313,15 K, razão aproximada 1,068.
+**Modelo de gás ideal:** partículas muito pequenas, longe umas das outras, em movimento desordenado, chocando-se com as paredes.
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 20v70h80V20" stroke="#111" stroke-width="2" fill="none"/><path d="M44 45h72v8H44z" stroke="#111" stroke-width="1.5" fill="#555"/><path d="M80 45L80 10" stroke="#111" stroke-width="3"/><circle cx="55" cy="65" r="3" stroke="#111" stroke-width="2" fill="none"/><circle cx="70" cy="65" r="3" stroke="#111" stroke-width="2" fill="none"/><circle cx="85" cy="65" r="3" stroke="#111" stroke-width="2" fill="none"/><circle cx="100" cy="65" r="3" stroke="#111" stroke-width="2" fill="none"/><circle cx="55" cy="75" r="3" stroke="#111" stroke-width="2" fill="none"/><circle cx="70" cy="75" r="3" stroke="#111" stroke-width="2" fill="none"/><circle cx="85" cy="75" r="3" stroke="#111" stroke-width="2" fill="none"/><circle cx="100" cy="75" r="3" stroke="#111" stroke-width="2" fill="none"/><text x="80" y="98" text-anchor="middle" font-size="10" font-weight="normal">gás preso: p, V, T, n</text><path d="M180 80L310 80" stroke="#111" stroke-width="2"/><path d="M310 80L303.6 82.7L303.6 77.3z" fill="#111"/><path d="M180 80L180 10" stroke="#111" stroke-width="2"/><path d="M180 10L182.7 16.4L177.3 16.4z" fill="#111"/><text x="310" y="94" text-anchor="end" font-size="12" font-weight="normal">V</text><text x="176" y="18" text-anchor="end" font-size="12" font-weight="normal">p</text><path d="M190 15Q205 70 305 75" stroke="#111" stroke-width="2.5" fill="none"/><text x="260" y="50" text-anchor="middle" font-size="10" font-weight="normal">T constante</text></svg>
+
+
+- **Pressão** ($p$): força das colisões por área, em pascal (Pa = N/m²). Pressão atmosférica ≈ 101 kPa.
+- **Volume** ($V$): em m³ ($1\ \text{L} = 10^{-3}$ m³).
+- **Temperatura** ($T$): **sempre em kelvin**.
+- **Quantidade de matéria** ($n$): em mol.
+
+**Equação de Clapeyron:**
+
+$$p\,V = n\,R\,T \qquad R \approx 8{,}31\ \text{J/(mol·K)}$$
+
+- Atalho: com $p$ em kPa e $V$ em L, a conta também fecha (1 kPa·L = 1 J).
+
+**Exemplo.** 1,0 mol a 300 K em 10 L: $p = \dfrac{1 \cdot 8{,}31 \cdot 300}{10} \approx 249$ kPa.
+
+
+# Conteúdo de quadro · Quadro 2 · Transformações (período 2)
+
+## Transformações gasosas (n constante)
+
+$$\frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}$$
+
+| Transformação | Fica constante | Lei | Exemplo |
+|---|---|---|---|
+| **Isotérmica** (Boyle) | $T$ | $p_1 V_1 = p_2 V_2$ | apertar a seringa tampada |
+| **Isobárica** (Charles) | $p$ | $V_1/T_1 = V_2/T_2$ | balão murcho no congelador |
+| **Isocórica** | $V$ | $p_1/T_1 = p_2/T_2$ | pneu esquentando ao rodar |
+
+- Isotérmica: $V$ dobra → $p$ cai à metade. O gráfico $p \times V$ é uma **curva (hipérbole)**, não uma reta.
+- Isobárica e isocórica: $V$ ou $p$ proporcional a $T$ **em kelvin**.
+
+**Exemplo.** 10 L, 100 kPa, 300 K → 200 kPa e 450 K: $V_2 = 10 \cdot \dfrac{100}{200} \cdot \dfrac{450}{300} = 7{,}5$ L.
+
+
+# Conteúdo de quadro · Quadro 3 · Pressão absoluta e energia interna (período 3)
+
+## Cuidados e interpretação
+
+**Pressão absoluta × manométrica:** o calibrador de pneu mede quanto a pressão está **acima** da atmosférica.
+
+$$p_{abs} = p_{man} + p_{atm}$$
+
+- As leis dos gases usam a pressão **absoluta**.
+
+**Temperatura e movimento:** num gás ideal monoatômico, a energia interna é a energia de agitação das partículas:
+
+$$U = \frac{3}{2}\,n\,R\,T$$
+
+- Temperatura maior → partículas mais rápidas → mais colisões e mais fortes → mais pressão (se o volume não mudar).
+
+**Por que kelvin?** Em 0 K o modelo prevê agitação mínima. Dobrar a temperatura em kelvin dobra a energia média; em Celsius isso não vale (de 10 °C para 20 °C **não** é dobrar).
+
+**Atenção:** converta °C para K **antes** de usar as fórmulas · use pressão absoluta · L e m³: $1\ \text{m}^3 = 1\,000$ L.
+
 
 ---
 ```

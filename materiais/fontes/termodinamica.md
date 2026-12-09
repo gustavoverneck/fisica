@@ -1,40 +1,81 @@
-# Conteúdo de quadro · Parte 1 de 4 · Primeira lei
-## Sistema fechado e sinais
-$\Delta U=Q-W$. Q > 0 entra no sistema; W > 0 é trabalho realizado pelo sistema.
-Compressão com trabalho recebido: W < 0. U é função de estado; Q e W dependem do processo.
-Pistão quase estático isobárico: $W=p\Delta V$; área sob a curva p × V. 1 kPa·L = 1 J.
-## Casos
-Isocórico: W = 0. Adiabático: Q = 0. Isotérmico de gás ideal: ΔU = 0, Q = W.
-600 J recebidos e 200 J realizados: ΔU = 400 J. Compressão adiabática com W = −300 J: ΔU = +300 J.
+# Conteúdo de quadro · Quadro 1 · Trabalho de um gás (período 1)
 
-# Conteúdo de quadro · Parte 2 de 4 · Ciclos e máquinas
-## Ciclo
-Retorna ao estado inicial: ΔU = 0 e Q líquido = W líquido. Em p × V, ciclo horário tem W líquido positivo; módulo = área interna.
-Retângulo entre 100/300 kPa e 10/20 L: W = 2000 J.
-## Máquina térmica
-Módulos por ciclo: $Q_q=W+Q_f$; $\eta=W/Q_q=1-Q_f/Q_q$.
-Recebe 1000 J, rejeita 700 J: W = 300 J, η = 30%.
-Segunda lei: não existe máquina cíclica cujo único efeito seja converter integralmente em trabalho o calor retirado de uma única fonte.
+## Trabalho na expansão
 
-# Conteúdo de quadro · Parte 3 de 4 · Carnot e refrigeradores
-## Limite entre dois reservatórios
-$\eta_C=1-T_f/T_q$, temperaturas em K. Igualdade para máquina reversível; máquina real não supera o limite.
-Ciclo de Carnot: duas isotérmicas reversíveis e duas adiabáticas reversíveis. Entre 600 K e 300 K: ηC = 50%.
-## Refrigerador
-W aqui é módulo do trabalho recebido: $Q_q=Q_f+W$; $COP=Q_f/W$.
-Limite reversível: $COP_{rev}=T_f/(T_q-T_f)$.
-Retira 300 J, recebe 100 J: rejeita 400 J e COP = 3. COP não é rendimento térmico e pode ser maior que 1.
-A traseira rejeita ao ambiente o calor retirado e a energia recebida como trabalho.
+Um gás que **se expande** empurra o êmbolo e **realiza trabalho**. A pressão constante:
 
-# Conteúdo de quadro · Parte 4 de 4 · Entropia
-## Entropia e direção
-Para troca reversível isotérmica: $\Delta S=Q_{rev}/T$. Unidade J/K. Não use Q real/T como fórmula geral para qualquer processo.
-Reservatórios a T constante: $\Delta S_q=-Q/T_q$ e $\Delta S_f=Q/T_f$.
-600 J de 600 K para 300 K: −1 + 2 = +1 J/K para o conjunto.
-## Segunda lei
-$\Delta S_{total}\ge0$ no conjunto isolado; zero no limite reversível, positiva se irreversível. Um subsistema pode ter ΔS negativa.
-Expansão livre de gás ideal isolado: Q = W = ΔU = 0; T final = T inicial; $\Delta S=nR\ln(V_f/V_i)>0$.
-“Desordem” é uma analogia limitada, não definição suficiente.
+$$W = p\,\Delta V$$
+
+- $W$: trabalho realizado **pelo gás** (J); $p$: pressão (Pa); $\Delta V$: variação de volume (m³)
+- **Expansão** ($\Delta V > 0$): $W > 0$ (o gás gasta energia). **Compressão**: $W < 0$ (o gás recebe energia).
+- Em geral, $W$ é a **área sob a curva** no gráfico $p \times V$.
+- $1\ \text{Pa}\cdot\text{m}^3 = 1$ J; com kPa e L também dá J.
+
+**Exemplo.** A 200 kPa, o gás vai de 2,0 L para 5,0 L: $W = 200 \cdot 3{,}0 = 600$ J.
+
+
+# Conteúdo de quadro · Quadro 2 · Primeira lei (período 2)
+
+## Conservação da energia
+
+$$\Delta U = Q - W$$
+
+- $Q$: calor **recebido** pelo sistema (+) ou cedido (−); $W$: trabalho **realizado pelo** sistema; $\Delta U$: variação da energia interna.
+- Gás ideal monoatômico: $\Delta U = \frac{3}{2}\,n\,R\,\Delta T$ (só depende da temperatura).
+
+| Processo | Condição | Consequência |
+|---|---|---|
+| Isocórico | $W = 0$ | $\Delta U = Q$ |
+| Isotérmico | $\Delta U = 0$ | $Q = W$ |
+| Adiabático | $Q = 0$ | $\Delta U = -W$ (comprimir esquenta) |
+| Ciclo | volta ao início: $\Delta U = 0$ | $W_{líq} = Q_{líq}$ |
+
+**Exemplo.** Recebe 600 J de calor e realiza 200 J de trabalho: $\Delta U = 600 - 200 = +400$ J (esquenta).
+
+
+# Conteúdo de quadro · Quadro 3 · Máquinas térmicas (período 3)
+
+## Motores e geladeiras
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 80L160 80" stroke="#111" stroke-width="2"/><path d="M160 80L153.6 82.7L153.6 77.3z" fill="#111"/><path d="M30 80L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="160" y="94" text-anchor="end" font-size="12" font-weight="normal">V</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">p</text><path d="M50 25H140V70H50z" stroke="#111" stroke-width="2.5" fill="none"/><path d="M95 25L110 25" stroke="#111" stroke-width="2"/><path d="M110 25L103.6 27.7L103.6 22.3z" fill="#111"/><path d="M140 50L140 62" stroke="#111" stroke-width="2"/><path d="M140 62L137.3 55.6L142.7 55.6z" fill="#111"/><text x="95" y="50" text-anchor="middle" font-size="10" font-weight="normal">área = W</text><path d="M200 10h100v20H200z" stroke="#111" stroke-width="1.5" fill="none"/><text x="250" y="24" text-anchor="middle" font-size="10" font-weight="normal">quente Tq</text><circle cx="250" cy="55" r="12" stroke="#111" stroke-width="2" fill="none"/><path d="M200 80h100v20H200z" stroke="#111" stroke-width="1.5" fill="none"/><text x="250" y="94" text-anchor="middle" font-size="10" font-weight="normal">fria Tf</text><path d="M250 30L250 43" stroke="#111" stroke-width="2"/><path d="M250 43L247.3 36.6L252.7 36.6z" fill="#111"/><path d="M250 67L250 80" stroke="#111" stroke-width="2"/><path d="M250 80L247.3 73.6L252.7 73.6z" fill="#111"/><path d="M262 55L310 55" stroke="#111" stroke-width="2"/><path d="M310 55L303.6 57.7L303.6 52.3z" fill="#111"/><text x="316" y="59" text-anchor="start" font-size="10" font-weight="normal">W</text></svg>
+
+
+**Máquina térmica:** recebe $Q_q$ da fonte quente, realiza trabalho $W$ e rejeita $Q_f$ para a fonte fria. $W = Q_q - Q_f$.
+
+$$\eta = \frac{W}{Q_q} = 1 - \frac{Q_f}{Q_q} \qquad \eta_{Carnot} = 1 - \frac{T_f}{T_q}\ (\text{kelvin})$$
+
+- **Nenhuma** máquina real supera o rendimento de Carnot, e nenhuma chega a 100%.
+
+**Refrigerador:** usa trabalho para tirar calor do lado frio e jogar no quente: $Q_q = Q_f + W$.
+
+$$COP = \frac{Q_f}{W}$$
+
+- O COP pode ser maior que 1: a geladeira **transfere** calor, não o cria.
+
+**Exemplo.** Recebe 1 000 J, rejeita 700 J: $W = 300$ J; $\eta = 30\%$.
+
+
+# Conteúdo de quadro · Quadro 4 · Segunda lei e entropia (período 4)
+
+## Por que nem tudo é possível
+
+**2ª lei da termodinâmica:**
+
+- O calor passa **espontaneamente** do quente para o frio, nunca o contrário (geladeira precisa de trabalho).
+- Nenhuma máquina transforma **todo** o calor em trabalho: sempre há rejeição para a fonte fria.
+
+**Entropia** ($S$): mede o número de maneiras de arrumar as partículas (a "dispersão" da energia). Numa troca reversível a temperatura constante:
+
+$$\Delta S = \frac{Q}{T} \quad (\text{J/K}, T \text{ em kelvin})$$
+
+- Num sistema **isolado**, a entropia total **nunca diminui**: $\Delta S_{total} \ge 0$.
+- Por isso o perfume se espalha e não volta ao frasco, o café esfria e não reaquece sozinho.
+
+**Exemplo.** 600 J passam de 600 K para 300 K: $\Delta S = -\dfrac{600}{600} + \dfrac{600}{300} = +1$ J/K (aumenta).
+
+**Atenção:** energia sempre se conserva (1ª lei); o que a 2ª lei limita é **como** ela pode se transformar.
+
 
 ---
 ```

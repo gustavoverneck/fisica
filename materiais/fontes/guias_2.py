@@ -1398,3 +1398,571 @@ GUIAS['olho-defeitos-visao'] = dict(
  PLANO_B="Desenhe o olho com a imagem antes e depois da retina e as lentes de correção (Quadros 1 e 2). Faça o teste do ponto cego com a turma usando um desenho no quadro.",
  SAIDA="\"Um míope enxerga mal de perto ou de longe? Que lente ele usa?\" (De longe; divergente, grau negativo.)",
 )
+
+# ======================================================================= Termologia (aulas de 2 a 4 períodos: 1 quadro por período)
+D_TERM = d('0 0 330 110', ''.join(p(f'M{60+110*k} 10v70', 1.5) + p(f'M{52+110*k} 10h16v70a8 8 0 1 1 -16 0z', 1.5) for k in range(3))
+    + ''.join(l(40, y, 290, y, 1, '4 3') for y in (25, 75)) + t(60, 104, 'Celsius', 'middle', 10) + t(170, 104, 'Fahrenheit', 'middle', 10) + t(280, 104, 'Kelvin', 'middle', 10)
+    + t(80, 28, '100', 'start', 10) + t(80, 78, '0', 'start', 10) + t(190, 28, '212', 'start', 10) + t(190, 78, '32', 'start', 10) + t(300, 28, '373', 'start', 10) + t(300, 78, '273', 'start', 10), 330)
+
+GUIAS['temperatura-escalas'] = dict(
+ OBJETIVO="Diferenciar temperatura, calor e energia interna, aplicar a lei zero e converter temperaturas e variações entre Celsius, Fahrenheit e kelvin.",
+ PRE_REQUISITOS="Energia cinética (1ª série); proporção.",
+ QUADROS=[
+  ("Quadro 1 · Temperatura e equilíbrio (período 1)", r"""
+## Temperatura, calor e equilíbrio
+
+**Temperatura** ($T$): grandeza que indica o estado térmico de um corpo ("quente" ou "frio"). Num gás, está ligada à **energia cinética média** das partículas (agitação).
+
+**Calor** ($Q$): energia **em trânsito** de um corpo para outro **por causa da diferença de temperatura**, sempre do mais quente para o mais frio (espontaneamente). Calor não é algo que o corpo "tem".
+
+**Energia interna** ($U$): toda a energia das partículas do corpo. Depende da temperatura **e** da quantidade de matéria.
+
+- Uma banheira morna tem mais energia interna que uma xícara de café quente, mesmo com temperatura menor.
+
+**Equilíbrio térmico:** corpos em contato trocam calor até ficarem com a **mesma temperatura**.
+
+**Lei zero da termodinâmica:** se A está em equilíbrio com B, e B com C, então A está em equilíbrio com C. (É o que permite usar termômetros.)
+
+**Tato engana:** metal e madeira na mesma temperatura parecem diferentes porque o metal tira calor da mão mais rápido.
+"""),
+  ("Quadro 2 · Escalas termométricas (período 2)", r"""
+## Escalas e conversões
+""" + D_TERM + r"""
+$$\frac{t_C}{5} = \frac{t_F - 32}{9} \qquad T = t_C + 273{,}15$$
+
+- $t_C$ em °C; $t_F$ em °F; $T$ em kelvin (K, sem "grau").
+- Água pura ao nível do mar: funde a 0 °C = 32 °F = 273,15 K; ferve a 100 °C = 212 °F = 373,15 K.
+- **Zero absoluto:** 0 K = −273,15 °C, menor temperatura possível (agitação mínima).
+
+**Variações de temperatura:**
+
+$$\Delta T\ (\text{K}) = \Delta t_C\ (°\text{C}) \qquad \Delta t_F = 1{,}8\,\Delta t_C$$
+
+**Exemplo.** 25 °C → $t_F = 1{,}8 \cdot 25 + 32 = 77$ °F; $T = 298{,}15$ K. De 25 °C a 40 °C: $\Delta T = 15$ K.
+
+**Atenção:** **não** some 273 a uma **variação** · 20 °C não é "o dobro do calor" de 10 °C (só em kelvin as razões têm sentido físico).
+""")],
+ DUVIDAS=[
+  ("Calor e temperatura são a mesma coisa?", "Não. Temperatura é o estado do corpo; calor é energia passando de um corpo para outro por diferença de temperatura."),
+  ("Se o metal da carteira parece mais frio que a madeira, ele está mais frio?", "Não, se estão no mesmo ambiente há tempo, estão à mesma temperatura. O metal conduz melhor e tira calor da sua mão mais depressa."),
+  ("Por que kelvin não tem \"grau\"?", "Porque é a escala absoluta do Sistema Internacional, que começa no zero absoluto. Escreve-se só K (300 K)."),
+  ("Dá para chegar abaixo do zero absoluto?", "Não. Zero kelvin é o limite: não há como tirar mais energia de agitação. Laboratórios chegam muito perto, mas nunca exatamente."),
+  ("Por que um intervalo de 10 °C é também 10 K?", "As duas escalas têm o mesmo tamanho de grau; só a origem é diferente. Ao subtrair, o 273,15 se cancela."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("A temperatura normal do corpo é cerca de 37 °C. Quanto é em °F e em K?",
+   "$t_F = 1{,}8 \\cdot 37 + 32 = 98{,}6$ °F; $T = 37 + 273{,}15 = 310{,}15$ K."),
+  ("Num dia, a temperatura em Vitória vai de 15 °C para 30 °C. Qual a variação em K e em °F?",
+   "$\\Delta T = 15$ K; $\\Delta t_F = 1{,}8 \\cdot 15 = 27$ °F."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Termômetro de garrafa",
+  tempo="1 período em grupos de 4",
+  pergunta="Dá para construir um termômetro que funcione? Como calibrar sua escala?",
+  hipoteses="- \"O nível sobe sempre a mesma quantidade por grau.\"\n- \"Qualquer garrafa serve igual.\"\n- \"Não dá para medir sem termômetro de verdade.\"",
+  materiais="Garrafa pequena de vidro ou PET, canudo transparente, massinha de modelar, água com corante, régua, 3 bacias (água gelada, ambiente e morna, até cerca de 45 °C), um termômetro de referência (culinário ou de laboratório).",
+  seguranca="Água no máximo morna (cerca de 45 °C). Nada de fogo.",
+  procedimento="1. Encha a garrafa com água colorida, ponha o canudo (cerca de 5 cm dentro) e vede com massinha. O nível deve subir um pouco no canudo.\n2. Coloque a garrafa na bacia gelada, espere 3 min, marque a altura no canudo e anote a temperatura do termômetro de referência.\n3. Repita na bacia ambiente e na morna.\n4. Use o seu termômetro para medir uma água de temperatura \"desconhecida\" e confira com o de referência.",
+  tabela=(["Banho", "T de referência (°C)", "Altura no canudo (cm)"], 4),
+  analise="1. Faça o gráfico altura × temperatura. É aproximadamente uma reta?\n2. Quantos centímetros o nível sobe por °C?\n3. Qual temperatura seu termômetro indicou para a água desconhecida? Qual o erro?\n4. Que propriedade da matéria o termômetro usa? Por que é preciso esperar alguns minutos (equilíbrio térmico)?",
+  esperado="O nível sobe com a temperatura, de modo aproximadamente linear (dilatação da água e do ar preso). Com dois pontos de calibração se monta a escala; o erro na água desconhecida costuma ser de 1 a 3 °C. É preciso esperar o equilíbrio térmico (lei zero).",
+  retomada="- **Termômetro:** propriedade que muda com a temperatura.\n- **Calibração** com pontos de referência (como Celsius fez com gelo e água fervente).\n- **Equilíbrio térmico** e lei zero.",
+  sem_laboratorio="Use a simulação de termômetros da aula: converta 5 temperaturas entre as três escalas e confira no gráfico; discuta por que dois termômetros diferentes concordam (lei zero).",
+ ),
+ PLANO_B="Desenhe os três termômetros lado a lado (Quadro 2). Faça o teste do metal e da madeira com a mão (mesa e chave) e discuta sem termômetro.",
+ SAIDA="\"Um aumento de 20 °C corresponde a quantos kelvin? E a quantos °F?\" (20 K; 36 °F.)",
+)
+
+D_DIL = d('0 0 330 80', p('M20 15h220v18H20z') + t(130, 10, 'L₀ (fria)', 'middle', 10) + p('M20 45h250v18H20z', 2, '#ddd') + t(145, 76, 'L = L₀ + ΔL (quente)', 'middle', 10) + l(240, 40, 240, 68, 1, '3 3') + t(255, 40, 'ΔL', 'middle', 10), 330)
+
+GUIAS['dilatacao-termica'] = dict(
+ OBJETIVO="Calcular dilatação linear, superficial e volumétrica, explicar juntas de dilatação e o comportamento anômalo da água.",
+ PRE_REQUISITOS="Temperatura e escalas.",
+ QUADROS=[
+  ("Quadro 1 · Dilatação linear (período 1)", r"""
+## Dilatação térmica
+
+Ao esquentar, as partículas **vibram mais** e ficam, em média, **mais afastadas**: o corpo aumenta de tamanho. (Os átomos não crescem.)
+""" + D_DIL + r"""
+$$\Delta L = L_0\,\alpha\,\Delta T \qquad L = L_0 + \Delta L$$
+
+- $\Delta L$: aumento de comprimento (m); $L_0$: comprimento inicial (m); $\Delta T$: variação de temperatura (K ou °C)
+- $\alpha$: **coeficiente de dilatação linear** (K⁻¹), depende do material. Aço ≈ $12 \times 10^{-6}$; alumínio ≈ $23 \times 10^{-6}$; vidro comum ≈ $9 \times 10^{-6}$ K⁻¹.
+- Dobrar $L_0$, $\alpha$ ou $\Delta T$ dobra $\Delta L$. Esfriando, $\Delta L$ é negativo (contração).
+
+**Exemplo.** Barra de aço de 2,0 m aquecida 50 K: $\Delta L = 2{,}0 \cdot 12 \times 10^{-6} \cdot 50 = 1{,}2 \times 10^{-3}$ m = 1,2 mm.
+
+**Dilatação impedida:** se a peça não pode crescer, surgem forças enormes (trilho entortado, piso que estufa). Por isso existem **juntas de dilatação** em pontes, trilhos, calçadas e prédios.
+"""),
+  ("Quadro 2 · Área, volume e a água (período 2)", r"""
+## Superfícies e volumes
+
+$$\Delta A = A_0\,\beta\,\Delta T \quad (\beta \approx 2\alpha) \qquad \Delta V = V_0\,\gamma\,\Delta T \quad (\gamma \approx 3\alpha)$$
+
+- Uma chapa cresce em duas direções; um bloco, em três.
+- **Furo numa chapa** aumenta junto, como se fosse feito do mesmo material (por isso a tampa metálica emperrada solta com água quente).
+
+**Líquidos:** dilatam mais que sólidos e precisam de recipiente. **Dilatação aparente** (o que transborda) = dilatação do líquido − dilatação do frasco.
+
+**A água é diferente:** entre 0 °C e 4 °C, ao **aquecer** ela **contrai**. Sua densidade é máxima perto de **4 °C**.
+
+- Consequência: em lagos muito frios, a água a 4 °C fica no fundo e o gelo (menos denso) flutua por cima, isolando: a vida no fundo sobrevive.
+- Garrafa cheia de água no congelador estoura (o gelo ocupa mais volume).
+
+**Exemplo.** Placa de 1,0 m² com $\alpha = 10 \times 10^{-6}$ K⁻¹ aquecida 50 K: $\Delta A = 1{,}0 \cdot 20 \times 10^{-6} \cdot 50 = 1{,}0 \times 10^{-3}$ m².
+
+**Atenção:** use $\beta \approx 2\alpha$ e $\gamma \approx 3\alpha$, nunca $\alpha$ direto para área ou volume.
+""")],
+ DUVIDAS=[
+  ("Por que os fios de luz ficam mais \"barrigudos\" no verão?", "O metal dilata com o calor, o fio fica mais comprido e cede mais entre os postes."),
+  ("O furo de uma arruela diminui quando ela esquenta?", "Não, aumenta: a chapa toda se expande, inclusive em volta do furo, como uma foto ampliada."),
+  ("Por que copo grosso de vidro racha com água fervente?", "A parte de dentro esquenta e dilata antes da de fora; a diferença cria tensões que trincam o vidro. Vidros de laboratório e de forno dilatam muito menos."),
+  ("Por que o gelo flutua?", "Ao congelar, a água forma uma estrutura com mais espaço vazio: o gelo é menos denso que a água líquida."),
+  ("O termômetro de mercúrio funciona por dilatação?", "Sim: o líquido dilata mais que o vidro e sobe no tubo fino, que amplifica a variação."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um trilho de aço de 12 m ($\\alpha = 12 \\times 10^{-6}$ K⁻¹) passa de 10 °C para 50 °C. Quanto aumenta? Que folga deixar?",
+   "$\\Delta L = 12 \\cdot 12 \\times 10^{-6} \\cdot 40 \\approx 5{,}8 \\times 10^{-3}$ m, cerca de 6 mm: a junta deve ter pelo menos isso."),
+  ("Uma chapa de alumínio ($\\alpha = 23 \\times 10^{-6}$ K⁻¹) tem um furo de 10,000 cm de diâmetro. Qual o diâmetro após aquecer 100 K?",
+   "O diâmetro se comporta como um comprimento: $\\Delta d = 10{,}000 \\cdot 23 \\times 10^{-6} \\cdot 100 = 0{,}023$ cm. Novo diâmetro: 10,023 cm (o furo aumenta)."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Vendo um fio crescer",
+  tempo="1 período em grupos de 4",
+  pergunta="É possível ver a dilatação de um fio de metal? Metais diferentes dilatam igual?",
+  hipoteses="- \"Um fio aquecido com secador não muda de tamanho visível.\"\n- \"Todos os metais dilatam igual.\"\n- \"O fio volta ao tamanho ao esfriar.\"",
+  materiais="Fio de cobre e fio de alumínio (cerca de 1 m cada, desencapados), 2 cadeiras ou suportes, um peso pequeno (garrafinha de água), uma agulha de costura, um canudo cortado como ponteiro, transferidor, secador de cabelo, régua.",
+  seguranca="Use só **secador de cabelo** (nada de chama). O fio fica quente: não toque logo após aquecer.",
+  procedimento="1. Prenda uma ponta do fio numa cadeira. A outra passa por cima da agulha (apoiada sobre uma superfície lisa) e segura o peso, mantendo o fio esticado. Uma volta do fio enrola na agulha.\n2. Cole o canudo na agulha como ponteiro e coloque o transferidor atrás.\n3. Aqueça o fio com o secador por 1 min e anote o giro do ponteiro.\n4. Desligue e veja o ponteiro voltar. Repita com o outro metal.\n5. Calcule $\\Delta L = r\\,\\theta$ ($r$: raio da agulha; $\\theta$ em radianos).",
+  tabela=(["Metal", "Giro do ponteiro (°)", "ΔL estimado (mm)", "Voltou ao início?"], 4),
+  analise="1. Qual metal girou mais o ponteiro? Compare com os coeficientes (cobre ≈ 17 × 10⁻⁶; alumínio ≈ 23 × 10⁻⁶ K⁻¹).\n2. Estime $\\Delta T$ do fio com $\\Delta L = L_0\\alpha\\Delta T$. É razoável para um secador?\n3. Por que usar a agulha e o ponteiro?\n4. Cite uma estrutura que precisa de junta de dilatação.",
+  esperado="O ponteiro gira visivelmente, mais no alumínio (maior α). O ΔL é de décimos de milímetro, que a agulha transforma em giro visível. Ao esfriar, o ponteiro volta. Estimativas de ΔT ficam entre 20 e 60 K, compatíveis com um secador.",
+  retomada="- $\\Delta L = L_0\\alpha\\Delta T$ e dependência do **material**.\n- **Amplificação** de medidas pequenas.\n- **Juntas de dilatação**.",
+  sem_laboratorio="Use a simulação de dilatação da aula: varie L₀, α e ΔT, uma de cada vez, e registre ΔL; confira que dobrar qualquer um dobra ΔL.",
+ ),
+ PLANO_B="Desenhe a barra fria e quente (Quadro 1) e uma junta de dilatação de ponte. Mostre o truque da tampa de vidro emperrada (água quente na tampa).",
+ SAIDA="\"Por que pontes e calçadas têm fendas entre as partes?\" (Juntas de dilatação: dão espaço para o material crescer com o calor.)",
+)
+
+D_CAL = d('0 0 330 90', eixos(30, 10, 120, 60, 'Q', 'T') + l(30, 70, 140, 20, 2.5) + t(100, 30, 'reta', 'start', 10)
+    + p('M200 15h100v60H200z', 2) + p('M210 25h80v40h-80z', 1.5, 'none', '4 3') + t(250, 48, 'água', 'middle', 10) + t(250, 88, 'calorímetro isolado', 'middle', 10), 330)
+
+GUIAS['calor-sensivel'] = dict(
+ OBJETIVO="Calcular calor sensível ($Q = mc\\Delta T$), interpretar calor específico e capacidade térmica e resolver trocas de calor em calorímetros.",
+ PRE_REQUISITOS="Temperatura, calor e equilíbrio térmico.",
+ QUADROS=[
+  ("Quadro 1 · Calor sensível (período 1)", r"""
+## Calor sensível
+
+**Calor sensível:** calor que **muda a temperatura** do corpo (sem mudar de fase).
+
+$$Q = m\,c\,\Delta T$$
+
+- $Q$: calor (J); $m$: massa (kg); $\Delta T$: variação de temperatura (K ou °C)
+- $c$: **calor específico** (J/(kg·K)): energia para aquecer 1 kg em 1 K. Água: 4 200 (alto!); areia: cerca de 800; ferro: cerca de 450.
+- $Q > 0$: o corpo **recebe** calor (esquenta). $Q < 0$: **cede** (esfria).
+
+**Capacidade térmica:** $C = m\,c$ (J/K), energia para aquecer o **corpo inteiro** em 1 K.
+
+**Por que a areia da praia queima e a água do mar não?** Com a mesma energia do Sol, a areia (c menor) esquenta mais.
+
+**Unidade antiga:** caloria (cal), $1\ \text{cal} = 4{,}184$ J. Rótulos de alimentos usam "Calorias" = kcal.
+""" + D_CAL + r"""
+**Exemplo.** 0,50 kg de água recebe 84 kJ: $\Delta T = \dfrac{84\,000}{0{,}50 \cdot 4\,200} = 40$ K. De 20 °C vai a 60 °C.
+"""),
+  ("Quadro 2 · Calorimetria (período 2)", r"""
+## Trocas de calor
+
+Num recipiente **isolado** (calorímetro), o calor que um corpo cede é o que o outro recebe:
+
+$$\sum Q = 0 \qquad \text{cada corpo: } Q_i = m_i\,c_i\,(T_f - T_i)$$
+
+- Quem esfria tem $Q$ negativo; quem esquenta, positivo. Escreva $T_f - T_i$ para todos e a soma dá zero.
+- Se o recipiente participa: $Q_{cal} = C_{cal}\,(T_f - T_{cal})$.
+
+**Exemplo.** 0,20 kg de água a 80 °C + 0,30 kg de água a 20 °C (sem perdas):
+
+$$0{,}20\,c\,(T_f - 80) + 0{,}30\,c\,(T_f - 20) = 0$$
+
+$$0{,}50\,T_f = 16 + 6 \Rightarrow T_f = 44\ °\text{C}$$
+
+- O resultado fica **entre** as duas temperaturas e **mais perto** da de maior massa (ou maior capacidade térmica).
+
+**Potência:** se uma fonte fornece potência constante $P$: $Q = P\,\Delta t$.
+
+**Atenção:** a temperatura final não é a média simples (só se as capacidades térmicas forem iguais) · calor não é algo que o corpo "contém".
+""")],
+ DUVIDAS=[
+  ("Por que a água demora tanto para ferver?", "O calor específico da água é alto: é preciso muita energia para cada grau. Por isso ela também segura a temperatura (o mar regula o clima do litoral)."),
+  ("Calor específico e capacidade térmica são a mesma coisa?", "Não. O calor específico é do material (por kg). A capacidade térmica é do corpo todo ($C = mc$): uma panela grande tem capacidade maior que uma pequena do mesmo material."),
+  ("Por que a temperatura final não é a média?", "Só seria a média com quantidades e materiais iguais. Quem tem mais massa (ou c maior) \"puxa\" a temperatura final para perto da sua."),
+  ("Frio passa de um corpo para outro?", "Não existe \"frio\" passando. O calor sai do corpo quente para o frio; o frio é a falta de energia térmica relativa."),
+  ("Por que no deserto faz muito calor de dia e frio à noite?", "Areia e ar seco têm pouca capacidade de segurar energia e quase não há água para regular: esquentam e esfriam rápido."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Quanta energia é preciso para aquecer 2,0 L de água (2,0 kg) de 20 °C a 100 °C? Com uma fonte de 1 500 W, sem perdas, quanto tempo leva?",
+   "$Q = 2{,}0 \\cdot 4\\,200 \\cdot 80 = 672\\,000$ J; $\\Delta t = Q/P = 672\\,000/1\\,500 = 448$ s, cerca de 7,5 min (na prática mais, por perdas)."),
+  ("Misturam-se 1,0 kg de água a 20 °C e 0,50 kg de água a 50 °C. Qual a temperatura final (sem perdas)?",
+   "$1{,}0\\,(T_f - 20) + 0{,}50\\,(T_f - 50) = 0 \\Rightarrow 1{,}5\\,T_f = 45 \\Rightarrow T_f = 30$ °C."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Previsão e medida numa mistura",
+  tempo="1 período em grupos de 4",
+  pergunta="A equação $\\sum Q = 0$ prevê a temperatura de uma mistura de água quente e fria? De onde vem a diferença?",
+  hipoteses="- \"A temperatura final é sempre a média.\"\n- \"O copo não interfere.\"\n- \"A previsão acerta exatamente.\"",
+  materiais="2 copos de isopor (um dentro do outro, com tampa de papelão), termômetro culinário, copo medidor (ou balança de cozinha), água gelada e água quente da torneira ou garrafa térmica (até cerca de 60 °C).",
+  seguranca="Água quente **até 60 °C**, manuseada pelo professor ou com cuidado. Copos firmes na mesa.",
+  procedimento="1. Meça 100 mL (100 g) de água fria e anote a temperatura.\n2. Meça 100 mL de água quente e anote a temperatura.\n3. Preveja a temperatura final com $\\sum Q = 0$.\n4. Misture no copo de isopor, tampe, mexa e anote a temperatura após 1 min.\n5. Repita com 50 mL quente + 150 mL fria.",
+  tabela=(["Mistura", "m fria (g)", "T fria (°C)", "m quente (g)", "T quente (°C)", "T prevista (°C)", "T medida (°C)"], 4),
+  analise="1. A temperatura medida ficou acima ou abaixo da prevista? Por quê?\n2. Na mistura 50 + 150 mL, o resultado ficou mais perto de qual temperatura? Explique.\n3. Para onde foi a energia \"perdida\"?\n4. Como melhorar o calorímetro?",
+  esperado="A medida fica 1 a 3 °C abaixo da previsão: parte do calor vai para o copo, o termômetro e o ar. Com mais água fria, o resultado fica mais perto da temperatura fria (maior capacidade térmica). Tampa e copo duplo diminuem as perdas.",
+  retomada="- $\\sum Q = 0$ em sistema isolado.\n- **Capacidade térmica** decide quem \"puxa\" a temperatura final.\n- **Calorímetro** e perdas reais.",
+  sem_laboratorio="Use a simulação de calorimetria da aula: misture massas e temperaturas diferentes, preveja $T_f$ antes de rodar e anote o erro de cada previsão.",
+ ),
+ PLANO_B="Desenhe o gráfico T × Q e o calorímetro (Quadro 1) e resolva a mistura do Quadro 2 passo a passo. Discuta areia × mar com exemplo das praias do ES.",
+ SAIDA="\"Por que a areia da praia esquenta mais que a água do mar, recebendo a mesma luz do Sol?\" (A água tem calor específico muito maior.)",
+)
+
+D_FASES2 = d('0 0 330 100', eixos(30, 10, 280, 70, 'Q', 'T (°C)') + p('M30 75L70 55H150L180 30H260L290 12', 2.5) + t(110, 50, 'fusão (0 °C)', 'middle', 10) + t(220, 25, 'ebulição (100 °C)', 'middle', 10)
+    + t(45, 90, 'gelo', 'middle', 9) + t(165, 90, 'água', 'middle', 9) + t(290, 90, 'vapor', 'middle', 9), 330)
+
+GUIAS['calor-latente-fases'] = dict(
+ OBJETIVO="Interpretar mudanças de fase e patamares de temperatura, calcular calor latente ($Q = mL$) e resolver processos com várias etapas.",
+ PRE_REQUISITOS="Calor sensível e calorimetria.",
+ QUADROS=[
+  ("Quadro 1 · Mudanças de fase (período 1)", r"""
+## Mudanças de fase
+
+- Sólido → líquido: **fusão**; líquido → sólido: **solidificação**.
+- Líquido → gás: **vaporização** (evaporação ou ebulição); gás → líquido: **condensação**.
+- Sólido → gás: **sublimação** (gelo seco, naftalina); gás → sólido: deposição.
+
+**Durante a mudança de fase** de uma substância pura, a pressão fixa, a **temperatura fica constante**, mesmo recebendo calor. A energia vai para **separar as partículas**, não para agitar mais.
+
+**Calor latente:**
+
+$$|Q| = m\,L$$
+
+- $L$: calor latente (J/kg), energia para mudar a fase de 1 kg. Água: fusão $L_f \approx 334$ kJ/kg; vaporização $L_v \approx 2\,256$ kJ/kg.
+- Fusão e vaporização **recebem** energia; solidificação e condensação **cedem** a mesma quantidade.
+
+**Exemplo.** Derreter 0,20 kg de gelo a 0 °C: $Q = 0{,}20 \cdot 334 = 66{,}8$ kJ.
+"""),
+  ("Quadro 2 · Curva de aquecimento (período 2)", r"""
+## Várias etapas
+""" + D_FASES2 + r"""
+- Trechos **inclinados**: uma fase só, $Q = m\,c\,\Delta T$.
+- **Patamares**: mudança de fase, $Q = m\,L$. O comprimento do patamar é proporcional a $mL$.
+- Com potência constante, $Q = P\,\Delta t$: o gráfico $T \times t$ tem a mesma forma.
+
+**Exemplo.** 0,20 kg de gelo a −10 °C até água a 20 °C ($c_{gelo} = 2\,100$; $c_{água} = 4\,200$ J/(kg·K)):
+
+1. Aquecer o gelo: $Q_1 = 0{,}20 \cdot 2\,100 \cdot 10 = 4\,200$ J
+2. Derreter: $Q_2 = 0{,}20 \cdot 334\,000 = 66\,800$ J
+3. Aquecer a água: $Q_3 = 0{,}20 \cdot 4\,200 \cdot 20 = 16\,800$ J
+4. Total: $87\,800$ J ≈ 88 kJ (a fusão é a maior parte!)
+
+**Pressão importa:** em Vitória a água ferve perto de 100 °C; em lugares altos, abaixo disso. Na panela de pressão, acima (cozinha mais rápido).
+
+**Evaporação** acontece em qualquer temperatura, na superfície, e **esfria** quem fica (suor, moringa de barro).
+
+**Atenção:** no patamar há calor entrando, só não há aumento de temperatura · em misturas com gelo, confira se há energia para derreter todo o gelo.
+""")],
+ DUVIDAS=[
+  ("Se continuo esquentando a água fervendo, por que ela não passa de 100 °C?", "A energia extra vai para transformar água em vapor, não para aumentar a temperatura. Aumentar o fogo só faz ferver mais rápido."),
+  ("Por que o suor refresca?", "Para evaporar, a água precisa de energia, e tira essa energia da pele. Em dias úmidos, o suor evapora menos e o alívio é menor."),
+  ("Queimadura de vapor é pior que de água fervente?", "Sim. Ao condensar na pele, o vapor libera o calor latente de vaporização, além do calor sensível."),
+  ("Evaporação e ebulição são a mesma coisa?", "São vaporizações. A evaporação acontece na superfície, em qualquer temperatura; a ebulição forma bolhas no líquido todo, numa temperatura que depende da pressão."),
+  ("Por que colocamos sal no gelo para gelar bebidas mais rápido?", "O sal faz o gelo derreter abaixo de 0 °C; para derreter, ele tira calor das latas e do ambiente, e a mistura fica abaixo de zero."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Quanta energia é preciso para vaporizar 0,10 kg de água já a 100 °C ($L_v = 2\\,256$ kJ/kg)?",
+   "$Q = 0{,}10 \\cdot 2\\,256 = 225{,}6$ kJ (mais de 3 vezes o necessário para derreter 0,20 kg de gelo)."),
+  ("Quanto gelo a 0 °C derrete se 0,30 kg de água a 40 °C esfriar até 0 °C?",
+   "Calor cedido: $0{,}30 \\cdot 4\\,200 \\cdot 40 = 50\\,400$ J. Gelo derretido: $m = 50\\,400/334\\,000 \\approx 0{,}15$ kg."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="O patamar do gelo",
+  tempo="1 período em grupos de 4",
+  pergunta="O que acontece com a temperatura do gelo picado enquanto ele derrete? E depois que todo o gelo derrete?",
+  hipoteses="- \"A temperatura sobe o tempo todo.\"\n- \"Fica parada enquanto há gelo.\"\n- \"O gelo derrete a temperaturas diferentes conforme o tamanho.\"",
+  materiais="Gelo picado (de preferência retirado do congelador na hora), copo, termômetro culinário (que meça abaixo de 0 °C), cronômetro, uma bacia com água morna (banho-maria) ou o próprio ambiente.",
+  seguranca="Atividade segura. Água morna, não quente.",
+  procedimento="1. Encha o copo com gelo picado e mergulhe o termômetro no meio.\n2. Anote a temperatura a cada minuto. Coloque o copo no banho-maria morno (ou deixe no ambiente).\n3. Mexa devagar. Anote quando ainda há gelo e quando todo derreteu.\n4. Continue anotando por 5 min depois de derreter tudo.",
+  tabela=(["Tempo (min)", "T (°C)", "Ainda há gelo? (s/n)"], 15),
+  analise="1. Faça o gráfico T × t. Identifique os trechos inclinados e o patamar.\n2. A que temperatura ficou o patamar? Por quê?\n3. O gelo começou abaixo de 0 °C? O que isso mostra?\n4. Se o banho fornece energia num ritmo constante, por que a temperatura não sobe no patamar?",
+  esperado="Se o gelo sair do congelador, começa abaixo de 0 °C e sobe até 0 °C; fica num patamar perto de 0 °C enquanto há gelo e água juntos; depois de derreter todo, volta a subir. No patamar, a energia recebida vai para a fusão (calor latente).",
+  retomada="- **Patamar** de mudança de fase.\n- $Q = mL$ e $Q = mc\\Delta T$ em etapas.\n- Leitura de **gráfico** T × t.",
+  sem_laboratorio="Use a simulação de mudança de fase: aqueça o gelo com potência constante, registre o tempo de cada trecho e calcule a razão entre o tempo da fusão e o do aquecimento da água de 0 a 100 °C.",
+ ),
+ PLANO_B="Desenhe a curva de aquecimento (Quadro 2) e resolva o exemplo em etapas. Discuta o suor, a moringa e a panela de pressão.",
+ SAIDA="\"Por que a temperatura da água fervendo não passa de 100 °C, mesmo com o fogo alto?\" (A energia vai para a vaporização: calor latente.)",
+)
+
+D_PROP = d('0 0 330 100', p('M20 30h80v50H20z', 1.5) + s(30, 55, 95, 55, 1.5) + t(60, 95, 'condução', 'middle', 10) + t(60, 22, 'contato', 'middle', 9)
+    + p('M130 80h80', 1.5) + p('M150 75q-10-20 0-40q10-20 0-30', 1.5) + p('M190 75q10-20 0-40q-10-20 0-30', 1.5) + s(170, 70, 170, 25, 1.5) + t(170, 95, 'convecção', 'middle', 10) + t(170, 18, 'fluido se move', 'middle', 9)
+    + c(250, 50, 12) + ''.join(s(266, 50 + 10 * k, 310, 50 + 18 * k, 1.5) for k in (-1, 0, 1)) + t(285, 95, 'radiação', 'middle', 10) + t(285, 18, 'até no vácuo', 'middle', 9), 330)
+
+GUIAS['propagacao-calor'] = dict(
+ OBJETIVO="Explicar condução, convecção e radiação, calcular o fluxo de calor por condução e analisar isolantes térmicos e a garrafa térmica.",
+ PRE_REQUISITOS="Temperatura e calor.",
+ QUADROS=[
+  ("Quadro 1 · Três processos (período 1)", r"""
+## Propagação do calor
+""" + D_PROP + r"""
+**Condução:** a energia passa de partícula em partícula, **por contato**, sem o material se deslocar. Boa em metais; ruim em ar, isopor, lã (isolantes).
+
+$$P = \frac{Q}{\Delta t} = \frac{k\,A\,\Delta T}{L}$$
+
+- $P$: fluxo de calor (W); $k$: condutividade térmica (W/(m·K)); $A$: área (m²); $\Delta T$: diferença de temperatura entre as faces (K); $L$: espessura (m)
+- Parede **mais grossa** ou material de $k$ **menor** → menos calor por segundo.
+
+**Exemplo.** Isolante com $k = 0{,}04$, $A = 2{,}0$ m², $\Delta T = 20$ K, $L = 0{,}08$ m: $P = \dfrac{0{,}04 \cdot 2{,}0 \cdot 20}{0{,}08} = 20$ W.
+"""),
+  ("Quadro 2 · Convecção, radiação e isolamento (período 2)", r"""
+## Mais dois processos
+
+**Convecção:** o próprio **fluido** (líquido ou gás) se move: a parte quente, menos densa, **sobe**; a fria **desce**, formando correntes.
+
+- Ex.: água fervendo na panela, brisa do mar, ar-condicionado no alto da parede, congelador em cima na geladeira.
+
+**Radiação:** energia por **ondas eletromagnéticas** (infravermelho). **Não precisa de meio**: é assim que o calor do Sol chega pelo espaço.
+
+- Todo corpo emite radiação; quanto mais quente, mais emite.
+- Superfícies **escuras** absorvem e emitem mais; **claras e espelhadas** refletem.
+
+**Garrafa térmica** fecha os três caminhos:
+
+- **Tampa:** impede convecção e evaporação.
+- **Vácuo** entre as paredes: impede condução e convecção.
+- Paredes **espelhadas:** reduzem a radiação.
+
+**Atenção:** agasalho não "dá" calor: diminui a perda · condução precisa de contato; radiação não.
+""")],
+ DUVIDAS=[
+  ("O cobertor esquenta?", "Não produz calor. Ele é isolante: segura o ar parado e diminui a perda do calor do seu corpo."),
+  ("Por que o ar-condicionado fica no alto e o aquecedor embaixo?", "Ar frio é mais denso e desce; ar quente sobe. Assim a convecção espalha o ar pelo ambiente."),
+  ("Por que casas no litoral do ES costumam ter cores claras?", "Superfícies claras refletem mais radiação do Sol e esquentam menos."),
+  ("Como o calor do Sol chega se no espaço não há ar?", "Por radiação: ondas eletromagnéticas atravessam o vácuo."),
+  ("Por que o piso frio parece mais frio que o tapete na mesma temperatura?", "A cerâmica conduz melhor e tira calor do pé mais rápido; o tapete, com ar preso, é isolante."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma janela de vidro ($k = 0{,}8$ W/(m·K)) tem 1,5 m² e 4 mm de espessura. Dentro faz 10 K a mais que fora. Qual o fluxo de calor?",
+   "$P = 0{,}8 \\cdot 1{,}5 \\cdot 10/0{,}004 = 3\\,000$ W. Muito! Por isso vidro duplo (com ar no meio) isola bem melhor."),
+  ("Uma parede de tijolo ($k \\approx 0{,}7$) com 10 m², 15 cm de espessura e 10 K de diferença: qual o fluxo?",
+   "$P = 0{,}7 \\cdot 10 \\cdot 10/0{,}15 \\approx 470$ W."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Qual material isola melhor?",
+  tempo="1 período em grupos de 4 (ou 2 grupos de dados combinados)",
+  pergunta="Que material mantém a água quente por mais tempo?",
+  hipoteses="- \"Papel-alumínio isola melhor porque é brilhante.\"\n- \"Jornal não isola nada.\"\n- \"Lã é a melhor porque é quente.\"",
+  materiais="5 latas ou copos iguais, materiais para envolver: jornal (várias folhas), papel-alumínio, lã ou tecido grosso, isopor, nada (controle); água quente da garrafa térmica (cerca de 60 °C), termômetro culinário, cronômetro, elástico.",
+  seguranca="Água quente até cerca de 60 °C, servida pelo professor. Não segure a lata sem proteção.",
+  procedimento="1. Envolva cada lata com um material, mesma espessura aproximada; deixe uma sem nada.\n2. Coloque o mesmo volume de água quente em cada uma e tampe com papelão.\n3. Meça a temperatura a cada 3 min por 21 min.\n4. Calcule a queda total de temperatura de cada uma.",
+  tabela=(["Material", "T inicial (°C)", "T após 9 min", "T após 21 min", "Queda total (°C)"], 5),
+  analise="1. Ordene os materiais do melhor ao pior isolante.\n2. Por que a lata sem nada é importante (controle)?\n3. O que lã, jornal e isopor têm em comum? (Ar preso.)\n4. Por que o papel-alumínio ajuda pouco sozinho, mas é usado na garrafa térmica?",
+  esperado="Isopor, lã e várias folhas de jornal costumam reduzir bem a queda de temperatura (prendem ar, que conduz pouco). Papel-alumínio sozinho ajuda pouco (é condutor; só reduz a radiação). A lata sem nada esfria mais rápido.",
+  retomada="- **Condução** e materiais isolantes ($k$ baixo).\n- **Radiação** e superfícies espelhadas.\n- **Controle experimental** e variável única.",
+  sem_laboratorio="Use a simulação de condução da aula: varie k, A, ΔT e L, uma de cada vez, e registre P; confira que dobrar L divide P pela metade.",
+ ),
+ PLANO_B="Desenhe os três processos (Quadro 1) e a garrafa térmica (Quadro 2). Peça para a turma classificar 10 situações do dia a dia como condução, convecção ou radiação.",
+ SAIDA="\"Por que o cobertor nos mantém aquecidos se ele não produz calor?\" (É isolante: diminui a perda de calor do corpo.)",
+)
+
+D_PIST = d('0 0 330 100', p('M40 20v70h80V20', 2) + p('M44 45h72v8H44z', 1.5, '#555') + l(80, 45, 80, 10, 3) + ''.join(c(55 + 15 * (k % 4), 65 + 10 * (k // 4), 3) for k in range(8))
+    + t(80, 98, 'gás preso: p, V, T, n', 'middle', 10) + eixos(180, 10, 130, 70, 'V', 'p') + p('M190 15Q205 70 305 75', 2.5) + t(260, 50, 'T constante', 'middle', 10), 330)
+
+GUIAS['estudo-gases'] = dict(
+ OBJETIVO="Descrever o estado de um gás (p, V, T, n), aplicar a equação de Clapeyron e as transformações isotérmica, isobárica e isocórica, usando sempre temperatura absoluta.",
+ PRE_REQUISITOS="Temperatura absoluta (kelvin); pressão (força por área).",
+ QUADROS=[
+  ("Quadro 1 · Variáveis e equação de estado (período 1)", r"""
+## Gases ideais
+
+**Modelo de gás ideal:** partículas muito pequenas, longe umas das outras, em movimento desordenado, chocando-se com as paredes.
+""" + D_PIST + r"""
+- **Pressão** ($p$): força das colisões por área, em pascal (Pa = N/m²). Pressão atmosférica ≈ 101 kPa.
+- **Volume** ($V$): em m³ ($1\ \text{L} = 10^{-3}$ m³).
+- **Temperatura** ($T$): **sempre em kelvin**.
+- **Quantidade de matéria** ($n$): em mol.
+
+**Equação de Clapeyron:**
+
+$$p\,V = n\,R\,T \qquad R \approx 8{,}31\ \text{J/(mol·K)}$$
+
+- Atalho: com $p$ em kPa e $V$ em L, a conta também fecha (1 kPa·L = 1 J).
+
+**Exemplo.** 1,0 mol a 300 K em 10 L: $p = \dfrac{1 \cdot 8{,}31 \cdot 300}{10} \approx 249$ kPa.
+"""),
+  ("Quadro 2 · Transformações (período 2)", r"""
+## Transformações gasosas (n constante)
+
+$$\frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}$$
+
+| Transformação | Fica constante | Lei | Exemplo |
+|---|---|---|---|
+| **Isotérmica** (Boyle) | $T$ | $p_1 V_1 = p_2 V_2$ | apertar a seringa tampada |
+| **Isobárica** (Charles) | $p$ | $V_1/T_1 = V_2/T_2$ | balão murcho no congelador |
+| **Isocórica** | $V$ | $p_1/T_1 = p_2/T_2$ | pneu esquentando ao rodar |
+
+- Isotérmica: $V$ dobra → $p$ cai à metade. O gráfico $p \times V$ é uma **curva (hipérbole)**, não uma reta.
+- Isobárica e isocórica: $V$ ou $p$ proporcional a $T$ **em kelvin**.
+
+**Exemplo.** 10 L, 100 kPa, 300 K → 200 kPa e 450 K: $V_2 = 10 \cdot \dfrac{100}{200} \cdot \dfrac{450}{300} = 7{,}5$ L.
+"""),
+  ("Quadro 3 · Pressão absoluta e energia interna (período 3)", r"""
+## Cuidados e interpretação
+
+**Pressão absoluta × manométrica:** o calibrador de pneu mede quanto a pressão está **acima** da atmosférica.
+
+$$p_{abs} = p_{man} + p_{atm}$$
+
+- As leis dos gases usam a pressão **absoluta**.
+
+**Temperatura e movimento:** num gás ideal monoatômico, a energia interna é a energia de agitação das partículas:
+
+$$U = \frac{3}{2}\,n\,R\,T$$
+
+- Temperatura maior → partículas mais rápidas → mais colisões e mais fortes → mais pressão (se o volume não mudar).
+
+**Por que kelvin?** Em 0 K o modelo prevê agitação mínima. Dobrar a temperatura em kelvin dobra a energia média; em Celsius isso não vale (de 10 °C para 20 °C **não** é dobrar).
+
+**Atenção:** converta °C para K **antes** de usar as fórmulas · use pressão absoluta · L e m³: $1\ \text{m}^3 = 1\,000$ L.
+""")],
+ DUVIDAS=[
+  ("Por que tem que usar kelvin e não Celsius?", "As leis dos gases dizem que V ou p são proporcionais a T a partir do zero absoluto. Em Celsius o zero é arbitrário: 0 °C não é \"sem agitação\"."),
+  ("O que cria a pressão do gás?", "As colisões das partículas com as paredes. Mais partículas, mais rápidas ou num espaço menor: mais colisões por segundo, mais pressão."),
+  ("Por que o pneu fica mais cheio depois de rodar?", "O atrito esquenta o pneu e o ar dentro; com volume quase constante, a pressão aumenta. Por isso se calibra com o pneu frio."),
+  ("Se eu tirar o ar de uma garrafa, ela amassa. Quem amassa?", "A pressão atmosférica de fora, que não é mais equilibrada pela de dentro."),
+  ("O gás real se comporta como o ideal?", "Em pressão baixa e temperatura não muito baixa, sim, bem aproximadamente. Perto de virar líquido, o modelo falha."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um pneu é calibrado a 200 kPa (manômetro) a 27 °C. Depois de rodar, o ar chega a 57 °C, volume constante. Qual a nova leitura do manômetro? ($p_{atm} = 101$ kPa)",
+   "Absoluta inicial: 301 kPa; $T$: 300 K → 330 K. $p_2 = 301 \\cdot 330/300 \\approx 331$ kPa absoluta. Manômetro: $331 - 101 = 230$ kPa."),
+  ("Quantos mols de ar há numa sala de 6 m × 8 m × 3 m a 100 kPa e 300 K?",
+   "$V = 144$ m³; $n = pV/RT = 1{,}0 \\times 10^5 \\cdot 144/(8{,}31 \\cdot 300) \\approx 5{,}8 \\times 10^3$ mol."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="A seringa de Boyle",
+  tempo="1 período em grupos de 4",
+  pergunta="Ao apertar o ar preso numa seringa, como o volume depende da pressão?",
+  hipoteses="- \"Dobrando a força, o volume cai pela metade.\"\n- \"O volume cai em linha reta.\"\n- \"O ar não pode ser comprimido.\"",
+  materiais="Seringa de 20 mL ou 60 mL sem agulha, tampa (ou cola quente na ponta), livros iguais ou pacotes de 1 kg de arroz, régua para medir o diâmetro do êmbolo, uma tábua para apoiar os pesos sobre o êmbolo.",
+  seguranca="Sem agulha. Equilibre bem os livros para não caírem.",
+  procedimento="1. Puxe o êmbolo até 20 mL e tampe a ponta.\n2. Meça o diâmetro do êmbolo e calcule a área A.\n3. Coloque a seringa em pé, apoie a tábua sobre o êmbolo e ponha 0, 1, 2, 3 e 4 kg. Anote o volume em cada caso.\n4. Calcule $p = p_{atm} + mg/A$ (use $p_{atm} \\approx 101$ kPa).",
+  tabela=(["Massa (kg)", "F = mg (N)", "p (kPa)", "V (mL)", "p · V (kPa·mL)"], 5),
+  analise="1. Faça o gráfico p × V. É uma reta?\n2. O produto p·V ficou aproximadamente constante?\n3. Por que é preciso somar a pressão atmosférica?\n4. Que fatores atrapalham (atrito do êmbolo, vazamento, temperatura)?",
+  esperado="O volume diminui menos que proporcionalmente à massa colocada, porque a pressão já começa em cerca de 101 kPa. Somando $p_{atm}$, o produto p·V fica aproximadamente constante (variação de 5 a 10%, por atrito e vazamento): é a lei de Boyle.",
+  retomada="- **Isotérmica:** $pV$ constante.\n- **Pressão absoluta** = manométrica + atmosférica.\n- Erros: atrito e vazamento.",
+  sem_laboratorio="Use a simulação de gases da aula: com T fixa, registre p para 5 volumes e calcule pV; depois fixe V e varie T em kelvin.",
+ ),
+ PLANO_B="Desenhe o pistão com as partículas e a isoterma (Quadro 1). Faça a demonstração da garrafa PET amassando ao esfriar (ponha um pouco de água quente, tampe e deixe esfriar).",
+ SAIDA="\"Por que nas leis dos gases a temperatura precisa estar em kelvin?\" (A proporção vale a partir do zero absoluto.)",
+)
+
+D_CICLO = d('0 0 330 100', eixos(30, 10, 130, 70, 'V', 'p') + p('M50 25H140V70H50z', 2.5) + s(95, 25, 110, 25) + s(140, 50, 140, 62) + t(95, 50, 'área = W', 'middle', 10)
+    + p('M200 10h100v20H200z', 1.5) + t(250, 24, 'quente Tq', 'middle', 10) + c(250, 55, 12) + p('M200 80h100v20H200z', 1.5) + t(250, 94, 'fria Tf', 'middle', 10)
+    + s(250, 30, 250, 43) + s(250, 67, 250, 80) + s(262, 55, 310, 55) + t(316, 59, 'W', 'start', 10), 330)
+
+GUIAS['termodinamica'] = dict(
+ OBJETIVO="Aplicar a 1ª lei ($\\Delta U = Q - W$) a transformações e ciclos, calcular rendimento de máquinas térmicas e o limite de Carnot, e interpretar a 2ª lei e a entropia.",
+ PRE_REQUISITOS="Estudo dos gases; calor sensível.",
+ QUADROS=[
+  ("Quadro 1 · Trabalho de um gás (período 1)", r"""
+## Trabalho na expansão
+
+Um gás que **se expande** empurra o êmbolo e **realiza trabalho**. A pressão constante:
+
+$$W = p\,\Delta V$$
+
+- $W$: trabalho realizado **pelo gás** (J); $p$: pressão (Pa); $\Delta V$: variação de volume (m³)
+- **Expansão** ($\Delta V > 0$): $W > 0$ (o gás gasta energia). **Compressão**: $W < 0$ (o gás recebe energia).
+- Em geral, $W$ é a **área sob a curva** no gráfico $p \times V$.
+- $1\ \text{Pa}\cdot\text{m}^3 = 1$ J; com kPa e L também dá J.
+
+**Exemplo.** A 200 kPa, o gás vai de 2,0 L para 5,0 L: $W = 200 \cdot 3{,}0 = 600$ J.
+"""),
+  ("Quadro 2 · Primeira lei (período 2)", r"""
+## Conservação da energia
+
+$$\Delta U = Q - W$$
+
+- $Q$: calor **recebido** pelo sistema (+) ou cedido (−); $W$: trabalho **realizado pelo** sistema; $\Delta U$: variação da energia interna.
+- Gás ideal monoatômico: $\Delta U = \frac{3}{2}\,n\,R\,\Delta T$ (só depende da temperatura).
+
+| Processo | Condição | Consequência |
+|---|---|---|
+| Isocórico | $W = 0$ | $\Delta U = Q$ |
+| Isotérmico | $\Delta U = 0$ | $Q = W$ |
+| Adiabático | $Q = 0$ | $\Delta U = -W$ (comprimir esquenta) |
+| Ciclo | volta ao início: $\Delta U = 0$ | $W_{líq} = Q_{líq}$ |
+
+**Exemplo.** Recebe 600 J de calor e realiza 200 J de trabalho: $\Delta U = 600 - 200 = +400$ J (esquenta).
+"""),
+  ("Quadro 3 · Máquinas térmicas (período 3)", r"""
+## Motores e geladeiras
+""" + D_CICLO + r"""
+**Máquina térmica:** recebe $Q_q$ da fonte quente, realiza trabalho $W$ e rejeita $Q_f$ para a fonte fria. $W = Q_q - Q_f$.
+
+$$\eta = \frac{W}{Q_q} = 1 - \frac{Q_f}{Q_q} \qquad \eta_{Carnot} = 1 - \frac{T_f}{T_q}\ (\text{kelvin})$$
+
+- **Nenhuma** máquina real supera o rendimento de Carnot, e nenhuma chega a 100%.
+
+**Refrigerador:** usa trabalho para tirar calor do lado frio e jogar no quente: $Q_q = Q_f + W$.
+
+$$COP = \frac{Q_f}{W}$$
+
+- O COP pode ser maior que 1: a geladeira **transfere** calor, não o cria.
+
+**Exemplo.** Recebe 1 000 J, rejeita 700 J: $W = 300$ J; $\eta = 30\%$.
+"""),
+  ("Quadro 4 · Segunda lei e entropia (período 4)", r"""
+## Por que nem tudo é possível
+
+**2ª lei da termodinâmica:**
+
+- O calor passa **espontaneamente** do quente para o frio, nunca o contrário (geladeira precisa de trabalho).
+- Nenhuma máquina transforma **todo** o calor em trabalho: sempre há rejeição para a fonte fria.
+
+**Entropia** ($S$): mede o número de maneiras de arrumar as partículas (a "dispersão" da energia). Numa troca reversível a temperatura constante:
+
+$$\Delta S = \frac{Q}{T} \quad (\text{J/K}, T \text{ em kelvin})$$
+
+- Num sistema **isolado**, a entropia total **nunca diminui**: $\Delta S_{total} \ge 0$.
+- Por isso o perfume se espalha e não volta ao frasco, o café esfria e não reaquece sozinho.
+
+**Exemplo.** 600 J passam de 600 K para 300 K: $\Delta S = -\dfrac{600}{600} + \dfrac{600}{300} = +1$ J/K (aumenta).
+
+**Atenção:** energia sempre se conserva (1ª lei); o que a 2ª lei limita é **como** ela pode se transformar.
+""")],
+ DUVIDAS=[
+  ("Se a energia se conserva, por que existe \"crise de energia\"?", "A energia não some, mas se degrada: vira calor espalhado, difícil de aproveitar. O que é escasso é energia útil (com baixa entropia)."),
+  ("Por que o motor do carro não tem rendimento de 100%?", "A 2ª lei exige rejeitar calor para a fonte fria (escapamento, radiador). Além disso, há atritos e perdas."),
+  ("Abrir a geladeira esfria a cozinha?", "Não, esquenta um pouco: a geladeira joga atrás dela todo o calor que retira mais o trabalho do motor."),
+  ("Comprimir um gás rapidamente esquenta por quê?", "Num processo rápido (adiabático) não há tempo de trocar calor; o trabalho feito sobre o gás vira energia interna: a bomba de bicicleta esquenta."),
+  ("A entropia sempre aumenta, então nada pode ficar organizado?", "Pode, localmente, com gasto de energia (uma geladeira, um ser vivo). Mas a entropia total, contando o ambiente, aumenta."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um gás a 200 kPa expande de 2,0 L para 5,0 L recebendo 1 000 J de calor. Calcule W e ΔU.",
+   "$W = 200 \\cdot 3{,}0 = 600$ J; $\\Delta U = Q - W = 1\\,000 - 600 = 400$ J."),
+  ("Qual o rendimento máximo de uma máquina entre 327 °C e 27 °C?",
+   "Em kelvin: 600 K e 300 K. $\\eta_C = 1 - 300/600 = 0{,}50 = 50\\%$. Uma máquina real terá menos."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Trabalho vira calor (Joule com areia)",
+  tempo="1 período em grupos de 4 (todos sacodem, revezando)",
+  pergunta="Sacudir areia num pote aumenta a temperatura dela? O aumento depende do número de sacudidas?",
+  hipoteses="- \"Sacudir não muda a temperatura.\"\n- \"O calor das mãos é que esquenta.\"\n- \"Mais sacudidas, mais aquecimento, na mesma proporção.\"",
+  materiais="Garrafa PET de 600 mL ou pote plástico com tampa, 300 g de areia seca, termômetro culinário (de preferência digital com 0,1 °C), luvas ou pano (para isolar das mãos), cronômetro.",
+  seguranca="Atividade segura. Tampa bem fechada para a areia não espalhar.",
+  procedimento="1. Deixe a areia no pote em equilíbrio com o ambiente e meça a temperatura.\n2. Segurando o pote com o pano (para não aquecer com a mão), sacuda vigorosamente 100 vezes (ida e volta de cerca de 30 cm).\n3. Abra, meça a temperatura rápido e feche.\n4. Repita até 400 sacudidas. Faça também um controle: segure o pote o mesmo tempo sem sacudir.",
+  tabela=(["Nº de sacudidas", "T (°C)", "ΔT acumulado (°C)"], 5),
+  analise="1. A temperatura subiu? Quanto por 100 sacudidas?\n2. O controle (sem sacudir) mudou a temperatura? O que isso descarta?\n3. Estime a energia: cada queda de 30 cm dá $mgh$ por sacudida. Compare com $Q = mc\\Delta T$ ($c_{areia} \\approx 800$ J/(kg·K)).\n4. Por que é fácil transformar trabalho em calor e difícil fazer o contrário?",
+  esperado="A areia esquenta pouco, algumas décimas de grau a cerca de 1 °C depois de algumas centenas de sacudidas, de forma aproximadamente proporcional. O controle quase não muda, descartando o calor das mãos. A estimativa com $mgh$ dá a mesma ordem de grandeza, com perdas para o pote e o ar. Trabalho vira calor com facilidade; o contrário exige máquina e rejeição de calor (2ª lei).",
+  retomada="- **1ª lei:** trabalho e calor são formas de transferir energia.\n- **Equivalência** trabalho–calor (experiência de Joule).\n- **2ª lei:** a conversão inversa é limitada.",
+  sem_laboratorio="Use a simulação de ciclo da aula: monte um ciclo retangular no gráfico p × V, calcule o trabalho pela área e o rendimento; compare com Carnot para as mesmas temperaturas.",
+ ),
+ PLANO_B="Desenhe o ciclo p × V e o esquema da máquina térmica (Quadro 3). Use a bomba de bicicleta esquentando como exemplo de compressão adiabática.",
+ SAIDA="\"Por que nenhum motor tem rendimento de 100%?\" (A 2ª lei obriga a rejeitar calor para uma fonte fria.)",
+)

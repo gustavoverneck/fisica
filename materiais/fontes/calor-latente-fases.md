@@ -1,23 +1,48 @@
-# Conteúdo de quadro · Mudanças e patamares · bloco 1 de 2
-## Transições
-Sólido ↔ líquido: fusão/solidificação. Líquido ↔ gás: vaporização/condensação. Sólido ↔ gás: sublimação/deposição.
-Substância pura em equilíbrio, pressão constante: pode mudar de fase com T constante.
-## Calor latente
-$|Q|=mL$; L em J/kg; m em kg; Q em J. Aquecer/fundir/vaporizar recebe energia; solidificar/condensar cede energia nas condições usuais.
-## Exemplo
-0,20 kg de gelo já a 0 °C, a 1 atm: Q = 0,20 × 334 kJ/kg = 66,8 kJ para fusão completa.
-Patamar em T × Q não significa Q = 0. A extensão horizontal é proporcional a mL.
+# Conteúdo de quadro · Quadro 1 · Mudanças de fase (período 1)
 
-# Conteúdo de quadro · Curvas e processos combinados · bloco 2 de 2
-## Separe etapas
-Uma fase: $Q=mc\Delta T$. Transição: $|Q|=mL$. Some energias de cada etapa com os sinais adequados.
-Exemplo, 0,20 kg de gelo a −10 °C até água a 20 °C:
-Q1 = 4,2 kJ; Q2 = 66,8 kJ; Q3 = 16,8 kJ; total = 87,8 kJ.
-## Curva e tempo
-T × Q: trechos inclinados e patamares. Se P absorvida é constante e sem perdas, $Q=P\Delta t$ permite relacionar Q e tempo.
-## Cuidados
-A pressão altera a ebulição. Evaporação pode ocorrer na superfície abaixo da ebulição.
-Misturas com gelo: confira se a energia disponível funde todo o gelo antes de supor Tf > 0 °C.
+## Mudanças de fase
+
+- Sólido → líquido: **fusão**; líquido → sólido: **solidificação**.
+- Líquido → gás: **vaporização** (evaporação ou ebulição); gás → líquido: **condensação**.
+- Sólido → gás: **sublimação** (gelo seco, naftalina); gás → sólido: deposição.
+
+**Durante a mudança de fase** de uma substância pura, a pressão fixa, a **temperatura fica constante**, mesmo recebendo calor. A energia vai para **separar as partículas**, não para agitar mais.
+
+**Calor latente:**
+
+$$|Q| = m\,L$$
+
+- $L$: calor latente (J/kg), energia para mudar a fase de 1 kg. Água: fusão $L_f \approx 334$ kJ/kg; vaporização $L_v \approx 2\,256$ kJ/kg.
+- Fusão e vaporização **recebem** energia; solidificação e condensação **cedem** a mesma quantidade.
+
+**Exemplo.** Derreter 0,20 kg de gelo a 0 °C: $Q = 0{,}20 \cdot 334 = 66{,}8$ kJ.
+
+
+# Conteúdo de quadro · Quadro 2 · Curva de aquecimento (período 2)
+
+## Várias etapas
+
+
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 80L310 80" stroke="#111" stroke-width="2"/><path d="M310 80L303.6 82.7L303.6 77.3z" fill="#111"/><path d="M30 80L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="310" y="94" text-anchor="end" font-size="12" font-weight="normal">Q</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">T (°C)</text><path d="M30 75L70 55H150L180 30H260L290 12" stroke="#111" stroke-width="2.5" fill="none"/><text x="110" y="50" text-anchor="middle" font-size="10" font-weight="normal">fusão (0 °C)</text><text x="220" y="25" text-anchor="middle" font-size="10" font-weight="normal">ebulição (100 °C)</text><text x="45" y="90" text-anchor="middle" font-size="9" font-weight="normal">gelo</text><text x="165" y="90" text-anchor="middle" font-size="9" font-weight="normal">água</text><text x="290" y="90" text-anchor="middle" font-size="9" font-weight="normal">vapor</text></svg>
+
+
+- Trechos **inclinados**: uma fase só, $Q = m\,c\,\Delta T$.
+- **Patamares**: mudança de fase, $Q = m\,L$. O comprimento do patamar é proporcional a $mL$.
+- Com potência constante, $Q = P\,\Delta t$: o gráfico $T \times t$ tem a mesma forma.
+
+**Exemplo.** 0,20 kg de gelo a −10 °C até água a 20 °C ($c_{gelo} = 2\,100$; $c_{água} = 4\,200$ J/(kg·K)):
+
+1. Aquecer o gelo: $Q_1 = 0{,}20 \cdot 2\,100 \cdot 10 = 4\,200$ J
+2. Derreter: $Q_2 = 0{,}20 \cdot 334\,000 = 66\,800$ J
+3. Aquecer a água: $Q_3 = 0{,}20 \cdot 4\,200 \cdot 20 = 16\,800$ J
+4. Total: $87\,800$ J ≈ 88 kJ (a fusão é a maior parte!)
+
+**Pressão importa:** em Vitória a água ferve perto de 100 °C; em lugares altos, abaixo disso. Na panela de pressão, acima (cozinha mais rápido).
+
+**Evaporação** acontece em qualquer temperatura, na superfície, e **esfria** quem fica (suor, moringa de barro).
+
+**Atenção:** no patamar há calor entrando, só não há aumento de temperatura · em misturas com gelo, confira se há energia para derreter todo o gelo.
+
 
 ---
 ```

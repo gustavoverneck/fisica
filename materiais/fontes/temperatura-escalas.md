@@ -1,25 +1,44 @@
-# Conteúdo de quadro · Estado térmico · bloco 1 de 2
-## Temperatura e equilíbrio
-Temperatura caracteriza o estado térmico. Em contato, a transferência espontânea por diferença de temperatura vai de maior para menor T.
-Lei zero: A em equilíbrio com B e B com C implica A em equilíbrio com C.
-Equilíbrio significa mesma temperatura, não mesma energia interna. O tato depende da transferência de energia.
-## Medir
-Termômetros relacionam uma propriedade mensurável à temperatura. Espere equilíbrio; respeite faixa e calibração.
-No gás ideal, temperatura absoluta se relaciona à energia cinética média molecular. Não é a velocidade de uma única partícula.
-## Verificação
-Metal e madeira podem ter mesma T e sensações diferentes. Banheira e colher não têm necessariamente a mesma U se tiverem mesma T.
+# Conteúdo de quadro · Quadro 1 · Temperatura e equilíbrio (período 1)
 
-# Conteúdo de quadro · Escalas e conversões · bloco 2 de 2
-## Temperaturas absolutas
-$T=t_C+273{,}15$ (T em K; tC em °C).
-$t_F=1{,}8t_C+32$ (tF em °F).
-Água pura a 1 atm: fusão em 0 °C = 32 °F = 273,15 K; ebulição em 100 °C = 212 °F = 373,15 K.
-## Variações
-$\Delta T(\text{K})=\Delta t_C(^\circ\text{C})$; $\Delta t_F=1{,}8\Delta t_C$.
-Não some 273,15 a um intervalo. Não use razões entre valores Celsius como razões termodinâmicas.
-## Exemplo
-25 °C = 298,15 K = 77 °F. De 25 °C a 40 °C: ΔT = 15 K.
-Escala linear nova: determine inclinação e origem usando dois pontos.
+## Temperatura, calor e equilíbrio
+
+**Temperatura** ($T$): grandeza que indica o estado térmico de um corpo ("quente" ou "frio"). Num gás, está ligada à **energia cinética média** das partículas (agitação).
+
+**Calor** ($Q$): energia **em trânsito** de um corpo para outro **por causa da diferença de temperatura**, sempre do mais quente para o mais frio (espontaneamente). Calor não é algo que o corpo "tem".
+
+**Energia interna** ($U$): toda a energia das partículas do corpo. Depende da temperatura **e** da quantidade de matéria.
+
+- Uma banheira morna tem mais energia interna que uma xícara de café quente, mesmo com temperatura menor.
+
+**Equilíbrio térmico:** corpos em contato trocam calor até ficarem com a **mesma temperatura**.
+
+**Lei zero da termodinâmica:** se A está em equilíbrio com B, e B com C, então A está em equilíbrio com C. (É o que permite usar termômetros.)
+
+**Tato engana:** metal e madeira na mesma temperatura parecem diferentes porque o metal tira calor da mão mais rápido.
+
+
+# Conteúdo de quadro · Quadro 2 · Escalas termométricas (período 2)
+
+## Escalas e conversões
+
+
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M60 10v70" stroke="#111" stroke-width="1.5" fill="none"/><path d="M52 10h16v70a8 8 0 1 1 -16 0z" stroke="#111" stroke-width="1.5" fill="none"/><path d="M170 10v70" stroke="#111" stroke-width="1.5" fill="none"/><path d="M162 10h16v70a8 8 0 1 1 -16 0z" stroke="#111" stroke-width="1.5" fill="none"/><path d="M280 10v70" stroke="#111" stroke-width="1.5" fill="none"/><path d="M272 10h16v70a8 8 0 1 1 -16 0z" stroke="#111" stroke-width="1.5" fill="none"/><path d="M40 25L290 25" stroke="#111" stroke-width="1" stroke-dasharray="4 3"/><path d="M40 75L290 75" stroke="#111" stroke-width="1" stroke-dasharray="4 3"/><text x="60" y="104" text-anchor="middle" font-size="10" font-weight="normal">Celsius</text><text x="170" y="104" text-anchor="middle" font-size="10" font-weight="normal">Fahrenheit</text><text x="280" y="104" text-anchor="middle" font-size="10" font-weight="normal">Kelvin</text><text x="80" y="28" text-anchor="start" font-size="10" font-weight="normal">100</text><text x="80" y="78" text-anchor="start" font-size="10" font-weight="normal">0</text><text x="190" y="28" text-anchor="start" font-size="10" font-weight="normal">212</text><text x="190" y="78" text-anchor="start" font-size="10" font-weight="normal">32</text><text x="300" y="28" text-anchor="start" font-size="10" font-weight="normal">373</text><text x="300" y="78" text-anchor="start" font-size="10" font-weight="normal">273</text></svg>
+
+
+$$\frac{t_C}{5} = \frac{t_F - 32}{9} \qquad T = t_C + 273{,}15$$
+
+- $t_C$ em °C; $t_F$ em °F; $T$ em kelvin (K, sem "grau").
+- Água pura ao nível do mar: funde a 0 °C = 32 °F = 273,15 K; ferve a 100 °C = 212 °F = 373,15 K.
+- **Zero absoluto:** 0 K = −273,15 °C, menor temperatura possível (agitação mínima).
+
+**Variações de temperatura:**
+
+$$\Delta T\ (\text{K}) = \Delta t_C\ (°\text{C}) \qquad \Delta t_F = 1{,}8\,\Delta t_C$$
+
+**Exemplo.** 25 °C → $t_F = 1{,}8 \cdot 25 + 32 = 77$ °F; $T = 298{,}15$ K. De 25 °C a 40 °C: $\Delta T = 15$ K.
+
+**Atenção:** **não** some 273 a uma **variação** · 20 °C não é "o dobro do calor" de 10 °C (só em kelvin as razões têm sentido físico).
+
 
 ---
 ```

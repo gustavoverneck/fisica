@@ -177,6 +177,20 @@ DICA = {'Capa': 'Apresente o tema e diga para que serve; avise que haverá uma a
         'Síntese': 'Peça que a turma diga cada cartão com as próprias palavras antes de mostrar.',
         'Pausa': 'Bom ponto para encerrar o período. Na volta, retome com a pergunta do slide.'}
 
+def _dica_livre(tipo):
+    t = tipo.lower()
+    for chave, dica in (('observ', DICA['Simulação']), ('simula', DICA['Simulação']), ('laborat', DICA['Simulação']),
+                        ('explor', DICA['Conceito']), ('formaliz', 'Escreva a relação no quadro junto com o significado e a unidade de cada símbolo; peça um exemplo numérico rápido.'),
+                        ('desafio', 'Dê 3 a 5 min em duplas; circule ouvindo as estratégias antes de corrigir.'),
+                        ('retom', 'Retome com uma pergunta rápida para a turma; anote no canto do quadro o que ainda gera dúvida.'),
+                        ('exemplo', DICA['Exemplo']), ('pergunta', DICA['Pergunta']), ('jogo', DICA['Pergunta']),
+                        ('atividade', 'Forme os grupos, distribua papéis (leitor, escriba, porta-voz) e combine o tempo.'),
+                        ('linha do tempo', 'Peça que a turma localize cada evento no tempo e no lugar; pergunte o que mudou de um para o outro.'),
+                        ('compar', 'Peça à turma para apontar uma semelhança e uma diferença antes de mostrar a tabela.'),
+                        ('síntese', DICA['Síntese']), ('aposta', DICA['Retomada'])):
+        if chave in t: return dica
+    return DICA['Conceito']
+
 def _slides(F):
     h = _aula(F)
     return [x.split('</section>')[0] for x in re.split(r'(?=<section\b)', h) if x.startswith('<section')]
@@ -199,7 +213,7 @@ def html_guia(F):
     for i, x in enumerate(sl):
         lab = (re.search(r'aria-label="([^"]*)"', x) or [None, ''])[1]
         t2 = re.search(r'<h[12][^>]*>(.*?)</h[12]>', x, re.S); tit = _txt(t2.group(1)) if t2 else lab
-        tipo = _tipo(x, i); nota = notas.get(lab) or DICA.get(tipo, '')
+        tipo = _tipo(x, i); nota = notas.get(lab) or DICA.get(tipo, '') or _dica_livre(tipo)
         cls = ' class="pausa"' if tipo == 'Pausa' else ''
         linhas.append(f'<tr{cls}><td class="n">{i+1}</td><td><b>{tipo}</b><br>{tit}</td><td class="min">{_minutos(x, i) if tipo != "Pausa" else "—"}</td><td>{md2html(nota)[3:-4] if nota else ""}</td></tr>')
     b.append('<h2>Roteiro slide a slide</h2><table class="rot"><tr><th>#</th><th>Slide</th><th>min</th><th>Como conduzir</th></tr>' + ''.join(linhas) + '</table>')
