@@ -17,7 +17,7 @@ E em materiais/fontes/<SLUG>.md: tudo em Markdown editável (versão do professo
 
 O arquivo-fonte define: SLUG, SERIE, TEMA, CODIGOS, Q (questões), QUADRO,
 ou QUADROS (lista de pares título/texto), e opcionalmente os campos do guia (OBJETIVO,
-PRE_REQUISITOS, NOTAS, DUVIDAS, EXEMPLOS_EXTRA, DEMONSTRACAO, PLANO_B, SAIDA), FICHA, FICHA_TITULO, FICHA_GABARITO (vai para o gabarito) e RODAPE.
+PRE_REQUISITOS, NOTAS, DUVIDAS, EXEMPLOS_EXTRA, EXPERIMENTO (dicionário), DEMONSTRACAO, PLANO_B, SAIDA), FICHA, FICHA_TITULO, FICHA_GABARITO (vai para o gabarito) e RODAPE.
 Cada questão de Q é (enunciado, alternativas ou None, letra certa ou None, resolução).
 Requer: pip install playwright markdown && python3 -m playwright install chromium
 """
@@ -73,6 +73,7 @@ table.rot{width:100%;border-collapse:collapse;font-size:9.5pt} .rot th,.rot td{b
 .duv{break-inside:avoid;border-left:5px solid #2d5bff;padding:2px 0 2px 10px;margin:0 0 8px} .duv p{margin:2px 0}
 .ex{border:1.5px solid #111;border-radius:8px;padding:4px 10px;margin:0 0 8px} .ex p{margin:3px 0}
 .ex svg{display:block;max-height:95px;width:auto;margin:4px 0}
+.dados td{height:22px}
 .caixa{border:2px dashed #111;border-radius:8px;padding:4px 12px;margin:0 0 8px;break-inside:avoid} .caixa p{margin:3px 0}
 
 '''
@@ -232,6 +233,20 @@ def html_guia(F):
                          + (f'<p>{_txt(expl.group(1))}</p></div>' if expl else f'<p>Resposta: <b>{certa[0] if certa else "ver slide"}</b></p></div>'))
     if pergs:
         b.append('<h2>Perguntas de checagem (com resposta)</h2>' + ''.join(pergs))
+    E = getattr(F, 'EXPERIMENTO', None)
+    if E:
+        b.append(f'<h2 class="quebra">Atividade experimental investigativa · {E["titulo"]}</h2>'
+                 f'<p class="cod">Competência Específica 3 de Ciências da Natureza (BNCC): investigar, analisar dados e comunicar conclusões. Tempo: {E.get("tempo", "")}</p>')
+        sec = [('Pergunta investigativa', E.get('pergunta')), ('Hipóteses que costumam aparecer', E.get('hipoteses')),
+               ('Materiais', E.get('materiais')), ('Segurança', E.get('seguranca')), ('Procedimento', E.get('procedimento'))]
+        b += [f'<div class="caixa"><p><b>{t}</b></p>{md2html(v)}</div>' for t, v in sec if v]
+        if E.get('tabela'):
+            cols, n = E['tabela']
+            b.append('<table class="rot dados"><tr>' + ''.join(f'<th>{c}</th>' for c in cols) + '</tr>'
+                     + ''.join('<tr>' + ''.join('<td>&nbsp;</td>' for _ in cols) + '</tr>' for _ in range(n)) + '</table>')
+        sec = [('Análise dos dados', E.get('analise')), ('O que se espera encontrar', E.get('esperado')),
+               ('Retomada dos conceitos', E.get('retomada')), ('Sem laboratório', E.get('sem_laboratorio'))]
+        b += [f'<div class="caixa"><p><b>{t}</b></p>{md2html(v)}</div>' for t, v in sec if v]
     for campo, titulo in (('DEMONSTRACAO', 'Demonstração com material simples'), ('PLANO_B', 'Sem projetor (plano B)'), ('SAIDA', 'Pergunta de saída')):
         if getattr(F, campo, None):
             b.append(f'<h2>{titulo}</h2><div class="caixa">{md2html(getattr(F, campo))}</div>')

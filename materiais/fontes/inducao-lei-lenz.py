@@ -88,11 +88,20 @@ EXEMPLOS_EXTRA = [
   "$\\Delta\\Phi = 0{,}30 \\cdot 20 \\times 10^{-4} = 6{,}0 \\times 10^{-4}$ Wb; $|\\varepsilon| = 100 \\cdot 6{,}0 \\times 10^{-4}/0{,}050 = 1{,}2$ V; $i = 1{,}2/4{,}0 = 0{,}30$ A."),
 ]
 
-DEMONSTRACAO = """**Ímã no cano (5 min).** Material: um ímã de neodímio pequeno, um cano de alumínio ou cobre (cerca de 1 m) e um cano de PVC do mesmo tamanho. Solte o ímã nos dois e peça a um aluno para cronometrar. No PVC cai em menos de meio segundo; no metal, bem mais devagar.
-
-**Bobina e multímetro.** Enrole 100 a 200 voltas de fio de cobre esmaltado num tubo de papelão, raspe as pontas e ligue a um multímetro na escala de milivolts. Empurre e puxe o ímã: o valor muda de sinal; parado, volta a zero.
-
-**Segurança:** ímãs de neodímio prendem os dedos com força e estragam cartões e celulares; mantenha-os longe e guarde separados."""
+EXPERIMENTO = dict(
+ titulo="O ímã que cai devagar",
+ tempo="1 período (50 min) em grupos de 4; ou 25 min como demonstração com a turma medindo",
+ pergunta="Um ímã leva o mesmo tempo para atravessar canos iguais de materiais diferentes? Do que depende esse tempo?",
+ hipoteses="- \"Cai igual em todos: o ímã não gruda no alumínio.\"\n- \"Cai mais devagar no metal porque o ímã é atraído.\"\n- \"Depende do peso do ímã.\"\n\nAnote as hipóteses no quadro antes de medir; elas voltam na análise.",
+ materiais="Ímã de neodímio pequeno (cilíndrico); cano de alumínio ou cobre de cerca de 1 m; cano de PVC do mesmo tamanho; cronômetro do celular; régua ou trena. Opcional: um segundo cano de metal com um corte no comprimento, ou um parafuso de ferro do tamanho do ímã.",
+ seguranca="Ímãs de neodímio prendem a pele com força entre si; manuseie um de cada vez. Mantenha longe de celulares, cartões e marca-passos.",
+ procedimento="1. Meça o comprimento do cano.\n2. Segure o cano na vertical sobre uma mochila (para amortecer).\n3. Um aluno solta o ímã na boca do cano; outro cronometra do momento em que solta até ele sair embaixo.\n4. Repita 5 vezes em cada cano e anote.\n5. Se houver, repita com o parafuso de ferro (que não é ímã) no cano de metal.",
+ tabela=(["Cano / objeto", "t₁ (s)", "t₂ (s)", "t₃ (s)", "t₄ (s)", "t₅ (s)", "Média (s)"], 4),
+ analise="1. Calcule a média de cada cano. Por que repetir 5 vezes em vez de medir uma só?\n2. Compare as médias: a diferença é maior que a variação entre as tentativas?\n3. Qual hipótese da turma os dados derrubam? Qual sobrevive?\n4. O parafuso de ferro (sem ímã) também cai devagar no metal? O que isso indica?\n5. Para onde vai a energia que o ímã \"deixa de ganhar\" ao cair devagar?",
+ esperado="No PVC, o ímã cai quase livre (fração de segundo). No alumínio ou cobre, cai várias vezes mais devagar, em movimento quase uniforme. O parafuso de ferro cai normal nos dois: o efeito exige **ímã + condutor**, não atração. Num cano cortado no comprimento o efeito diminui, porque as correntes em volta do cano são interrompidas.",
+ retomada="- **Faraday:** o ímã em queda muda o fluxo em cada anel do cano, induzindo correntes.\n- **Lenz:** o campo dessas correntes se opõe ao movimento: repele por baixo e atrai por cima.\n- **Energia:** a energia potencial vira calor no cano (efeito Joule), não energia cinética.\n- **Aplicação:** freios magnéticos de trens e montanhas-russas.",
+ sem_laboratorio="Use a simulação da aula (slide 5) como experimento: com a mesma rapidez de vai e vem, registre a deflexão máxima do ponteiro para 50, 100, 200 e 400 voltas, monte a tabela voltas × deflexão e discuta a proporcionalidade com $\\varepsilon = N\\,\\Delta\\Phi/\\Delta t$.",
+)
 
 PLANO_B = """Desenhe no quadro três quadros lado a lado (ímã aproximando, parado, afastando), com a bobina e o ponteiro do galvanômetro em cada um. Peça à turma para prever o ponteiro antes de você desenhar. Use a demonstração do cano se houver material."""
 
