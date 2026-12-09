@@ -85,4 +85,4 @@ Só publique com "RESULTADO: tudo certo". O teste reprova erro do KaTeX, rolagem
 
 ## Rumo ao livro
 
-O livro segue a ordem do catálogo: cada área é uma parte, cada capítulo um capítulo, cada derivação uma seção numerada; as equações recebem o número da seção, por exemplo (3.4). `superior/livro.html` já é esse rascunho, com sumário, e `--pdf` gera o PDF em A4. Como o texto está em Markdown com LaTeX, ele também pode ser convertido para LaTeX (por exemplo com pandoc) quando chegar a hora de diagramar o livro de verdade.
+O livro segue a ordem do catálogo: cada área é uma parte, cada capítulo um capítulo, cada derivação uma seção numerada; as equações recebem o número da seção, por exemplo (3.4). `superior/livro.html` já é esse rascunho, com sumário, e `--pdf` gera o PDF em A4. **Por decisão do professor, o rascunho ainda não tem link no site:** não acrescente link para ele na página central nem nas derivações até ele pedir. Como o texto está em Markdown com LaTeX, ele também pode ser convertido para LaTeX (por exemplo com pandoc) quando chegar a hora de diagramar o livro de verdade.
