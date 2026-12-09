@@ -571,3 +571,143 @@ VIS['movimento-circular'] = {
     + '<path d="M90 60L134 60" stroke="#111" stroke-width="2"/>' + txt(112, 54, 'R', tam=12, anc='middle')
     + txt(220, 50, 'v = 2πR/T', AZ, 13, anc='middle') + txt(220, 76, 'ω = 2π/T', tam=13, anc='middle')), 'm'),
 }
+
+# ================================================================== desenhos dos exemplos resolvidos (2ª série)
+def ex(rot, corpo):
+    return svg('0 0 300 140', rot, corpo)
+
+def caixa_txt(x, y, w, h, t, cor='#fff', tam=12, tc='#111'):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{cor}" stroke="#111" stroke-width="2.5"/>' + txt(x + w / 2, y + h / 2 + tam * .35, t, tc, tam, anc='middle')
+
+def gelo(x, y, s=22):
+    return f'<rect x="{x}" y="{y}" width="{s}" height="{s*.85:.0f}" rx="4" fill="#e9f7ff" stroke="#111" stroke-width="2"/>'
+
+EXEMPLOS_2 = {
+ ('calor-latente-fases', 'Derreter gelo a 0 °C'): ex('0,20 kg de gelo a 0 °C sobre a chama, derretendo',
+    becker(90, 30, 120, 80, .5) + ''.join(anim(gelo(104 + 34 * k, 50 + (k % 2) * 8), f'an-sobe an-d{k+1}', '--dy:2px') for k in range(3)) + chama(150, 136, .7)
+    + txt(250, 60, '0,20 kg', tam=13, anc='middle') + txt(250, 80, 'a 0 °C', FRIO, 13, anc='middle') + txt(40, 60, 'L_f =', tam=12, anc='middle') + txt(40, 76, '334 kJ/kg', tam=11, anc='middle')),
+ ('calor-latente-fases', 'Do gelo frio à água aquecida'): ex('Três etapas: aquecer o gelo de −10 a 0 °C, derreter, aquecer a água até 20 °C',
+    graf(30, 14, 250, 100, 'Q', 'T') + f'<path d="M30 104L80 80H200L270 34" fill="none" stroke="{QUENTE}" stroke-width="4"/>'
+    + no_caminho('M30 104L80 80H200L270 34', '<circle r="5" fill="#111"/>', 4)
+    + txt(55, 132, 'Q₁', tam=13, anc='middle') + txt(140, 132, 'Q₂ (fusão)', tam=13, anc='middle') + txt(235, 132, 'Q₃', tam=13, anc='middle')
+    + txt(22, 108, '−10', tam=10, anc='end') + txt(22, 84, '0', tam=10, anc='end') + txt(22, 38, '20', tam=10, anc='end')),
+ ('calor-sensivel', 'Aquecer meio quilograma de água'): ex('0,50 kg de água recebendo 84 kJ',
+    becker(100, 20, 100, 90, .75) + chama(150, 136, .7) + termometro(230, 10, 90, .6) + txt(150, 76, '0,50 kg', tam=13, anc='middle') + seta(60, 90, 96, 90, QUENTE, 4) + txt(56, 80, '84 kJ', QUENTE, 13, anc='middle')),
+ ('calor-sensivel', 'Mistura de água num recipiente ideal'): ex('0,20 kg de água a 80 °C misturada com 0,30 kg a 20 °C',
+    becker(20, 40, 70, 70, .6, '#ffb3a8') + txt(55, 30, '0,20 kg · 80 °C', QUENTE, 11, anc='middle') + txt(110, 80, '+', tam=22, anc='middle')
+    + becker(130, 30, 80, 80, .7) + txt(170, 22, '0,30 kg · 20 °C', FRIO, 11, anc='middle') + seta(220, 80, 246, 80, PR, 3)
+    + becker(250, 40, 40, 70, .8, '#d9c8ff') + txt(270, 128, 'T_f = ?', tam=12, anc='middle')),
+ ('dilatacao-termica', 'Quanto uma barra cresce?'): ex('Barra de 2,0 m aquecida em 50 K',
+    f'<rect x="20" y="50" width="240" height="22" fill="#c9b79c" stroke="#111" stroke-width="2.5"/>' + anim(f'<rect x="260" y="50" width="12" height="22" fill="{QUENTE}" stroke="#111" stroke-width="2"/>', 'an-pisca')
+    + '<path d="M20 90H260M20 84v12M260 84v12" stroke="#111" stroke-width="2"/>' + txt(140, 110, 'L₀ = 2,0 m', tam=13, anc='middle') + txt(270, 40, 'ΔL?', QUENTE, 13, anc='middle')
+    + txt(140, 34, 'ΔT = 50 K', QUENTE, 13, anc='middle')),
+ ('dilatacao-termica', 'Área de uma placa'): ex('Placa de 1,0 m² aquecida em 50 K: cresce nas duas direções',
+    anim(f'<rect x="96" y="14" width="108" height="108" fill="#ffb38a" stroke="#111" stroke-width="2.5"/>', 'an-pulsa') + f'<rect x="100" y="18" width="100" height="100" fill="#c9b79c" stroke="#111" stroke-width="2" stroke-dasharray="5 4"/>'
+    + txt(150, 74, '1,0 m²', tam=14, anc='middle') + txt(250, 60, 'ΔT = 50 K', QUENTE, 12, anc='middle') + txt(250, 80, 'β ≈ 2α', tam=12, anc='middle')),
+ ('elementos-ondas', 'Exemplo resolvido: v = λf'): ex('Onda de rádio FM e onda sonora; comprimento de onda λ entre duas cristas',
+    senoide(20, 60, 260, 26, 90, AZ, 3) + '<path d="M42 24V100M132 24V100" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/>'
+    + seta(42, 108, 132, 108, PR, 2.5) + seta(132, 108, 42, 108, PR, 2.5) + txt(87, 128, 'λ', tam=16, anc='middle') + txt(220, 124, 'λ = v / f', tam=14, anc='middle')),
+ ('espectro-eletromagnetico', 'Exemplo resolvido: c = λf'): ex('Forno de micro-ondas de 2,45 GHz e luz verde de 550 nm',
+    '<rect x="20" y="30" width="110" height="74" rx="8" fill="#ddd" stroke="#111" stroke-width="3"/><rect x="30" y="40" width="70" height="54" fill="#333"/>'
+    + anim('<rect x="36" y="46" width="58" height="42" fill="#ffd23f" opacity=".35"/>', 'an-pisca') + txt(75, 124, '2,45 GHz', tam=12, anc='middle')
+    + senoide(150, 66, 130, 18, 10, '#34c759', 3) + txt(215, 124, 'luz verde: 550 nm', '#11a36a', 12, anc='middle')),
+ ('espelhos-esfericos', 'Exemplo resolvido: equação de Gauss'): ex('Espelho côncavo com foco a 10 cm; objeto a 30 cm forma imagem real e invertida a 15 cm, entre F e C',
+    '<path d="M10 70H280" stroke="#111" stroke-width="1.5"/>' + espelho_curvo(270, 70, 110, True) + seta(60, 70, 60, 30, VM, 4) + seta(165, 70, 165, 90, VM, 3)
+    + '<circle cx="200" cy="70" r="3.5" fill="#111"/><circle cx="130" cy="70" r="3.5" fill="#111"/>' + txt(200, 62, 'F', tam=12, anc='middle') + txt(130, 62, 'C', tam=12, anc='middle')
+    + raio(60, 30, 268, 30, LUZ, 2, False) + f'<path d="M268 30L165 91" stroke="{LUZ}" stroke-width="2.5"/>' + f'<path d="M60 30L165 91" stroke="{LUZ}" stroke-width="2" stroke-dasharray="1 0"/>'
+    + '<path d="M60 112H270" stroke="#111" stroke-width="1.5"/>' + txt(165, 132, 'p = 30 cm · f = 10 cm', tam=12, anc='middle')),
+ ('espelhos-planos', 'Exemplo resolvido: espelho mínimo'): ex('Pessoa de 1,70 m diante de espelho: o menor espelho tem metade da altura',
+    '<path d="M10 132H290" stroke="#111" stroke-width="2.5"/>' + boneco(80, 104, VM, 2.2) + espelho_v(200, 45, 89)
+    + f'<path d="M84 44L200 46L84 25M84 44L200 89L80 132" fill="none" stroke="{LUZ}" stroke-width="2.5"/>' + '<circle cx="84" cy="44" r="3" fill="#111"/>'
+    + txt(240, 50, '1,65 m', tam=12) + txt(240, 92, '0,80 m', tam=12) + txt(40, 30, '1,70 m', tam=12, anc='middle')),
+ ('estudo-gases', 'Pressão num recipiente de 10 L'): ex('1,0 mol de gás a 300 K num recipiente rígido de 10 L',
+    f'<rect x="90" y="16" width="120" height="110" rx="12" fill="#fff" stroke="#111" stroke-width="4"/>'
+    + ''.join(no_caminho(f'M{100+(k*31)%100} {26+(k*47)%90}L{200-(k*23)%100} {116-(k*37)%90}L{100+(k*41)%100} {116-(k*19)%90}z', f'<circle r="4" fill="{QUENTE}"/>', 1 + .1 * k, k * .2) for k in range(8))
+    + txt(40, 50, '10 L', tam=14, anc='middle') + txt(40, 74, '300 K', tam=14, anc='middle') + txt(40, 98, '1,0 mol', tam=14, anc='middle') + txt(256, 74, 'p = ?', tam=16, anc='middle')),
+ ('estudo-gases', 'Dobrar o volume sem mudar T'): ex('Gás ocupa 5,0 L a 200 kPa e passa a 10,0 L com temperatura constante',
+    pistao(30, 40, 80, 90, .45, 6) + pistao(180, 40, 80, 90, .9, 6) + seta(122, 86, 168, 86, PR, 3)
+    + txt(70, 26, '5,0 L · 200 kPa', tam=12, anc='middle') + txt(220, 26, '10,0 L · p = ?', tam=12, anc='middle')),
+ ('estudo-gases', 'Volume com aquecimento e compressão'): ex('Gás de 10 L, 100 kPa e 300 K vai para 200 kPa e 450 K',
+    pistao(30, 30, 80, 100, .8, 6) + pistao(180, 30, 80, 100, .6, 8) + chama(220, 140, .5) + seta(122, 80, 168, 80, PR, 3)
+    + txt(70, 18, '10 L · 100 kPa · 300 K', tam=10, anc='middle') + txt(220, 18, 'V = ? · 200 kPa · 450 K', tam=10, anc='middle')),
+ ('evolucao-estelar', 'Exemplo resolvido: densidade de estrela de nêutrons'): ex('Estrela de nêutrons de 10 km de raio comparada a uma colher de chá',
+    '<rect x="2" y="2" width="296" height="136" rx="10" fill="#14163a"/>' + anim('<circle cx="90" cy="70" r="40" fill="#9fd4ff" stroke="#111" stroke-width="3"/>', 'an-pulsa')
+    + txtb(90, 130, 'R = 10 km · 1,4 Sol', 11) + '<ellipse cx="226" cy="64" rx="34" ry="14" fill="#ccc" stroke="#111" stroke-width="2"/><path d="M190 64H150" stroke="#ccc" stroke-width="6"/>'
+    + txtb(214, 116, 'colher: 5 mL', 11)),
+ ('fusao-fissao', 'Exemplo resolvido: E = mc²'): ex('1 grama de massa convertida em energia comparado com uma usina de 1 350 MW',
+    '<circle cx="50" cy="70" r="12" fill="#ffd23f" stroke="#111" stroke-width="2"/>' + txt(50, 110, '1 g', tam=14, anc='middle')
+    + seta(74, 70, 120, 70, PR, 3) + anim(faisca(130, 80, 1.4), 'an-pulsa') + txt(150, 110, 'E = mc²', tam=13, anc='middle')
+    + '<rect x="200" y="40" width="80" height="60" fill="#c9b79c" stroke="#111" stroke-width="3"/><path d="M220 40v-24h16v24" fill="#ddd" stroke="#111" stroke-width="2"/>'
+    + txt(240, 118, '1 350 MW', tam=12, anc='middle') + txt(240, 134, 'quanto tempo?', tam=11, anc='middle')),
+ ('gravitacao-universal', 'Exemplo resolvido: gravitação universal'): ex('Duas pessoas de 60 kg a 1,0 m uma da outra',
+    pessoa(90, 118, PELES[1], VM, AZ, 'curto', esc=.8) + pessoa(210, 118, PELES[4], VD, '#555', 'longo', esc=.8)
+    + anim(seta(110, 60, 130, 60, PR, 2) + seta(190, 60, 170, 60, PR, 2), 'an-pulsa') + '<path d="M90 130H210" stroke="#111" stroke-width="2"/>'
+    + txt(150, 140, '1,0 m · 60 kg cada', tam=11, anc='middle')),
+ ('leis-kepler', 'Exemplo resolvido: 3ª lei'): ex('Asteroide a 4 UA do Sol, entre Marte e Júpiter',
+    sol(30, 70, 10) + ''.join(f'<path d="M30 {70-r}A{r} {r} 0 0 1 30 {70+r}" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="3 4"/>' for r in (40, 64, 105, 200))
+    + no_caminho('M30 -35A105 105 0 0 1 30 175', '<circle r="5" fill="#999" stroke="#111" stroke-width="1.5"/>', 6)
+    + txt(70, 22, 'Terra 1 UA', tam=10) + txt(96, 132, 'Marte', tam=10) + txt(140, 60, 'asteroide: 4 UA', tam=12) + txt(232, 132, 'Júpiter', tam=10)),
+ ('lentes-esfericas', 'Exemplo resolvido: lupa'): ex('Lupa com foco de 5 cm a 4 cm de uma formiga: imagem virtual ampliada',
+    '<path d="M10 80H290" stroke="#111" stroke-width="1.5"/>' + lente(200, 80, 110, True) + '<circle cx="150" cy="80" r="3.5" fill="#111"/>' + txt(150, 98, 'F', tam=12, anc='middle')
+    + f'<g transform="translate(160 74)"><ellipse rx="5" ry="3" fill="#111"/><ellipse cx="6" rx="4" ry="3" fill="#111"/></g>'
+    + f'<g opacity=".45" transform="translate(70 66) scale(5)"><ellipse rx="5" ry="3" fill="#111"/><ellipse cx="6" rx="4" ry="3" fill="#111"/></g>'
+    + txt(160, 124, '4 cm', tam=11, anc='middle') + txt(60, 124, 'imagem virtual', tam=11, anc='middle') + anim(seta(260, 50, 222, 70, VM, 2.5), 'an-pisca') + txt(268, 44, 'olho', tam=11)),
+ ('luz-sombra-cor', 'Exemplo resolvido: câmara escura'): ex('Câmara escura: prédio de 15 m a 30 m do furo forma imagem invertida a 20 cm',
+    f'<rect x="20" y="20" width="40" height="100" fill="#ffb3a8" stroke="#111" stroke-width="2.5"/>' + '<rect x="200" y="40" width="80" height="60" fill="#555" stroke="#111" stroke-width="3"/><rect x="198" y="66" width="4" height="8" fill="#fffaf0"/>'
+    + f'<path d="M40 20L200 70L276 92M40 120L200 70L276 48" fill="none" stroke="{LUZ}" stroke-width="2.5"/>' + seta(276, 50, 276, 90, VM, 3)
+    + txt(40, 136, '15 m', tam=12, anc='middle') + txt(130, 136, '30 m', tam=12, anc='middle') + txt(240, 120, '20 cm', tam=12, anc='middle')),
+ ('modelos-cosmologicos', 'Exemplo resolvido: lei de Hubble-Lemaître e idade'): ex('Galáxia a 100 milhões de anos-luz se afastando',
+    '<circle cx="30" cy="70" r="7" fill="#2d7bff" stroke="#111" stroke-width="2"/>' + txt(30, 98, 'nós', tam=11, anc='middle')
+    + anim('<ellipse cx="220" cy="70" rx="26" ry="10" fill="#9b59ff" stroke="#111" stroke-width="2"/>', 'an-vaivem', '--dx:8px')
+    + '<path d="M40 110H220" stroke="#111" stroke-width="1.5"/>' + txt(130, 130, '100 milhões de anos-luz', tam=12, anc='middle') + seta(250, 70, 290, 70, VM, 3) + txt(268, 50, 'v?', VM, 13, anc='middle')),
+ ('movimento-circular', 'Exemplo resolvido: MCU da roda'): ex('Roda de bicicleta de raio 0,35 m dando 2 voltas por segundo',
+    anim('<circle cx="90" cy="70" r="56" fill="none" stroke="#111" stroke-width="7"/>' + ''.join(f'<path d="M90 70L{90+54*math.cos(a):.1f} {70+54*math.sin(a):.1f}" stroke="#777" stroke-width="2"/>' for a in [k * math.pi / 6 for k in range(12)])
+         + '<circle cx="146" cy="70" r="6" fill="#ff4f3a" stroke="#111" stroke-width="2"/>', 'an-gira-r')
+    + txt(214, 60, 'R = 0,35 m', tam=13, anc='middle') + txt(214, 86, '2 voltas/s', tam=13, anc='middle')),
+ ('movimento-circular', 'Exemplo resolvido: força centrípeta'): ex('Carro de 1 000 kg numa curva de raio 50 m a 10 m/s; o atrito aponta para o centro',
+    '<path d="M20 130A120 120 0 0 1 140 10" fill="none" stroke="#555" stroke-width="22"/>' + '<circle cx="140" cy="130" r="4" fill="#111"/>'
+    + no_caminho('M20 130A120 120 0 0 1 140 10', '<rect x="-12" y="-7" width="24" height="14" rx="4" fill="#ffd23f" stroke="#111" stroke-width="2"/>' + seta(0, 9, 0, 34, VD, 3), 3, 0, True)
+    + txt(220, 50, 'R = 50 m', tam=13, anc='middle') + txt(220, 74, '10 m/s', tam=13, anc='middle') + txt(220, 98, '1 000 kg', tam=13, anc='middle') + txt(220, 124, 'verde: atrito', VD, 11, anc='middle')),
+ ('olho-defeitos-visao', 'Exemplo resolvido: grau da miopia'): ex('Míope enxerga nítido até 50 cm; a lente divergente faz o objeto distante parecer estar a 50 cm',
+    '<circle cx="250" cy="70" r="34" fill="#fff" stroke="#111" stroke-width="2.5"/><ellipse cx="222" cy="70" rx="5" ry="14" fill="#cfe6ff" stroke="#111" stroke-width="1.5"/>'
+    + lente(190, 70, 70, False) + ''.join(f'<path d="M20 {50+20*k}H186" stroke="{LUZ}" stroke-width="2.5"/>' for k in range(3))
+    + '<path d="M190 50L60 70M190 90L60 70" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/>' + '<circle cx="60" cy="70" r="4" fill="#ff4f3a"/>'
+    + txt(60, 100, 'ponto remoto: 50 cm', VM, 11, anc='middle')),
+ ('propagacao-calor', 'Uma camada isolante'): ex('Placa isolante de 8 cm e 2,0 m² com 20 K de diferença entre as faces',
+    '<rect x="2" y="2" width="110" height="136" rx="10" fill="#ffe2dc"/><rect x="188" y="2" width="110" height="136" rx="10" fill="#e2ecff"/>'
+    + '<rect x="112" y="14" width="76" height="110" fill="#ffe7a8" stroke="#111" stroke-width="3"/>' + ''.join(fluxo(f'M40 {40+30*k}H260', QUENTE, 3) for k in range(3))
+    + txt(150, 136, 'L = 8 cm', tam=11, anc='middle') + txt(56, 24, '+20 K', QUENTE, 12, anc='middle') + txt(150, 76, '2,0 m²', tam=12, anc='middle')),
+ ('refracao-snell', 'Exemplo resolvido: lei de Snell'): ex('Raio de luz entra na água com 45 graus e se aproxima da normal',
+    '<rect x="2" y="70" width="296" height="68" fill="#9fd4ff"/><path d="M150 10V134" stroke="#111" stroke-width="1.5" stroke-dasharray="5 4"/>'
+    + raio(90, 10, 150, 70, LUZ, 3) + raio(150, 70, 190, 134, LUZ, 3) + txt(128, 40, '45°', tam=12, anc='middle') + txt(176, 110, 'θ₂?', tam=12, anc='middle')
+    + txt(240, 40, 'ar: 1,00', tam=12, anc='middle') + txt(240, 110, 'água: 1,33', tam=12, anc='middle')),
+ ('satelites', 'Exemplo resolvido: órbita da estação espacial'): ex('Estação espacial em órbita a 400 km de altitude',
+    terra(90, 70, 50) + '<circle cx="90" cy="70" r="62" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/>'
+    + no_caminho('M152 70A62 62 0 1 1 28 70A62 62 0 1 1 152 70', '<rect x="-9" y="-3" width="18" height="6" fill="#ddd" stroke="#111" stroke-width="1.5"/><rect x="-3" y="-8" width="6" height="16" fill="#2d5bff"/>', 4)
+    + txt(220, 56, '400 km de altura', tam=12, anc='middle') + txt(220, 80, 'v = ?  T = ?', tam=13, anc='middle')),
+ ('sistema-solar-mares', 'Exemplo resolvido: horários das marés'): ex('Relógios: maré alta às 6h00, a próxima 12 h 25 min depois',
+    ''.join(f'<circle cx="{x}" cy="62" r="34" fill="#fff" stroke="#111" stroke-width="3"/>' + f'<path d="M{x} 62V36" stroke="#111" stroke-width="3"/>' + f'<path d="M{x} 62L{x+dx} {62+dy}" stroke="#ff4f3a" stroke-width="3"/>' + txt(x, 118, t, tam=13, anc='middle')
+            for x, dx, dy, t in ((70, 0, 24, '6h00'), (230, -12, 20, '18h25')))
+    + seta(112, 62, 188, 62, PR, 3) + txt(150, 50, '+12 h 25 min', tam=11, anc='middle')),
+ ('temperatura-escalas', 'Quanto vale 25 °C?'): ex('Termômetro marcando 25 °C: quanto em Fahrenheit e em kelvin',
+    termometro(150, 10, 100, .35) + txt(110, 70, '25 °C', QUENTE, 16, anc='end') + txt(190, 50, '? °F', tam=16) + txt(190, 90, '? K', tam=16)),
+ ('temperatura-escalas', 'Uma escala inventada'): ex('Escala X: 10 X em 0 °C e 60 X em 100 °C',
+    termometro(100, 10, 110, .4) + termometro(200, 10, 110, .4) + '<path d="M60 26H240M60 106H240" stroke="#111" stroke-width="1.5" stroke-dasharray="4 4"/>'
+    + txt(56, 30, '100 °C', tam=11, anc='end') + txt(56, 110, '0 °C', tam=11, anc='end') + txt(244, 30, '60 X', tam=11) + txt(244, 110, '10 X', tam=11) + txt(150, 138, '40 °C → ? X', tam=12, anc='middle')),
+ ('termodinamica', 'Calor recebido e trabalho realizado'): ex('Gás recebe 600 J de calor e realiza 200 J de trabalho',
+    pistao(110, 30, 80, 90, .55, 6) + seta(40, 90, 104, 90, QUENTE, 4) + txt(70, 80, 'Q = 600 J', QUENTE, 12, anc='middle')
+    + seta(150, 26, 150, 4, VD, 4) + txt(200, 20, 'W = 200 J', VD, 12) + txt(240, 90, 'ΔU = ?', tam=14, anc='middle')),
+ ('termodinamica', 'Uma máquina recebe 1000 J'): ex('Máquina recebe 1000 J da fonte quente, rejeita 700 J e realiza trabalho',
+    caixa_txt(100, 4, 100, 26, 'quente', '#ff7a59') + caixa_txt(100, 110, 100, 26, 'fria', '#9fd4ff') + anim('<circle cx="150" cy="70" r="22" fill="#ddd" stroke="#111" stroke-width="3"/>', 'an-pulsa')
+    + fluxo('M150 30V48', QUENTE, 6) + fluxo('M150 92V110', FRIO, 5) + fluxo('M172 70H250', VD, 4)
+    + txt(110, 44, '1000 J', QUENTE, 12, anc='end') + txt(110, 104, '700 J', FRIO, 12, anc='end') + txt(262, 66, 'W?', VD, 13)),
+ ('termodinamica', 'Tirar 300 J de um compartimento'): ex('Refrigerador retira 300 J do lado frio com 100 J de trabalho',
+    caixa_txt(100, 4, 100, 26, 'ambiente', '#ff7a59') + caixa_txt(100, 110, 100, 26, 'lado frio', '#9fd4ff') + anim('<circle cx="150" cy="70" r="22" fill="#ddd" stroke="#111" stroke-width="3"/>', 'an-gira')
+    + fluxo('M150 108V92', FRIO, 5) + fluxo('M150 48V30', QUENTE, 6) + fluxo('M50 70H128', VD, 4)
+    + txt(110, 104, '300 J', FRIO, 12, anc='end') + txt(110, 44, '? J', QUENTE, 12, anc='end') + txt(40, 62, '100 J', VD, 12, anc='middle')),
+ ('termodinamica', '600 J da fonte quente para a fria'): ex('600 J passam de um reservatório a 600 K para outro a 300 K',
+    caixa_txt(20, 40, 100, 60, '600 K', '#ff7a59', 15) + caixa_txt(180, 40, 100, 60, '300 K', '#9fd4ff', 15) + fluxo('M120 70H180', '#111', 5) + txt(150, 58, '600 J', tam=12, anc='middle')
+    + txt(150, 128, 'ΔS total = ?', tam=13, anc='middle')),
+}
+for (_slug, _rot), _svg in EXEMPLOS_2.items():
+    VIS.setdefault(_slug, {})[_rot] = (_svg, 'p')
