@@ -56,3 +56,44 @@ Mais rápido ou mais voltas → mais tensão.
 **Exemplo:** 200 voltas, 15 cm², 0 → 0,20 T em 0,10 s → $|\varepsilon| = 0{,}60$ V.
 """
 RODAPE = "Cabe em um quadro. Desenhe o ímã, a bobina e o galvanômetro nos três casos: aproximando, parado, afastando."
+
+# ------------------------------------------------------------------ guia do professor
+OBJETIVO = "Reconhecer que só a **variação** do fluxo magnético gera corrente, calcular a tensão média com $\\varepsilon = N\\,\\Delta\\Phi/\\Delta t$ e prever o sentido da corrente pela Lei de Lenz."
+PRE_REQUISITOS = "Campo de correntes (solenoide como ímã) e força magnética. Retome em 1 min: corrente cria campo; ímã tem polos N e S."
+
+NOTAS = {
+ "Simulação: indução": "Peça a um aluno para arrastar o ímã. Pare o ímã **dentro** da bobina e pergunte: \"e agora?\". Depois aumente as voltas e repita na mesma rapidez.",
+ "Conceito: Lenz": "Faça a pergunta antes do texto: \"se a corrente ajudasse o ímã a entrar, o que aconteceria?\" Leve a turma até a ideia de energia de graça.",
+}
+
+DUVIDAS = [
+ ("Se eu deixar o ímã parado dentro da bobina, a corrente continua?",
+  "Não. O que gera corrente é o fluxo **mudando**. Parado, o fluxo é grande mas constante, e o ponteiro fica no zero. Mostre na simulação."),
+ ("Para que serve o sinal de menos na fórmula?",
+  "Ele indica o **sentido** (Lei de Lenz): a tensão se opõe à variação. Nas contas do ensino médio usamos o módulo e decidimos o sentido pela regra de Lenz."),
+ ("Mexer a bobina em vez do ímã também funciona?",
+  "Sim. O que conta é o movimento de um em relação ao outro, ou qualquer coisa que mude o fluxo: campo, área ou ângulo."),
+ ("Weber e tesla são a mesma coisa?",
+  "Não. Tesla mede o campo; weber mede o fluxo, que é campo vezes área: $1\\ \\text{Wb} = 1\\ \\text{T}\\cdot\\text{m}^2$."),
+ ("Por que o ímã cai devagar no cano de alumínio se o alumínio não gruda no ímã?",
+  "O alumínio conduz corrente. O ímã em movimento induz correntes no cano, e o campo delas se opõe à queda. Num cano de plástico, que não conduz, o ímã cai normalmente."),
+ ("Girar uma espira num campo constante gera corrente?",
+  "Gera: o ângulo muda, então $\\Phi = BA\\cos\\theta$ muda. É assim que funcionam os geradores das usinas (próxima aula)."),
+]
+
+EXEMPLOS_EXTRA = [
+ ("Uma espira de área 0,010 m² está de frente para um campo de 0,50 T. Ela gira 90° (fica de lado) em 0,020 s. Qual a tensão média induzida?",
+  "$\\Phi_i = 0{,}50 \\cdot 0{,}010 = 5{,}0 \\times 10^{-3}$ Wb e $\\Phi_f = 0$. $|\\varepsilon| = 5{,}0 \\times 10^{-3}/0{,}020 = 0{,}25$ V. Leitura: só girar já muda o fluxo."),
+ ("Uma bobina de 100 voltas e 20 cm² está num campo de 0,30 T, que cai a zero em 0,050 s. A bobina tem resistência de 4,0 Ω. Calcule a tensão e a corrente médias.",
+  "$\\Delta\\Phi = 0{,}30 \\cdot 20 \\times 10^{-4} = 6{,}0 \\times 10^{-4}$ Wb; $|\\varepsilon| = 100 \\cdot 6{,}0 \\times 10^{-4}/0{,}050 = 1{,}2$ V; $i = 1{,}2/4{,}0 = 0{,}30$ A."),
+]
+
+DEMONSTRACAO = """**Ímã no cano (5 min).** Material: um ímã de neodímio pequeno, um cano de alumínio ou cobre (cerca de 1 m) e um cano de PVC do mesmo tamanho. Solte o ímã nos dois e peça a um aluno para cronometrar. No PVC cai em menos de meio segundo; no metal, bem mais devagar.
+
+**Bobina e multímetro.** Enrole 100 a 200 voltas de fio de cobre esmaltado num tubo de papelão, raspe as pontas e ligue a um multímetro na escala de milivolts. Empurre e puxe o ímã: o valor muda de sinal; parado, volta a zero.
+
+**Segurança:** ímãs de neodímio prendem os dedos com força e estragam cartões e celulares; mantenha-os longe e guarde separados."""
+
+PLANO_B = """Desenhe no quadro três quadros lado a lado (ímã aproximando, parado, afastando), com a bobina e o ponteiro do galvanômetro em cada um. Peça à turma para prever o ponteiro antes de você desenhar. Use a demonstração do cano se houver material."""
+
+SAIDA = "Em um papel: \"Por que um ímã parado dentro de uma bobina não acende uma lâmpada, mas um ímã balançando acende?\" (Resposta esperada: só o fluxo variando gera tensão.)"

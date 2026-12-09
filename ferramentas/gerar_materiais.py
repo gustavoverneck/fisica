@@ -10,11 +10,14 @@ Saída (em atividades/<SERIE>/):
   <SLUG>-lista.pdf          lista do aluno (sem gabarito)
   <SLUG>-gabarito.pdf       gabarito com resolução e critérios
   <SLUG>-quadro.pdf         conteúdo de quadro (uma página por bloco)
+  <SLUG>-guia.pdf           guia do professor: visão geral, roteiro slide a slide, quadro,
+                            exemplos, dúvidas comuns, perguntas de checagem, demonstração e plano B
   <SLUG>-ficha-grupos.pdf   ficha de atividade em grupo (só se FICHA existir)
 E em materiais/fontes/<SLUG>.md: tudo em Markdown editável (versão do professor).
 
 O arquivo-fonte define: SLUG, SERIE, TEMA, CODIGOS, Q (questões), QUADRO,
-ou QUADROS (lista de pares título/texto), e opcionalmente FICHA, FICHA_TITULO, FICHA_GABARITO (vai para o gabarito) e RODAPE.
+ou QUADROS (lista de pares título/texto), e opcionalmente os campos do guia (OBJETIVO,
+PRE_REQUISITOS, NOTAS, DUVIDAS, EXEMPLOS_EXTRA, DEMONSTRACAO, PLANO_B, SAIDA), FICHA, FICHA_TITULO, FICHA_GABARITO (vai para o gabarito) e RODAPE.
 Cada questão de Q é (enunciado, alternativas ou None, letra certa ou None, resolução).
 Requer: pip install playwright markdown && python3 -m playwright install chromium
 """
@@ -36,7 +39,11 @@ def md2html(txt):
     """Markdown -> HTML protegendo as fórmulas $...$ (viram \\( \\) para o KaTeX)."""
     maths = []
     def guarda(m): maths.append(m.group(1)); return f'@@M{len(maths)-1}@@'
+    disp = []
+    def guarda_d(m): disp.append(m.group(1)); return f'@@D{len(disp)-1}@@'
+    txt = re.sub(r'\$\$(.+?)\$\$', guarda_d, txt, flags=re.S)
     h = markdown.markdown(re.sub(r'\$(.+?)\$', guarda, txt))
+    h = re.sub(r'@@D(\d+)@@', lambda m: '\\[' + disp[int(m.group(1))] + '\\]', h)
     return re.sub(r'@@M(\d+)@@', lambda m: '\\(' + maths[int(m.group(1))] + '\\)', h)
 
 CSS = '''
@@ -58,6 +65,16 @@ h2{font-family:'Archivo Black',Arial,sans-serif;text-transform:uppercase;font-si
 .ficha li{margin:3px 0} .ficha ol li{margin:8px 0 34px}
 .katex{font-size:1.05em}
 .rodape{font-size:8.5pt;color:#666;margin-top:10px}
+.guia h2{margin-top:16px;break-after:avoid}
+.resumo{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;border:2px solid #111;border-radius:8px;padding:8px 12px;font-size:10.5pt}
+.resumo p{margin:2px 0}
+table.rot{width:100%;border-collapse:collapse;font-size:9.5pt} .rot th,.rot td{border:1px solid #999;padding:3px 6px;vertical-align:top;text-align:left}
+.rot th{background:#111;color:#fff} .rot tr.pausa td{background:#ffe7a8;font-weight:bold} .rot td.n{width:22px;text-align:center} .rot td.min{width:38px;text-align:center}
+.duv{break-inside:avoid;border-left:5px solid #2d5bff;padding:2px 0 2px 10px;margin:0 0 8px} .duv p{margin:2px 0}
+.ex{border:1.5px solid #111;border-radius:8px;padding:4px 10px;margin:0 0 8px} .ex p{margin:3px 0}
+.ex svg{display:block;max-height:95px;width:auto;margin:4px 0}
+.caixa{border:2px dashed #111;border-radius:8px;padding:4px 12px;margin:0 0 8px;break-inside:avoid} .caixa p{margin:3px 0}
+
 '''
 
 def pagina(corpo):
@@ -65,7 +82,7 @@ def pagina(corpo):
 <link rel="stylesheet" href="{ASSETS}/fonts/fonts.css"><link rel="stylesheet" href="{ASSETS}/vendor/katex/katex.min.css">
 <style>{CSS}</style></head><body>{corpo}
 <script src="{ASSETS}/vendor/katex/katex.min.js"></script><script src="{ASSETS}/vendor/katex/auto-render.min.js"></script>
-<script>renderMathInElement(document.body,{{delimiters:[{{left:'\\\\(',right:'\\\\)',display:false}}],throwOnError:false}});document.body.dataset.ok=1</script>
+<script>renderMathInElement(document.body,{{delimiters:[{{left:'\\\\(',right:'\\\\)',display:false}},{{left:'\\\\[',right:'\\\\]',display:true}}],throwOnError:false}});document.body.dataset.ok=1</script>
 </body></html>'''
 
 def cabecalho(rotulo='Aluno(a)'):
@@ -102,6 +119,124 @@ def html_quadro(F):
         f'<div class="quadro">{md2html(texto)}</div>'
         f'<p class="rodape">{getattr(F, "RODAPE", "Um quadro por bloco.")}</p></section>'
         for i, (titulo, texto) in enumerate(blocos_quadro(F)))
+
+
+# ------------------------------------------------------------------ guia do professor
+def _aula(F):
+    arq = RAIZ / 'aulas' / F.SERIE / f'{F.SLUG}.html'
+    return arq.read_text(encoding='utf-8') if arq.exists() else ''
+
+def _txt(h):
+    import html as H
+    h = re.sub(r'<script.*?</script>|<style.*?</style>|<svg.*?</svg>', ' ', h, flags=re.S)
+    return ' '.join(H.unescape(re.sub(r'<[^>]+>', ' ', h)).split())
+
+def _minutos(sl, i):
+    lab = (re.search(r'aria-label="([^"]*)"', sl) or [None, ''])[1]
+    if i == 0: return 1
+    if re.search('grupo', lab, re.I): return 15
+    if re.search(r'<canvas|class="(cc|vf|tl)\b|data-pista|data-som|data-doppler|class="sim|data-termica|data-th-', sl): return 9
+    if re.search(r'class="steps"', sl) and 'frag' in sl: return 7
+    if 'class="quiz' in sl or 'class="opt' in sl: return 5
+    if 'class="summary' in sl or 'Síntese' in lab: return 2
+    return 4
+
+def _tipo(sl, i):
+    lab = (re.search(r'aria-label="([^"]*)"', sl) or [None, ''])[1]
+    if 'class="slide pausa' in sl: return 'Pausa'
+    if i == 0: return 'Capa'
+    for chave, nome in (('Previsão', 'Previsão'), ('Simulação', 'Simulação'), ('Exemplo', 'Exemplo'), ('Pergunta', 'Pergunta'),
+                        ('Erros comuns', 'Erros comuns'), ('Voltando', 'Retomada'), ('Síntese', 'Síntese'), ('Conceito', 'Conceito')):
+        if lab.startswith(chave): return nome
+    k = re.search(r'class="kicker">([^<]*)', sl)
+    return (k.group(1).split('·')[0].strip() if k else 'Slide')[:22]
+
+DICA = {'Capa': 'Apresente o tema e diga para que serve; avise que haverá uma aposta logo no início.',
+        'Conceito': 'Faça do título uma pergunta para a turma. Revele um ponto por vez e peça um exemplo do dia a dia.',
+        'Previsão': 'Leia a pergunta, dê 1 min para cada um escolher (mãos, cartões ou votação). Não diga a resposta: ela volta no fim.',
+        'Simulação': 'Deixe a turma propor o que mexer. Faça as perguntas da leitura antes de mostrar o valor.',
+        'Exemplo': 'Peça uma estimativa antes de revelar os passos. Revele um passo por vez.',
+        'Pergunta': 'Votação rápida; peça a quem errou para explicar o raciocínio antes de mostrar a resposta.',
+        'Erros comuns': 'Pergunte quem já pensou assim. Trate a ideia errada como hipótese razoável que não resiste ao teste.',
+        'Retomada': 'Volte à aposta do início: quem mudou de ideia? Por quê?',
+        'Síntese': 'Peça que a turma diga cada cartão com as próprias palavras antes de mostrar.',
+        'Pausa': 'Bom ponto para encerrar o período. Na volta, retome com a pergunta do slide.'}
+
+def _slides(F):
+    h = _aula(F)
+    return [x.split('</section>')[0] for x in re.split(r'(?=<section\b)', h) if x.startswith('<section')]
+
+def html_guia(F):
+    sl = _slides(F); h = _aula(F)
+    dur = re.search(r'data-duracao-min="(\d+)"', h); per = re.search(r'data-periodos="(\d+)"', h)
+    total = sum(_minutos(x, i) for i, x in enumerate(sl))
+    plano = (f'{dur.group(1)} min em {per.group(1)} períodos' if dur and per else f'cerca de {total} min (1 período)')
+    b = [f'<div class="guia"><h1>Guia do professor · {F.TEMA}</h1><p class="cod">Habilidades: {F.CODIGOS}</p>',
+         '<div class="resumo">',
+         f'<p><b>Duração:</b> {plano}</p><p><b>Slides:</b> {len(sl)}</p>',
+         f'<p><b>Objetivo:</b> {md2html(getattr(F, "OBJETIVO", "ver capa da aula"))[3:-4]}</p>',
+         f'<p><b>Pré-requisitos:</b> {md2html(getattr(F, "PRE_REQUISITOS", "—"))[3:-4]}</p>',
+         f'<p><b>Materiais do aluno:</b> lista de exercícios e gabarito na aba Materiais</p>',
+         f'<p><b>Sem internet:</b> a aula abre do pendrive; nada depende da rede</p></div>']
+    # roteiro
+    notas = getattr(F, 'NOTAS', {})
+    linhas = []
+    for i, x in enumerate(sl):
+        lab = (re.search(r'aria-label="([^"]*)"', x) or [None, ''])[1]
+        t2 = re.search(r'<h[12][^>]*>(.*?)</h[12]>', x, re.S); tit = _txt(t2.group(1)) if t2 else lab
+        tipo = _tipo(x, i); nota = notas.get(lab) or DICA.get(tipo, '')
+        cls = ' class="pausa"' if tipo == 'Pausa' else ''
+        linhas.append(f'<tr{cls}><td class="n">{i+1}</td><td><b>{tipo}</b><br>{tit}</td><td class="min">{_minutos(x, i) if tipo != "Pausa" else "—"}</td><td>{md2html(nota)[3:-4] if nota else ""}</td></tr>')
+    b.append('<h2>Roteiro slide a slide</h2><table class="rot"><tr><th>#</th><th>Slide</th><th>min</th><th>Como conduzir</th></tr>' + ''.join(linhas) + '</table>')
+    b.append('<p class="rodape">Minutos estimados pelo tipo de slide; ajuste ao ritmo da turma.</p>')
+    # quadro
+    for titulo, texto in blocos_quadro(F):
+        b.append(f'<h2 class="quebra">Conteúdo de quadro · {titulo}</h2><div class="quadro">{md2html(texto)}</div>')
+    # dúvidas
+    duv = getattr(F, 'DUVIDAS', [])
+    mitos = []
+    for x in sl:
+        for m in re.finditer(r'class="card wrong[^"]*">.*?<p>(.*?)</p>.*?class="card right[^"]*">.*?<p>(.*?)</p>', x, re.S):
+            mitos.append((_txt(m.group(1)), _txt(m.group(2))))
+    if duv or mitos:
+        b.append('<h2>Dúvidas comuns dos alunos</h2>')
+        b += [f'<div class="duv">{md2html("**“" + p + "”**")}{md2html(r)}</div>' for p, r in duv]
+        if mitos:
+            b.append('<p><b>Ideias erradas tratadas nos slides:</b></p>')
+            b += [f'<div class="duv"><p><b>Ideia:</b> {a}</p><p><b>Na verdade:</b> {c}</p></div>' for a, c in mitos]
+    # exemplos
+    exs = []
+    for x in sl:
+        if '<div class="problem card">' in x:
+            fig = re.search(r'<div class="vis[^"]*">(<svg.*?</svg>)</div>', x, re.S)
+            x = re.sub(r'<div class="vis[^"]*">.*?</svg></div>', '', x, flags=re.S)
+            pr = x.split('<div class="problem card">')[1].split('</div>')[0] + (fig.group(1) if fig else '')
+            pr = re.sub(r'<p class="hint">.*?</p>', '', pr, flags=re.S)
+            passos = re.findall(r'<li class="frag card[^"]*"><div>(.*?)</div></li>', x, re.S)
+            exs.append(f'<div class="ex"><p><b>Nos slides:</b></p>{pr}<ol>' + ''.join(f'<li>{p}</li>' for p in passos) + '</ol></div>')
+    extra = getattr(F, 'EXEMPLOS_EXTRA', [])
+    if exs or extra:
+        b.append('<h2>Exemplos para o quadro</h2>' + ''.join(exs))
+        b += [f'<div class="ex">{md2html("**Extra " + str(k) + ".** " + e)}{md2html("**Resolução:** " + r)}</div>' for k, (e, r) in enumerate(extra, 1)]
+    # perguntas de checagem
+    pergs = []
+    for x in sl:
+        if 'class="opt' in x:
+            tit = re.search(r'<h2[^>]*>(.*?)</h2>', x, re.S)
+            ops = re.findall(r'<button class="opt"[^>]*?(data-correct[^>]*)?>(.*?)</button>', x, re.S)
+            enun = re.search(r'</h2>\s*<p[^>]*>(.*?)</p>', x, re.S)
+            certa = [_txt(o[1]) for o in ops if o[0]]
+            expl = re.search(r'class="answer card[^"]*"[^>]*>(.*?)</div>', x, re.S)
+            ops_txt = ' · '.join(_txt(o[1]) for o in ops)
+            pergs.append(f'<div class="duv"><p><b>{(_txt(tit.group(1)).rstrip(':.?') + '.') if tit else ""}</b> {_txt(enun.group(1)) if enun else ""}</p><p style="color:#444">{ops_txt}</p>'
+                         + (f'<p>{_txt(expl.group(1))}</p></div>' if expl else f'<p>Resposta: <b>{certa[0] if certa else "ver slide"}</b></p></div>'))
+    if pergs:
+        b.append('<h2>Perguntas de checagem (com resposta)</h2>' + ''.join(pergs))
+    for campo, titulo in (('DEMONSTRACAO', 'Demonstração com material simples'), ('PLANO_B', 'Sem projetor (plano B)'), ('SAIDA', 'Pergunta de saída')):
+        if getattr(F, campo, None):
+            b.append(f'<h2>{titulo}</h2><div class="caixa">{md2html(getattr(F, campo))}</div>')
+    b.append('<h2>Tarefa</h2><p>Lista de exercícios do tema (10 questões, gabarito com critérios na aba Materiais).</p></div>')
+    return ''.join(b)
 
 
 def html_ficha(F):
@@ -144,7 +279,8 @@ def main():
     pasta = RAIZ / 'atividades' / F.SERIE; pasta.mkdir(parents=True, exist_ok=True)
     trabalhos = [(pagina(html_lista(F)), pasta / f'{F.SLUG}-lista.pdf'),
                  (pagina(html_gabarito(F)), pasta / f'{F.SLUG}-gabarito.pdf'),
-                 (pagina(html_quadro(F)), pasta / f'{F.SLUG}-quadro.pdf')]
+                 (pagina(html_quadro(F)), pasta / f'{F.SLUG}-quadro.pdf'),
+                 (pagina(html_guia(F)), pasta / f'{F.SLUG}-guia.pdf')]
     if getattr(F, 'FICHA', None):
         trabalhos.append((pagina(html_ficha(F)), pasta / f'{F.SLUG}-ficha-grupos.pdf'))
     asyncio.run(pdfs(trabalhos))
