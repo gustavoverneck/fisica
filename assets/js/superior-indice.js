@@ -1,0 +1,64 @@
+/* superior-indice.js — página central do ensino superior (superior/index.html).
+   Lê window.SUPERIOR (assets/data/superior.js) e mostra áreas, capítulos e derivações. */
+(function(){
+  const A = window.SUPERIOR || [], BASE = '../';
+  const NIV = {1:'Básico', 2:'Intermediário', 3:'Avançado'};
+  const $ = id => document.getElementById(id);
+  const esc = x => String(x).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const semAcento = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const todos = [];
+  A.forEach(a => a.capitulos.forEach(c => c.itens.forEach(i => todos.push({i, a, c}))));
+  const titulo = Object.fromEntries(todos.map(x => [x.i.id, x.i.titulo]));
+  let est = {area: A[0] && A[0].id, nivel: 0, pub: false, q: ''};
+
+  function cartao(i){
+    const pub = !!i.pagina;
+    const pre = (i.pre || []).map(p => titulo[p]).filter(Boolean);
+    return `<li class="item${pub ? ' pub' : ''}">
+      ${pub ? `<a class="t" href="${BASE + esc(i.pagina)}">${esc(i.titulo)}</a>` : `<span class="t">${esc(i.titulo)}</span>`}
+      <div class="f" data-tex="${esc(i.resultado)}"></div>
+      ${pre.length ? `<small class="pre-l">Antes: ${pre.map(esc).join(' · ')}</small>` : ''}
+      <div class="tags"><span class="nivel n${i.nivel}">${NIV[i.nivel]}</span>
+        ${i.em ? `<a class="tag em" href="${BASE + esc(i.em)}" title="Aula do ensino médio sobre o tema">Ensino médio</a>` : ''}
+        ${pub ? `<a class="tag abrir" href="${BASE + esc(i.pagina)}">Ler derivação</a>` : '<span class="tag breve">em breve</span>'}</div>
+    </li>`;
+  }
+  function passa(x){
+    if (est.nivel && x.i.nivel !== est.nivel) return false;
+    if (est.pub && !x.i.pagina) return false;
+    if (est.q){ const alvo = semAcento(x.i.titulo + ' ' + x.c.titulo + ' ' + x.a.titulo + ' ' + x.i.resultado);
+      return semAcento(est.q).split(/\s+/).every(p => alvo.includes(p)); }
+    return x.a.id === est.area;
+  }
+  function render(){
+    [...$('areas').children].forEach(b => b.setAttribute('aria-selected', !est.q && b.dataset.id === est.area));
+    [...$('filtro').children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.n === String(est.nivel) || (b.dataset.n === 'pub' && est.pub))));
+    const vis = todos.filter(passa);
+    const a = A.find(x => x.id === est.area);
+    $('desc').textContent = est.q ? `Busca em todas as áreas: ${vis.length} ${vis.length === 1 ? 'resultado' : 'resultados'}.` : (a ? a.descricao : '');
+    const grupos = [];
+    vis.forEach(x => { let g = grupos.find(g => g.c === x.c); if (!g) grupos.push(g = {a: x.a, c: x.c, it: []}); g.it.push(x.i); });
+    $('caps').innerHTML = grupos.length ? grupos.map(g => {
+      const n = g.c.itens.length, p = g.c.itens.filter(i => i.pagina).length;
+      return `<section class="cap"><h2>${est.q ? esc(g.a.titulo) + ' · ' : ''}${esc(g.c.titulo)}<small>${p} de ${n} ${n === 1 ? 'publicada' : 'publicadas'}</small></h2>
+        <ul class="itens">${g.it.map(cartao).join('')}</ul></section>`;
+    }).join('') : '<p class="vazio">Nenhuma derivação com esses filtros.</p>';
+    document.querySelectorAll('.f[data-tex]').forEach(el => {
+      if (window.katex) katex.render(el.dataset.tex, el, {displayMode: true, throwOnError: false});
+      else el.textContent = el.dataset.tex;
+    });
+    if (!est.q) try { history.replaceState(null, '', '#' + est.area); } catch(e) {}
+  }
+  const tot = todos.length, pubs = todos.filter(x => x.i.pagina).length;
+  $('contagem').textContent = `${tot} derivações planejadas em ${A.length} áreas · ${pubs} já ${pubs === 1 ? 'publicada' : 'publicadas'}.`;
+  $('areas').innerHTML = A.map(a => `<button class="area-b" role="tab" data-id="${a.id}">${esc(a.titulo)}</button>`).join('');
+  $('filtro').innerHTML = [['0','Todos os níveis'],['1','Básico'],['2','Intermediário'],['3','Avançado'],['pub','Só publicadas']]
+    .map(([n, t]) => `<button type="button" data-n="${n}">${t}</button>`).join('');
+  $('areas').addEventListener('click', e => { const b = e.target.closest('.area-b'); if (!b) return;
+    est.area = b.dataset.id; est.q = ''; $('busca').value = ''; render(); });
+  $('filtro').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.n === 'pub') est.pub = !est.pub; else est.nivel = +b.dataset.n; render(); });
+  $('busca').addEventListener('input', e => { est.q = e.target.value.trim(); render(); });
+  const h = location.hash.slice(1); if (A.some(a => a.id === h)) est.area = h;
+  render();
+})();

@@ -9,6 +9,7 @@ Site de aulas de Física do ensino médio do **professor Gustavo**, da **EEEFM J
 - **Público:** alunos de 1ª, 2ª e 3ª série (14 a 18 anos), em escola pública. Muitos usam só o celular.
 - **Uso em sala:** o professor projeta as aulas com projetor comum, às vezes sem internet.
 - **Currículo:** Orientações Curriculares ES 2026 (SEDU-ES). Veja `docs/ia/06-curriculo.md`.
+- **Ensino superior:** a área `superior/` deduz passo a passo as equações da graduação e deve virar um livro no futuro. Siga `docs/ia/09-superior.md`; as regras de site estático, tudo local, direitos autorais e física correta valem igual.
 - **Idioma:** tudo em **português do Brasil**: textos, nomes de arquivos de conteúdo, comentários de código e mensagens de commit.
 
 ## Regras que nunca mudam
@@ -26,6 +27,7 @@ Site de aulas de Física do ensino médio do **professor Gustavo**, da **EEEFM J
 
 ```
 index.html                    página inicial: abas Aulas, Materiais e Banco de questões, por série
+superior/                     ensino superior: derivações passo a passo (index.html, fontes/<área>/<id>.md, páginas geradas, livro)
 aulas/
   modelo-de-aula.html         modelo comentado para copiar
   1-serie/ 2-serie/ 3-serie/  as aulas (um arquivo .html por tema)
@@ -45,6 +47,8 @@ ferramentas/
   atualizar_versao.py         aumenta o ?v= dos links (evita cache antigo)
   registrar_topico.py         liga aula e PDFs a um tópico da página inicial
   montar_aula.py              monta o HTML de uma aula a partir de aulas/fontes/<slug>.py
+  montar_superior.py          gera as páginas do ensino superior e o rascunho do livro
+  testar_superior.py          teste das páginas do ensino superior
 docs/ia/                      guias detalhados (leia conforme a tarefa)
 ```
 
@@ -78,6 +82,7 @@ Um tópico não precisa caber em um único período de 50 minutos. Estime o temp
 | `docs/ia/07-publicacao.md` | Antes de publicar (cache, versões, commit) |
 | `docs/ia/08-checklist-revisao.md` | Antes de dar uma tarefa por concluída |
 | `docs/ia/planejamento-por-topico.md` | Abordagem, erros comuns e visual de cada tópico |
+| `docs/ia/09-superior.md` | Ensino superior: catálogo, como escrever uma derivação e o livro |
 
 ## Como trabalhar com o professor
 

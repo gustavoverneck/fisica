@@ -1,0 +1,122 @@
+/* superior.css — ensino superior: página central (catálogo) e páginas de derivação.
+   Mesma identidade das aulas (amarelo, preto, contorno grosso), com texto corrido mais calmo para leitura longa. */
+*{box-sizing:border-box}
+body{margin:0;background:#fff4d6;color:#111;font-family:'Archivo',system-ui,sans-serif;font-weight:500;font-size:clamp(16px,.6vw + .8rem,19px);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+footer{border-top:4px solid #111;padding:1.2em 0 2em;font-size:.85em}
+footer p{margin:.3em 0}
+
+/* seletor de nível (também usado na página inicial do ensino médio) */
+.niveis{display:flex;gap:.5em;flex-wrap:wrap;margin:0 0 1em}
+.niveis a{font-weight:800;font-size:.8em;text-decoration:none;padding:.3em .8em;border:2px solid #111;border-radius:999px;background:#fff4d6}
+.niveis a[aria-current=page]{background:#111;color:#fff4d6}
+
+/* ---------------------------------------------------------------- página central */
+header.hero{background:#2d5bff;color:#fff;border-bottom:4px solid #111;padding:clamp(24px,5vw,60px) 0 clamp(22px,4vw,40px)}
+.hero .niveis a{background:#fff;color:#111}.hero .niveis a[aria-current=page]{background:#111;color:#fff}
+.hero h1{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:clamp(2.1rem,7vw,4.6rem);line-height:.95;margin:.2em 0}
+.hero p{margin:.25em 0;max-width:44em;font-size:1.05em}
+.hero .who{font-weight:700;margin-top:.8em}
+.areas-bar{position:sticky;top:0;z-index:5;background:#111}
+.areas{display:flex;overflow-x:auto;scrollbar-width:thin}
+.area-b{font:inherit;font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:.85em;flex:0 0 auto;
+  padding:.8em 1.1em;min-height:52px;cursor:pointer;background:#111;color:#fff4d6;border:0;border-right:2px solid #333}
+.area-b[aria-selected=true]{background:#ff4f3a;color:#fff}
+.area-b:focus-visible{outline:3px solid #ffcc00;outline-offset:-3px}
+.ferramentas{display:flex;flex-wrap:wrap;gap:.8em;align-items:center;margin:1.4em 0 .4em}
+.busca{flex:1 1 280px;font:inherit;padding:.55em .8em;border:3px solid #111;border-radius:12px;background:#fff;box-shadow:4px 4px 0 #111;min-height:48px}
+.busca:focus-visible{outline:3px solid #ff4f3a;outline-offset:3px}
+.filtro{display:flex;gap:.4em;flex-wrap:wrap}
+.filtro button{font:inherit;font-weight:800;font-size:.8em;padding:.35em .8em;border:2px solid #111;border-radius:999px;background:#fff;cursor:pointer;min-height:40px}
+.filtro button[aria-pressed=true]{background:#111;color:#fff4d6}
+.area-desc{margin:.6em 0 1.2em;color:#3b3b3b}
+.resumo-n{font-size:.85em;color:#3b3b3b;margin:.2em 0 1.2em}
+.caps{display:grid;gap:1.4em;margin-bottom:2.5em}
+.cap{background:#fff;border:3px solid #111;border-radius:14px;box-shadow:7px 7px 0 #111;padding:1em 1.2em 1.1em}
+.cap h2{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:1.1em;margin:.1em 0 .7em;line-height:1.1}
+.cap h2 small{font-family:Archivo,sans-serif;font-weight:700;text-transform:none;font-size:.7em;color:#6b6458;margin-left:.4em}
+.itens{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:.8em}
+.item{border:2px solid #111;border-radius:10px;padding:.6em .8em .7em;background:#fffdf6;display:flex;flex-direction:column;gap:.35em;min-width:0}
+.item.pub{background:#fff;box-shadow:3px 3px 0 #111}
+.item .t{font-weight:800;line-height:1.25;text-decoration:none}
+.item.pub .t:hover{text-decoration:underline}
+.item .f{overflow-x:auto;overflow-y:hidden;font-size:.9em;padding:.1em 0;color:#222}
+.item .f .katex-display{margin:.2em 0}
+.item .tags{display:flex;gap:.35em;flex-wrap:wrap;align-items:center;font-size:.72em;font-weight:800;margin-top:auto}
+.tag{border:2px solid #111;border-radius:6px;padding:0 .4em;background:#fff4d6;text-decoration:none;white-space:nowrap}
+.tag.em{background:#ffcc00}
+.tag.breve{border-color:#b9ae92;color:#8a826f;background:#fff}
+.tag.abrir{background:#2d5bff;color:#fff}
+.nivel{display:inline-block;border:2px solid #111;border-radius:6px;padding:0 .45em;font-weight:800;font-size:.85em}
+.nivel.n1{background:#c9f2dc}.nivel.n2{background:#ffe08a}.nivel.n3{background:#ffc2b8}
+.vazio{padding:1em;border:3px dashed #111;border-radius:12px}
+.livro-link{background:#111;color:#fff4d6;border-radius:14px;padding:1em 1.3em;margin:0 0 2.5em}
+.livro-link h2{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;margin:0 0 .3em;font-size:1.1em}
+.livro-link a{color:#ffcc00;font-weight:800}
+
+/* ---------------------------------------------------------------- página de derivação */
+.deriv header.topo{background:#ffcc00;border-bottom:4px solid #111;padding:1.2em 0 1.1em}
+.topo .trilha{margin:0 0 .4em;font-size:.85em;font-weight:700}
+.topo .trilha a{text-decoration:none;border-bottom:2px solid #111}
+.topo h1{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:clamp(1.6rem,5vw,2.8rem);line-height:1.02;margin:.1em 0 .3em;max-width:22em}
+.topo .meta{margin:0}
+.texto{max-width:52em;padding-top:1.4em;padding-bottom:2em}
+.texto h2{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:1.15em;margin:1.8em 0 .5em;border-bottom:3px solid #111;padding-bottom:.15em}
+.texto p,.texto li{max-width:46em}
+.caixa-t{font-weight:800;margin:0 0 .2em;text-transform:uppercase;font-size:.8em;letter-spacing:.05em}
+.resultado{background:#fff;border:3px solid #111;border-radius:14px;box-shadow:6px 6px 0 #111;padding:.7em 1em .6em;margin:0 0 1.2em}
+.resultado .eq-f{font-size:1.15em}
+.ponte-em{margin:.3em 0 0;font-size:.9em}
+.ponte-em a{font-weight:800}
+.pre{border:2px dashed #111;border-radius:12px;padding:.6em 1em;margin:0 0 1.2em;background:#fffdf6}
+.pre ul,.usam ul{margin:.2em 0 0;padding-left:1.2em}
+.breve{color:#6b6458}.breve small{font-weight:800;font-size:.75em}
+.eq{display:flex;align-items:center;gap:.8em;margin:.6em 0;scroll-margin-top:1em;border-radius:8px}
+.eq-f{flex:1 1 auto;min-width:0;overflow-x:auto;overflow-y:hidden;padding:.1em 0}
+.eq-f .katex-display{margin:.3em 0}
+.eq-n{flex:none;font-weight:700;color:#444}
+.eq.pisca{animation:pisca 1.6s ease-out}
+@keyframes pisca{0%,40%{background:#ffe08a}100%{background:transparent}}
+.passo{background:#fff;border:3px solid #111;border-radius:14px;padding:.7em 1.1em .8em;margin:1.1em 0;box-shadow:5px 5px 0 #111}
+.passo h3{margin:.1em 0 .4em;font-size:1.05em;line-height:1.25}
+.passo-n{display:inline-block;background:#111;color:#fff4d6;border-radius:6px;padding:0 .45em;margin-right:.35em;font-size:.85em}
+.passo p{margin:.45em 0}
+.porque{margin-top:.5em;border-top:2px dashed #d8c99c;padding-top:.4em}
+.porque summary{cursor:pointer;font-weight:800;font-size:.9em;color:#2d5bff;min-height:32px;display:flex;align-items:center}
+.porque summary:focus-visible{outline:3px solid #ff4f3a;outline-offset:2px}
+.porque[open] summary{margin-bottom:.2em}
+.caixa{border-radius:12px;padding:.6em 1em;margin:1em 0;border:3px solid #111}
+.caixa.nota{background:#fffdf6;border-style:dashed}
+.caixa.confere{background:#e3f7ec;border-color:#11a36a}
+.caixa p{margin:.35em 0}
+a.ref-eq{font-weight:700;text-decoration:none;border-bottom:2px solid #2d5bff}
+.texto table{border-collapse:collapse;margin:.6em 0;font-size:.95em}
+.texto th,.texto td{border:2px solid #111;padding:.3em .6em;text-align:left}
+.texto th{background:#111;color:#fff4d6}
+.usam{margin-top:2em}
+.vizinhos{display:flex;justify-content:space-between;gap:1em;margin-top:2em;flex-wrap:wrap}
+.vizinhos a{font-weight:800;text-decoration:none;border:2px solid #111;border-radius:10px;padding:.45em .8em;background:#fff;box-shadow:3px 3px 0 #111;max-width:100%}
+
+/* ---------------------------------------------------------------- livro (rascunho e PDF) */
+.livro .sumario{background:#fff;border:3px solid #111;border-radius:14px;padding:.6em 1.2em 1em}
+.livro .sumario ul{padding-left:1.2em;margin:.2em 0}
+.livro .parte-t{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:2em;margin:1.6em 0 .2em}
+.livro .cap-t{font-size:1.3em}
+.livro .sec-t{font-size:1.2em;margin:1.4em 0 .5em}
+@media print{
+  body{background:#fff;font-size:11pt}
+  .deriv header.topo{background:#fff;border-bottom:2px solid #111}
+  .passo,.resultado{box-shadow:none;break-inside:avoid}
+  .livro .parte{break-before:page}
+  h2,h3,.cap-t,.sec-t{break-after:avoid}
+  .porque summary{color:#111}
+  .vizinhos,footer{display:none}
+}
+@media (max-width:600px){
+  .area-b{font-family:Archivo,system-ui,sans-serif;font-weight:800;font-size:.85em;padding:.7em .8em}
+  .passo{padding:.6em .8em .7em}
+  .eq{gap:.4em}
+}
+@media (prefers-reduced-motion:reduce){.eq.pisca{animation:none}}
+.item .pre-l{font-size:.72em;color:#6b6458;line-height:1.3}

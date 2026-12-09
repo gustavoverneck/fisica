@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pêndulo simples (pequenas oscilações) · Física · Ensino superior</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=91">
+</head>
+<body class="deriv">
+<!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/mecanica/pendulo-simples.md: edite a fonte, não este arquivo. -->
+<header class="topo"><div class="wrap">
+ <p class="trilha"><a href="../../superior/index.html#mecanica">Ensino superior</a> › <a href="../../superior/index.html#mecanica">Mecânica clássica</a> › Oscilações</p>
+ <h1>Pêndulo simples (pequenas oscilações)</h1>
+ <p class="meta"><span class="nivel n1">Básico</span></p>
+</div></header>
+<main class="wrap texto">
+ <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\[T = 2\pi\sqrt{\frac{L}{g}}\]</div></div></section>
+ <section class="pre"><p class="caixa-t">Antes, convém ler</p><ul><li class="breve">EDO do oscilador harmônico <small>em breve</small></li><li class="breve">Série de Taylor e aproximações pequenas <small>em breve</small></li><li class="breve">Segunda lei na forma de momento <small>em breve</small></li></ul></section>
+ <article class="derivacao">
+<p>O período de um pêndulo pequeno depende só do comprimento do fio e da gravidade. Para chegar a isso, montamos a equação de movimento, vemos que ela <strong>não tem solução simples</strong> e usamos uma aproximação controlada: ângulos pequenos.</p>
+<h2>Hipóteses</h2>
+<ul>
+<li>Uma massa \(m\) pontual presa a um fio de comprimento \(L\), inextensível e de massa desprezível.</li>
+<li>Sem atrito no ponto de suspensão e sem resistência do ar.</li>
+<li>Movimento num plano vertical; o ângulo com a vertical é \(\theta(t)\), positivo para um lado.</li>
+<li>Gravidade uniforme \(g\).</li>
+</ul>
+<h2>Derivação</h2><section class="passo"><h3><span class="passo-n">Passo 1</span> Escolher a coordenada certa</h3><p>A massa anda sobre um arco de circunferência de raio \(L\). A distância percorrida sobre o arco, medida a partir do ponto mais baixo, é</p>
+<div class="eq" id="eq-arco"><div class="eq-f">\[s = L\,\theta\]</div><span class="eq-n">(1)</span></div>
+<p>com \(\theta\) em radianos. Como \(L\) é constante, a velocidade e a aceleração ao longo do arco são</p>
+<div class="eq" id="eq-acel-t"><div class="eq-f">\[v = L\,\dot\theta \qquad a_t = L\,\ddot\theta\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>a definição de radiano é justamente comprimento de arco dividido pelo raio. O ponto em cima (\(\dot\theta\)) indica derivada no tempo; derivar <a class="ref-eq" href="#eq-arco">(1)</a> duas vezes dá <a class="ref-eq" href="#eq-acel-t">(2)</a>.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 2</span> Decompor as forças</h3><p>Atuam o peso \(mg\), vertical, e a tração \(T\), ao longo do fio. A tração é perpendicular ao arco e não empurra a massa ao longo dele. O peso tem uma componente ao longo do arco, que aponta sempre de volta para o ponto mais baixo:</p>
+<div class="eq" id="eq-forca-t"><div class="eq-f">\[F_t = -\,m g\,\text{sen}\,\theta\]</div><span class="eq-n">(3)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>o ângulo entre o peso e a direção do fio é \(\theta\), então a componente perpendicular ao fio (tangente ao arco) vale \(mg\,\text{sen}\,\theta\). O sinal negativo diz que ela é <strong>restauradora</strong>: se \(\theta > 0\), a força puxa para \(\theta\) menor.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 3</span> Aplicar a segunda lei de Newton ao longo do arco</h3><p>\(F_t = m\,a_t\) com <a class="ref-eq" href="#eq-forca-t">(3)</a> e <a class="ref-eq" href="#eq-acel-t">(2)</a>:</p>
+<div class="eq"><div class="eq-f">\[m L\,\ddot\theta = -\,m g\,\text{sen}\,\theta\]</div></div>
+<p>Dividindo os dois lados por \(mL\):</p>
+<div class="eq" id="eq-pendulo-exata"><div class="eq-f">\[\ddot\theta + \frac{g}{L}\,\text{sen}\,\theta = 0\]</div><span class="eq-n">(4)</span></div>
+<p>A massa se cancelou: o movimento não depende de \(m\).</p><details class="porque"><summary>Por que este passo vale?</summary><p>a mesma massa aparece como inércia (lado esquerdo) e como fonte do peso (lado direito). Essa igualdade entre massa inercial e gravitacional é a mesma razão pela qual todos os corpos caem com a mesma aceleração.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Aproximar para ângulos pequenos</h3><p><a class="ref-eq" href="#eq-pendulo-exata">(4)</a> não é linear por causa do \(\text{sen}\,\theta\), e sua solução não se escreve com funções elementares. Expandimos o seno em série de Taylor em torno de \(\theta = 0\):</p>
+<div class="eq"><div class="eq-f">\[\text{sen}\,\theta = \theta - \frac{\theta^3}{6} + \dots\]</div></div>
+<p>Para \(\theta\) pequeno (em radianos), o termo cúbico é desprezível frente a \(\theta\), e ficamos com</p>
+<div class="eq" id="eq-pendulo-linear"><div class="eq-f">\[\ddot\theta + \frac{g}{L}\,\theta = 0\]</div><span class="eq-n">(5)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>o erro relativo de trocar \(\text{sen}\,\theta\) por \(\theta\) é cerca de \(\theta^2/6\). A \(10°\) (\(0{,}175\) rad), \(\text{sen}\,\theta/\theta \approx 0{,}995\): erro de meio por cento na força.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 5</span> Reconhecer o oscilador harmônico</h3><p><a class="ref-eq" href="#eq-pendulo-linear">(5)</a> tem a forma \(\ddot x + \omega^2 x = 0\), a equação do oscilador harmônico, cuja solução é</p>
+<div class="eq" id="eq-solucao"><div class="eq-f">\[\theta(t) = \theta_0\cos(\omega t + \varphi) \qquad \omega = \sqrt{\frac{g}{L}}\]</div><span class="eq-n">(6)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>substituindo, \(\ddot\theta = -\omega^2\theta_0\cos(\omega t + \varphi) = -\omega^2\theta\), e a equação é satisfeita se \(\omega^2 = g/L\). As constantes \(\theta_0\) (amplitude) e \(\varphi\) (fase) vêm das condições iniciais.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 6</span> Calcular o período</h3><p>O cosseno se repete quando o argumento aumenta \(2\pi\), ou seja, depois de um tempo \(T\) tal que \(\omega T = 2\pi\):</p>
+<div class="eq" id="eq-periodo"><div class="eq-f">\[T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{L}{g}}\]</div><span class="eq-n">(7)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>é a definição de período de uma função periódica. Note que \(T\) não depende da amplitude \(\theta_0\) (isocronismo), <strong>dentro</strong> da aproximação de ângulos pequenos.</p></details></section><aside class="caixa confere"><p class="caixa-t">Conferências</p><ul>
+<li><strong>Unidades:</strong> \(\sqrt{L/g} = \sqrt{\text{m}/(\text{m/s}^2)} = \sqrt{\text{s}^2} = \text{s}\).</li>
+<li><strong>Tendências:</strong> fio mais comprido, período maior; gravidade maior (outro planeta), período menor. Na Lua (\(g \approx 1{,}6\) m/s²), o mesmo pêndulo fica cerca de \(2{,}5\) vezes mais lento.</li>
+<li><strong>Número:</strong> \(L = 1{,}00\) m e \(g = 9{,}81\) m/s² dão \(T \approx 2{,}01\) s.</li>
+<li><strong>Validade da aproximação:</strong> resolvendo <a class="ref-eq" href="#eq-pendulo-exata">(4)</a> sem aproximar (com integrais elípticas), o período real é maior que <a class="ref-eq" href="#eq-periodo">(7)</a> em cerca de \(0{,}05\%\) a \(5°\), \(0{,}19\%\) a \(10°\), \(0{,}77\%\) a \(20°\) e \(18\%\) a \(90°\). Para amplitudes moderadas, \(T \approx 2\pi\sqrt{L/g}\left(1 + \theta_0^2/16\right)\).</li>
+</ul></aside><aside class="caixa nota"><p class="caixa-t">Análise dimensional chega perto</p><p>Sem resolver nada: se \(T\) só pode depender de \(L\), \(g\) e \(m\), a única combinação com unidade de tempo é \(\sqrt{L/g}\), e \(m\) não pode aparecer. A análise dimensional dá \(T = C\sqrt{L/g}\); a derivação acima mostra que \(C = 2\pi\).</p></aside>
+ </article>
+ <section class="usam"><h2>Onde este resultado é usado</h2><ul><li class="breve">Pêndulo físico <small>em breve</small></li></ul></section>
+ <nav class="vizinhos"><span></span><span></span></nav>
+</main>
+<footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/derivacao.js?v=91"></script>
+</body>
+</html>

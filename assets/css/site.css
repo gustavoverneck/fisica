@@ -70,3 +70,9 @@ footer p{margin:.3em 0}
 .grid.wide .topic.soon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:1.4em}
 .grid.wide .topic.soon .soon-label{justify-self:start}
 @media (max-width:700px){.grid.wide .topic.stack{grid-template-columns:1fr;gap:.4em}.grid.wide .topic.soon{grid-template-columns:1fr auto;gap:.6em}}
+
+/* seletor de nível: ensino médio / ensino superior */
+.niveis{display:flex;gap:.5em;flex-wrap:wrap;margin:0 0 1em}
+.niveis a{font-weight:800;font-size:.8em;text-decoration:none;padding:.3em .8em;border:2px solid #111;border-radius:999px;background:#fff4d6;min-height:36px;display:inline-flex;align-items:center}
+.niveis a[aria-current=page]{background:#111;color:#fff4d6}
+.niveis a:focus-visible{outline:3px solid #ff4f3a;outline-offset:3px}
