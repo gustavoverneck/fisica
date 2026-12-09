@@ -572,3 +572,79 @@ VIS['geradores-transformadores-ca'] = {
     + txt(160, 200, 'perda 2 500 × menor', VM, 18, anc='middle')
     + ''.join(f'<path d="M{20+100*k} 240l12-24 12 24" fill="none" stroke="#777" stroke-width="3"/>' for k in range(3)) + fluxo('M32 218H232', AM, 2.5)),
 }
+
+# ================================================================== desenhos dos exemplos resolvidos
+# Vão dentro do cartão do enunciado (modo automático em slide de exemplo). viewBox 300 × 140.
+def ex(rot, corpo):
+    return svg('0 0 300 140', rot, corpo)
+
+def resistor_h(x, y, w=60, rot_=''):
+    return zigue(x, y, w) + (txt(x + w / 2, y - 14, rot_, tam=14, anc='middle') if rot_ else '')
+
+EXEMPLOS_3 = {
+ 'campo-eletrico': ('Exemplo resolvido: campo e força', ex('Carga Q de 4 microcoulombs e, a 20 cm, uma carga negativa que é puxada para Q',
+    radial(70, 70, '+', 16, 46) + txt(70, 128, 'Q = 4 µC', tam=13, anc='middle')
+    + '<path d="M70 104H230" stroke="#111" stroke-width="2"/>' + txt(150, 122, '20 cm', tam=13, anc='middle')
+    + q(230, 70, '−', 11) + seta(216, 70, 176, 70, PR, 4) + txt(196, 54, 'F', tam=14, anc='middle') + txt(256, 74, '−2 nC', tam=12))),
+ 'campo-magnetico-correntes': ('Exemplo resolvido: campo de correntes', ex('Fio com 10 A e ponto a 5 cm; solenoide de 500 voltas e 25 cm',
+    ''.join(f'<circle cx="60" cy="66" r="{r}" fill="none" stroke="{AZ}" stroke-width="2" class="an-flui"/>' for r in (24, 44)) + fio_ponto(60, 66)
+    + '<circle cx="104" cy="66" r="4" fill="#ff4f3a"/>' + txt(60, 128, '10 A · 5 cm', tam=12, anc='middle')
+    + ''.join(f'<ellipse cx="{170+11*k}" cy="66" rx="5" ry="26" fill="none" stroke="{COBRE}" stroke-width="4"/>' for k in range(10))
+    + txt(220, 116, '500 voltas', tam=12, anc='middle') + txt(220, 132, '25 cm · 2 A', tam=12, anc='middle'))),
+ 'carga-condutores-isolantes': ('Exemplo resolvido: número de elétrons', ex('Pessoa com carga negativa de 3,2 microcoulombs: elétrons a mais',
+    pessoa(60, 132, PELES[3], VD, '#555', 'curto', esc=.9) + ''.join(anim(q(110 + 28 * (k % 6), 40 + 30 * (k // 6), '−', 9), f'an-pisca an-d{k%3+1}') for k in range(18))
+    + txt(190, 134, 'Q = −3,2 µC', tam=14, anc='middle'))),
+ 'circuitos-serie-paralelo': ('Exemplo resolvido: circuito misto', ex('Bateria de 12 V, resistor de 4 ohms em série com 6 ohms e 3 ohms em paralelo',
+    '<path d="M30 50V30H60M110 30H170M170 12V52M230 12V52M230 30H270V120H30V90" fill="none" stroke="#111" stroke-width="3"/>'
+    + '<path d="M170 12H180M220 12H230M170 52H180M220 52H230" stroke="#111" stroke-width="3"/>'
+    + fluxo('M270 120H30', VM, 1.5) + bateria(30, 70, 40) + txt(46, 74, '12 V', tam=11)
+    + resistor_h(60, 30, 50) + txt(85, 18, '4 Ω', tam=13, anc='middle')
+    + zigue(180, 12, 40) + zigue(180, 52, 40) + txt(200, 0 + 34, '6 Ω', tam=11, anc='middle') + txt(200, 74, '3 Ω', tam=11, anc='middle'))),
+ 'corrente-eletrica': ('Exemplo resolvido: carga e corrente', ex('Celular carregando com 2 ampères durante 1 hora',
+    '<rect x="30" y="20" width="60" height="104" rx="10" fill="#111"/><rect x="36" y="30" width="48" height="84" rx="4" fill="#9fd4ff"/>'
+    + anim(f'<rect x="48" y="60" width="24" height="40" fill="{VD}"/>', 'an-pisca') + '<path d="M90 100C140 100 140 70 190 70H270" fill="none" stroke="#111" stroke-width="4"/>'
+    + ''.join(no_caminho('M270 70H190C140 70 140 100 90 100', eletron(5), 3, k * .75) for k in range(4))
+    + txt(200, 40, 'i = 2,0 A', VM, 15, anc='middle') + txt(200, 120, 'Δt = 1 h', tam=15, anc='middle'))),
+ 'forca-magnetica': ('Exemplo resolvido: força magnética', ex('Próton entrando perpendicular a um campo de 0,10 tesla e fazendo um arco de círculo',
+    ''.join(txt(30 + 34 * (k % 8), 28 + 30 * (k // 8), '×', '#9fb4ff', 15, anc='middle') for k in range(32))
+    + '<path d="M20 120H120A70 70 0 0 0 190 50" fill="none" stroke="#ff9f43" stroke-width="3" stroke-dasharray="6 5"/>'
+    + q(120, 120, '+', 9) + seta(130, 120, 166, 120, AZ, 3) + seta(120, 108, 120, 78, VD, 3) + txt(250, 132, 'B = 0,10 T', tam=12, anc='middle'))),
+ 'geradores-transformadores-ca': ('Exemplo resolvido: transformador', ex('Transformador: 220 V e 1 100 voltas no primário; 12 V no secundário',
+    '<rect x="100" y="20" width="100" height="100" fill="none" stroke="#555" stroke-width="12"/>'
+    + ''.join(f'<ellipse cx="100" cy="{30+7*k}" rx="14" ry="3.5" fill="none" stroke="{VM}" stroke-width="2.5"/>' for k in range(12))
+    + ''.join(f'<ellipse cx="200" cy="{56+7*k}" rx="14" ry="3.5" fill="none" stroke="{AZ}" stroke-width="2.5"/>' for k in range(4))
+    + txt(48, 60, '220 V', VM, 14, anc='middle') + txt(48, 80, '1 100 v', VM, 12, anc='middle') + txt(252, 60, '12 V', AZ, 14, anc='middle') + txt(252, 80, 'N = ?', AZ, 12, anc='middle'))),
+ 'inducao-lei-lenz': ('Exemplo resolvido: Faraday', ex('Ímã entra numa bobina de 200 voltas e o campo vai de 0 a 0,20 T em 0,10 s',
+    ''.join(f'<ellipse cx="{170+10*k}" cy="66" rx="6" ry="32" fill="none" stroke="{COBRE}" stroke-width="4"/>' for k in range(8))
+    + anim(ima(40, 52, 90, 28, 'SN'), 'an-vaivem', '--dx:16px') + txt(205, 120, '200 voltas · 15 cm²', tam=12, anc='middle')
+    + txt(85, 120, '0 → 0,20 T', tam=12, anc='middle') + txt(85, 136, 'em 0,10 s', tam=12, anc='middle'))),
+ 'lei-coulomb': ('Exemplo resolvido: lei de Coulomb', ex('Duas cargas positivas de 2 e 3 microcoulombs a 30 cm, se repelindo',
+    par(90, 210, 66, '+', '+', 30, 14) + txt(90, 40, '2 µC', tam=13, anc='middle') + txt(210, 40, '3 µC', tam=13, anc='middle')
+    + '<path d="M90 100H210M90 94v12M210 94v12" stroke="#111" stroke-width="2"/>' + txt(150, 124, '30 cm', tam=13, anc='middle'))),
+ 'pilhas-baterias-geradores': ('Exemplo resolvido: equação do gerador', ex('Bateria de 12 V com resistência interna 0,5 ohm ligada a um resistor de 5,5 ohms',
+    '<path d="M40 30H260V110H40z" fill="none" stroke="#111" stroke-width="3"/>' + '<rect x="20" y="30" width="110" height="80" rx="10" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="5 4"/>'
+    + bateria(40, 70, 40) + '<rect x="70" y="20" width="50" height="20" fill="#fffaf0"/>' + resistor_h(70, 30, 50) + txt(95, 56, 'r = 0,5 Ω', tam=11, anc='middle')
+    + '<rect x="250" y="45" width="20" height="50" fill="#fffaf0"/>' + f'<g transform="rotate(90 260 70)">{zigue(235, 70, 50)}</g>' + txt(226, 74, '5,5 Ω', tam=12, anc='end')
+    + txt(40, 132, 'ε = 12 V', tam=12, anc='middle') + fluxo('M130 30H260V110H130', VM, 1.5))),
+ 'potencia-energia-eletrica': ('Exemplo resolvido: consumo do chuveiro', ex('Chuveiro de 5 500 W ligado 15 minutos por dia durante 30 dias',
+    f'<rect x="40" y="16" width="70" height="26" rx="8" fill="{CZ}" stroke="#111" stroke-width="3"/>' + ''.join(f'<path d="M{50+12*k} 48v40" stroke="{AZ}" stroke-width="3" class="an-flui"/>' for k in range(5))
+    + txt(75, 118, '5 500 W', tam=14, anc='middle') + '<circle cx="200" cy="60" r="36" fill="#fff" stroke="#111" stroke-width="3"/><path d="M200 60V30" stroke="#111" stroke-width="3"/>'
+    + anim('<path d="M200 60L224 60" stroke="#ff4f3a" stroke-width="3"/>', 'an-gira') + txt(200, 118, '15 min × 30 dias', tam=13, anc='middle'))),
+ 'potencial-descargas-atmosfericas': ('Exemplo resolvido: ddp', ex('Duas placas a 5,0 cm com campo uniforme de 2 000 V/m',
+    f'<rect x="60" y="14" width="12" height="100" fill="{VM}" stroke="#111" stroke-width="2"/><rect x="220" y="14" width="12" height="100" fill="{AZ}" stroke="#111" stroke-width="2"/>'
+    + ''.join(fluxo(f'M74 {28+24*k}H218', VM, 2.5) for k in range(4)) + '<path d="M72 124H220M72 118v12M220 118v12" stroke="#111" stroke-width="2"/>'
+    + txt(146, 138, '5,0 cm', tam=12, anc='middle') + txt(146, 12, 'E = 2 000 V/m', tam=12, anc='middle'))),
+ 'processos-eletrizacao': ('Exemplo resolvido: contato', ex('Esferas A com mais 8, B com menos 2 e C neutra; A toca B, depois B toca C',
+    ''.join(f'<circle cx="{x}" cy="60" r="28" fill="{CZ}" stroke="#111" stroke-width="3"/>' + txt(x, 66, t, c, 15, anc='middle') + txt(x, 112, n, tam=14, anc='middle')
+            for x, t, c, n in ((60, '+8', VM, 'A'), (150, '−2', AZ, 'B'), (240, '0', '#111', 'C')))
+    + anim(seta(92, 30, 118, 30, PR, 3), 'an-pisca') + anim(seta(182, 30, 208, 30, PR, 3), 'an-pisca an-d2') + txt(150, 134, 'valores em µC', tam=11, anc='middle'))),
+ 'resistores-lei-ohm': ('Exemplo resolvido: leis de Ohm', ex('Fio de nicromo de 1,0 m com seção de 0,10 mm² ligado a 12 V',
+    f'<rect x="30" y="56" width="240" height="8" rx="4" fill="#9aa3ad" stroke="#111" stroke-width="2"/>' + '<path d="M30 80H270M30 74v12M270 74v12" stroke="#111" stroke-width="2"/>'
+    + txt(150, 100, 'L = 1,0 m', tam=13, anc='middle') + txt(150, 40, 'nicromo · A = 0,10 mm²', tam=13, anc='middle') + txt(150, 128, 'U = 12 V', VM, 13, anc='middle'))),
+ 'matriz-energetica-es-brasil': ('Exemplo resolvido: importação de energia', ex('Consumo do ES em 2025: 61,7% gerado no estado e 38,3% vindo de fora',
+    f'<rect x="20" y="40" width="{260*.617:.0f}" height="34" fill="{VD}" stroke="#111" stroke-width="2"/><rect x="{20+260*.617:.0f}" y="40" width="{260*.383:.0f}" height="34" fill="#ffb3a8" stroke="#111" stroke-width="2"/>'
+    + txt(100, 63, '61,7%', '#fff', 14, anc='middle') + txt(230, 63, '38,3%', tam=14, anc='middle') + txt(150, 26, '13 380 GWh consumidos', tam=13, anc='middle')
+    + seta(230, 110, 230, 80, PR, 3) + txt(230, 128, 'de fora: ?', VM, 13, anc='middle'))),
+}
+for _slug, (_rot, _svg) in EXEMPLOS_3.items():
+    VIS.setdefault(_slug, {})[_rot] = (_svg, 'p')

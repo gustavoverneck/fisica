@@ -24,7 +24,7 @@ SLIDES = [
  capa("Física · 3ª série · Eletrodinâmica", "Pilhas, baterias e<br>geradores elétricos", "O que a pilha guarda?",
       "EM13CNT107 · EM13CNT103FIS/ES"),
 
- previsao("Quando uma pilha \"descarrega\", o que ela perdeu?",
+ previsao("Quando uma pilha “descarrega”, o que ela perdeu?",
           ["Seus elétrons.", "Energia química: os reagentes se transformaram.", "Sua carga elétrica total.", "Seu peso."], 1,
           texto='<span style="display:block;max-width:220px">' + FIGS['pilhas'] + '</span>'),
 
@@ -51,7 +51,7 @@ SLIDES = [
          [("Corrente:", r"\(i = \dfrac{\varepsilon}{R + r} = \dfrac{12}{6{,}0} = 2{,}0\) A"),
           ("Tensão útil:", r"\(U = 12 - 0{,}5\cdot2{,}0 = 11\) V"),
           ("Rendimento:", r"\(\eta = 11/12 \approx 0{,}92 = 92\%\)"),
-          ("Leitura:", r"1 V \"se perde\" dentro da bateria, virando calor.")],
+          ("Leitura:", r"1 V “se perde” dentro da bateria, virando calor.")],
          rotulo="Exemplo resolvido: equação do gerador"),
 
  conceito("Baterias no dia a dia",

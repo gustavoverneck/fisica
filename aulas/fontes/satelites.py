@@ -65,7 +65,7 @@ SLIDES = [
          r"<p>A estação espacial orbita a cerca de <strong>400 km</strong> de altitude: \(r \approx 6{,}77 \times 10^{6}\ \text{m}\). Use \(GM = 3{,}99 \times 10^{14}\ \text{m}^3/\text{s}^2\).</p>",
          [("Velocidade:", r"<span class='m'>\(v = \sqrt{\dfrac{3{,}99 \times 10^{14}}{6{,}77 \times 10^{6}}} \approx 7{,}7 \times 10^{3}\ \text{m/s}\)</span>"),
           ("Período:", r"<span class='m'>\(T = \dfrac{2\pi r}{v} \approx \dfrac{4{,}25 \times 10^{7}}{7{,}7 \times 10^{3}} \approx 5{,}5 \times 10^{3}\ \text{s} \approx 92\ \text{min}\)</span>"),
-          ("Leitura:", r"cerca de 16 voltas por dia: 16 \"amanheceres\" para os astronautas.")],
+          ("Leitura:", r"cerca de 16 voltas por dia: 16 “amanheceres” para os astronautas.")],
          rotulo="Exemplo resolvido: órbita da estação espacial"),
 
  pergunta("Parado no céu", "Por que a antena parabólica de TV fica sempre apontada para o mesmo ponto do céu?",

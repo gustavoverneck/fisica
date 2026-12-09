@@ -3,7 +3,7 @@ visuais.py — encaixa figuras de apoio (SVG) nos slides de uma aula pelo aria-l
 
 As figuras ficam em aulas/fontes/visuais_1.py, visuais_2.py e visuais_3.py, num dicionário
 VIS = {slug: {aria-label do slide: svg ou (svg, modo)}}.
-Modos: '' (padrão) · 'm' (pequena, acima do cartão de fórmula) · 'faixa' (faixa baixa no fim do slide).
+Modos: '' (padrão; em exemplo resolvido vai dentro do cartão do enunciado) · 'p' (idem) · 'm' (pequena, acima do cartão de fórmula) · 'faixa' (faixa baixa no fim do slide).
 Onde a figura entra (modo padrão):
   1. coluna da direita vazia → ocupa a coluna;
   2. slide com cartão de fórmula → fim da coluna de texto;
@@ -35,6 +35,10 @@ def _um(sl, svg, modo):
     if modo == 'faixa':
         k = sl.rindex('</div>\n</section>') if '</div>\n</section>' in sl else sl.rindex('</div></section>')
         return sl[:k] + caixa(' faixa') + '\n ' + sl[k:]
+    if (modo == 'p' or not modo) and '<div class="problem card">' in sl:
+        i = sl.index('<div class="problem card">') + len('<div class="problem card">')
+        j = sl.index('</div>', i)
+        return sl[:j] + caixa(' fig-prob') + sl[j:]
     if modo == 'm' and '<div class="formula-card' in sl:
         return sl.replace('<div class="formula-card', caixa(' fig-mini') + '\n    <div class="formula-card', 1)
     m = re.search(r'<div>\s*</div>(\s*</div>\s*</div>\s*</section>)', sl)

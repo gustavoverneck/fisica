@@ -518,6 +518,8 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 .vis.fig-mini svg{max-width:300px;max-height:min(17vh,125px)}
 .vis.fig-esq{justify-content:flex-start;margin-top:.5em}
 .vis.fig-esq svg{width:auto;max-width:100%;height:min(26vh,190px)}
+.vis.fig-prob{margin-top:.5em}
+.vis.fig-prob svg{max-height:min(30vh,215px)}
 .vis.faixa{margin-top:.6em}
 .vis.faixa svg{width:auto;max-width:100%;height:min(19vh,140px)}
 .illus .an-gira{transform-box:fill-box;transform-origin:center;animation:an-gira 8s linear infinite}

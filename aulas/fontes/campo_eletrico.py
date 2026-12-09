@@ -52,7 +52,7 @@ SLIDES = [
          [("(a)", r"\(E = 9\times10^9\cdot\dfrac{4\times10^{-6}}{0{,}20^2} = 9{,}0\times10^5\) N/C, para fora de Q"),
           ("(b)", r"\(F = |q|\,E = 2\times10^{-9}\cdot9{,}0\times10^5 = 1{,}8\times10^{-3}\) N"),
           ("Sentido:", r"a carga é negativa: força <strong>para Q</strong> (oposta ao campo)"),
-          ("Leitura:", r"o campo existe com ou sem a carga de prova; ela só o \"revela\".")],
+          ("Leitura:", r"o campo existe com ou sem a carga de prova; ela só o “revela”.")],
          rotulo="Exemplo resolvido: campo e força"),
 
  conceito("Linhas de campo e campo uniforme",
