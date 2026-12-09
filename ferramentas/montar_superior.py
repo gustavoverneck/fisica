@@ -167,7 +167,7 @@ def pagina(it, itens, v):
  {f'<section class="usam"><h2>Onde este resultado é usado</h2><ul>{usam_h}</ul></section>' if usam_h else ''}
  {nav}
 </main>
-<footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
+<footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
 <script src="{base}assets/vendor/katex/katex.min.js"></script>
 <script src="{base}assets/vendor/katex/auto-render.min.js"></script>
 <script src="{base}assets/js/derivacao.js?v={v}"></script>
@@ -211,7 +211,7 @@ def livro(areas, itens, v):
 <body class="deriv livro">
 <!-- Gerado por ferramentas/montar_superior.py: rascunho do livro, na ordem do catálogo. -->
 <header class="topo"><div class="wrap"><p class="trilha"><a href="index.html">Ensino superior</a></p>
-<h1>Física: derivações passo a passo</h1><p class="meta">Rascunho do livro · Prof. Gustavo · só as derivações já publicadas</p></div></header>
+<h1>Física: derivações passo a passo</h1><p class="meta">Rascunho do livro · Prof. Gustavo Verneck · só as derivações já publicadas</p></div></header>
 <main class="wrap texto"><nav class="sumario"><h2>Sumário</h2><ul>{''.join(sumario)}</ul></nav>{''.join(cap_html)}</main>
 <script src="{base}assets/vendor/katex/katex.min.js"></script><script src="{base}assets/vendor/katex/auto-render.min.js"></script>
 <script src="{base}assets/js/derivacao.js?v={v}"></script></body></html>
