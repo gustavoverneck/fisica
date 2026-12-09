@@ -1,29 +1,37 @@
-# Conteúdo de quadro · Referencial, repouso e movimento
+# Conteúdo de quadro · Quadro 1 · Referencial e deslocamento
 
-## REFERENCIAL, REPOUSO E MOVIMENTO
+## Referencial, repouso e movimento
 
-**Referencial:** corpo ou lugar a partir do qual observamos e medimos posições.
+**Referencial:** corpo ou lugar a partir do qual observamos e medimos as posições.
 
-- **Movimento:** a posição muda em relação ao referencial.
-- **Repouso:** a posição não muda em relação ao referencial.
-- Todo movimento é **relativo**: diga sempre "em relação a quê".
+- **Movimento:** a posição do corpo **muda** com o tempo em relação ao referencial.
+- **Repouso:** a posição **não muda** em relação ao referencial.
+- Movimento e repouso são **relativos**: sempre diga "em relação a quê".
 
-## TRAJETÓRIA
+**Exemplo.** Passageiro sentado no ônibus: em repouso em relação ao ônibus; em movimento em relação à calçada.
 
-Caminho formado pelas posições sucessivas. Também depende do referencial: bola solta no ônibus → reta (passageiro) ou curva (calçada).
+## Trajetória
 
-## PONTO MATERIAL × CORPO EXTENSO
+Caminho formado pelas posições sucessivas do corpo. **Também depende do referencial:** uma bola solta dentro do ônibus em movimento cai em linha reta para o passageiro e faz uma curva para quem está na calçada.
 
-- Ponto material: o tamanho **não importa** na situação (ônibus numa viagem de 500 km).
-- Corpo extenso: o tamanho **importa** (ônibus manobrando).
+## Ponto material × corpo extenso
 
-## POSIÇÃO E DESLOCAMENTO
+- **Ponto material:** o tamanho do corpo **não importa** na situação (ônibus numa viagem de 500 km).
+- **Corpo extenso:** o tamanho **importa** (ônibus manobrando na garagem).
 
-- Posição $s$: distância até a origem, com sinal (marco quilométrico).
-- Deslocamento: $\Delta s = s - s_0$ (só começo e fim).
-- Distância percorrida $d$: soma de todo o caminho.
+## Posição, deslocamento e distância
 
-Exemplo: km 20 → km 80 → km 50: $\Delta s = 30$ km; $d = 90$ km.
+
+<svg viewBox="0 0 330 70" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 40L320 40" stroke="#111" stroke-width="2"/><path d="M20 34L20 46" stroke="#111" stroke-width="1.5"/><text x="20" y="62" text-anchor="middle" font-size="10" font-weight="normal">km 0</text><path d="M80 34L80 46" stroke="#111" stroke-width="1.5"/><text x="80" y="62" text-anchor="middle" font-size="10" font-weight="normal">km 20</text><path d="M170 34L170 46" stroke="#111" stroke-width="1.5"/><text x="170" y="62" text-anchor="middle" font-size="10" font-weight="normal">km 50</text><path d="M260 34L260 46" stroke="#111" stroke-width="1.5"/><text x="260" y="62" text-anchor="middle" font-size="10" font-weight="normal">km 80</text><path d="M80 25L260 25" stroke="#111" stroke-width="1.5"/><path d="M260 25L253.6 27.7L253.6 22.3z" fill="#111"/><path d="M260 15L170 15" stroke="#111" stroke-width="1.5"/><path d="M170 15L176.4 12.3L176.4 17.7z" fill="#111"/><text x="170" y="10" text-anchor="middle" font-size="9" font-weight="normal">ida e volta</text></svg>
+
+
+- **Posição** ($s$): onde o corpo está em relação à origem, com sinal (como o marco quilométrico).
+- **Deslocamento:** $\Delta s = s - s_0$ (só importam o começo e o fim; pode ser negativo).
+- **Distância percorrida** ($d$): tudo o que foi andado, sempre positiva.
+
+**Exemplo.** Um carro vai do km 20 ao km 80 e volta ao km 50: $\Delta s = 50 - 20 = 30$ km; $d = 60 + 30 = 90$ km.
+
+**Atenção:** $\Delta$ (delta) significa "final menos inicial" · deslocamento e distância só são iguais quando o corpo anda sempre no mesmo sentido.
 
 
 ---

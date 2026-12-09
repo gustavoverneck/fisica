@@ -1,28 +1,38 @@
-# Conteúdo de quadro · Gráficos do MU e do MUV
+# Conteúdo de quadro · Quadro 1 · Gráficos do movimento
 
-## GRÁFICOS DO MU E DO MUV
+## Gráficos do MU e do MUV
 
-O gráfico mostra como uma grandeza muda com o tempo. **Não é a trajetória.**
+O gráfico mostra como uma grandeza muda com o **tempo**. **Não é a trajetória.**
 
-## POSIÇÃO × TEMPO (s × t)
+## Posição × tempo (s × t)
 
-- Inclinação = **velocidade**
-- Reta subindo: MU para frente · reta descendo: MU para trás · horizontal: parado
-- Curva: MUV (a inclinação muda)
+- **Inclinação = velocidade.**
+- Reta subindo: MU no sentido positivo · descendo: sentido negativo · horizontal: **parado**.
+- Curva: **MUV** (a inclinação muda, então a velocidade muda).
 
-## VELOCIDADE × TEMPO (v × t)
+## Velocidade × tempo (v × t)
 
-- Inclinação = **aceleração**: $a = \dfrac{\Delta v}{\Delta t}$
-- Área sob a linha = **deslocamento**: $\Delta s = \text{área}$
-- MU: reta horizontal · MUV: reta inclinada
 
-## ACELERAÇÃO × TEMPO (a × t)
+<svg viewBox="0 0 330 95" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 75L150 75" stroke="#111" stroke-width="2"/><path d="M150 75L143.6 77.7L143.6 72.3z" fill="#111"/><path d="M30 75L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="150" y="89" text-anchor="end" font-size="12" font-weight="normal">t</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">v</text><path d="M30 70L80 25H140" stroke="#111" stroke-width="2.5" fill="none"/><path d="M30 75L80 25V75z" stroke="#111" stroke-width="1" fill="#ddd"/><text x="62" y="62" text-anchor="middle" font-size="9" font-weight="normal">área</text><text x="48" y="40" text-anchor="end" font-size="10" font-weight="normal">a</text><path d="M200 75L320 75" stroke="#111" stroke-width="2"/><path d="M320 75L313.6 77.7L313.6 72.3z" fill="#111"/><path d="M200 75L200 10" stroke="#111" stroke-width="2"/><path d="M200 10L202.7 16.4L197.3 16.4z" fill="#111"/><text x="320" y="89" text-anchor="end" font-size="12" font-weight="normal">t</text><text x="196" y="18" text-anchor="end" font-size="12" font-weight="normal">s</text><path d="M200 72Q250 70 280 40T320 15" stroke="#111" stroke-width="2.5" fill="none"/><text x="260" y="90" text-anchor="middle" font-size="10" font-weight="normal">curva = MUV</text></svg>
 
-MU: $a = 0$ · MUV: reta horizontal ($a$ constante)
 
-## EXEMPLO
+- **Inclinação = aceleração:** $a = \dfrac{\Delta v}{\Delta t}$.
+- **Área sob a linha = deslocamento:** $\Delta s = \text{área}$ (área abaixo do eixo conta negativo).
+- MU: reta **horizontal** · MUV: reta **inclinada**.
 
-0 a 20 m/s em 4 s, depois 6 s a 20 m/s: $a = 5$ m/s²; $\Delta s = \dfrac{4 \cdot 20}{2} + 6 \cdot 20 = 160$ m.
+## Aceleração × tempo (a × t)
+
+- MU: $a = 0$ (sobre o eixo) · MUV: reta horizontal (a constante).
+- Área sob a linha = variação da velocidade, $\Delta v$.
+
+## Exemplo
+
+Um carro vai de 0 a 20 m/s em 4 s e depois segue 6 s a 20 m/s.
+
+- Aceleração no começo: $a = 20/4 = 5$ m/s².
+- Deslocamento = triângulo + retângulo: $\dfrac{4 \cdot 20}{2} + 6 \cdot 20 = 40 + 120 = 160$ m.
+
+**Atenção:** leia sempre o que está em cada eixo antes de interpretar · no gráfico v × t, uma linha cruzando o eixo $t$ significa que o corpo **inverteu** o sentido.
 
 
 ---

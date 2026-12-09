@@ -1,28 +1,37 @@
-# Conteúdo de quadro · Queda livre e lançamento vertical
+# Conteúdo de quadro · Quadro 1 · Queda livre e lançamento vertical
 
-## QUEDA LIVRE E LANÇAMENTO VERTICAL
+## Queda livre
 
-Sem ar, **todos os corpos caem com a mesma aceleração**: $g \approx 9{,}8$ m/s² (nas contas, 10 m/s²), sempre **para baixo**.
+Sem a resistência do ar, **todos os corpos caem com a mesma aceleração**, não importa a massa:
 
-## EQUAÇÕES (eixo para cima, $a = -g$)
+$$g \approx 9{,}8\ \text{m/s}^2 \quad (\text{nas contas: } 10\ \text{m/s}^2), \text{ sempre para baixo}$$
 
-- $v = v_0 - g\,t$
-- $h = h_0 + v_0\,t - \dfrac{g\,t^2}{2}$
-- $v^2 = v_0^2 - 2\,g\,\Delta h$
 
-Queda livre: $v_0 = 0$. Lançamento para cima: $v_0 > 0$.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M60 10L60 90" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><circle cx="60" cy="15" r="5" stroke="#111" stroke-width="2" fill="none"/><circle cx="60" cy="30" r="5" stroke="#111" stroke-width="2" fill="none"/><circle cx="60" cy="55" r="5" stroke="#111" stroke-width="2" fill="none"/><circle cx="60" cy="90" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="75" y="18" text-anchor="start" font-size="10" font-weight="normal">0 s</text><text x="75" y="33" text-anchor="start" font-size="10" font-weight="normal">1 s</text><text x="75" y="58" text-anchor="start" font-size="10" font-weight="normal">2 s</text><text x="75" y="93" text-anchor="start" font-size="10" font-weight="normal">3 s</text><path d="M200 30L200 70" stroke="#111" stroke-width="2"/><path d="M200 70L197.3 63.6L202.7 63.6z" fill="#111"/><text x="210" y="55" text-anchor="start" font-size="11" font-weight="normal">g = 10 m/s²</text><text x="210" y="72" text-anchor="start" font-size="10" font-weight="normal">sempre para baixo</text></svg>
 
-## PONTO MAIS ALTO
 
-$v = 0$, mas $a = g$ (para baixo). Altura máxima: $h_{máx} = \dfrac{v_0^2}{2g}$. Subida e descida levam o mesmo tempo.
+## Equações (eixo para cima, $a = -g$)
 
-## EXEMPLO
+$$v = v_0 - g\,t \qquad h = h_0 + v_0\,t - \frac{g\,t^2}{2} \qquad v^2 = v_0^2 - 2\,g\,\Delta h$$
 
-Pedra solta de 20 m: $0 = 20 - 5t^2 \Rightarrow t = 2$ s; $v = 10 \cdot 2 = 20$ m/s.
+- **Queda livre:** solto do repouso, $v_0 = 0$.
+- **Lançamento para cima:** $v_0 > 0$.
 
-## CUIDADO
+## Ponto mais alto
 
-Mais pesado **não** cai mais rápido: a diferença do dia a dia vem da **resistência do ar**.
+- Ali $v = 0$, mas a aceleração **continua** $g$, para baixo.
+- Altura máxima: $h_{máx} = \dfrac{v_0^2}{2g}$. Tempo de subida: $t_s = \dfrac{v_0}{g}$.
+- Subida e descida levam o **mesmo tempo**; volta à mão com a mesma velocidade (sem ar).
+
+## Exemplo
+
+Pedra solta de 20 m: $0 = 20 - 5t^2 \Rightarrow t = 2$ s. Chega ao chão com $v = 10 \cdot 2 = 20$ m/s.
+
+## Resistência do ar
+
+No dia a dia, uma folha cai mais devagar que uma pedra por causa do **ar**, não do peso. No vácuo, caem juntas.
+
+**Atenção:** "mais pesado cai mais rápido" é falso sem ar · no ponto mais alto a velocidade é zero, a aceleração não.
 
 
 ---

@@ -1,27 +1,35 @@
-# Conteúdo de quadro · Velocidade e aceleração vetoriais
+# Conteúdo de quadro · Quadro 1 · Velocidade e aceleração vetoriais
 
-## VELOCIDADE E ACELERAÇÃO VETORIAIS
+## Velocidade média: escalar × vetorial
 
-**Velocidade média escalar:** distância ÷ tempo.
+- **Escalar:** $v_m = \dfrac{d}{\Delta t}$ (distância percorrida ÷ tempo).
+- **Vetorial:** $\vec v_m = \dfrac{\Delta \vec r}{\Delta t}$ (vetor deslocamento ÷ tempo): só importam o início e o fim.
+- Numa volta completa, o deslocamento é zero, então $\vec v_m = \vec 0$, mesmo andando rápido.
 
-**Velocidade média vetorial:** $\vec v_m = \dfrac{\Delta \vec r}{\Delta t}$ (deslocamento ÷ tempo).
+**Exemplo.** Andar 30 m para leste e 40 m para norte em 50 s: escalar $= 70/50 = 1{,}4$ m/s; vetorial: $|\Delta \vec r| = 50$ m, $|\vec v_m| = 1{,}0$ m/s.
 
-Volta completa: deslocamento zero → $\vec v_m = \vec 0$.
+## Velocidade numa curva
 
-## VELOCIDADE NA CURVA
 
-Sempre **tangente** à trajetória.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 90A90 90 0 0 1 220 90" stroke="#111" stroke-width="2" fill="none"/><circle cx="130" cy="90" r="3" stroke="#111" stroke-width="2" fill="#111"/><path d="M66 27L120 0" stroke="#111" stroke-width="2"/><path d="M120 0L115.5 5.3L113.0 0.4z" fill="#111"/><text x="98" y="12" text-anchor="end" font-size="10" font-weight="normal">v (tangente)</text><path d="M66 27L95 57" stroke="#111" stroke-width="2"/><path d="M95 57L88.6 54.3L92.5 50.5z" fill="#111"/><text x="100" y="52" text-anchor="start" font-size="10" font-weight="normal">acp</text><text x="275" y="40" text-anchor="middle" font-size="12" font-weight="normal">acp = v² / R</text><text x="275" y="60" text-anchor="middle" font-size="10" font-weight="normal">aponta para</text><text x="275" y="74" text-anchor="middle" font-size="10" font-weight="normal">o centro</text></svg>
 
-## ACELERAÇÃO
 
-- Muda o **módulo** da velocidade: acelerar ou frear.
-- Muda a **direção**: aceleração centrípeta, para o centro.
+- A velocidade é sempre **tangente** à trajetória (se o barbante da funda soltar, a pedra sai pela tangente).
 
-$a_{cp} = \dfrac{v^2}{R}$
+## Aceleração vetorial
 
-## EXEMPLO
+A aceleração aparece sempre que o **vetor** velocidade muda:
 
-Curva de raio 40 m a 20 m/s: $a_{cp} = 400 / 40 = 10$ m/s².
+- Muda o **módulo** (acelerar ou frear): aceleração **tangencial**.
+- Muda a **direção** (fazer curva): aceleração **centrípeta**, apontando para o **centro** da curva.
+
+$$a_{cp} = \frac{v^2}{R}$$
+
+- $v$: módulo da velocidade (m/s); $R$: raio da curva (m).
+
+**Exemplo.** Curva de raio 40 m a 20 m/s: $a_{cp} = 400/40 = 10$ m/s².
+
+**Atenção:** um carro fazendo curva com o velocímetro parado **tem** aceleração · dobrar a velocidade quadruplica a aceleração centrípeta.
 
 
 ---

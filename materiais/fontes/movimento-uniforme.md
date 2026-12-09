@@ -1,26 +1,39 @@
-# Conteúdo de quadro · Movimento Uniforme
+# Conteúdo de quadro · Quadro 1 · Movimento uniforme
 
-## 1. O modelo
-Em uma pista reta orientada, MU é movimento com velocidade constante. Em tempos iguais, deslocamentos iguais. A aceleração é zero.
+## Movimento uniforme (MU)
 
-## 2. Sentido e grandezas
-- $v>0$: posição aumenta. $v<0$: posição diminui; não significa frear.
-- Posição $s$: coordenada em relação à origem. Deslocamento: $\Delta s=s-s_0$.
-- Sem inversão de sentido, distância percorrida $d=|\Delta s|$.
+**MU:** a velocidade é **constante** (não muda o valor nem o sentido). Em tempos iguais, deslocamentos iguais. A aceleração é **zero**.
 
-## 3. Função horária e gráfico
-$s=s_0+vt$ e $\Delta s=vt$, tomando o início como $t=0\ \text{s}$.
+## Sinal da velocidade (trajetória orientada)
 
-$s$ e $s_0$: posições (m); $v$: velocidade (m/s); $t$: tempo (s). Também podemos usar km, h e km/h. Converter antes de substituir.
+- $v > 0$: movimento **progressivo** (posição aumenta).
+- $v < 0$: movimento **retrógrado** (posição diminui). **Não** quer dizer frear.
 
-Gráfico s × t: reta. Sua inclinação dá $v=\Delta s/\Delta t$; sua posição inicial é $s_0$.
+## Função horária
 
-## 4. Exemplo
-$s_0=40\ \text{m}$; $v=-5\ \text{m/s}$; $t=6\ \text{s}$.
+$$s = s_0 + v\,t$$
 
-$s=40\ \text{m}+(-5\ \text{m/s})(6\ \text{s})=10\ \text{m}$.
+- $s$: posição no instante $t$ (m); $s_0$: posição inicial, em $t = 0$ (m)
+- $v$: velocidade (m/s); $t$: tempo (s). Também vale com km, h e km/h, desde que tudo esteja na mesma unidade.
 
-$\Delta s=-30\ \text{m}$; distância percorrida: 30 m. Esquema: 40 m → 10 m (sentido dos valores menores).
+## Gráfico s × t: uma reta
+
+
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 75L150 75" stroke="#111" stroke-width="2"/><path d="M150 75L143.6 77.7L143.6 72.3z" fill="#111"/><path d="M30 75L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="150" y="89" text-anchor="end" font-size="12" font-weight="normal">t</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">s</text><path d="M30 65L140 20" stroke="#111" stroke-width="2.5"/><text x="36" y="70" text-anchor="start" font-size="10" font-weight="normal">s₀</text><text x="100" y="30" text-anchor="start" font-size="10" font-weight="normal">v > 0</text><path d="M200 75L320 75" stroke="#111" stroke-width="2"/><path d="M320 75L313.6 77.7L313.6 72.3z" fill="#111"/><path d="M200 75L200 10" stroke="#111" stroke-width="2"/><path d="M200 10L202.7 16.4L197.3 16.4z" fill="#111"/><text x="320" y="89" text-anchor="end" font-size="12" font-weight="normal">t</text><text x="196" y="18" text-anchor="end" font-size="12" font-weight="normal">s</text><path d="M200 25L310 65" stroke="#111" stroke-width="2.5"/><text x="270" y="40" text-anchor="start" font-size="10" font-weight="normal">v < 0</text></svg>
+
+
+- A **inclinação** da reta é a velocidade: $v = \Delta s/\Delta t$.
+- Onde a reta corta o eixo $s$: posição inicial $s_0$.
+
+## Exemplo
+
+$s_0 = 40$ m; $v = -5$ m/s; após 6 s: $s = 40 + (-5)(6) = 10$ m. $\Delta s = -30$ m; distância percorrida: 30 m.
+
+## Encontro
+
+Dois móveis se encontram quando estão **na mesma posição no mesmo instante**: iguale as funções, $s_A = s_B$, e ache $t$.
+
+**Atenção:** o gráfico s × t **não** é o desenho do caminho · converta unidades antes de substituir.
 
 
 ---

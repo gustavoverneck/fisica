@@ -1,25 +1,36 @@
-# Conteúdo de quadro · Lançamento horizontal e oblíquo
+# Conteúdo de quadro · Quadro 1 · Lançamentos
 
-## LANÇAMENTOS (sem resistência do ar, $g = 10$ m/s²)
+## Princípio da independência
 
-**Independência:** horizontal = **MU** · vertical = **queda livre**. O mesmo tempo vale para os dois.
+Sem resistência do ar, o movimento do projétil é a **soma de dois movimentos independentes**:
 
-## HORIZONTAL
+- **Horizontal:** MU ($v_x$ constante).
+- **Vertical:** queda livre ($g = 10$ m/s², para baixo).
+- O **tempo** é o mesmo para os dois.
 
-$x = v_0\, t$  ·  $y = \dfrac{g\, t^2}{2}$
 
-Tempo de queda: depende **só da altura**.
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 30L60 30" stroke="#111" stroke-width="3"/><path d="M60 30L60 100" stroke="#111" stroke-width="2"/><path d="M60 30Q140 30 180 100" stroke="#111" stroke-width="2" fill="none" stroke-dasharray="5 4"/><circle cx="60" cy="30" r="4" stroke="#111" stroke-width="2" fill="none"/><circle cx="90" cy="37" r="4" stroke="#111" stroke-width="2" fill="none"/><circle cx="120" cy="58" r="4" stroke="#111" stroke-width="2" fill="none"/><circle cx="150" cy="93" r="4" stroke="#111" stroke-width="2" fill="none"/><path d="M60 22L100 22" stroke="#111" stroke-width="1.5"/><path d="M100 22L93.6 24.7L93.6 19.3z" fill="#111"/><text x="80" y="15" text-anchor="middle" font-size="9" font-weight="normal">vₓ constante</text><path d="M5 100L320 100" stroke="#111" stroke-width="1.5"/><text x="120" y="108" text-anchor="middle" font-size="9" font-weight="normal">alcance</text><path d="M200 100Q255 0 310 100" stroke="#111" stroke-width="2" fill="none" stroke-dasharray="5 4"/><path d="M200 100L225 70" stroke="#111" stroke-width="1.5"/><path d="M225 70L223.0 76.7L218.8 73.2z" fill="#111"/><text x="255" y="40" text-anchor="middle" font-size="9" font-weight="normal">no alto: só vₓ</text></svg>
 
-## OBLÍQUO
 
-$v_x = v_0 \cos\theta$ (constante)  ·  $v_y = v_0 \operatorname{sen}\theta$ (perde 10 m/s a cada s)
+## Lançamento horizontal
 
-- No ponto mais alto: $v_y = 0$, sobra $v_x$.
-- Mesmo nível: maior alcance a **45°**.
+$$x = v_0\,t \qquad y = \frac{g\,t^2}{2}$$
 
-## EXEMPLO
+- $x$: distância horizontal (m); $y$: queda (m); $v_0$: velocidade horizontal inicial (m/s).
+- O tempo de queda depende **só da altura**: uma bola lançada e outra solta da mesma altura chegam juntas ao chão.
 
-Mesa de 1,25 m, bola a 2,0 m/s: $t = 0{,}5$ s; $x = 1{,}0$ m.
+**Exemplo.** Bola sai de uma mesa de 1,25 m a 2,0 m/s: $1{,}25 = 5t^2 \Rightarrow t = 0{,}5$ s; $x = 2{,}0 \cdot 0{,}5 = 1{,}0$ m.
+
+## Lançamento oblíquo
+
+$$v_x = v_0 \cos\theta \ (\text{constante}) \qquad v_{y0} = v_0\,\text{sen}\,\theta$$
+
+- Na vertical, $v_y$ perde 10 m/s a cada segundo.
+- No ponto mais alto, $v_y = 0$ e sobra só $v_x$.
+- Tempo de subida: $t_s = v_{y0}/g$. Altura máxima: $h = v_{y0}^2/(2g)$. Alcance (mesmo nível): $A = v_x \cdot 2t_s$.
+- Saindo e chegando no mesmo nível, o **maior alcance** é a **45°**.
+
+**Atenção:** a velocidade no ponto mais alto **não** é zero (sobra $v_x$) · não use $v_0$ inteiro na vertical: use a componente.
 
 
 ---

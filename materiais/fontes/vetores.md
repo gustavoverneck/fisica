@@ -1,25 +1,35 @@
-# Conteúdo de quadro · Vetores
+# Conteúdo de quadro · Quadro 1 · Vetores
 
-## VETORES
+## Grandezas escalares e vetoriais
 
-**Escalar:** número + unidade (massa, tempo, temperatura).
+- **Escalar:** fica definida por um **número com unidade** (massa, tempo, temperatura, energia).
+- **Vetorial:** precisa de **módulo** (tamanho), **direção** e **sentido** (deslocamento, velocidade, aceleração, força).
+- Representação: uma **seta**. O comprimento indica o módulo.
 
-**Vetorial:** módulo + direção + sentido (deslocamento, velocidade, força).
+## Soma de vetores (ponta de um na cauda do outro)
 
-## SOMA DE VETORES (ponta à cauda)
 
-- Mesmo sentido: $R = A + B$
-- Sentidos opostos: $R = A - B$ (no sentido do maior)
-- Perpendiculares: $R^2 = A^2 + B^2$
-- Sempre: $|A - B| \le R \le A + B$
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 70L120 70" stroke="#111" stroke-width="2"/><path d="M120 70L113.6 72.7L113.6 67.3z" fill="#111"/><text x="70" y="85" text-anchor="middle" font-size="11" font-weight="normal">A</text><path d="M120 70L120 20" stroke="#111" stroke-width="2"/><path d="M120 20L122.7 26.4L117.3 26.4z" fill="#111"/><text x="132" y="48" text-anchor="start" font-size="11" font-weight="normal">B</text><path d="M20 70L120 20" stroke="#111" stroke-width="2.5"/><path d="M120 20L115.5 25.3L113.0 20.4z" fill="#111"/><text x="62" y="38" text-anchor="middle" font-size="11" font-weight="bold">R</text><path d="M200 70L300 30" stroke="#111" stroke-width="2"/><path d="M300 30L295.0 34.9L293.0 29.9z" fill="#111"/><path d="M200 70L300 70" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><path d="M300 70L300 30" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><text x="250" y="85" text-anchor="middle" font-size="10" font-weight="normal">Aₓ = A cos θ</text><text x="305" y="55" text-anchor="start" font-size="10" font-weight="normal">A sen θ</text><path d="M225 70A25 25 0 0 0 223 61" stroke="#111" stroke-width="1.5" fill="none"/><text x="232" y="66" text-anchor="start" font-size="10" font-weight="normal">θ</text></svg>
 
-## DECOMPOSIÇÃO
 
-$A_x = A \cdot \cos\theta$  ·  $A_y = A \cdot \operatorname{sen}\theta$  ($\theta$: ângulo com a horizontal)
+- **Mesmo sentido:** $R = A + B$.
+- **Sentidos opostos:** $R = A - B$, no sentido do maior.
+- **Perpendiculares:** $R^2 = A^2 + B^2$ (Pitágoras).
+- **Sempre:** $|A - B| \le R \le A + B$.
 
-## EXEMPLO
+## Decomposição
 
-Barco a 4 m/s atravessando, rio a 3 m/s: $v = \sqrt{4^2 + 3^2} = 5$ m/s.
+Um vetor $A$ que faz ângulo $\theta$ com a horizontal tem componentes:
+
+$$A_x = A\cos\theta \qquad A_y = A\,\text{sen}\,\theta$$
+
+- Valores úteis: $\cos 30° \approx 0{,}87$; $\text{sen}\,30° = 0{,}50$; $\cos 60° = 0{,}50$; $\text{sen}\,60° \approx 0{,}87$; $\cos 45° = \text{sen}\,45° \approx 0{,}71$.
+
+## Exemplo
+
+Barco a 4 m/s atravessando um rio cuja correnteza é 3 m/s, perpendicular: $v = \sqrt{4^2 + 3^2} = 5$ m/s.
+
+**Atenção:** vetores não se somam como números comuns: 3 + 4 pode dar qualquer valor de 1 a 7 · o ângulo $\theta$ deve ser medido em relação ao eixo $x$ para usar as fórmulas acima.
 
 
 ---

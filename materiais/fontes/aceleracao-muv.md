@@ -1,30 +1,41 @@
-# Conteúdo de quadro · Aceleração e MUV
+# Conteúdo de quadro · Quadro 1 · Aceleração e MUV
 
-## 1. Aceleração e MUV
-$a_m=\Delta v/\Delta t$: variação da velocidade por intervalo de tempo. Unidade: m/s², isto é, (m/s) por segundo.
+## Aceleração
 
-No MUV em uma reta, a aceleração é constante: $a=a_m$. Em tempos iguais, a velocidade varia igualmente; os deslocamentos não são iguais.
+$$a_m = \frac{\Delta v}{\Delta t}$$
 
-## 2. Sinais na reta orientada
-- v e a com sinais iguais: módulo da velocidade aumenta.
-- Sinais opostos: módulo diminui até parar. Se a continuar, pode haver inversão.
-- Velocidade alta não implica aceleração alta. No MU em uma reta, a = 0 m/s².
+- Quanto a velocidade muda **por segundo**. Unidade: m/s² (metros por segundo, a cada segundo).
+- $a = 2$ m/s²: a velocidade muda 2 m/s a cada segundo.
 
-## 3. Equações (aceleração constante)
-$v=v_0+at$; $s=s_0+v_0t+\dfrac{at^2}{2}$.
+## Movimento uniformemente variado (MUV)
 
-Sem o tempo: $v^2=v_0^2+2a\Delta s$, com $\Delta s=s-s_0$.
+A aceleração é **constante**. A velocidade muda igualmente em tempos iguais, mas os **deslocamentos não são iguais**.
 
-$v,v_0$: m/s; $a$: m/s²; $s,s_0,\Delta s$: m; $t$: s desde o início.
 
-## 4. Exemplo
-$s_0=10\ \text{m}$; $v_0=0\ \text{m/s}$; $a=2\ \text{m/s}^2$; $t=4\ \text{s}$.
+<svg viewBox="0 0 330 60" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 35L320 35" stroke="#111" stroke-width="1.5"/><circle cx="20" cy="35" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="20" y="55" text-anchor="middle" font-size="9" font-weight="normal">0 s</text><circle cx="38" cy="35" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="38" y="55" text-anchor="middle" font-size="9" font-weight="normal">1 s</text><circle cx="92" cy="35" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="92" y="55" text-anchor="middle" font-size="9" font-weight="normal">2 s</text><circle cx="182" cy="35" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="182" y="55" text-anchor="middle" font-size="9" font-weight="normal">3 s</text><circle cx="308" cy="35" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="308" y="55" text-anchor="middle" font-size="9" font-weight="normal">4 s</text><text x="170" y="15" text-anchor="middle" font-size="10" font-weight="normal">distâncias crescem em tempos iguais</text></svg>
 
-$v=(2\ \text{m/s}^2)(4\ \text{s})=8\ \text{m/s}$.
 
-$\Delta s=\dfrac{(2\ \text{m/s}^2)(4\ \text{s})^2}{2}=16\ \text{m}$; $s=26\ \text{m}$.
+## Sinais (trajetória orientada)
 
-Marcas em 0 s, 1 s, 2 s, 3 s: posições 10 m, 11 m, 14 m, 19 m.
+- $v$ e $a$ com o **mesmo sinal**: o módulo da velocidade **aumenta** (acelerado).
+- Sinais **opostos**: o módulo **diminui** (retardado, freando).
+- Velocidade alta não significa aceleração alta: no MU, $a = 0$.
+
+## Equações do MUV
+
+$$v = v_0 + a\,t \qquad s = s_0 + v_0\,t + \frac{a\,t^2}{2} \qquad v^2 = v_0^2 + 2\,a\,\Delta s$$
+
+- A terceira (Torricelli) serve quando o problema **não dá o tempo**.
+- $v, v_0$ em m/s; $a$ em m/s²; $s, s_0, \Delta s$ em m; $t$ em s.
+
+## Exemplo
+
+Parte do repouso em $s_0 = 10$ m, com $a = 2$ m/s², durante 4 s:
+
+- $v = 0 + 2 \cdot 4 = 8$ m/s
+- $\Delta s = \dfrac{2 \cdot 4^2}{2} = 16$ m, então $s = 26$ m
+
+**Atenção:** freando, $a$ tem sinal oposto a $v$ · $t^2$: eleve o tempo ao quadrado antes de multiplicar.
 
 
 ---
