@@ -1,18 +1,46 @@
-# Conteúdo de quadro · Indução eletromagnética e Lei de Lenz
+# Conteúdo de quadro · Quadro 1 · Fluxo magnético e Lei de Faraday
 
-**Fluxo:** $\Phi = B\,A\,\cos\theta$ (Wb). Mede quantas linhas atravessam a espira.
+## Indução eletromagnética
 
-**Faraday (1831):** fluxo **variando** gera tensão e corrente. Ímã parado: nada.
+**Fluxo magnético ($\Phi$):** mede quantas linhas de campo magnético atravessam uma espira (uma volta de fio).
 
-$$\varepsilon = -N\,\frac{\Delta\Phi}{\Delta t}$$
+$$\Phi = B\,A\,\cos\theta$$
 
-Mais rápido ou mais voltas → mais tensão.
+- $\Phi$: fluxo, em weber (Wb); $1\ \text{Wb} = 1\ \text{T}\cdot\text{m}^2$
+- $B$: campo magnético, em tesla (T)
+- $A$: área da espira, em m² (lembre: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$)
+- $\theta$: ângulo entre o campo e a reta perpendicular à espira
 
-**Lenz:** a corrente induzida se opõe à variação (aproximar N → bobina cria N e repele). Conservação da energia.
+<svg viewBox="0 0 330 120" width="320" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 20V100" stroke="#999" stroke-width="1.2"/><path d="M34 20V100" stroke="#999" stroke-width="1.2"/><path d="M48 20V100" stroke="#999" stroke-width="1.2"/><path d="M62 20V100" stroke="#999" stroke-width="1.2"/><path d="M76 20V100" stroke="#999" stroke-width="1.2"/><path d="M130 20V100" stroke="#999" stroke-width="1.2"/><path d="M144 20V100" stroke="#999" stroke-width="1.2"/><path d="M158 20V100" stroke="#999" stroke-width="1.2"/><path d="M172 20V100" stroke="#999" stroke-width="1.2"/><path d="M186 20V100" stroke="#999" stroke-width="1.2"/><path d="M240 20V100" stroke="#999" stroke-width="1.2"/><path d="M254 20V100" stroke="#999" stroke-width="1.2"/><path d="M268 20V100" stroke="#999" stroke-width="1.2"/><path d="M282 20V100" stroke="#999" stroke-width="1.2"/><path d="M296 20V100" stroke="#999" stroke-width="1.2"/><ellipse cx="48" cy="60" rx="34" ry="10" fill="none" stroke="#111" stroke-width="3"/><ellipse cx="158" cy="60" rx="24" ry="22" fill="none" stroke="#111" stroke-width="3" transform="rotate(-50 158 60)"/><path d="M268 28V92" stroke="#111" stroke-width="4"/><text x="48" y="116" text-anchor="middle">de frente: máximo</text><text x="158" y="116" text-anchor="middle">inclinada</text><text x="268" y="116" text-anchor="middle">de lado: zero</text></svg>
 
-**Usos:** usinas, carregador e fogão por indução, freio magnético, transformador.
+**Lei de Faraday (1831):** aparece tensão (e corrente) numa bobina **somente quando o fluxo através dela varia**.
 
-**Exemplo:** 200 voltas, 15 cm², 0 → 0,20 T em 0,10 s → $|\varepsilon| = 0{,}60$ V.
+$$|\varepsilon| = N\,\frac{\Delta\Phi}{\Delta t}$$
+
+- $\varepsilon$: tensão induzida média, em volt (V); $N$: número de voltas; $\Delta t$: tempo da variação, em s
+- O fluxo varia se mudar o **campo** (ímã chegando ou saindo), a **área** ou o **ângulo** (espira girando).
+- Variação mais **rápida** ou **mais voltas** → tensão maior. Ímã **parado**, mesmo dentro da bobina → tensão zero.
+
+
+# Conteúdo de quadro · Quadro 2 · Lei de Lenz, exemplo e aplicações
+
+## Lei de Lenz
+
+**A corrente induzida tem sentido que se opõe à variação que a criou.** (O sinal de menos em $\varepsilon = -N\,\Delta\Phi/\Delta t$ indica isso.)
+
+<svg viewBox="0 0 470 140" width="440" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><rect x="10" y="8" width="44" height="20" fill="none" stroke="#111" stroke-width="2"/><text x="21" y="23">S</text><text x="40" y="23">N</text><ellipse cx="120" cy="18" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="129" cy="18" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="138" cy="18" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="147" cy="18" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="156" cy="18" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><path d="M190 18a14 14 0 0 1 28 0z" fill="none" stroke="#111" stroke-width="2"/><rect x="10" y="56" width="44" height="20" fill="none" stroke="#111" stroke-width="2"/><text x="21" y="71">S</text><text x="40" y="71">N</text><ellipse cx="120" cy="66" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="129" cy="66" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="138" cy="66" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="147" cy="66" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="156" cy="66" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><path d="M190 66a14 14 0 0 1 28 0z" fill="none" stroke="#111" stroke-width="2"/><rect x="10" y="104" width="44" height="20" fill="none" stroke="#111" stroke-width="2"/><text x="21" y="119">S</text><text x="40" y="119">N</text><ellipse cx="120" cy="114" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="129" cy="114" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="138" cy="114" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="147" cy="114" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><ellipse cx="156" cy="114" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/><path d="M190 114a14 14 0 0 1 28 0z" fill="none" stroke="#111" stroke-width="2"/><path d="M62 18H84M84 18l-6-4v8z" stroke="#111" stroke-width="2"/><text x="226" y="22">aproxima: ponteiro → · face N repele</text><path d="M204 66V54" stroke="#111" stroke-width="2"/><text x="226" y="70">parado: ponteiro no zero</text><path d="M84 114H62M62 114l6-4v8z" stroke="#111" stroke-width="2"/><text x="226" y="118">afasta: ponteiro ← · face S puxa</text><path d="M204 18l8-10M204 114l-8-10" stroke="#111" stroke-width="2"/></svg>
+
+**Por quê?** Conservação da energia: se a corrente ajudasse o ímã, ele aceleraria sozinho e teríamos energia de graça. Para gerar corrente, é preciso fazer trabalho.
+
+**Exemplo resolvido.** Bobina de 200 voltas, área 15 cm². O campo dentro dela vai de 0 a 0,20 T em 0,10 s. Tensão média?
+
+1. Área: $A = 15 \times 10^{-4}\ \text{m}^2$
+2. $\Delta\Phi = 0{,}20 \cdot 15 \times 10^{-4} = 3{,}0 \times 10^{-4}\ \text{Wb}$
+3. $|\varepsilon| = 200 \cdot \dfrac{3{,}0 \times 10^{-4}}{0{,}10} = 0{,}60\ \text{V}$
+
+**Atenção:** ímã parado não gera corrente · weber (fluxo) não é tesla (campo) · converta cm² para m².
+
+**Onde aparece:** usinas (geradores), carregador sem fio, fogão de indução, freio magnético, transformador.
 
 
 ---

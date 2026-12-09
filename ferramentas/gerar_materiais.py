@@ -60,6 +60,7 @@ h2{font-family:'Archivo Black',Arial,sans-serif;text-transform:uppercase;font-si
 .esp{border:1.5px dashed #999;border-radius:6px;height:170px;margin-top:6px}
 .quebra{break-before:page}
 .sol{break-inside:avoid;margin:0 0 10px} .sol p{margin:3px 0}
+.quadro h2{border:0;margin:4px 0}
 .quadro{border:3px solid #111;border-radius:10px;padding:6px 16px 10px;font-size:11.5pt}
 .quadro ul{margin:3px 0 3px 18px;padding:0} .quadro p{margin:4px 0}
 .ficha li{margin:3px 0} .ficha ol li{margin:8px 0 34px}
@@ -191,8 +192,12 @@ def html_guia(F):
     b.append('<h2>Roteiro slide a slide</h2><table class="rot"><tr><th>#</th><th>Slide</th><th>min</th><th>Como conduzir</th></tr>' + ''.join(linhas) + '</table>')
     b.append('<p class="rodape">Minutos estimados pelo tipo de slide; ajuste ao ritmo da turma.</p>')
     # quadro
-    for titulo, texto in blocos_quadro(F):
-        b.append(f'<h2 class="quebra">Conteúdo de quadro · {titulo}</h2><div class="quadro">{md2html(texto)}</div>')
+    blocos = blocos_quadro(F)
+    for k, (titulo, texto) in enumerate(blocos):
+        pal = len(re.sub(r'<svg.*?</svg>|\$.*?\$', ' x ', texto, flags=re.S).split())
+        b.append(f'<h2 class="quebra">Conteúdo de quadro · {titulo}</h2>'
+                 f'<p class="cod">Para o caderno do aluno · cópia estimada: {max(3, round(pal / 15))} min (cerca de 15 palavras por minuto, mais os desenhos)</p>'
+                 f'<div class="quadro">{md2html(texto)}</div>')
     # dúvidas
     duv = getattr(F, 'DUVIDAS', [])
     mitos = []

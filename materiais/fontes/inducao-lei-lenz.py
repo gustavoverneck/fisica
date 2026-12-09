@@ -40,22 +40,68 @@ Q = [
   "Sim. Se a corrente ajudasse o movimento, o ímã aceleraria sozinho, gerando cada vez mais corrente sem gasto de energia, o que viola a conservação da energia. Por isso a corrente se opõe à variação, e é preciso fazer trabalho para gerar energia elétrica.\n\n**Critérios:** oposição (50%); conservação da energia (50%)."),
 ]
 
-QUADRO = r"""
-**Fluxo:** $\Phi = B\,A\,\cos\theta$ (Wb). Mede quantas linhas atravessam a espira.
+# Desenhos para copiar (traço simples, como no quadro)
+def _d(vb, corpo, w=300):
+    return f'<svg viewBox="{vb}" width="{w}" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12">{corpo}</svg>'
+_ESPIRAS = _d('0 0 330 120',
+    ''.join(f'<path d="M{20+110*k} 20V100" stroke="#999" stroke-width="1.2"/><path d="M{34+110*k} 20V100" stroke="#999" stroke-width="1.2"/><path d="M{48+110*k} 20V100" stroke="#999" stroke-width="1.2"/><path d="M{62+110*k} 20V100" stroke="#999" stroke-width="1.2"/><path d="M{76+110*k} 20V100" stroke="#999" stroke-width="1.2"/>' for k in range(3))
+    + '<ellipse cx="48" cy="60" rx="34" ry="10" fill="none" stroke="#111" stroke-width="3"/>'
+    + '<ellipse cx="158" cy="60" rx="24" ry="22" fill="none" stroke="#111" stroke-width="3" transform="rotate(-50 158 60)"/>'
+    + '<path d="M268 28V92" stroke="#111" stroke-width="4"/>'
+    + '<text x="48" y="116" text-anchor="middle">de frente: máximo</text><text x="158" y="116" text-anchor="middle">inclinada</text><text x="268" y="116" text-anchor="middle">de lado: zero</text>', 320)
+_LENZ = _d('0 0 470 140',
+    ''.join(f'<rect x="10" y="{8+48*k}" width="44" height="20" fill="none" stroke="#111" stroke-width="2"/><text x="21" y="{23+48*k}">S</text><text x="40" y="{23+48*k}">N</text>'
+            + ''.join(f'<ellipse cx="{120+9*n}" cy="{18+48*k}" rx="4" ry="14" fill="none" stroke="#111" stroke-width="2"/>' for n in range(5))
+            + f'<path d="M190 {18+48*k}a14 14 0 0 1 28 0z" fill="none" stroke="#111" stroke-width="2"/>' for k in range(3))
+    + '<path d="M62 18H84M84 18l-6-4v8z" stroke="#111" stroke-width="2"/><text x="226" y="22">aproxima: ponteiro → · face N repele</text>'
+    + '<path d="M204 66V54" stroke="#111" stroke-width="2"/><text x="226" y="70">parado: ponteiro no zero</text>'
+    + '<path d="M84 114H62M62 114l6-4v8z" stroke="#111" stroke-width="2"/><text x="226" y="118">afasta: ponteiro ← · face S puxa</text>'
+    + '<path d="M204 18l8-10M204 114l-8-10" stroke="#111" stroke-width="2"/>', 440)
 
-**Faraday (1831):** fluxo **variando** gera tensão e corrente. Ímã parado: nada.
+QUADROS = [
+ ("Quadro 1 · Fluxo magnético e Lei de Faraday", f"""
+## Indução eletromagnética
 
-$$\varepsilon = -N\,\frac{\Delta\Phi}{\Delta t}$$
+**Fluxo magnético ($\\Phi$):** mede quantas linhas de campo magnético atravessam uma espira (uma volta de fio).
 
-Mais rápido ou mais voltas → mais tensão.
+$$\\Phi = B\\,A\\,\\cos\\theta$$
 
-**Lenz:** a corrente induzida se opõe à variação (aproximar N → bobina cria N e repele). Conservação da energia.
+- $\\Phi$: fluxo, em weber (Wb); $1\\ \\text{{Wb}} = 1\\ \\text{{T}}\\cdot\\text{{m}}^2$
+- $B$: campo magnético, em tesla (T)
+- $A$: área da espira, em m² (lembre: $1\\ \\text{{cm}}^2 = 10^{{-4}}\\ \\text{{m}}^2$)
+- $\\theta$: ângulo entre o campo e a reta perpendicular à espira
 
-**Usos:** usinas, carregador e fogão por indução, freio magnético, transformador.
+{_ESPIRAS}
 
-**Exemplo:** 200 voltas, 15 cm², 0 → 0,20 T em 0,10 s → $|\varepsilon| = 0{,}60$ V.
-"""
-RODAPE = "Cabe em um quadro. Desenhe o ímã, a bobina e o galvanômetro nos três casos: aproximando, parado, afastando."
+**Lei de Faraday (1831):** aparece tensão (e corrente) numa bobina **somente quando o fluxo através dela varia**.
+
+$$|\\varepsilon| = N\\,\\frac{{\\Delta\\Phi}}{{\\Delta t}}$$
+
+- $\\varepsilon$: tensão induzida média, em volt (V); $N$: número de voltas; $\\Delta t$: tempo da variação, em s
+- O fluxo varia se mudar o **campo** (ímã chegando ou saindo), a **área** ou o **ângulo** (espira girando).
+- Variação mais **rápida** ou **mais voltas** → tensão maior. Ímã **parado**, mesmo dentro da bobina → tensão zero.
+"""),
+ ("Quadro 2 · Lei de Lenz, exemplo e aplicações", f"""
+## Lei de Lenz
+
+**A corrente induzida tem sentido que se opõe à variação que a criou.** (O sinal de menos em $\\varepsilon = -N\\,\\Delta\\Phi/\\Delta t$ indica isso.)
+
+{_LENZ}
+
+**Por quê?** Conservação da energia: se a corrente ajudasse o ímã, ele aceleraria sozinho e teríamos energia de graça. Para gerar corrente, é preciso fazer trabalho.
+
+**Exemplo resolvido.** Bobina de 200 voltas, área 15 cm². O campo dentro dela vai de 0 a 0,20 T em 0,10 s. Tensão média?
+
+1. Área: $A = 15 \\times 10^{{-4}}\\ \\text{{m}}^2$
+2. $\\Delta\\Phi = 0{{,}}20 \\cdot 15 \\times 10^{{-4}} = 3{{,}}0 \\times 10^{{-4}}\\ \\text{{Wb}}$
+3. $|\\varepsilon| = 200 \\cdot \\dfrac{{3{{,}}0 \\times 10^{{-4}}}}{{0{{,}}10}} = 0{{,}}60\\ \\text{{V}}$
+
+**Atenção:** ímã parado não gera corrente · weber (fluxo) não é tesla (campo) · converta cm² para m².
+
+**Onde aparece:** usinas (geradores), carregador sem fio, fogão de indução, freio magnético, transformador.
+"""),
+]
+RODAPE = "Dois quadros. Quadro 1 depois do slide de Faraday; quadro 2 depois do exemplo resolvido."
 
 # ------------------------------------------------------------------ guia do professor
 OBJETIVO = "Reconhecer que só a **variação** do fluxo magnético gera corrente, calcular a tensão média com $\\varepsilon = N\\,\\Delta\\Phi/\\Delta t$ e prever o sentido da corrente pela Lei de Lenz."
