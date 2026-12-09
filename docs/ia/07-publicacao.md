@@ -25,6 +25,8 @@ python3 ferramentas/atualizar_versao.py
 
 O script aumenta em 1 todos os `?v=N` de `index.html` e das aulas, mantendo todos com o mesmo número. Se esquecer, o site aparece com estilo antigo ou sem estilo.
 
+Os PDFs da página inicial recebem o mesmo número automaticamente (`index.html` copia o `?v=` de `conteudos.js` para cada link de PDF). **Depois de regerar materiais, rode o script também**, para que quem já abriu um PDF não continue vendo a versão antiga guardada no navegador.
+
 ## Commit
 
 - Mensagem em português: uma linha de resumo e, abaixo, uma lista do que mudou.

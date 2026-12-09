@@ -6,7 +6,7 @@
 <title>Física · Prof. Gustavo</title>
 <meta name="description" content="Aulas interativas de Física do ensino médio, seguindo o currículo do Espírito Santo.">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="assets/css/site.css?v=88">
+<link rel="stylesheet" href="assets/css/site.css?v=89">
 </head>
 <body>
 <header class="hero">
@@ -32,7 +32,7 @@
  <p>Livro de referência: <em>Os Fundamentos da Física</em>, de Ramalho, Nicolau e Toledo (Editora Moderna), volumes 1, 2 e 3.</p>
 </div></footer>
 
-<script src="assets/data/conteudos.js?v=88"></script>
+<script src="assets/data/conteudos.js?v=89"></script>
 <script>
 (function(){
   const SECOES=[
@@ -46,6 +46,9 @@
   const ANTIGAS={atividades:'materiais',videos:'materiais'};
   const sec=document.getElementById('sections'), tabs=document.getElementById('tabs'),
         grid=document.getElementById('grid'), intro=document.getElementById('intro');
+  // versão dos arquivos: evita que o navegador mostre um PDF antigo guardado em cache
+  const VER=((document.querySelector('script[src*="conteudos.js"]')||{}).src||'').replace(/.*[?&]v=(\d+).*/,'$1');
+  const comVer=u=>(!/^https?:/.test(u)&&/\.pdf$/i.test(u)&&/^\d+$/.test(VER))?u+'?v='+VER:u;
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   /* Junta os recursos de um tópico: aceita texto (um endereço) ou lista de {titulo, url} */
   function recursos(t,S){
@@ -74,10 +77,10 @@
           const rs=recursos(t,S);
           if(!rs.length) return `<li class="topic soon"><span>${esc(t.titulo)}</span><span class="soon-label">em breve</span></li>`;
           if(!S.lista && rs.length===1)
-            return `<li class="topic"><span>${esc(t.titulo)}</span><span class="links"><a class="${S.cls}" href="${esc(rs[0].url)}">${S.rotulo}</a></span></li>`;
+            return `<li class="topic"><span>${esc(t.titulo)}</span><span class="links"><a class="${S.cls}" href="${esc(comVer(rs[0].url))}">${S.rotulo}</a></span></li>`;
           return `<li class="topic stack"><span class="t-name">${esc(t.titulo)}<small class="count">${rs.length} ${rs.length>1?'recursos':'recurso'}</small></span>
             <ul class="res">${rs.map(r=>{const f=formato(r.url);
-              return `<li><a class="res-link ${S.cls}" href="${esc(r.url)}"${/^https?:/.test(r.url)?' target="_blank" rel="noopener"':''}>
+              return `<li><a class="res-link ${S.cls}" href="${esc(comVer(r.url))}"${/^https?:/.test(r.url)?' target="_blank" rel="noopener"':''}>
                 <span class="res-title">${esc(r.titulo||S.nome)}</span>
                 <span class="res-meta">${f?`<span class="fmt">${esc(f)}</span>`:''}<span class="go">${f==='PDF'||f==='Word'?'Baixar':f==='Vídeo'?'▶ Assistir':S.rotulo}</span></span></a></li>`;}).join('')}</ul></li>`;
         }).join('')}</ul>
