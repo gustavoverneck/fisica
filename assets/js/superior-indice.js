@@ -36,14 +36,15 @@
     [...$('filtro').children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.n === String(est.nivel) || (b.dataset.n === 'pub' && est.pub))));
     const vis = todos.filter(passa);
     const a = A.find(x => x.id === est.area);
+    if (a && !est.q){ document.body.style.setProperty('--cor', a.cor); document.body.style.setProperty('--tinta', a.tinta); }
     $('atual').innerHTML = est.q ? '<h2>Resultados da busca</h2>'
-      : `<h2 style="--cor:${a.cor}">${esc(a.titulo)}</h2><a class="trocar" href="#escolha">Trocar de área ↑</a>`;
+      : `<h2>${esc(a.titulo)}</h2><a class="trocar" href="#escolha">Trocar de área ↑</a>`;
     $('desc').textContent = est.q ? `Busca em todas as áreas: ${vis.length} ${vis.length === 1 ? 'resultado' : 'resultados'}.` : (a ? a.descricao : '');
     const grupos = [];
     vis.forEach(x => { let g = grupos.find(g => g.c === x.c); if (!g) grupos.push(g = {a: x.a, c: x.c, it: []}); g.it.push(x.i); });
     $('caps').innerHTML = grupos.length ? grupos.map(g => {
       const n = g.c.itens.length, p = g.c.itens.filter(i => i.pagina).length;
-      return `<section class="cap" id="cap-${grupos.indexOf(g)}"><h2>${est.q ? esc(g.a.titulo) + ' · ' : ''}${esc(g.c.titulo)}<small>${p} de ${n} ${n === 1 ? 'publicada' : 'publicadas'}</small></h2>
+      return `<section class="cap" id="cap-${grupos.indexOf(g)}" style="--cor:${g.a.cor};--tinta:${g.a.tinta}"><h2>${est.q ? esc(g.a.titulo) + ' · ' : ''}${esc(g.c.titulo)}<small>${p} de ${n} ${n === 1 ? 'publicada' : 'publicadas'}</small></h2>
         <ul class="itens">${g.it.map(cartao).join('')}</ul></section>`;
     }).join('') : '<p class="vazio">Nenhuma derivação com esses filtros.</p>';
     $('atalhos').innerHTML = grupos.length > 1 ? grupos.map((g, k) => `<a href="#cap-${k}">${esc(g.c.titulo)}</a>`).join('') : '';
@@ -56,7 +57,7 @@
   const tot = todos.length, pubs = todos.filter(x => x.i.pagina).length;
   $('contagem').textContent = `${tot} derivações planejadas em ${A.length} áreas · ${pubs} já ${pubs === 1 ? 'publicada' : 'publicadas'}.`;
   $('areas').innerHTML = A.map(a => { const [n, p] = conta(a);
-    return `<button class="area-b" role="tab" data-id="${a.id}" style="--cor:${a.cor}">
+    return `<button class="area-b" role="tab" data-id="${a.id}" style="--cor:${a.cor};--tinta:${a.tinta}">
       <span class="area-n">${esc(a.titulo)}</span>
       <span class="area-c">${a.capitulos.length} capítulos · ${n} derivações${p ? ` · <b>${p} ${p === 1 ? 'pronta' : 'prontas'}</b>` : ''}</span></button>`; }).join('');
   $('filtro').innerHTML = [['0','Todos os níveis'],['1','Básico'],['2','Intermediário'],['3','Avançado'],['pub','Só publicadas']]

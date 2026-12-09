@@ -151,7 +151,7 @@ def pagina(it, itens, v):
 <link rel="stylesheet" href="{base}assets/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="{base}assets/css/superior.css?v={v}">
 </head>
-<body class="deriv">
+<body class="deriv" style="--cor:{area["cor"]};--tinta:{area.get("tinta", "#111")}">
 <!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/{area["id"]}/{it["id"]}.md: edite a fonte, não este arquivo. -->
 <header class="topo"><div class="wrap">
  <p class="trilha"><a href="{base}superior/index.html#{area["id"]}">Ensino superior</a> › <a href="{base}superior/index.html#{area["id"]}">{html.escape(area["titulo"])}</a> › {html.escape(cap["titulo"])}</p>

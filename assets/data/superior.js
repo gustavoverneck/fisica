@@ -5,6 +5,8 @@
    Cada derivação mostra, passo a passo e sem pular etapas, como se chega
    a uma equação da física a partir de leis e hipóteses mais básicas.
 
+   Cada área tem cor própria (cor) e a cor do texto sobre ela (tinta).
+
    Campos de cada derivação  d(id, titulo, resultado, nivel, pre, extra):
      id         identificador único (vira o nome do arquivo)
      titulo     nome da equação ou do resultado
@@ -27,7 +29,7 @@ const EM = aula => ({em: `aulas/${aula}.html`});
 
 window.SUPERIOR = [
 
-{ id: "matematica", titulo: "Matemática para a física", cor: "#ffcc00",
+{ id: "matematica", titulo: "Matemática para a física", cor: "#ffcc00", tinta: "#111",
   descricao: "As ferramentas usadas em todas as outras áreas: vetores, cálculo, equações diferenciais e cálculo vetorial.",
   capitulos: [
   { titulo: "Vetores e análise dimensional", itens: [
@@ -55,7 +57,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "mecanica", titulo: "Mecânica clássica", cor: "#ff4f3a",
+{ id: "mecanica", titulo: "Mecânica clássica", cor: "#ff4f3a", tinta: "#fff",
   descricao: "Do movimento com aceleração constante às formulações de Lagrange e Hamilton.",
   capitulos: [
   { titulo: "Cinemática", itens: [
@@ -115,7 +117,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "ondas-fluidos", titulo: "Fluidos e ondas", cor: "#11a36a",
+{ id: "ondas-fluidos", titulo: "Fluidos e ondas", cor: "#00a3b4", tinta: "#fff",
   descricao: "Pressão, escoamento, a equação de onda e o som.",
   capitulos: [
   { titulo: "Fluidos", itens: [
@@ -140,7 +142,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "termodinamica", titulo: "Termodinâmica e física estatística", cor: "#2d5bff",
+{ id: "termodinamica", titulo: "Termodinâmica e física estatística", cor: "#ff8a1f", tinta: "#111",
   descricao: "Do gás ideal às distribuições de Boltzmann e à radiação de corpo negro.",
   capitulos: [
   { titulo: "Teoria cinética", itens: [
@@ -168,7 +170,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "eletromagnetismo", titulo: "Eletromagnetismo", cor: "#ff4f3a",
+{ id: "eletromagnetismo", titulo: "Eletromagnetismo", cor: "#2d5bff", tinta: "#fff",
   descricao: "Das leis de Coulomb e Ampère às equações de Maxwell e às ondas eletromagnéticas.",
   capitulos: [
   { titulo: "Eletrostática", itens: [
@@ -214,7 +216,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "optica", titulo: "Óptica", cor: "#11a36a",
+{ id: "optica", titulo: "Óptica", cor: "#11a36a", tinta: "#fff",
   descricao: "Óptica geométrica a partir do princípio de Fermat e óptica física com interferência e difração.",
   capitulos: [
   { titulo: "Óptica geométrica", itens: [
@@ -233,7 +235,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "relatividade", titulo: "Relatividade", cor: "#2d5bff",
+{ id: "relatividade", titulo: "Relatividade", cor: "#7c4dff", tinta: "#fff",
   descricao: "Os dois postulados de Einstein e suas consequências; primeiros resultados da relatividade geral.",
   capitulos: [
   { titulo: "Relatividade restrita", itens: [
@@ -251,7 +253,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "quantica", titulo: "Física quântica e moderna", cor: "#ff4f3a",
+{ id: "quantica", titulo: "Física quântica e moderna", cor: "#d6338a", tinta: "#fff",
   descricao: "Da radiação de corpo negro à equação de Schrödinger, aos átomos e aos núcleos.",
   capitulos: [
   { titulo: "Origens da física quântica", itens: [
@@ -276,7 +278,7 @@ window.SUPERIOR = [
   ]},
 ]},
 
-{ id: "astrofisica", titulo: "Astrofísica e cosmologia", cor: "#ffcc00",
+{ id: "astrofisica", titulo: "Astrofísica e cosmologia", cor: "#1b2a6b", tinta: "#fff",
   descricao: "Estrelas, objetos compactos e a expansão do Universo.",
   capitulos: [
   { titulo: "Estrelas", itens: [

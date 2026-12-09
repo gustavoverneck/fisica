@@ -96,3 +96,19 @@ Ciclos e fluxos (como o ciclo da ciência) também são SVG dentro do HTML. As c
 - Duas colunas (`.cols`) no projetor viram uma coluna no celular automaticamente.
 - Cartões (`.card`) com borda de 3 px e sombra preta deslocada.
 - A largura máxima do conteúdo é 1500 px; não crie layouts que dependam de tela larga.
+
+## Cores das áreas do ensino superior
+
+Cada área de `superior/` tem uma cor própria, definida no catálogo (`assets/data/superior.js`, campos `cor` e `tinta`, a cor do texto sobre ela). A cor aparece no cartão da área, na faixa dos capítulos e no topo de cada derivação.
+
+| Área | Cor | Texto sobre ela |
+| --- | --- | --- |
+| Matemática para a física | amarelo `#ffcc00` | preto |
+| Mecânica clássica | vermelho `#ff4f3a` | branco |
+| Fluidos e ondas | ciano `#00a3b4` | branco |
+| Termodinâmica e física estatística | laranja `#ff8a1f` | preto |
+| Eletromagnetismo | azul `#2d5bff` | branco |
+| Óptica | verde `#11a36a` | branco |
+| Relatividade | roxo `#7c4dff` | branco |
+| Física quântica e moderna | magenta `#d6338a` | branco |
+| Astrofísica e cosmologia | azul-escuro `#1b2a6b` | branco |
