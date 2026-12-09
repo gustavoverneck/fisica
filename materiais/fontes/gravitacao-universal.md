@@ -1,22 +1,40 @@
-# Conteúdo de quadro · Lei da Gravitação Universal
+# Conteúdo de quadro · Quadro 1 · Lei da gravitação universal
 
-## LEI DA GRAVITAÇÃO UNIVERSAL (Newton, 1687)
+## Gravitação universal (Newton)
 
-Toda massa atrai toda massa:
+**Toda massa atrai toda massa.** A força é sempre de **atração**, ao longo da linha que liga os centros.
 
-$F = G\,\dfrac{m_1 \cdot m_2}{d^2}$   ·   $G = 6{,}67 \times 10^{-11}$ N·m²/kg²
 
-- Par de ação e reação (iguais e opostas).
-- **Inverso do quadrado:** $d$ × 2 → $F$ ÷ 4; $d$ × 3 → $F$ ÷ 9.
-- $G$ minúsculo: só massas enormes dão forças grandes. Cavendish (1798): medida no laboratório.
+<svg viewBox="0 0 330 80" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="80" cy="40" r="26" stroke="#111" stroke-width="2" fill="none"/><text x="80" y="45" text-anchor="middle" font-size="12" font-weight="normal">m₁</text><circle cx="250" cy="40" r="14" stroke="#111" stroke-width="2" fill="none"/><text x="250" y="45" text-anchor="middle" font-size="10" font-weight="normal">m₂</text><path d="M108 40L150 40" stroke="#111" stroke-width="2"/><path d="M150 40L143.6 42.7L143.6 37.3z" fill="#111"/><path d="M234 40L192 40" stroke="#111" stroke-width="2"/><path d="M192 40L198.4 37.3L198.4 42.7z" fill="#111"/><text x="130" y="30" text-anchor="middle" font-size="12" font-weight="normal">F</text><text x="212" y="30" text-anchor="middle" font-size="12" font-weight="normal">F</text><path d="M80 72L250 72" stroke="#111" stroke-width="2"/><text x="165" y="68" text-anchor="middle" font-size="12" font-weight="normal">d</text></svg>
 
-## ÓRBITA = QUEDA CONTÍNUA
 
-Canhão de Newton: rápido o bastante, o projétil "cai em volta" da Terra.
+$$F = G\,\frac{m_1\,m_2}{d^2} \qquad G = 6{,}67 \times 10^{-11}\ \text{N·m}^2/\text{kg}^2$$
 
-**Na superfície:** $g = \dfrac{G M}{R^2} \approx 9{,}8$ m/s². A 400 km: $\approx 8{,}7$ m/s².
+- $F$: força (N); $m_1, m_2$: massas (kg); $d$: distância entre os **centros** (m)
+- Forças **iguais e opostas** nas duas massas (3ª lei de Newton).
+- Dobrou a distância → força $\div 4$ (inverso do quadrado).
+- $G$ é minúscula: a gravidade só é perceptível quando pelo menos uma massa é enorme (planeta, estrela).
 
-Astronautas flutuam porque estão em queda livre junto com a estação, não por falta de gravidade.
+**A Lua está caindo:** a gravidade da Terra puxa a Lua para o centro (força centrípeta). Como a Lua tem velocidade lateral, ela "cai em volta" da Terra sem nunca chegar ao chão, como no canhão de Newton.
+
+
+# Conteúdo de quadro · Quadro 2 · Peso e campo gravitacional
+
+## O peso é a gravitação
+
+Na superfície de um planeta de massa $M$ e raio $R$:
+
+$$P = m\,g \qquad g = \frac{G\,M}{R^2}$$
+
+- $g$ é o **campo gravitacional** (N/kg = m/s²). Na Terra, $g \approx 9{,}8$ m/s² (usamos 10).
+- Na Lua, $g \approx 1{,}6$ m/s²: o peso é cerca de 1/6 do da Terra; a **massa é a mesma**.
+- Subindo muito (centenas de km), $g$ diminui um pouco; não chega a zero.
+
+**Exemplo.** Duas pessoas de 60 kg a 1,0 m: $F = 6{,}67 \times 10^{-11} \cdot \dfrac{60 \cdot 60}{1{,}0^2} \approx 2{,}4 \times 10^{-7}$ N. O peso de cada uma é 600 N: cerca de 2,5 bilhões de vezes maior.
+
+**Marés, órbitas, quedas e o formato redondo dos planetas** têm a mesma origem: a gravitação.
+
+**Atenção:** massa (kg) não é peso (N) · $d$ é entre centros, não entre superfícies.
 
 
 ---

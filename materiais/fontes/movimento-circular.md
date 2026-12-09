@@ -1,42 +1,51 @@
-# Conteúdo de quadro · Bloco 1 · Movimento circular uniforme
+# Conteúdo de quadro · Quadro 1 · Movimento circular uniforme
 
-## MOVIMENTO CIRCULAR UNIFORME (MCU)
+## Movimento circular uniforme (MCU)
 
-**Período** $T$: tempo de uma volta (s). **Frequência** $f$: voltas por segundo (Hz).
-
-$f = \dfrac{1}{T}$   ·   rpm ÷ 60 = Hz
-
-**Velocidade linear:** $v = \dfrac{2\pi R}{T}$   ·   **angular:** $\omega = \dfrac{2\pi}{T}$ (rad/s)   ·   $v = \omega R$
-
-Mesmo disco: mesmo $T$ e $\omega$; $v$ maior na borda.
-
-**Aceleração centrípeta:** $a_{cp} = \dfrac{v^2}{R}$, para o centro.
-
-## EXEMPLO
-
-Roda de 0,35 m a 2 voltas/s: $T = 0{,}5$ s; $\omega \approx 12{,}6$ rad/s; $v \approx 4{,}4$ m/s.
+Trajetória circular com **rapidez constante**. A **direção** da velocidade muda o tempo todo.
 
 
-# Conteúdo de quadro · Bloco 2 · Força centrípeta
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="80" cy="55" r="40" stroke="#111" stroke-width="2" fill="none"/><circle cx="80" cy="55" r="2" stroke="#111" stroke-width="2" fill="#111"/><path d="M80 55L120 55" stroke="#111" stroke-width="2"/><text x="100" y="50" text-anchor="middle" font-size="12" font-weight="normal">R</text><circle cx="120" cy="55" r="5" stroke="#111" stroke-width="2" fill="#111"/><path d="M120 55L120 15" stroke="#111" stroke-width="2"/><path d="M120 15L122.7 21.4L117.3 21.4z" fill="#111"/><text x="126" y="22" text-anchor="start" font-size="10" font-weight="normal">v (tangente)</text><path d="M115 55L90 55" stroke="#111" stroke-width="2"/><path d="M90 55L96.4 52.3L96.4 57.7z" fill="#111"/><text x="150" y="70" text-anchor="start" font-size="10" font-weight="normal">a (centro)</text><text x="250" y="40" text-anchor="middle" font-size="12" font-weight="normal">T: tempo de 1 volta</text><text x="250" y="60" text-anchor="middle" font-size="12" font-weight="normal">f = 1/T</text><text x="250" y="80" text-anchor="middle" font-size="12" font-weight="normal">v = 2πR/T</text></svg>
 
-## FORÇA CENTRÍPETA
 
-Resultante para o centro:  $F_{cp} = \dfrac{m \cdot v^2}{R}$
+- **Período** ($T$): tempo de uma volta (s). **Frequência** ($f$): voltas por segundo (Hz).
 
-Não é uma força nova: é o papel de uma força real.
+$$f = \frac{1}{T} \qquad \text{rpm} \div 60 = \text{Hz}$$
 
-| Situação | Quem faz o papel |
+- **Velocidade linear:** $v = \dfrac{2\pi R}{T}$ (m/s), sempre **tangente** à circunferência.
+- **Velocidade angular:** $\omega = \dfrac{2\pi}{T}$ (rad/s). Relação: $v = \omega R$.
+- Num mesmo disco, todos os pontos têm o mesmo $T$ e $\omega$; a **borda** tem $v$ maior.
+
+**Aceleração centrípeta:** a velocidade muda de direção, então há aceleração, apontando para o **centro**:
+
+$$a_{cp} = \frac{v^2}{R}$$
+
+**Exemplo.** Roda de 0,35 m com 2 voltas/s: $T = 0{,}5$ s; $\omega = 4\pi \approx 12{,}6$ rad/s; $v = \omega R \approx 4{,}4$ m/s.
+
+
+# Conteúdo de quadro · Quadro 2 · Força centrípeta
+
+## Força centrípeta
+
+Para fazer uma curva, a **resultante** das forças precisa apontar para o centro:
+
+$$F_{cp} = \frac{m\,v^2}{R}$$
+
+- $m$: massa (kg); $v$: velocidade (m/s); $R$: raio (m)
+- **Não é uma força nova:** é o papel que uma força real cumpre.
+
+| Situação | Quem faz o papel de força centrípeta |
 |---|---|
-| Carro na curva | atrito |
-| Pedra no fio | tração |
+| Carro na curva plana | atrito entre pneu e asfalto |
+| Pedra girando no fio | tração do fio |
 | Lua em volta da Terra | gravidade |
-| Roupa na máquina | normal |
+| Roupa na centrífuga | normal do tambor |
 
-Sem força para o centro → segue pela **tangente**. Não existe "força centrífuga" no referencial do chão.
+- **Sem força para o centro**, o corpo segue em linha reta pela **tangente** (a lama que sai da roda).
 
-## EXEMPLO
+**Exemplo.** Carro de 1 000 kg, $R = 50$ m, $v = 10$ m/s: $F_{cp} = \dfrac{1\,000 \cdot 10^2}{50} = 2\,000$ N. A 20 m/s: 8 000 N (4 vezes mais).
 
-Carro de 1 000 kg, $R = 50$ m, $v = 10$ m/s: $F_{cp} = 2\,000$ N. A 20 m/s: 8 000 N.
+**Atenção:** dobrar a velocidade quadruplica a força necessária · a "força centrífuga" que sentimos no carro é a nossa inércia, não uma força para fora.
 
 
 ---

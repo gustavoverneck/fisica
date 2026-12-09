@@ -1,22 +1,42 @@
-# Conteúdo de quadro · Satélites, órbitas e velocidade de escape
+# Conteúdo de quadro · Quadro 1 · Satélites em órbita
 
-## SATÉLITES E ÓRBITAS
+## Satélites
 
-Gravidade = força centrípeta:  $G\dfrac{Mm}{r^2} = \dfrac{m v^2}{r}$  →  $v = \sqrt{\dfrac{GM}{r}}$  (não depende da massa do satélite)
+**Satélite:** corpo em órbita em volta de outro (natural, como a Lua, ou artificial).
 
-$r = R + \text{altitude}$   ·   $T = \dfrac{2\pi r}{v}$
+Na órbita circular, a **gravidade faz o papel de força centrípeta**:
 
-| Satélite | Altitude | Período |
-|---|---|---|
-| Estação espacial | ≈ 400 km | ≈ 92 min |
-| GPS | ≈ 20 200 km | ≈ 12 h |
-| Geoestacionário | ≈ 35 786 km | 23 h 56 min (parece parado) |
 
-Mais alto → mais devagar e período maior.
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="110" cy="55" r="30" stroke="#111" stroke-width="2" fill="none"/><text x="110" y="60" text-anchor="middle" font-size="12" font-weight="normal">Terra</text><circle cx="110" cy="55" r="50" stroke="#111" stroke-width="2" fill="none"/><circle cx="160" cy="55" r="5" stroke="#111" stroke-width="2" fill="#111"/><path d="M160 55L160 18" stroke="#111" stroke-width="2"/><path d="M160 18L162.7 24.4L157.3 24.4z" fill="#111"/><path d="M155 55L135 55" stroke="#111" stroke-width="2"/><path d="M135 55L141.4 52.3L141.4 57.7z" fill="#111"/><text x="166" y="24" text-anchor="start" font-size="12" font-weight="normal">v</text><text x="150" y="72" text-anchor="start" font-size="12" font-weight="normal">F</text><text x="250" y="40" text-anchor="middle" font-size="12" font-weight="normal">gravidade =</text><text x="250" y="58" text-anchor="middle" font-size="12" font-weight="normal">força centrípeta</text><text x="250" y="84" text-anchor="middle" font-size="12" font-weight="normal">v = √(GM/r)</text></svg>
 
-## VELOCIDADE DE ESCAPE
 
-$v_{esc} = \sqrt{\dfrac{2GM}{R}} \approx 11{,}2$ km/s na Terra (sem ar).
+$$\frac{G\,M\,m}{r^2} = \frac{m\,v^2}{r} \Rightarrow v = \sqrt{\frac{G\,M}{r}} \qquad T = \frac{2\pi r}{v}$$
+
+- $r$: distância ao **centro** da Terra = raio da Terra (cerca de 6 370 km) + altitude
+- $M$: massa da Terra; $GM \approx 3{,}99 \times 10^{14}$ m³/s²
+- A massa do satélite **não importa**.
+- **Mais alto → mais lento e período maior.**
+
+**Exemplo.** Estação espacial a cerca de 400 km ($r \approx 6{,}77 \times 10^6$ m): $v = \sqrt{3{,}99 \times 10^{14}/6{,}77 \times 10^6} \approx 7{,}7$ km/s; uma volta em cerca de 92 min (umas 16 voltas por dia).
+
+
+# Conteúdo de quadro · Quadro 2 · Geoestacionário e escape
+
+## Órbitas especiais
+
+**Geoestacionário:** período de cerca de 24 h (um dia sidéreo), no plano do equador e no mesmo sentido da rotação da Terra: fica **parado em relação ao chão**, a cerca de 36 000 km de altitude. Usado em TV por satélite e meteorologia.
+
+**Satélites de GPS:** cerca de 20 000 km de altitude, uma volta a cada 12 h.
+
+**Imponderabilidade:** os astronautas flutuam porque **estão em queda livre** junto com a nave, e não porque "não há gravidade".
+
+**Velocidade de escape:** velocidade mínima para sair da Terra e não voltar (sem motor):
+
+$$v_e = \sqrt{\frac{2\,G\,M}{R}} \approx 11{,}2\ \text{km/s (Terra)}$$
+
+- Não depende da massa do objeto. É maior em planetas de mais massa.
+
+**Atenção:** some o raio da Terra à altitude · km/s × 3 600 = km/h.
 
 
 ---

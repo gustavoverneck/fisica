@@ -1,22 +1,45 @@
-# Conteúdo de quadro · Leis de Kepler
+# Conteúdo de quadro · Quadro 1 · 1ª e 2ª leis
 
-## LEIS DE KEPLER
+## Leis de Kepler
 
-Kepler (1609 e 1619), a partir das medidas de Marte feitas por Tycho Brahe.
+Kepler (início do séc. XVII) usou as medidas de Tycho Brahe para descrever **como** os planetas se movem.
 
-**1ª lei:** órbitas são **elipses** com o Sol num **foco**. Periélio (mais perto) e afélio (mais longe). Planetas: quase círculos (Terra: e = 0,017).
+**1ª lei (órbitas):** os planetas descrevem **elipses**, com o Sol em um dos **focos**.
 
-**2ª lei:** áreas iguais em tempos iguais → **mais rápido no periélio**.
+- A maioria das órbitas é quase circular (a da Terra é pouco achatada). O desenho é exagerado.
 
-**3ª lei:** $\dfrac{T^2}{a^3}$ = constante. Em anos e UA: $T^2 = a^3$.
 
-## CUIDADO
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 55a120 45 0 1 0 240 0a120 45 0 1 0 -240 0" stroke="#111" stroke-width="2" fill="none"/><circle cx="95" cy="55" r="7" stroke="#111" stroke-width="2" fill="none"/><text x="95" y="80" text-anchor="middle" font-size="10" font-weight="normal">Sol (foco)</text><circle cx="225" cy="55" r="3" stroke="#111" stroke-width="2" fill="#111"/><text x="225" y="74" text-anchor="middle" font-size="10" font-weight="normal">outro foco</text><path d="M95 55L40 55L48 30z" stroke="#111" stroke-width="1.5" fill="#ddd"/><path d="M95 55L280 55L276 42z" stroke="#111" stroke-width="1.5" fill="#ddd"/><text x="30" y="20" text-anchor="start" font-size="10" font-weight="normal">perto: rápido</text><text x="300" y="20" text-anchor="end" font-size="10" font-weight="normal">longe: devagar</text></svg>
 
-Estações do ano: inclinação do eixo, não a distância ao Sol.
 
-## EXEMPLO
+**2ª lei (áreas):** a reta que liga o Sol ao planeta varre **áreas iguais em tempos iguais**.
 
-$a = 4$ UA: $T^2 = 64 \Rightarrow T = 8$ anos. Júpiter (5,2 UA): $T \approx 11{,}9$ anos.
+- Consequência: **perto do Sol (periélio) o planeta é mais rápido; longe (afélio), mais lento.**
+
+
+# Conteúdo de quadro · Quadro 2 · 3ª lei
+
+## 3ª lei (períodos)
+
+O quadrado do período é proporcional ao cubo do raio médio da órbita:
+
+$$\frac{T^2}{a^3} = \text{constante (para todos os planetas do Sol)}$$
+
+- $T$: período (tempo de uma volta); $a$: raio médio (semieixo maior)
+- Usando **anos** e **UA** (unidade astronômica: distância média Terra–Sol, cerca de 150 milhões de km): $T^2 = a^3$.
+- **Mais longe do Sol → período muito maior** (e velocidade menor).
+
+**Exemplo.** Asteroide a 4 UA: $T^2 = 4^3 = 64 \Rightarrow T = 8$ anos (entre Marte, 1,9 ano, e Júpiter, 11,9 anos).
+
+| Planeta | $a$ (UA) | $T$ (anos) |
+|---|---|---|
+| Terra | 1,0 | 1,0 |
+| Marte | 1,52 | 1,88 |
+| Júpiter | 5,20 | 11,9 |
+
+**Depois:** Newton mostrou que as três leis vêm da **gravitação universal**.
+
+**Atenção:** as leis de Kepler valem para qualquer sistema com um astro central (luas de Júpiter, satélites da Terra), mas a constante muda de um sistema para outro.
 
 
 ---

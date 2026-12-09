@@ -1,23 +1,41 @@
-# Conteúdo de quadro · Modelos planetários
+# Conteúdo de quadro · Quadro 1 · Modelos do céu
 
-## 1. Modelos e previsões
-Um modelo representa o céu e permite prever observações. Uma aparência pode ser reproduzida por mais de uma descrição.
+## Modelos planetários
 
-## 2. Propostas históricas
-- Ptolomeu: Terra imóvel; combinações de círculos, incluindo epiciclos.
-- Copérnico: Terra e demais planetas em torno do Sol; ainda com círculos.
-- Tycho: Terra imóvel; Sol em torno da Terra; demais planetas em torno do Sol.
-- Kepler: órbitas elípticas; Sol em um foco; uso dos dados de Tycho.
+**Modelo científico:** representação simplificada que **explica** o que observamos e permite **prever** novas observações. Uma mesma aparência pode ser explicada por mais de um modelo; a escolha depende das **evidências**.
 
-## 3. Evidências e limites
-Marte retrógrado: recuo aparente ligado ao movimento relativo.
 
-Luas de Júpiter: nem todo astro orbita diretamente a Terra. Fases de Vênus: contrariam o arranjo ptolomaico clássico; não escolhem sozinhas entre Copérnico e Tycho.
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="55" cy="55" r="9" stroke="#111" stroke-width="2" fill="none"/><text x="55" y="59" text-anchor="middle" font-size="10" font-weight="normal">T</text><circle cx="55" cy="55" r="30" stroke="#111" stroke-width="2" fill="none"/><circle cx="55" cy="55" r="45" stroke="#111" stroke-width="2" fill="none"/><circle cx="85" cy="55" r="5" stroke="#111" stroke-width="2" fill="none"/><circle cx="85" cy="55" r="10" stroke="#111" stroke-width="2" fill="none"/><text x="55" y="108" text-anchor="middle" font-size="12" font-weight="normal">Ptolomeu: Terra no centro</text><circle cx="200" cy="55" r="10" stroke="#111" stroke-width="2" fill="none"/><text x="200" y="59" text-anchor="middle" font-size="10" font-weight="normal">S</text><circle cx="200" cy="55" r="28" stroke="#111" stroke-width="2" fill="none"/><circle cx="200" cy="55" r="45" stroke="#111" stroke-width="2" fill="none"/><circle cx="228" cy="55" r="5" stroke="#111" stroke-width="2" fill="none"/><circle cx="155" cy="55" r="5" stroke="#111" stroke-width="2" fill="none"/><text x="200" y="108" text-anchor="middle" font-size="12" font-weight="normal">Copérnico: Sol no centro</text><text x="300" y="30" text-anchor="middle" font-size="11" font-weight="normal">Kepler:</text><path d="M270 55a30 18 0 1 0 60 0a30 18 0 1 0 -60 0" stroke="#111" stroke-width="1.5" fill="none"/><circle cx="285" cy="55" r="4" stroke="#111" stroke-width="2" fill="#111"/><text x="300" y="95" text-anchor="middle" font-size="11" font-weight="normal">elipse</text></svg>
 
-## 4. Ciência em construção
-Al-Tusi reformulou aspectos da astronomia ptolomaica. Maria Cunitz tornou cálculos baseados em Kepler mais acessíveis.
 
-Roteiro: hipótese → previsão → comparação com dados → revisão. Julgue um modelo no contexto de suas evidências e limitações.
+- **Ptolomeu** (séc. II): Terra imóvel no centro (**geocêntrico**); planetas em círculos sobre círculos (**epiciclos**). Previa bem as posições por séculos.
+- **Copérnico** (séc. XVI): Sol no centro (**heliocêntrico**); a Terra gira em torno do Sol e de si mesma; ainda com círculos.
+- **Tycho Brahe:** Terra imóvel, Sol gira em torno dela e os outros planetas em torno do Sol. Fez as medidas mais precisas da época, a olho nu.
+- **Kepler:** com os dados de Tycho, órbitas **elípticas** com o Sol num foco.
+
+**Movimento retrógrado de Marte:** às vezes Marte parece "voltar" no céu. No heliocêntrico, é efeito da Terra ultrapassando Marte na órbita.
+
+
+# Conteúdo de quadro · Quadro 2 · Evidências e ciência em construção
+
+## O que as observações decidiram
+
+**Galileu, com a luneta (1610):**
+
+- **Luas de Júpiter:** nem tudo gira em torno da Terra.
+- **Fases de Vênus completas:** Vênus mostra fases de cheia a nova, o que exige que gire em torno do **Sol**.
+
+
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="165" cy="30" r="9" stroke="#111" stroke-width="2" fill="none"/><text x="165" y="34" text-anchor="middle" font-size="9" font-weight="normal">Sol</text><circle cx="165" cy="30" r="26" stroke="#111" stroke-width="2" fill="none"/><circle cx="191" cy="30" r="6" stroke="#111" stroke-width="2" fill="none"/><circle cx="139" cy="30" r="6" stroke="#111" stroke-width="2" fill="none"/><circle cx="165" cy="56" r="6" stroke="#111" stroke-width="2" fill="none"/><circle cx="165" cy="85" r="7" stroke="#111" stroke-width="2" fill="none"/><text x="178" y="88" text-anchor="start" font-size="10" font-weight="normal">Terra</text><text x="20" y="40" text-anchor="start" font-size="11" font-weight="normal">Vênus em volta do Sol:</text><text x="20" y="56" text-anchor="start" font-size="11" font-weight="normal">fases completas, de</text><text x="20" y="72" text-anchor="start" font-size="11" font-weight="normal">cheia a nova</text></svg>
+
+
+- As fases de Vênus **derrubam** o modelo de Ptolomeu clássico, mas **não decidem** sozinhas entre Copérnico e Tycho (os dois põem Vênus em volta do Sol).
+
+**A ciência é construção coletiva:** astrônomos de muitas culturas contribuíram, como al-Tusi (Pérsia), que reformulou partes do modelo ptolomaico, e Maria Cunitz (Silésia), que tornou mais acessíveis os cálculos baseados em Kepler.
+
+**Como julgar um modelo:** hipótese → previsão → comparação com dados → revisão.
+
+**Atenção:** "Copérnico estava certo e Ptolomeu errado" é simplificar demais: cada modelo respondia às evidências de sua época.
 
 
 ---

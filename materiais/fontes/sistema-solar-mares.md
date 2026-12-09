@@ -1,34 +1,48 @@
-# Conteúdo de quadro · Bloco 1: Sistema Solar, fases e eclipses
+# Conteúdo de quadro · Quadro 1 · Fases da Lua e eclipses
 
-**Sistema Solar em escala:** Sol de 1 m → Terra de 9 mm a 107 m. Desenhos nunca estão em escala.
+## Sistema Solar, Lua e eclipses
 
-**Fases da Lua:** o Sol ilumina sempre **metade** da Lua; vemos partes diferentes dela.
+**Escala:** se o Sol fosse uma bola de 1 m, a Terra teria 9 mm e estaria a 107 m. Os desenhos **nunca** estão em escala.
 
-- Nova: Lua entre Sol e Terra.
-- Cheia: Terra entre Sol e Lua.
-- Ciclo: cerca de **29,5 dias**. No hemisfério sul, a crescente é um "C".
-
-**Eclipses** (alinhamento):
-
-- Solar: Lua nova entre Sol e Terra.
-- Lunar: Lua cheia na sombra da Terra.
-- Órbita da Lua inclinada cerca de **5°** → não há eclipse todo mês.
-
-**Exemplo:** eclipse lunar em Lua nova? Não: a Terra precisa estar entre Sol e Lua.
+**Fases da Lua:** o Sol ilumina sempre **metade** da Lua; conforme a Lua gira em volta da Terra, vemos partes diferentes dessa metade.
 
 
-# Conteúdo de quadro · Bloco 2: Marés
+<svg viewBox="0 0 330 120" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="120" cy="55" r="14" stroke="#111" stroke-width="2" fill="none"/><text x="120" y="59" text-anchor="middle" font-size="9" font-weight="normal">Terra</text><circle cx="120" cy="55" r="42" stroke="#111" stroke-width="2" fill="none"/><circle cx="162.0" cy="55.0" r="8" stroke="#111" stroke-width="2" fill="none"/><path d="M162.0 47.0a8 8 0 0 0 0 16z" stroke="#111" stroke-width="1" fill="#111"/><circle cx="120.0" cy="97.0" r="8" stroke="#111" stroke-width="2" fill="none"/><path d="M120.0 89.0a8 8 0 0 0 0 16z" stroke="#111" stroke-width="1" fill="#111"/><circle cx="78.0" cy="55.00000000000001" r="8" stroke="#111" stroke-width="2" fill="none"/><path d="M78.0 47.0a8 8 0 0 0 0 16z" stroke="#111" stroke-width="1" fill="#111"/><circle cx="119.99999999999999" cy="13.0" r="8" stroke="#111" stroke-width="2" fill="none"/><path d="M120.0 5.0a8 8 0 0 0 0 16z" stroke="#111" stroke-width="1" fill="#111"/><path d="M320 20L270 20" stroke="#111" stroke-width="1.5"/><path d="M270 20L276.4 17.3L276.4 22.7z" fill="#111"/><path d="M320 45L270 45" stroke="#111" stroke-width="1.5"/><path d="M270 45L276.4 42.3L276.4 47.7z" fill="#111"/><path d="M320 70L270 70" stroke="#111" stroke-width="1.5"/><path d="M270 70L276.4 67.3L276.4 72.7z" fill="#111"/><path d="M320 95L270 95" stroke="#111" stroke-width="1.5"/><path d="M270 95L276.4 92.3L276.4 97.7z" fill="#111"/><text x="295" y="112" text-anchor="middle" font-size="10" font-weight="normal">luz do Sol</text><text x="176" y="59" text-anchor="start" font-size="10" font-weight="normal">nova</text><text x="64" y="59" text-anchor="end" font-size="10" font-weight="normal">cheia</text><text x="120" y="116" text-anchor="middle" font-size="10" font-weight="normal">parte escura: lado oposto ao Sol</text></svg>
 
-**Por quê:** a atração da Lua **diminui com a distância** → dois bojos de água (lado da Lua e lado oposto).
 
-**Ritmo:** duas marés altas e duas baixas a cada cerca de **24 h 50 min**; entre marés altas, cerca de **12 h 25 min**.
+- **Nova:** Lua entre o Sol e a Terra (face iluminada para o lado de lá).
+- **Cheia:** Terra entre o Sol e a Lua.
+- **Quartos** (crescente e minguante): metade do disco iluminada.
+- Ciclo completo: cerca de **29,5 dias**. No hemisfério sul, a Lua crescente parece um "C".
 
-**Sol:** efeito de cerca de metade do da Lua.
+**Eclipses** (alinhamento quase perfeito):
 
-- Sizígia (Lua nova ou cheia): efeitos somados → **marés vivas**.
-- Quadratura (quartos): → **marés mortas**.
+- **Solar:** a Lua (nova) passa entre o Sol e a Terra e faz sombra na Terra.
+- **Lunar:** a Lua (cheia) entra na sombra da Terra.
+- Não há eclipse todo mês porque a órbita da Lua é **inclinada cerca de 5°** em relação à da Terra.
 
-**Exemplo:** maré alta às 6h00 → próxima às 18h25.
+
+# Conteúdo de quadro · Quadro 2 · Marés
+
+## Marés
+
+**Por quê:** a atração da Lua **diminui com a distância**. Ela puxa mais o oceano do lado mais próximo, menos o centro da Terra e menos ainda o lado oposto. Resultado: **dois bojos** de água.
+
+
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 45a70 32 0 1 0 140 0a70 32 0 1 0 -140 0" stroke="#111" stroke-width="1.5" fill="none"/><circle cx="100" cy="45" r="26" stroke="#111" stroke-width="2" fill="none"/><text x="100" y="50" text-anchor="middle" font-size="10" font-weight="normal">Terra</text><circle cx="290" cy="45" r="9" stroke="#111" stroke-width="2" fill="none"/><text x="290" y="70" text-anchor="middle" font-size="10" font-weight="normal">Lua</text><text x="185" y="40" text-anchor="middle" font-size="10" font-weight="normal">bojo</text><text x="15" y="40" text-anchor="middle" font-size="10" font-weight="normal">bojo</text></svg>
+
+
+- Com a rotação da Terra, cada praia passa pelos dois bojos: **duas marés altas e duas baixas** a cada cerca de **24 h 50 min**.
+- Intervalo entre marés altas: cerca de **12 h 25 min** (por isso o horário muda a cada dia).
+
+**O Sol também causa marés**, com cerca de metade do efeito da Lua:
+
+- **Sizígia** (Lua nova ou cheia, alinhados): efeitos se somam → **marés vivas** (maiores).
+- **Quadratura** (quartos): efeitos em ângulo reto → **marés mortas** (menores).
+
+**Exemplo.** Maré alta às 6h00 → próxima por volta das 18h25 → seguinte por volta das 6h50 do dia seguinte.
+
+**Atenção:** as fases **não** são causadas pela sombra da Terra · o bojo do lado oposto à Lua não é causado pela Lua "empurrando".
 
 
 ---
