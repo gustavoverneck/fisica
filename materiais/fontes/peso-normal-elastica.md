@@ -1,28 +1,38 @@
-# Conteúdo de quadro · Peso, normal e força elástica
+# Conteúdo de quadro · Quadro 1 · Peso, normal e força elástica
 
-## PESO, NORMAL E FORÇA ELÁSTICA
+## Peso
 
-## PESO
+Força com que o planeta atrai o corpo, apontando para o centro do planeta (para baixo).
 
-$P = m \cdot g$  (N)   ·   Terra: $g \approx 10$ m/s²; Lua: $g \approx 1{,}6$ m/s²
+$$P = m\,g$$
 
-**Massa** (kg) não muda de lugar; **peso** (N) muda.
+- $P$: peso (N); $m$: massa (kg); $g$: aceleração da gravidade. Terra: $g \approx 10$ m/s²; Lua: $g \approx 1{,}6$ m/s².
+- **Massa** (kg) é a quantidade de inércia: **não muda** de lugar para lugar. **Peso** (N) **muda**.
+- A balança de banheiro mostra "kg", mas na verdade mede a força com que você a empurra.
 
-## NORMAL
+## Normal
 
-Força do apoio, **perpendicular** à superfície.
 
-Livro parado na mesa: $N = P$, mas **não** são par de ação e reação.
+<svg viewBox="0 0 330 100" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 70L140 70" stroke="#111" stroke-width="2"/><path d="M55 40h50v30H55z" stroke="#111" stroke-width="2" fill="none"/><path d="M80 55L80 95" stroke="#111" stroke-width="2"/><path d="M80 95L77.3 88.6L82.7 88.6z" fill="#111"/><text x="88" y="95" text-anchor="start" font-size="11" font-weight="normal">P</text><path d="M80 55L80 15" stroke="#111" stroke-width="2"/><path d="M80 15L82.7 21.4L77.3 21.4z" fill="#111"/><text x="88" y="20" text-anchor="start" font-size="11" font-weight="normal">N</text><path d="M200 10L260 10" stroke="#111" stroke-width="3"/><path d="M230 10v6l-8 6l8 6l-8 6l8 6l-8 6l8 6l-8 6l8 6v6" stroke="#111" stroke-width="1.8" fill="none"/><path d="M218 70h24v18h-24z" stroke="#111" stroke-width="2" fill="none"/><text x="255" y="60" text-anchor="start" font-size="11" font-weight="normal">F = k·x</text><path d="M208 22L208 70" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><text x="203" y="48" text-anchor="end" font-size="10" font-weight="normal">x</text></svg>
 
-## FORÇA ELÁSTICA (lei de Hooke)
 
-$F_{el} = k \cdot x$   ($k$ em N/m; $x$ em m)
+Força que a superfície de apoio faz no corpo, **perpendicular** à superfície.
 
-Gráfico F × x: reta pela origem. Dinamômetro: mede força pela mola.
+- Livro parado na mesa: $N = P$, porque a resultante é zero.
+- Peso e normal **não** são ação e reação (agem no mesmo corpo).
+- Em rampas, ou com outras forças empurrando, $N$ pode ser diferente de $P$.
 
-## EXEMPLO
+## Força elástica (lei de Hooke)
 
-Mola de 200 N/m, saco de 1,5 kg: $P = 15$ N; $x = 15/200 = 0{,}075$ m = 7,5 cm.
+$$F_{el} = k\,x$$
+
+- $k$: constante elástica da mola (N/m), mede a "dureza" da mola; $x$: deformação (m), quanto esticou ou comprimiu.
+- Gráfico $F \times x$: reta pela origem; a inclinação é $k$.
+- **Dinamômetro:** mede forças pela deformação de uma mola.
+
+**Exemplo.** Mola de 200 N/m segura um saco de 1,5 kg: $P = 15$ N; $x = 15/200 = 0{,}075$ m $= 7{,}5$ cm.
+
+**Atenção:** "peso 60 kg" é linguagem do dia a dia; na Física, a massa é 60 kg e o peso é 600 N · use $x$ em **metros**.
 
 
 ---

@@ -607,3 +607,345 @@ $$v_x = v_0 \cos\theta \ (\text{constante}) \qquad v_{y0} = v_0\,\text{sen}\,\th
  PLANO_B="Faça a demonstração de soltar uma moeda e empurrar outra da borda da mesa ao mesmo tempo (o som das duas caindo junto). Desenhe as trajetórias (Quadro).",
  SAIDA="\"Uma bola é solta e outra é lançada horizontalmente da mesma altura, ao mesmo tempo. Qual chega primeiro?\" (Chegam juntas.)",
 )
+
+# ======================================================================= Dinâmica
+D_BLOCO = d('0 0 330 90', l(20, 70, 310, 70, 2) + p('M130 40h60v30h-60z', 2) + s(190, 55, 250, 55, 2.5) + t(255, 50, 'F = 60 N', 'start', 10) + s(130, 55, 90, 55, 2) + t(85, 50, 'atrito 20 N', 'end', 10)
+    + t(160, 60, '20 kg', tam=10) + t(165, 88, 'F_R = 40 N → a = 2 m/s²', tam=10), 330)
+
+GUIAS['forca-leis-newton-parte-1'] = dict(
+ OBJETIVO="Entender força como interação, calcular a força resultante e aplicar a 1ª lei (inércia) e a 2ª lei ($F_R = ma$).",
+ PRE_REQUISITOS="Vetores (soma de forças); aceleração.",
+ QUADROS=[("Quadro 1 · Força, inércia e F = ma", r"""
+## Força
+
+**Força:** interação entre dois corpos, que pode mudar o movimento ou deformar. É **vetor** (módulo, direção, sentido). Unidade: **newton (N)**.
+
+- De contato: empurrão, atrito, normal, tração. De campo (a distância): peso, força magnética, elétrica.
+- **Força resultante** $\vec F_R$: soma **vetorial** de todas as forças no corpo.
+
+## 1ª lei de Newton (inércia)
+
+Se $F_R = 0$, o corpo **mantém** o que estava fazendo:
+
+- parado → continua **parado**;
+- em movimento → segue em **linha reta com velocidade constante** (MU).
+
+**Inércia:** tendência de manter o estado de movimento. Quanto **maior a massa**, maior a inércia.
+
+**Exemplo.** No ônibus que freia, você continua indo para frente: nenhuma força te "joga", o ônibus é que para.
+
+## 2ª lei de Newton (princípio fundamental)
+
+$$F_R = m\,a$$
+
+- $F_R$: força resultante (N); $m$: massa (kg); $a$: aceleração (m/s²). $1\ \text{N} = 1\ \text{kg}\cdot\text{m/s}^2$.
+- A aceleração tem **a direção e o sentido da resultante**.
+""" + D_BLOCO + r"""
+**Exemplo.** Carrinho de 20 kg empurrado com 60 N, com atrito de 20 N: $F_R = 60 - 20 = 40$ N; $a = 40/20 = 2{,}0$ m/s².
+
+**Atenção:** movimento **não** precisa de força para continuar; precisa de força para **mudar** · velocidade constante significa $F_R = 0$, não "força zero em tudo".
+""")],
+ DUVIDAS=[
+  ("Se eu paro de empurrar, o carrinho para. Então precisa de força para andar?", "Ele para por causa do atrito. Sem atrito (como num disco de hóquei no gelo), continuaria andando: a força é necessária para mudar o movimento."),
+  ("No ônibus que freia, que força me joga para frente?", "Nenhuma. Seu corpo tende a continuar com a velocidade que tinha (inércia); quem muda de velocidade é o ônibus."),
+  ("Um carro a 100 km/h constantes tem força resultante?", "Não. Velocidade constante em linha reta significa $F_R = 0$: a força do motor equilibra atrito e resistência do ar."),
+  ("Massa e peso são a mesma coisa?", "Não. Massa (kg) mede a inércia; peso (N) é a força com que a Terra puxa o corpo. Veremos isso na próxima aula."),
+  ("Se a força dobra, a velocidade dobra?", "Não: a aceleração dobra. A velocidade depende de quanto tempo a força age."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um carro de 1 000 kg vai de 0 a 20 m/s em 10 s. Qual a força resultante média sobre ele?",
+   "$a = 20/10 = 2{,}0$ m/s²; $F_R = 1\\,000 \\cdot 2{,}0 = 2\\,000$ N."),
+  ("Uma caixa de 5,0 kg é puxada com 30 N e o atrito vale 10 N. Qual a aceleração?",
+   "$F_R = 30 - 10 = 20$ N; $a = 20/5{,}0 = 4{,}0$ m/s², no sentido da força de 30 N."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Elástico e carrinho: força, massa e aceleração",
+  tempo="1 período em grupos de 4",
+  pergunta="Puxando um carrinho sempre com a mesma força, como a aceleração muda quando aumentamos a massa?",
+  hipoteses="- \"A massa não importa, só a força.\"\n- \"Dobrando a massa, a aceleração cai à metade.\"\n- \"Carrinho mais pesado anda mais rápido porque tem mais impulso.\"",
+  materiais="Carrinho de brinquedo (ou caixa de sapato com lápis roliços como rodas), elástico de dinheiro, régua, garrafinhas de água de 200 g como carga, fita crepe, cronômetro; para inércia: copo, cartão e moeda.",
+  seguranca="Atividade segura. Elástico esticado sempre longe do rosto.",
+  procedimento="1. Demonstração rápida de inércia: moeda sobre um cartão em cima do copo; puxe o cartão rápido e veja a moeda cair no copo.\n2. Prenda o elástico no carrinho e puxe mantendo sempre o mesmo esticamento (por exemplo 5 cm, medido com a régua presa à mão).\n3. Meça o tempo para percorrer 1,0 m a partir do repouso. Calcule $a = 2d/t^2$.\n4. Repita com 1, 2 e 3 garrafinhas no carrinho.",
+  tabela=(["Massa total (kg)", "t para 1,0 m (s)", "a = 2d/t² (m/s²)", "m · a"], 4),
+  analise="1. Como a aceleração mudou com a massa?\n2. O produto m·a ficou aproximadamente constante? O que ele representa?\n3. Por que é importante manter o elástico sempre com o mesmo esticamento?\n4. Explique o truque da moeda com a 1ª lei.",
+  esperado="Com mais massa, a aceleração diminui; o produto m·a fica aproximadamente constante (é a força resultante, igual em todos os casos, se o atrito for pequeno). A moeda cai no copo porque, por inércia, fica onde estava.",
+  retomada="- **1ª lei:** inércia.\n- **2ª lei:** $a = F_R/m$.\n- Controle de variáveis (mesma força).",
+  sem_laboratorio="Use a simulação de forças da aula: aplique a mesma força a massas diferentes e registre a aceleração; depois mantenha a massa e dobre a força.",
+ ),
+ PLANO_B="Faça a demonstração da moeda no copo e desenhe o bloco com as forças (Quadro), resolvendo o exemplo do carrinho.",
+ SAIDA="\"Um corpo de 4 kg recebe uma força resultante de 12 N. Qual a aceleração?\" (3 m/s².)",
+)
+
+D_ACAO = d('0 0 330 90', p('M40 30h40v40H40z', 2) + t(60, 55, 'A', tam=12) + p('M80 30h40v40H80z', 2) + t(100, 55, 'B', tam=12) + s(100, 20, 140, 20, 2) + t(145, 24, 'A em B', 'start', 10) + s(60, 82, 20, 82, 2) + t(70, 86, 'B em A', 'start', 10)
+    + l(200, 75, 320, 75, 2) + c(250, 40, 10) + s(250, 75, 225, 75, 2.5) + t(205, 88, 'pé empurra chão', 'start', 9) + s(255, 68, 290, 68, 2.5) + t(255, 60, 'chão empurra pé', 'start', 9), 330)
+
+GUIAS['forca-leis-newton-parte-2'] = dict(
+ OBJETIVO="Aplicar a 3ª lei de Newton (ação e reação), identificar pares de forças em corpos diferentes e combinar a 3ª lei com a 2ª.",
+ PRE_REQUISITOS="1ª e 2ª leis de Newton.",
+ QUADROS=[("Quadro 1 · Ação e reação", r"""
+## 3ª lei de Newton
+
+Se o corpo A faz uma força em B, então B faz uma força em A:
+""" + D_ACAO + r"""
+$$\vec F_{A \to B} = -\,\vec F_{B \to A}$$
+
+- mesmo **módulo** e mesma **direção**;
+- **sentidos opostos**;
+- **mesma natureza** (as duas de contato, ou as duas gravitacionais...);
+- agem em **corpos diferentes**, por isso **não se anulam**.
+
+## Pares de ação e reação
+
+- Andar: o pé empurra o chão **para trás**; o chão empurra o pé **para frente**.
+- Foguete: empurra os gases para baixo; os gases empurram o foguete para cima (funciona até no vácuo).
+- Nadar: a mão empurra a água para trás; a água empurra o nadador para frente.
+- A Terra puxa você (seu peso); você puxa a Terra com força de mesmo valor.
+
+## Com a 2ª lei
+
+As **forças** são iguais, mas as **acelerações** dependem das massas: $a = F/m$.
+
+**Exemplo.** Patinadores de 50 kg e 75 kg se empurram com 150 N: $a_1 = 150/50 = 3{,}0$ m/s²; $a_2 = 150/75 = 2{,}0$ m/s², em sentidos opostos.
+
+**Atenção:** peso e normal de um livro na mesa **não** são par de ação e reação (agem no mesmo corpo) · "ação" e "reação" acontecem ao mesmo tempo; nenhuma vem antes.
+""")],
+ DUVIDAS=[
+  ("Se as forças são iguais e opostas, por que o cavalo consegue puxar a carroça?", "Porque as duas forças agem em corpos diferentes. Para saber se a carroça anda, olhe só as forças na carroça: a do cavalo é maior que o atrito sobre ela."),
+  ("Numa batida entre um caminhão e um carro, quem faz mais força?", "Os dois fazem forças de mesmo valor. O carro sofre mais porque tem menos massa: aceleração (e estrago) maior."),
+  ("Se a Terra me puxa e eu puxo a Terra, por que ela não se move?", "Move, mas a massa dela é imensa: a aceleração é tão pequena que não dá para perceber."),
+  ("Peso e normal são ação e reação?", "Não. Estão no mesmo corpo. A reação do peso está na Terra (você puxa a Terra); a reação da normal está na mesa (você empurra a mesa)."),
+  ("Como o foguete anda no espaço, se não tem ar para empurrar?", "Ele empurra os próprios gases para trás; os gases empurram o foguete para frente. Não precisa de ar."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Uma pessoa de 60 kg, num bote parado, empurra o cais com 120 N. Qual a aceleração dela (com o bote de massa desprezível)?",
+   "O cais empurra a pessoa com 120 N (reação): $a = 120/60 = 2{,}0$ m/s², afastando-se do cais."),
+  ("Uma bola de 0,5 kg cai e a Terra a puxa com 5 N. Com que força a bola puxa a Terra? E a aceleração da Terra ($6 \\times 10^{24}$ kg)?",
+   "Também 5 N, para cima. $a = 5/(6 \\times 10^{24}) \\approx 8 \\times 10^{-25}$ m/s², imperceptível."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="O balão-foguete",
+  tempo="1 período em grupos de 4",
+  pergunta="O que faz o balão andar? O ar que sai empurra o ar de fora? Como mudar a distância percorrida?",
+  hipoteses="- \"O balão anda porque o ar que sai empurra o ar da sala.\"\n- \"Mais ar dentro, mais longe ele vai.\"\n- \"A força no balão é para o mesmo lado que o ar sai.\"",
+  materiais="Balões de festa, barbante liso de 5 m, canudo, fita adesiva, trena, 2 cadeiras.",
+  seguranca="Atividade segura. Cuidado com o barbante esticado na altura das pessoas.",
+  procedimento="1. Passe o barbante pelo canudo e estique-o entre duas cadeiras.\n2. Encha o balão, segure a boca, prenda-o ao canudo com fita e solte.\n3. Meça a distância percorrida.\n4. Repita enchendo o balão com 10, 15 e 20 sopros (ou medindo o diâmetro do balão). Faça 2 tentativas por enchimento.\n5. Desenhe as forças: do balão no ar que sai e do ar que sai no balão.",
+  tabela=(["Enchimento (nº de sopros)", "Distância 1 (m)", "Distância 2 (m)", "Média (m)"], 3),
+  analise="1. Em que sentido o ar sai? E em que sentido o balão se move?\n2. Identifique o par de ação e reação.\n3. Como a quantidade de ar influenciou a distância?\n4. O balão funcionaria no vácuo? Por quê?",
+  esperado="O balão anda no sentido oposto ao do ar que sai. O par é: balão empurra o ar para trás, ar empurra o balão para frente. Mais ar dá mais tempo de empurrão e maior distância. Funcionaria no vácuo: não depende do ar de fora (é o princípio do foguete).",
+  retomada="- **3ª lei:** forças em corpos diferentes.\n- Propulsão de foguetes.\n- Combinação com a 2ª lei.",
+  sem_laboratorio="Use a simulação de ação e reação da aula: varie as massas dos patinadores, mantenha a força e compare as acelerações.",
+ ),
+ PLANO_B="Peça a dois alunos em cadeiras de rodinha (ou de skate, com cuidado) que se empurrem; desenhe os pares de forças do Quadro.",
+ SAIDA="\"Quando você anda, quem empurra você para frente?\" (O chão, como reação ao pé que empurra o chão para trás.)",
+)
+
+D_FORCAS = d('0 0 330 100', l(20, 70, 140, 70, 2) + p('M55 40h50v30H55z', 2) + s(80, 55, 80, 95, 2) + t(88, 95, 'P', 'start', 11) + s(80, 55, 80, 15, 2) + t(88, 20, 'N', 'start', 11)
+    + l(200, 10, 260, 10, 3) + p('M230 10v6' + ''.join(f'l{(-8 if k % 2 == 0 else 8)} 6' for k in range(8)) + 'v6', 1.8) + p('M218 70h24v18h-24z', 2) + t(255, 60, 'F = k·x', 'start', 11) + l(208, 22, 208, 70, 1, '3 3') + t(203, 48, 'x', 'end', 10), 330)
+
+GUIAS['peso-normal-elastica'] = dict(
+ OBJETIVO="Calcular peso, diferenciar massa de peso, identificar a força normal e aplicar a lei de Hooke.",
+ PRE_REQUISITOS="2ª e 3ª leis de Newton.",
+ QUADROS=[("Quadro 1 · Peso, normal e força elástica", r"""
+## Peso
+
+Força com que o planeta atrai o corpo, apontando para o centro do planeta (para baixo).
+
+$$P = m\,g$$
+
+- $P$: peso (N); $m$: massa (kg); $g$: aceleração da gravidade. Terra: $g \approx 10$ m/s²; Lua: $g \approx 1{,}6$ m/s².
+- **Massa** (kg) é a quantidade de inércia: **não muda** de lugar para lugar. **Peso** (N) **muda**.
+- A balança de banheiro mostra "kg", mas na verdade mede a força com que você a empurra.
+
+## Normal
+""" + D_FORCAS + r"""
+Força que a superfície de apoio faz no corpo, **perpendicular** à superfície.
+
+- Livro parado na mesa: $N = P$, porque a resultante é zero.
+- Peso e normal **não** são ação e reação (agem no mesmo corpo).
+- Em rampas, ou com outras forças empurrando, $N$ pode ser diferente de $P$.
+
+## Força elástica (lei de Hooke)
+
+$$F_{el} = k\,x$$
+
+- $k$: constante elástica da mola (N/m), mede a "dureza" da mola; $x$: deformação (m), quanto esticou ou comprimiu.
+- Gráfico $F \times x$: reta pela origem; a inclinação é $k$.
+- **Dinamômetro:** mede forças pela deformação de uma mola.
+
+**Exemplo.** Mola de 200 N/m segura um saco de 1,5 kg: $P = 15$ N; $x = 15/200 = 0{,}075$ m $= 7{,}5$ cm.
+
+**Atenção:** "peso 60 kg" é linguagem do dia a dia; na Física, a massa é 60 kg e o peso é 600 N · use $x$ em **metros**.
+""")],
+ DUVIDAS=[
+  ("Na Lua eu ficaria mais leve?", "Seu peso seria cerca de 6 vezes menor, mas sua massa continuaria a mesma: seria tão difícil empurrar você para os lados quanto aqui."),
+  ("A balança mede massa ou peso?", "Ela mede a força de compressão (que, parado, é igual ao peso) e converte para kg usando g da Terra. Na Lua, marcaria um valor menor."),
+  ("A normal é sempre igual ao peso?", "Não. Numa rampa, num elevador acelerando ou quando alguém empurra o corpo contra a mesa, a normal muda."),
+  ("Se eu esticar a mola o dobro, a força dobra?", "Sim, enquanto a mola não for deformada demais (limite elástico). Passando disso, ela não volta ao normal."),
+  ("Astronauta na estação espacial não tem peso?", "Tem, a gravidade lá ainda é cerca de 90% da daqui. Ele flutua porque está em queda livre junto com a estação, em órbita."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um astronauta tem 80 kg. Quanto é o peso dele na Terra e na Lua? E a massa na Lua?",
+   "Terra: $80 \\cdot 10 = 800$ N; Lua: $80 \\cdot 1{,}6 = 128$ N; a massa continua 80 kg."),
+  ("Uma mola estica 4,0 cm com 2,0 N. Qual o k? Quanto esticará com 5,0 N?",
+   "$k = 2{,}0/0{,}040 = 50$ N/m; $x = 5{,}0/50 = 0{,}10$ m $= 10$ cm."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Construindo e calibrando um dinamômetro",
+  tempo="1 período em grupos de 4",
+  pergunta="A deformação de uma mola (ou elástico) é proporcional à força? Dá para usá-la para medir o peso de objetos?",
+  hipoteses="- \"Dobrando a carga, a mola estica o dobro.\"\n- \"Elástico e mola se comportam igual.\"\n- \"Funciona para qualquer carga.\"",
+  materiais="Mola de caderno espiral ou de caneta (ou elástico de dinheiro), saquinhos plásticos, moedas ou pacotes de massa conhecida (por exemplo saquinhos de 50 g de arroz pesados na balança de cozinha), régua, fita, suporte (lápis entre duas carteiras).",
+  seguranca="Atividade segura. Não estique além do ponto em que a mola fica deformada.",
+  procedimento="1. Pendure a mola no suporte e meça o comprimento sem carga.\n2. Acrescente cargas de 50 em 50 g e meça o comprimento a cada vez. Calcule a deformação x e a força F = mg.\n3. Faça o gráfico F × x e encontre k.\n4. Pendure um objeto desconhecido (estojo, chaveiro), meça x e calcule seu peso. Confira na balança.\n5. Repita com um elástico e compare.",
+  tabela=(["m (kg)", "F = mg (N)", "Comprimento (cm)", "x (m)", "F/x (N/m)"], 6),
+  analise="1. O gráfico da mola é uma reta pela origem? E o do elástico?\n2. Qual o valor de k?\n3. Qual o erro ao medir o objeto desconhecido?\n4. O que aconteceria se você pendurasse uma carga muito grande?",
+  esperado="A mola dá uma reta pela origem (Hooke) e mede o objeto desconhecido com erro de cerca de 10%. O elástico costuma se afastar da reta em cargas maiores. Carga excessiva deforma a mola permanentemente (limite elástico).",
+  retomada="- **Lei de Hooke** e constante elástica.\n- **Peso** = massa × g.\n- Calibração de instrumentos.",
+  sem_laboratorio="Use a simulação de molas da aula: pendure massas, registre x e faça o gráfico F × x para duas molas diferentes.",
+ ),
+ PLANO_B="Desenhe o bloco com peso e normal e a mola com a carga (Quadro); faça a turma calcular o próprio peso na Lua a partir de uma massa inventada.",
+ SAIDA="\"Massa e peso: qual muda se você for para a Lua?\" (Só o peso.)",
+)
+
+D_ATR = d('0 0 330 95', eixos(30, 10, 140, 65, 'F aplicada', 'Fat') + p('M30 75L95 25L102 38H170', 2.5) + t(60, 22, 'estático', 'middle', 9) + t(140, 32, 'cinético', 'middle', 9) + l(95, 25, 95, 75, 1, '3 3') + t(95, 88, 'começa a deslizar', 'middle', 8)
+    + l(210, 70, 320, 70, 2) + p('M240 40h50v30h-50z', 2) + s(290, 55, 320, 55, 2) + t(315, 48, 'F', 'start', 10) + s(240, 70, 215, 70, 2.5) + t(220, 85, 'Fat', 'middle', 10), 330)
+
+GUIAS['forca-atrito'] = dict(
+ OBJETIVO="Diferenciar atrito estático e cinético, calcular o atrito máximo e o cinético com $\\mu N$ e reconhecer situações em que o atrito é útil.",
+ PRE_REQUISITOS="Força normal; 2ª lei de Newton.",
+ QUADROS=[("Quadro 1 · Força de atrito", r"""
+## Força de atrito
+
+Força de contato **paralela** à superfície, **contrária ao deslizamento** (ou à tendência de deslizar). Vem das irregularidades e da adesão entre as superfícies.
+
+Depende de dois fatores:
+
+- dos **materiais** em contato: coeficiente de atrito $\mu$ (sem unidade);
+- da força **normal** $N$ (quanto uma superfície aperta a outra).
+""" + D_ATR + r"""
+## Atrito estático (corpo parado)
+
+$$0 \le F_{at} \le \mu_e\,N$$
+
+- Vale **o necessário** para equilibrar a força aplicada, até um valor máximo $\mu_e N$.
+- Passou desse máximo, o corpo começa a deslizar.
+
+## Atrito cinético (corpo deslizando)
+
+$$F_{at} = \mu_c\,N \qquad (\mu_c < \mu_e)$$
+
+- É praticamente constante. Por isso é mais fácil **manter** algo deslizando do que **começar** a mover.
+
+## Exemplo
+
+Caixa de 40 kg no chão ($N = 400$ N), $\mu_e = 0{,}5$ e $\mu_c = 0{,}3$:
+
+- Para começar a mover: $F > 0{,}5 \cdot 400 = 200$ N.
+- Deslizando: $F_{at} = 0{,}3 \cdot 400 = 120$ N.
+- Empurrando com 150 N, parada: atrito de 150 N (não 200 N!).
+
+## Atrito útil
+
+Andar, frear, pneus com sulcos, segurar objetos, escrever com lápis. Sem atrito, nada disso seria possível.
+
+**Atenção:** atrito nem sempre é contra o movimento do corpo: ao andar, o atrito no pé aponta **para frente** · o atrito estático não é sempre $\mu_e N$.
+""")],
+ DUVIDAS=[
+  ("O atrito estático é sempre μN?", "Não. μN é o máximo. Se você empurra com 10 N e a caixa não se move, o atrito vale 10 N."),
+  ("Por que é mais difícil começar a empurrar do que manter?", "Porque o coeficiente estático é maior que o cinético: as superfícies paradas \"encaixam\" melhor."),
+  ("Pneu careca é perigoso por quê?", "Em pista molhada, os sulcos escoam a água. Sem eles, forma-se uma película de água e o atrito cai muito (aquaplanagem)."),
+  ("O atrito depende da área de contato?", "No modelo simples, não: depende dos materiais e da normal. Na prática, há pequenas variações."),
+  ("O atrito é sempre ruim?", "Não. Sem atrito não conseguiríamos andar, frear ou segurar objetos. Ele é ruim quando desgasta peças e gasta energia."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um livro de 2,0 kg está sobre a mesa ($\\mu_e = 0{,}4$). Qual o atrito máximo? Se você empurra com 5,0 N, quanto vale o atrito?",
+   "$N = 20$ N; máximo: $0{,}4 \\cdot 20 = 8{,}0$ N. Com 5,0 N o livro não se move e o atrito vale 5,0 N."),
+  ("Uma caixa de 50 kg ($\\mu_c = 0{,}2$) é puxada no chão. Que força a mantém em velocidade constante? E com 150 N, qual a aceleração?",
+   "$F_{at} = 0{,}2 \\cdot 500 = 100$ N: velocidade constante com 100 N. Com 150 N: $a = (150 - 100)/50 = 1{,}0$ m/s²."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Do que depende o atrito?",
+  tempo="1 período em grupos de 4",
+  pergunta="O atrito depende do peso? Do tipo de superfície? Da área de contato?",
+  hipoteses="- \"Mais peso, mais atrito.\"\n- \"Área maior, mais atrito.\"\n- \"Para começar a mover precisa de mais força.\"",
+  materiais="Caixa de leite ou estojo com carga (livros pequenos ou pacotes), dinamômetro caseiro (mola calibrada) ou elástico com régua, lixa, folha de papel, tecido, fita.",
+  seguranca="Atividade segura.",
+  procedimento="1. Puxe a caixa devagar com o dinamômetro na mesa e anote a força no instante em que ela começa a deslizar (estático máximo) e a força para mantê-la deslizando devagar (cinético).\n2. Repita colocando 1 e 2 cargas iguais dentro (mais peso).\n3. Troque a superfície (lixa, papel, tecido) mantendo a carga.\n4. Deite a caixa de lado (área diferente) mantendo a carga.",
+  tabela=(["Situação", "Peso (N)", "F para começar (N)", "F deslizando (N)", "μ = F/N"], 6),
+  analise="1. Como o atrito mudou com o peso? Calcule μ em cada caso.\n2. Qual superfície tem maior atrito?\n3. A área de contato mudou muito o resultado?\n4. A força para começar foi maior que para manter? Por quê?",
+  esperado="O atrito aumenta quase proporcionalmente ao peso (μ quase constante); muda bastante com a superfície; muda pouco com a área. A força para começar é maior que para manter (μe > μc).",
+  retomada="- $F_{at} = \\mu N$ e dependência da **normal**.\n- **Estático × cinético.**\n- Teste de hipóteses do senso comum (área).",
+  sem_laboratorio="Use a simulação de atrito da aula: aumente aos poucos a força aplicada e registre o atrito até o bloco deslizar; troque o material e repita.",
+ ),
+ PLANO_B="Desenhe o gráfico de atrito × força aplicada (Quadro) e faça a turma empurrar uma carteira sentindo a diferença entre começar e manter.",
+ SAIDA="\"Uma caixa parada recebe um empurrão de 30 N e não se move. Quanto vale o atrito?\" (30 N.)",
+)
+
+D_ATW = d('0 0 330 110', c(80, 20, 12) + l(68, 20, 68, 70, 1.5) + l(92, 20, 92, 50, 1.5) + p('M58 70h20v20H58z', 2) + t(68, 84, '1', tam=10) + p('M82 50h20v30H82z', 2) + t(92, 69, '2', tam=10) + t(80, 106, 'Atwood', tam=10)
+    + l(160, 60, 270, 60, 2) + p('M190 40h40v20h-40z', 2) + t(210, 54, 'm₁', tam=10) + l(230, 50, 270, 50, 1.5) + c(275, 55, 7) + l(282, 55, 282, 85, 1.5) + p('M272 85h20v20h-20z', 2) + t(282, 99, 'm₂', tam=10) + s(240, 42, 262, 42, 1.5) + t(250, 35, 'T', tam=10), 330)
+
+GUIAS['aplicacoes-newton'] = dict(
+ OBJETIVO="Resolver sistemas de corpos com as leis de Newton: blocos encostados, mesa com polia, máquina de Atwood e elevador.",
+ PRE_REQUISITOS="Leis de Newton; peso, normal e atrito.",
+ QUADROS=[("Quadro 1 · Aplicações das leis de Newton", r"""
+## Método
+
+1. **Isole** cada corpo e desenhe **todas** as forças nele.
+2. Escolha o **sentido positivo** (o do movimento esperado).
+3. Escreva $F_R = m\,a$ para **cada** corpo.
+4. Corpos ligados por fio ou encostados têm a **mesma aceleração**. Fio ideal (leve, não estica): **mesma tração** $T$ nas pontas.
+5. Resolva o sistema (somar as equações costuma eliminar $T$).
+
+## Blocos encostados (sem atrito)
+
+$$a = \frac{F}{m_A + m_B} \qquad F_{AB} = m_B\,a$$
+
+## Mesa e polia (sem atrito)
+""" + D_ATW + r"""
+$$a = \frac{m_2\,g}{m_1 + m_2} \qquad T = m_1\,a$$
+
+## Máquina de Atwood ($m_2 > m_1$)
+
+$$P_2 - T = m_2\,a \qquad T - P_1 = m_1\,a \quad\Rightarrow\quad a = \frac{(m_2 - m_1)\,g}{m_1 + m_2}$$
+
+**Exemplo.** 2 kg e 3 kg: $a = \dfrac{1 \cdot 10}{5} = 2{,}0$ m/s²; $T = 20 + 2 \cdot 2{,}0 = 24$ N.
+
+## Elevador
+
+Pessoa de massa $m$ sobre a balança: $N - P = m\,a$ (positivo para cima).
+
+- Acelerando para cima: $N > P$ ("mais pesado"). Para baixo: $N < P$. Velocidade constante: $N = P$.
+
+**Atenção:** a tração **não** é igual ao peso do bloco pendurado quando há aceleração · desenhe as forças **antes** de escrever qualquer conta.
+""")],
+ DUVIDAS=[
+  ("A tração no fio é sempre o peso do bloco pendurado?", "Só se o sistema estiver parado ou em velocidade constante. Acelerando, a tração é menor que o peso do bloco que desce."),
+  ("Por que os corpos ligados têm a mesma aceleração?", "Porque o fio não estica: se um anda 10 cm, o outro também anda 10 cm no mesmo tempo."),
+  ("No elevador, meu peso muda?", "Não. Muda a normal (o que a balança marca). Seu peso continua sendo mg."),
+  ("Para que serve a polia?", "Muda a direção da força do fio sem mudar seu valor (polia ideal)."),
+  ("Por que somar as equações?", "Porque as trações aparecem com sinais opostos e se cancelam, sobrando só a aceleração."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Dois blocos encostados, de 3,0 kg e 2,0 kg, são empurrados por 20 N numa mesa sem atrito (força no de 3,0 kg). Calcule a aceleração e a força entre eles.",
+   "$a = 20/5{,}0 = 4{,}0$ m/s²; o bloco de 2,0 kg recebe $F = 2{,}0 \\cdot 4{,}0 = 8{,}0$ N."),
+  ("Uma pessoa de 60 kg está sobre uma balança num elevador que sobe acelerando a 2,0 m/s². Quanto a balança marca?",
+   "$N - 600 = 60 \\cdot 2{,}0 \\Rightarrow N = 720$ N; a balança indica o equivalente a 72 kg."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Máquina de Atwood de garrafinhas",
+  tempo="1 período em grupos de 4",
+  pergunta="Com duas cargas penduradas numa polia, como a aceleração depende da diferença entre as massas?",
+  hipoteses="- \"Com massas iguais, o sistema não se move.\"\n- \"A aceleração depende só da diferença de massas.\"\n- \"O lado mais pesado cai em queda livre.\"",
+  materiais="Carretel de linha ou roldana de varal fixada a um suporte alto (ou cabo de vassoura entre duas carteiras), barbante, 2 garrafinhas de 500 mL com água em volumes diferentes (balança de cozinha), trena, cronômetro.",
+  seguranca="Prenda bem o suporte. Coloque um pano no chão sob a garrafa que desce.",
+  procedimento="1. Passe o barbante pela polia e prenda uma garrafinha em cada ponta.\n2. Com massas iguais, empurre levemente: o que acontece?\n3. Deixe uma garrafa com 50 g a mais. Solte do repouso e meça o tempo para descer 1,0 m. Calcule $a = 2d/t^2$.\n4. Repita com diferenças de 100 g e 150 g (mantendo a massa total aproximadamente igual).\n5. Compare com $a = (m_2 - m_1)g/(m_1 + m_2)$.",
+  tabela=(["m₁ (kg)", "m₂ (kg)", "t (s)", "a medida (m/s²)", "a prevista (m/s²)"], 4),
+  analise="1. Com massas iguais, o sistema ficou parado ou em movimento constante?\n2. Dobrando a diferença de massas, a aceleração dobrou?\n3. A medida ficou maior ou menor que a prevista? Por quê (atrito da polia)?\n4. Por que a aceleração é bem menor que g?",
+  esperado="Com massas iguais o sistema fica parado ou mantém o movimento (1ª lei). A aceleração cresce proporcionalmente à diferença de massas e fica um pouco abaixo da prevista por causa do atrito na polia. Ela é menor que g porque o peso extra precisa acelerar as duas massas.",
+  retomada="- Isolar corpos e $F_R = ma$ em cada um.\n- **Tração** e aceleração comum.\n- Atwood: medir g \"em câmera lenta\".",
+  sem_laboratorio="Use a simulação da máquina de Atwood da aula: varie as massas e registre a aceleração e a tração; confira que, com massas iguais, a tração é igual ao peso.",
+ ),
+ PLANO_B="Desenhe a máquina de Atwood e a mesa com polia (Quadro) e resolva o exemplo isolando cada bloco com cores diferentes de giz.",
+ SAIDA="\"Num elevador que sobe com velocidade constante, a balança marca mais, menos ou o mesmo que parado?\" (O mesmo: N = P.)",
+)

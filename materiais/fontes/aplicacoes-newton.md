@@ -1,28 +1,38 @@
-# Conteúdo de quadro · Aplicações das Leis de Newton: blocos, polias e Máquina de Atwood
+# Conteúdo de quadro · Quadro 1 · Aplicações das leis de Newton
 
-## APLICAÇÕES DAS LEIS DE NEWTON
+## Método
 
-## MÉTODO
+1. **Isole** cada corpo e desenhe **todas** as forças nele.
+2. Escolha o **sentido positivo** (o do movimento esperado).
+3. Escreva $F_R = m\,a$ para **cada** corpo.
+4. Corpos ligados por fio ou encostados têm a **mesma aceleração**. Fio ideal (leve, não estica): **mesma tração** $T$ nas pontas.
+5. Resolva o sistema (somar as equações costuma eliminar $T$).
 
-1. Isole cada corpo e desenhe **todas** as forças.
-2. Escolha o sentido positivo; escreva $F_R = m \cdot a$ para cada corpo.
-3. Corpos ligados por fio: **mesma aceleração**. Fio ideal: **mesma tração** $T$.
+## Blocos encostados (sem atrito)
 
-## BLOCOS ENCOSTADOS (sem atrito)
+$$a = \frac{F}{m_A + m_B} \qquad F_{AB} = m_B\,a$$
 
-$a = \dfrac{F}{m_A + m_B}$  ·  contato: $F_{AB} = m_B \cdot a$
+## Mesa e polia (sem atrito)
 
-## MÁQUINA DE ATWOOD
 
-$P_2 - T = m_2 a$ e $T - P_1 = m_1 a$  →  $a = \dfrac{(m_2 - m_1)\, g}{m_1 + m_2}$
+<svg viewBox="0 0 330 110" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="80" cy="20" r="12" stroke="#111" stroke-width="2" fill="none"/><path d="M68 20L68 70" stroke="#111" stroke-width="1.5"/><path d="M92 20L92 50" stroke="#111" stroke-width="1.5"/><path d="M58 70h20v20H58z" stroke="#111" stroke-width="2" fill="none"/><text x="68" y="84" text-anchor="middle" font-size="10" font-weight="normal">1</text><path d="M82 50h20v30H82z" stroke="#111" stroke-width="2" fill="none"/><text x="92" y="69" text-anchor="middle" font-size="10" font-weight="normal">2</text><text x="80" y="106" text-anchor="middle" font-size="10" font-weight="normal">Atwood</text><path d="M160 60L270 60" stroke="#111" stroke-width="2"/><path d="M190 40h40v20h-40z" stroke="#111" stroke-width="2" fill="none"/><text x="210" y="54" text-anchor="middle" font-size="10" font-weight="normal">m₁</text><path d="M230 50L270 50" stroke="#111" stroke-width="1.5"/><circle cx="275" cy="55" r="7" stroke="#111" stroke-width="2" fill="none"/><path d="M282 55L282 85" stroke="#111" stroke-width="1.5"/><path d="M272 85h20v20h-20z" stroke="#111" stroke-width="2" fill="none"/><text x="282" y="99" text-anchor="middle" font-size="10" font-weight="normal">m₂</text><path d="M240 42L262 42" stroke="#111" stroke-width="1.5"/><path d="M262 42L255.6 44.7L255.6 39.3z" fill="#111"/><text x="250" y="35" text-anchor="middle" font-size="10" font-weight="normal">T</text></svg>
 
-## MESA E POLIA (sem atrito)
 
-$a = \dfrac{m_2\, g}{m_1 + m_2}$  ·  $T = m_1 \cdot a$
+$$a = \frac{m_2\,g}{m_1 + m_2} \qquad T = m_1\,a$$
 
-## EXEMPLO
+## Máquina de Atwood ($m_2 > m_1$)
 
-Atwood 2 kg e 3 kg: $a = 2{,}0$ m/s²; $T = 24$ N.
+$$P_2 - T = m_2\,a \qquad T - P_1 = m_1\,a \quad\Rightarrow\quad a = \frac{(m_2 - m_1)\,g}{m_1 + m_2}$$
+
+**Exemplo.** 2 kg e 3 kg: $a = \dfrac{1 \cdot 10}{5} = 2{,}0$ m/s²; $T = 20 + 2 \cdot 2{,}0 = 24$ N.
+
+## Elevador
+
+Pessoa de massa $m$ sobre a balança: $N - P = m\,a$ (positivo para cima).
+
+- Acelerando para cima: $N > P$ ("mais pesado"). Para baixo: $N < P$. Velocidade constante: $N = P$.
+
+**Atenção:** a tração **não** é igual ao peso do bloco pendurado quando há aceleração · desenhe as forças **antes** de escrever qualquer conta.
 
 
 ---

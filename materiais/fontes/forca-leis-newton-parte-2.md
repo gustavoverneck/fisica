@@ -1,26 +1,34 @@
-# Conteúdo de quadro · Força e as Leis de Newton · Parte 2 (ação e reação)
+# Conteúdo de quadro · Quadro 1 · Ação e reação
 
-## FORÇA E AS LEIS DE NEWTON (PARTE 2)
+## 3ª lei de Newton
 
-## 3ª LEI · AÇÃO E REAÇÃO
+Se o corpo A faz uma força em B, então B faz uma força em A:
 
-Se A faz força em B, B faz força em A:
+
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M40 30h40v40H40z" stroke="#111" stroke-width="2" fill="none"/><text x="60" y="55" text-anchor="middle" font-size="12" font-weight="normal">A</text><path d="M80 30h40v40H80z" stroke="#111" stroke-width="2" fill="none"/><text x="100" y="55" text-anchor="middle" font-size="12" font-weight="normal">B</text><path d="M100 20L140 20" stroke="#111" stroke-width="2"/><path d="M140 20L133.6 22.7L133.6 17.3z" fill="#111"/><text x="145" y="24" text-anchor="start" font-size="10" font-weight="normal">A em B</text><path d="M60 82L20 82" stroke="#111" stroke-width="2"/><path d="M20 82L26.4 79.3L26.4 84.7z" fill="#111"/><text x="70" y="86" text-anchor="start" font-size="10" font-weight="normal">B em A</text><path d="M200 75L320 75" stroke="#111" stroke-width="2"/><circle cx="250" cy="40" r="10" stroke="#111" stroke-width="2" fill="none"/><path d="M250 75L225 75" stroke="#111" stroke-width="2.5"/><path d="M225 75L231.4 72.3L231.4 77.7z" fill="#111"/><text x="205" y="88" text-anchor="start" font-size="9" font-weight="normal">pé empurra chão</text><path d="M255 68L290 68" stroke="#111" stroke-width="2.5"/><path d="M290 68L283.6 70.7L283.6 65.3z" fill="#111"/><text x="255" y="60" text-anchor="start" font-size="9" font-weight="normal">chão empurra pé</text></svg>
+
+
+$$\vec F_{A \to B} = -\,\vec F_{B \to A}$$
 
 - mesmo **módulo** e mesma **direção**;
 - **sentidos opostos**;
-- em **corpos diferentes** → não se anulam.
+- **mesma natureza** (as duas de contato, ou as duas gravitacionais...);
+- agem em **corpos diferentes**, por isso **não se anulam**.
 
-$\vec F_{A \to B} = -\,\vec F_{B \to A}$
+## Pares de ação e reação
 
-## EXEMPLOS DE PARES
+- Andar: o pé empurra o chão **para trás**; o chão empurra o pé **para frente**.
+- Foguete: empurra os gases para baixo; os gases empurram o foguete para cima (funciona até no vácuo).
+- Nadar: a mão empurra a água para trás; a água empurra o nadador para frente.
+- A Terra puxa você (seu peso); você puxa a Terra com força de mesmo valor.
 
-- Pé empurra o chão para trás · chão empurra o pé para frente.
-- Foguete empurra os gases para baixo · gases empurram o foguete para cima.
-- Terra puxa você · você puxa a Terra.
+## Com a 2ª lei
 
-## COM A 2ª LEI
+As **forças** são iguais, mas as **acelerações** dependem das massas: $a = F/m$.
 
-Patinadores de 50 kg e 75 kg, empurrão de 150 N: $a = 3{,}0$ m/s² e $a = 2{,}0$ m/s².
+**Exemplo.** Patinadores de 50 kg e 75 kg se empurram com 150 N: $a_1 = 150/50 = 3{,}0$ m/s²; $a_2 = 150/75 = 2{,}0$ m/s², em sentidos opostos.
+
+**Atenção:** peso e normal de um livro na mesa **não** são par de ação e reação (agem no mesmo corpo) · "ação" e "reação" acontecem ao mesmo tempo; nenhuma vem antes.
 
 
 ---

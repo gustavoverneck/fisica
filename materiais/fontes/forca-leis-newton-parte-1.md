@@ -1,26 +1,37 @@
-# Conteúdo de quadro · Força e as Leis de Newton · Parte 1 (inércia e 2ª lei)
+# Conteúdo de quadro · Quadro 1 · Força, inércia e F = ma
 
-## FORÇA E AS LEIS DE NEWTON (PARTE 1)
+## Força
 
-**Força:** interação entre corpos. Vetor. Unidade: newton (N).
+**Força:** interação entre dois corpos, que pode mudar o movimento ou deformar. É **vetor** (módulo, direção, sentido). Unidade: **newton (N)**.
 
-**Força resultante** $F_R$: soma vetorial das forças no corpo.
+- De contato: empurrão, atrito, normal, tração. De campo (a distância): peso, força magnética, elétrica.
+- **Força resultante** $\vec F_R$: soma **vetorial** de todas as forças no corpo.
 
-## 1ª LEI · INÉRCIA
+## 1ª lei de Newton (inércia)
 
-$F_R = 0$ → parado fica parado; em movimento segue em **MU**.
+Se $F_R = 0$, o corpo **mantém** o que estava fazendo:
 
-Exemplo: no ônibus que freia, você continua indo para frente.
+- parado → continua **parado**;
+- em movimento → segue em **linha reta com velocidade constante** (MU).
 
-## 2ª LEI · PRINCÍPIO FUNDAMENTAL
+**Inércia:** tendência de manter o estado de movimento. Quanto **maior a massa**, maior a inércia.
 
-$F_R = m \cdot a$  ($1\ \text{N} = 1\ \text{kg} \cdot \text{m/s}^2$)
+**Exemplo.** No ônibus que freia, você continua indo para frente: nenhuma força te "joga", o ônibus é que para.
 
-A aceleração tem o sentido da resultante.
+## 2ª lei de Newton (princípio fundamental)
 
-## EXEMPLO
+$$F_R = m\,a$$
 
-Carrinho de 20 kg, empurrão de 60 N, atrito de 20 N: $F_R = 40$ N; $a = 40/20 = 2{,}0$ m/s².
+- $F_R$: força resultante (N); $m$: massa (kg); $a$: aceleração (m/s²). $1\ \text{N} = 1\ \text{kg}\cdot\text{m/s}^2$.
+- A aceleração tem **a direção e o sentido da resultante**.
+
+
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M20 70L310 70" stroke="#111" stroke-width="2"/><path d="M130 40h60v30h-60z" stroke="#111" stroke-width="2" fill="none"/><path d="M190 55L250 55" stroke="#111" stroke-width="2.5"/><path d="M250 55L243.6 57.7L243.6 52.3z" fill="#111"/><text x="255" y="50" text-anchor="start" font-size="10" font-weight="normal">F = 60 N</text><path d="M130 55L90 55" stroke="#111" stroke-width="2"/><path d="M90 55L96.4 52.3L96.4 57.7z" fill="#111"/><text x="85" y="50" text-anchor="end" font-size="10" font-weight="normal">atrito 20 N</text><text x="160" y="60" text-anchor="middle" font-size="10" font-weight="normal">20 kg</text><text x="165" y="88" text-anchor="middle" font-size="10" font-weight="normal">F_R = 40 N → a = 2 m/s²</text></svg>
+
+
+**Exemplo.** Carrinho de 20 kg empurrado com 60 N, com atrito de 20 N: $F_R = 60 - 20 = 40$ N; $a = 40/20 = 2{,}0$ m/s².
+
+**Atenção:** movimento **não** precisa de força para continuar; precisa de força para **mudar** · velocidade constante significa $F_R = 0$, não "força zero em tudo".
 
 
 ---

@@ -1,26 +1,44 @@
-# Conteúdo de quadro · Força de atrito
+# Conteúdo de quadro · Quadro 1 · Força de atrito
 
-## FORÇA DE ATRITO
+## Força de atrito
 
-Força de contato **paralela** à superfície, contra o deslizamento (ou a tendência).
+Força de contato **paralela** à superfície, **contrária ao deslizamento** (ou à tendência de deslizar). Vem das irregularidades e da adesão entre as superfícies.
 
-Depende dos **materiais** ($\mu$) e da **normal** $N$.
+Depende de dois fatores:
 
-## ESTÁTICO (corpo parado)
+- dos **materiais** em contato: coeficiente de atrito $\mu$ (sem unidade);
+- da força **normal** $N$ (quanto uma superfície aperta a outra).
 
-$0 \le F_{at} \le \mu_e \cdot N$  → vale o necessário para equilibrar, até o máximo.
 
-## CINÉTICO (corpo deslizando)
+<svg viewBox="0 0 330 95" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M30 75L170 75" stroke="#111" stroke-width="2"/><path d="M170 75L163.6 77.7L163.6 72.3z" fill="#111"/><path d="M30 75L30 10" stroke="#111" stroke-width="2"/><path d="M30 10L32.7 16.4L27.3 16.4z" fill="#111"/><text x="170" y="89" text-anchor="end" font-size="12" font-weight="normal">F aplicada</text><text x="26" y="18" text-anchor="end" font-size="12" font-weight="normal">Fat</text><path d="M30 75L95 25L102 38H170" stroke="#111" stroke-width="2.5" fill="none"/><text x="60" y="22" text-anchor="middle" font-size="9" font-weight="normal">estático</text><text x="140" y="32" text-anchor="middle" font-size="9" font-weight="normal">cinético</text><path d="M95 25L95 75" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><text x="95" y="88" text-anchor="middle" font-size="8" font-weight="normal">começa a deslizar</text><path d="M210 70L320 70" stroke="#111" stroke-width="2"/><path d="M240 40h50v30h-50z" stroke="#111" stroke-width="2" fill="none"/><path d="M290 55L320 55" stroke="#111" stroke-width="2"/><path d="M320 55L313.6 57.7L313.6 52.3z" fill="#111"/><text x="315" y="48" text-anchor="start" font-size="10" font-weight="normal">F</text><path d="M240 70L215 70" stroke="#111" stroke-width="2.5"/><path d="M215 70L221.4 67.3L221.4 72.7z" fill="#111"/><text x="220" y="85" text-anchor="middle" font-size="10" font-weight="normal">Fat</text></svg>
 
-$F_{at} = \mu_c \cdot N$, com $\mu_c < \mu_e$
 
-## ATRITO ÚTIL
+## Atrito estático (corpo parado)
 
-Andar, frear, pneus, segurar objetos.
+$$0 \le F_{at} \le \mu_e\,N$$
 
-## EXEMPLO
+- Vale **o necessário** para equilibrar a força aplicada, até um valor máximo $\mu_e N$.
+- Passou desse máximo, o corpo começa a deslizar.
 
-Caixa de 40 kg; $\mu_e = 0{,}5$; $\mu_c = 0{,}3$: para começar, $F > 200$ N; deslizando, $F_{at} = 120$ N.
+## Atrito cinético (corpo deslizando)
+
+$$F_{at} = \mu_c\,N \qquad (\mu_c < \mu_e)$$
+
+- É praticamente constante. Por isso é mais fácil **manter** algo deslizando do que **começar** a mover.
+
+## Exemplo
+
+Caixa de 40 kg no chão ($N = 400$ N), $\mu_e = 0{,}5$ e $\mu_c = 0{,}3$:
+
+- Para começar a mover: $F > 0{,}5 \cdot 400 = 200$ N.
+- Deslizando: $F_{at} = 0{,}3 \cdot 400 = 120$ N.
+- Empurrando com 150 N, parada: atrito de 150 N (não 200 N!).
+
+## Atrito útil
+
+Andar, frear, pneus com sulcos, segurar objetos, escrever com lápis. Sem atrito, nada disso seria possível.
+
+**Atenção:** atrito nem sempre é contra o movimento do corpo: ao andar, o atrito no pé aponta **para frente** · o atrito estático não é sempre $\mu_e N$.
 
 
 ---
