@@ -1,28 +1,34 @@
-# Conteúdo de quadro · A ciência como construção humana
+# Conteúdo de quadro · Quadro 1 · A ciência como construção humana
 
-## A CIÊNCIA COMO CONSTRUÇÃO HUMANA
+## O que é ciência
 
-**Ciência:** forma de conhecer o mundo baseada em **evidências**, feita por **pessoas**, de forma **coletiva** e **revisável**.
+Forma de conhecer o mundo baseada em **evidências**, feita por **pessoas**, de forma **coletiva** e **revisável**.
 
-## COMO FUNCIONA (ciclo)
+## Como funciona
 
-Pergunta → Hipótese → Previsão → Teste → Conclusão → Crítica e revisão → (nova pergunta)
 
-Uma ideia só vale se puder ser **testada**.
+<svg viewBox="0 0 330 90" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M13 9h64v22h-64z" stroke="#111" stroke-width="1.5" fill="none"/><text x="45" y="24" text-anchor="middle" font-size="9" font-weight="normal">pergunta</text><path d="M133 9h64v22h-64z" stroke="#111" stroke-width="1.5" fill="none"/><text x="165" y="24" text-anchor="middle" font-size="9" font-weight="normal">hipótese</text><path d="M253 9h64v22h-64z" stroke="#111" stroke-width="1.5" fill="none"/><text x="285" y="24" text-anchor="middle" font-size="9" font-weight="normal">previsão</text><path d="M253 59h64v22h-64z" stroke="#111" stroke-width="1.5" fill="none"/><text x="285" y="74" text-anchor="middle" font-size="9" font-weight="normal">teste</text><path d="M133 59h64v22h-64z" stroke="#111" stroke-width="1.5" fill="none"/><text x="165" y="74" text-anchor="middle" font-size="9" font-weight="normal">conclusão</text><path d="M13 59h64v22h-64z" stroke="#111" stroke-width="1.5" fill="none"/><text x="45" y="74" text-anchor="middle" font-size="9" font-weight="normal">revisão</text><path d="M77 20L133 20" stroke="#111" stroke-width="1.5"/><path d="M133 20L126.6 22.7L126.6 17.3z" fill="#111"/><path d="M197 20L253 20" stroke="#111" stroke-width="1.5"/><path d="M253 20L246.6 22.7L246.6 17.3z" fill="#111"/><path d="M285 31L285 59" stroke="#111" stroke-width="1.5"/><path d="M285 59L282.3 52.6L287.7 52.6z" fill="#111"/><path d="M253 70L197 70" stroke="#111" stroke-width="1.5"/><path d="M197 70L203.4 67.3L203.4 72.7z" fill="#111"/><path d="M133 70L77 70" stroke="#111" stroke-width="1.5"/><path d="M77 70L83.4 67.3L83.4 72.7z" fill="#111"/><path d="M45 59L45 31" stroke="#111" stroke-width="1.5"/><path d="M45 31L47.7 37.4L42.3 37.4z" fill="#111"/></svg>
 
-## TRÊS CARACTERÍSTICAS
 
-- **Coletiva:** cada pessoa se apoia em outras. Ex.: imagem do buraco negro (2019), mais de 200 pesquisadores.
-- **Revisável:** novas evidências mudam o que sabemos. Ex.: Plutão vira planeta anão (2006).
-- **Diversa:** muitos povos contribuíram. Ex.: Babilônia, Índia (o zero), Ibn al-Haytham, Tupinambá, Marie Curie, César Lattes.
+- Uma ideia só é científica se puder ser **testada**: precisa fazer previsões que poderiam dar errado.
+- Um resultado só é aceito depois de **criticado** por outros pesquisadores e **repetido** por outras equipes.
 
-## TEORIA ≠ PALPITE
+## Três características
 
-No dia a dia, teoria é palpite. Na ciência, é uma **explicação testada muitas vezes e apoiada por muitas evidências**.
+- **Coletiva:** cada pessoa se apoia no trabalho de outras. Ex.: a primeira imagem de um buraco negro (2019) envolveu mais de 200 pesquisadores de vários países.
+- **Revisável:** novas evidências mudam o que sabemos. Ex.: em 2006, Plutão foi reclassificado como planeta anão.
+- **Diversa:** muitos povos contribuíram. Ex.: astronomia da Babilônia, o zero dos matemáticos da Índia, os estudos de óptica de Ibn al-Haytham, a astronomia dos Tupinambá, Marie Curie (radioatividade), César Lattes (méson pi).
 
-## POR QUE CONFIAR?
+## Teoria × palpite
 
-Evidências · repetição por outras equipes · revisão por pares · honestidade sobre o que ainda não se sabe.
+- No dia a dia, "teoria" é um **palpite**.
+- Na ciência, **teoria** é uma explicação **testada muitas vezes** e apoiada por **muitas evidências** (teoria da gravitação, teoria da evolução).
+
+## Por que confiar?
+
+Evidências · repetição por outras equipes · revisão por pares · honestidade sobre o que **ainda não se sabe**.
+
+**Atenção:** ciência não é uma lista de verdades prontas: é um método de perguntar e testar · errar e corrigir faz parte do processo.
 
 
 ---

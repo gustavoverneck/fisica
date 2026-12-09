@@ -1,31 +1,37 @@
-# Conteúdo de quadro · Origem da Vida, da Terra e do Universo
+# Conteúdo de quadro · Quadro 1 · De onde viemos?
 
-## DE ONDE VIEMOS?
+## Narrativas e modelos
 
-**Narrativas de origem** (iorubá, Guarani Mbyá e de muitos povos): dão sentido ao mundo, vêm da tradição, são preservadas entre gerações.
+- **Narrativas de origem** (iorubá, Guarani Mbyá e de muitos povos): dão sentido ao mundo, vêm da tradição e são preservadas entre gerações. Têm valor cultural.
+- **Modelos científicos:** explicam **como e quando** o mundo se formou, a partir de observações e medidas; **mudam** com novas evidências e precisam fazer **previsões testáveis**.
 
-**Modelos científicos:** explicam como e quando o mundo se formou, vêm de observações e medidas, mudam com novas evidências. Uma hipótese científica precisa fazer **previsões testáveis**.
+## Universo: cerca de 13,8 bilhões de anos
 
-## UNIVERSO · cerca de 13,8 bilhões de anos
+- O Universo está em **expansão**: o próprio espaço se estica, e as galáxias distantes se afastam umas das outras.
 
-- O Universo está em **expansão** (o espaço se estica, como um balão).
-- Big Bang: começo quente e denso, **não** uma explosão num ponto.
-- Evidências: galáxias se afastando (Hubble, 1929) e radiação cósmica de fundo (1965).
 
-## TERRA · cerca de 4,5 bilhões de anos
+<svg viewBox="0 0 330 105" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><circle cx="70" cy="45" r="22" stroke="#111" stroke-width="2" fill="none"/><circle cx="62" cy="38" r="2" stroke="#111" stroke-width="2" fill="#111"/><circle cx="80" cy="50" r="2" stroke="#111" stroke-width="2" fill="#111"/><text x="70" y="100" text-anchor="middle" font-size="10" font-weight="normal">antes</text><path d="M110 45L150 45" stroke="#111" stroke-width="2"/><path d="M150 45L143.6 47.7L143.6 42.3z" fill="#111"/><circle cx="230" cy="45" r="40" stroke="#111" stroke-width="2" fill="none"/><circle cx="214" cy="31" r="3" stroke="#111" stroke-width="2" fill="#111"/><circle cx="250" cy="59" r="3" stroke="#111" stroke-width="2" fill="#111"/><path d="M214 31L250 59" stroke="#111" stroke-width="1" stroke-dasharray="3 3"/><text x="230" y="100" text-anchor="middle" font-size="10" font-weight="normal">depois: tudo se afastou</text></svg>
+
+
+- **Big Bang:** o Universo começou muito **quente e denso** e vem se expandindo e esfriando. **Não** foi uma explosão num ponto do espaço.
+- **Evidências:** galáxias se afastando (Hubble, 1929) e a **radiação cósmica de fundo** (descoberta em 1965), o "eco" do Universo jovem.
+
+## Terra: cerca de 4,5 bilhões de anos
 
 - Formou-se de um **disco de gás e poeira** em volta do Sol jovem.
-- Idade medida pela **radioatividade** de rochas e meteoritos.
+- A idade é medida pela **radioatividade** de rochas e meteoritos (relógios atômicos naturais).
 
-## VIDA
+## Vida
 
-- **Vida vem de vida:** Redi (1668) e Pasteur (1859 a 1862) derrubaram a geração espontânea.
-- Fósseis mais antigos: cerca de 3,5 bilhões de anos.
-- A origem da primeira vida ainda é **pergunta em aberto**.
+- **Vida vem de vida:** Redi (1668) e Pasteur (1859 a 1862) derrubaram a ideia de geração espontânea.
+- Os fósseis mais antigos têm cerca de 3,5 bilhões de anos.
+- **Como** surgiu a primeira vida ainda é uma **pergunta em aberto** da ciência.
 
-## CALENDÁRIO CÓSMICO (Universo = 1 ano)
+## Calendário cósmico (toda a história do Universo = 1 ano)
 
-Big Bang: 1º jan · Terra: início de set · vida: fim de set · dinossauros extintos: 30 dez · seres humanos: 31 dez, 23h48
+Big Bang: 1º de janeiro · Terra: início de setembro · primeira vida: fim de setembro · extinção dos dinossauros: 30 de dezembro · seres humanos: 31 de dezembro, por volta das 23h48.
+
+**Atenção:** "Big Bang" não é explosão num lugar: é a expansão do próprio espaço · "não sabemos ainda" é uma resposta científica honesta.
 
 
 ---

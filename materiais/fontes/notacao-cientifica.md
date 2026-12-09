@@ -1,41 +1,46 @@
-# Conteúdo de quadro · Notação científica e ordem de grandeza
+# Conteúdo de quadro · Quadro 1 · Notação científica
 
-## NOTAÇÃO CIENTÍFICA
+## Notação científica
 
-$N = a \times 10^{n}$, com $1 \le a < 10$ e $n$ inteiro
+$$N = a \times 10^{n} \qquad 1 \le a < 10, \ n \text{ inteiro}$$
 
-- Vírgula andou para a **esquerda** → $n$ positivo (número grande)
-- Vírgula andou para a **direita** → $n$ negativo (número pequeno)
+- Conte quantas casas a vírgula andou:
+  - andou para a **esquerda** → $n$ **positivo** (número grande);
+  - andou para a **direita** → $n$ **negativo** (número pequeno).
 
-Exemplos:
+**Exemplos.**
 
-- $150\,000\,000\,000 \text{ m} = 1{,}5 \times 10^{11} \text{ m}$ (Terra–Sol)
-- $0{,}0001 \text{ m} = 1 \times 10^{-4} \text{ m}$ (fio de cabelo)
+- $150\,000\,000\,000$ m $= 1{,}5 \times 10^{11}$ m (distância Terra–Sol)
+- $0{,}0001$ m $= 1 \times 10^{-4}$ m (espessura de um fio de cabelo)
+- $45 \times 10^{3}$ **não** está em notação científica: $= 4{,}5 \times 10^{4}$
 
-Cuidado: $10^{-3} = 0{,}001$ é **positivo**; $45 \times 10^{3}$ **não** está em notação científica ($= 4{,}5 \times 10^{4}$)
+## Operações
 
-## OPERAÇÕES
+$$10^{m} \times 10^{n} = 10^{m+n} \qquad \frac{10^{m}}{10^{n}} = 10^{m-n}$$
 
-$10^{m} \times 10^{n} = 10^{m+n}$  e  $10^{m} \div 10^{n} = 10^{m-n}$
+- Multiplique (ou divida) os números da frente e **some** (ou subtraia) os expoentes; depois ajuste para $1 \le a < 10$.
+- $(2 \times 10^{3}) \times (4 \times 10^{5}) = 8 \times 10^{8}$
+- $(6 \times 10^{8}) \div (3 \times 10^{2}) = 2 \times 10^{6}$
+- $(5 \times 10^{3}) \times (4 \times 10^{2}) = 20 \times 10^{5} = 2 \times 10^{6}$
 
-Exemplo: $(2 \times 10^{3}) \times (4 \times 10^{5}) = 8 \times 10^{8}$
+## Ordem de grandeza (OG)
 
-## ORDEM DE GRANDEZA (OG)
-
-Escreva $a \times 10^{n}$ e compare $a$ com $\sqrt{10} \approx 3{,}16$:
+A potência de 10 **mais próxima** do valor. Escreva $a \times 10^n$ e compare $a$ com $\sqrt{10} \approx 3{,}16$:
 
 - $a < 3{,}16$ → OG $= 10^{n}$
 - $a \ge 3{,}16$ → OG $= 10^{n+1}$
 
-Exemplo: massa da Terra $5{,}97 \times 10^{24}$ kg → OG $= 10^{25}$ kg
+**Exemplo.** Massa da Terra: $5{,}97 \times 10^{24}$ kg → OG $= 10^{25}$ kg.
 
-## ESQUEMA: RÉGUA DE POTÊNCIAS DE 10 (em metros)
+## Régua de potências de 10 (em metros)
 
-átomo $10^{-10}$ · cabelo $10^{-4}$ · pessoa $10^{0}$ · Terra $10^{7}$ · Terra–Sol $10^{11}$
 
-## EXEMPLO RÁPIDO
+<svg viewBox="0 0 330 60" width="330" style="display:block;margin:4px auto" xmlns="http://www.w3.org/2000/svg" font-family="Archivo,Arial" font-size="12"><path d="M10 30L320 30" stroke="#111" stroke-width="2"/><path d="M320 30L313.6 32.7L313.6 27.3z" fill="#111"/><path d="M25 24L25 36" stroke="#111" stroke-width="1.5"/><text x="25" y="18" text-anchor="middle" font-size="10" font-weight="normal">10⁻¹⁰</text><text x="25" y="52" text-anchor="middle" font-size="9" font-weight="normal">átomo</text><path d="M90 24L90 36" stroke="#111" stroke-width="1.5"/><text x="90" y="18" text-anchor="middle" font-size="10" font-weight="normal">10⁻⁴</text><text x="90" y="52" text-anchor="middle" font-size="9" font-weight="normal">cabelo</text><path d="M150 24L150 36" stroke="#111" stroke-width="1.5"/><text x="150" y="18" text-anchor="middle" font-size="10" font-weight="normal">10⁰</text><text x="150" y="52" text-anchor="middle" font-size="9" font-weight="normal">pessoa</text><path d="M220 24L220 36" stroke="#111" stroke-width="1.5"/><text x="220" y="18" text-anchor="middle" font-size="10" font-weight="normal">10⁷</text><text x="220" y="52" text-anchor="middle" font-size="9" font-weight="normal">Terra</text><path d="M290 24L290 36" stroke="#111" stroke-width="1.5"/><text x="290" y="18" text-anchor="middle" font-size="10" font-weight="normal">10¹¹</text><text x="290" y="52" text-anchor="middle" font-size="9" font-weight="normal">Terra–Sol</text></svg>
 
-Luz do Sol até a Terra: $t = \dfrac{1{,}5 \times 10^{11}}{3{,}0 \times 10^{8}} = 5{,}0 \times 10^{2} \text{ s} \approx 8 \text{ min}$
+
+**Exemplo.** Tempo da luz do Sol até a Terra: $t = \dfrac{1{,}5 \times 10^{11}}{3{,}0 \times 10^{8}} = 0{,}5 \times 10^{3} = 5{,}0 \times 10^{2}$ s $\approx 8$ min.
+
+**Atenção:** $10^{-3} = 0{,}001$ é **positivo** · $10^0 = 1$ · na calculadora, "E" significa "vezes 10 elevado a".
 
 
 ---

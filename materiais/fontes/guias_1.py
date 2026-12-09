@@ -1473,3 +1473,277 @@ Em toda transformação, parte da energia é dissipada: o rendimento é **sempre
  PLANO_B="Desenhe a cadeia da hidrelétrica (Quadro 1) e peça para a turma montar as cadeias de outras usinas; monte no quadro a tabela de impactos.",
  SAIDA="\"Qual a diferença entre matriz energética e matriz elétrica?\" (A energética inclui todas as fontes; a elétrica, só as usadas para gerar eletricidade.)",
 )
+
+# ======================================================================= Ciência, notação e origens
+D_REGUA = d('0 0 330 60', s(10, 30, 320, 30, 2) + ''.join(l(x, 24, x, 36, 1.5) + t(x, 18, e, tam=10) + t(x, 52, n, tam=9) for x, e, n in ((25, '10⁻¹⁰', 'átomo'), (90, '10⁻⁴', 'cabelo'), (150, '10⁰', 'pessoa'), (220, '10⁷', 'Terra'), (290, '10¹¹', 'Terra–Sol'))), 330)
+
+GUIAS['notacao-cientifica'] = dict(
+ OBJETIVO="Escrever números em notação científica, operar com potências de 10 e estimar ordens de grandeza.",
+ PRE_REQUISITOS="Potências; multiplicação e divisão de decimais.",
+ QUADROS=[("Quadro 1 · Notação científica", r"""
+## Notação científica
+
+$$N = a \times 10^{n} \qquad 1 \le a < 10, \ n \text{ inteiro}$$
+
+- Conte quantas casas a vírgula andou:
+  - andou para a **esquerda** → $n$ **positivo** (número grande);
+  - andou para a **direita** → $n$ **negativo** (número pequeno).
+
+**Exemplos.**
+
+- $150\,000\,000\,000$ m $= 1{,}5 \times 10^{11}$ m (distância Terra–Sol)
+- $0{,}0001$ m $= 1 \times 10^{-4}$ m (espessura de um fio de cabelo)
+- $45 \times 10^{3}$ **não** está em notação científica: $= 4{,}5 \times 10^{4}$
+
+## Operações
+
+$$10^{m} \times 10^{n} = 10^{m+n} \qquad \frac{10^{m}}{10^{n}} = 10^{m-n}$$
+
+- Multiplique (ou divida) os números da frente e **some** (ou subtraia) os expoentes; depois ajuste para $1 \le a < 10$.
+- $(2 \times 10^{3}) \times (4 \times 10^{5}) = 8 \times 10^{8}$
+- $(6 \times 10^{8}) \div (3 \times 10^{2}) = 2 \times 10^{6}$
+- $(5 \times 10^{3}) \times (4 \times 10^{2}) = 20 \times 10^{5} = 2 \times 10^{6}$
+
+## Ordem de grandeza (OG)
+
+A potência de 10 **mais próxima** do valor. Escreva $a \times 10^n$ e compare $a$ com $\sqrt{10} \approx 3{,}16$:
+
+- $a < 3{,}16$ → OG $= 10^{n}$
+- $a \ge 3{,}16$ → OG $= 10^{n+1}$
+
+**Exemplo.** Massa da Terra: $5{,}97 \times 10^{24}$ kg → OG $= 10^{25}$ kg.
+
+## Régua de potências de 10 (em metros)
+""" + D_REGUA + r"""
+**Exemplo.** Tempo da luz do Sol até a Terra: $t = \dfrac{1{,}5 \times 10^{11}}{3{,}0 \times 10^{8}} = 0{,}5 \times 10^{3} = 5{,}0 \times 10^{2}$ s $\approx 8$ min.
+
+**Atenção:** $10^{-3} = 0{,}001$ é **positivo** · $10^0 = 1$ · na calculadora, "E" significa "vezes 10 elevado a".
+""")],
+ DUVIDAS=[
+  ("Expoente negativo quer dizer número negativo?", "Não. $10^{-3} = 0{,}001$, um número positivo e pequeno. O sinal do expoente diz para que lado a vírgula andou."),
+  ("Por que $1 \\le a < 10$?", "É uma convenção: assim cada número tem um único jeito de ser escrito e fica fácil comparar tamanhos olhando o expoente."),
+  ("Por que comparar com 3,16 para a ordem de grandeza?", "Porque 3,16 ≈ √10 é o \"meio\" entre $10^0$ e $10^1$ numa escala de potências: acima disso, o número está mais perto da potência seguinte."),
+  ("Ao multiplicar, somo ou multiplico os expoentes?", "Soma: $10^3 \\times 10^5 = 10^8$. Os expoentes só se multiplicam quando se eleva uma potência a outra, $(10^3)^2 = 10^6$."),
+  ("Para que serve isso fora da Física?", "Em química (quantidade de partículas), biologia (tamanho de células), informática (bytes), economia (orçamentos de bilhões)."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Escreva em notação científica: 0,00045 m e 384 000 km.",
+   "$4{,}5 \\times 10^{-4}$ m; $3{,}84 \\times 10^{5}$ km."),
+  ("Estime a ordem de grandeza do número de batidas do coração em 70 anos, a 70 batidas por minuto.",
+   "$70 \\cdot 60 \\cdot 24 \\cdot 365 \\cdot 70 \\approx 2{,}6 \\times 10^{9}$; como 2,6 < 3,16, OG $= 10^{9}$ (cerca de bilhões de batidas)."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Medindo o que a régua não mede",
+  tempo="1 período em grupos de 4",
+  pergunta="Como medir a espessura de uma folha de papel, se ela é muito menor que o menor traço da régua?",
+  hipoteses="- \"Não dá para medir com régua.\"\n- \"Uma folha tem uns 0,1 mm.\"\n- \"Medir muitas folhas juntas dá um resultado melhor.\"",
+  materiais="Pacote de folhas sulfite (resma de 500 folhas, com a gramatura na embalagem), livro grosso, régua, grãos de arroz, linha de costura, lápis.",
+  seguranca="Atividade segura.",
+  procedimento="1. Meça a espessura de 100 folhas apertadas e divida por 100. Repita com 200 e com a resma inteira (500).\n2. Faça o mesmo com as páginas de um livro (conte as folhas, não as páginas).\n3. Enfileire 20 grãos de arroz encostados, meça e divida por 20.\n4. Enrole a linha 20 voltas num lápis, bem juntinhas, meça a largura e calcule a espessura da linha.\n5. Escreva todos os resultados em metros e em notação científica.",
+  tabela=(["Objeto", "Medida do conjunto (mm)", "Nº de unidades", "Medida de 1 (m)", "Notação científica"], 5),
+  analise="1. Por que medir muitas folhas juntas melhora a medida?\n2. As medidas com 100, 200 e 500 folhas deram o mesmo valor por folha?\n3. Qual a ordem de grandeza da espessura de uma folha? E de um grão de arroz?\n4. Quantas folhas seriam necessárias para atingir a altura da sua sala?",
+  esperado="Uma folha sulfite comum tem cerca de 0,1 mm = 1 × 10⁻⁴ m (OG 10⁻⁴ m); o arroz, alguns milímetros (OG 10⁻² m). Medir o conjunto divide o erro da régua pelo número de unidades. Para 3 m de altura, cerca de 3 × 10⁴ folhas.",
+  retomada="- **Notação científica** e unidades.\n- **Ordem de grandeza** e estimativas.\n- Reduzir o erro de medida.",
+  sem_laboratorio="Use a régua de potências de 10 da aula: posicione 8 objetos (bactéria, celular, prédio, estádio, Lua...) e escreva a ordem de grandeza de cada um.",
+ ),
+ PLANO_B="Desenhe a régua de potências de 10 (Quadro) e faça um jogo de estimativas: a turma estima e depois calcula (número de grãos num quilo de arroz, segundos num ano).",
+ SAIDA="\"Escreva 0,0072 em notação científica e dê sua ordem de grandeza.\" ($7{,}2 \\times 10^{-3}$; OG $10^{-2}$.)",
+)
+
+GUIAS['fake-news-ciencia'] = dict(
+ OBJETIVO="Reconhecer características de desinformação científica, aplicar perguntas de checagem a fontes e usar estimativas físicas para avaliar afirmações.",
+ PRE_REQUISITOS="Notação científica (para as estimativas).",
+ QUADROS=[("Quadro 1 · Fake news na ciência", r"""
+## O que é
+
+**Fake news científica:** informação falsa feita para parecer ciência, ou uma pesquisa verdadeira contada de forma **distorcida** (exagero, conclusão errada, fora de contexto).
+
+## Por que se espalha?
+
+- **Aparência científica:** jaleco, gráficos, "estudo comprova", termos difíceis.
+- **Emoção:** medo, raiva, surpresa fazem compartilhar sem pensar.
+- **Novidade:** um estudo de 2018, com cerca de 126 mil histórias no Twitter, mostrou que as falsas se espalhavam mais rápido e mais longe que as verdadeiras.
+
+## Antes de compartilhar, pergunte
+
+1. **Quem disse?** É especialista no assunto? Tem interesse em vender algo?
+2. **Onde foi publicado?** Revista científica, universidade, órgão oficial, ou só redes sociais?
+3. **Outras fontes confirmam?** Procure em sites de checagem e em veículos diferentes.
+4. **Qual é a evidência?** Quantas pessoas no estudo? É um estudo só? **Faz sentido fisicamente?**
+5. **Mexe com a minha emoção?** Urgência, "repasse a todos" e "a mídia esconde" são sinais de alerta.
+
+## A ciência se corrige
+
+Um estudo de 1998, com só 12 crianças, ligou vacina a autismo. Estudos muito maiores não confirmaram, descobriu-se fraude e o artigo foi **retirado** em 2010. A correção faz parte da ciência.
+
+## A Física checa
+
+"A Muralha da China é vista da Lua a olho nu." Largura de cerca de 6 m vista a $3{,}84 \times 10^{8}$ m:
+
+$$\frac{6}{3{,}84 \times 10^{8}} \approx 1{,}6 \times 10^{-8}$$
+
+É como enxergar um fio de cabelo a cerca de 6 km de distância: **impossível** a olho nu.
+
+**Atenção:** ser publicado na internet não é ser científico · um único estudo pequeno não prova nada sozinho.
+""")],
+ DUVIDAS=[
+  ("Se um médico ou cientista falou, é verdade?", "Não necessariamente. Vale a evidência apresentada e se outros especialistas confirmam. Um especialista fora da sua área, ou com interesse em vender algo, pode errar."),
+  ("A ciência muda de ideia; então não dá para confiar?", "Mudar com novas evidências é justamente o que a torna confiável. O que tem muitas evidências acumuladas raramente muda por inteiro."),
+  ("Se muita gente compartilhou, deve ser verdade?", "Não. Quantidade de compartilhamentos mede alcance, não veracidade; notícias falsas costumam se espalhar até mais rápido."),
+  ("Como saber se um site é confiável?", "Veja quem assina, se cita fontes verificáveis, se é de universidade, órgão oficial ou veículo com correções públicas; desconfie de sites que só existem para viralizar."),
+  ("Agência de checagem também pode errar?", "Pode, por isso elas mostram as fontes usadas. Compare mais de uma e veja o raciocínio, não só o selo \"falso\"."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Um vídeo diz que um asteroide \"passará a 400 mil km da Terra e pode atingir o planeta\". O que a distância indica?",
+   "$4 \\times 10^{5}$ km é mais que a distância da Lua ($3{,}84 \\times 10^{5}$ km): passa longe. A manchete usa um número real para causar medo."),
+  ("Uma postagem anuncia um \"gerador que produz mais energia do que consome, sem combustível\". Que princípio físico ele contraria?",
+   "A conservação da energia: nenhuma máquina tira energia do nada nem tem rendimento acima de 100%. É sinal claro de golpe ou erro."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="Investigação de manchetes",
+  tempo="1 período em grupos de 4",
+  pergunta="Usando as perguntas de checagem e uma estimativa física, conseguimos decidir se uma manchete é confiável?",
+  hipoteses="- \"Dá para saber só pelo título.\"\n- \"Se tem números, é científico.\"\n- \"Com as 5 perguntas, sempre se chega a uma conclusão.\"",
+  materiais="Cartões com 6 manchetes preparadas pelo professor (3 verdadeiras, 3 falsas ou distorcidas, todas com números conferíveis), celular com internet por grupo (opcional), calculadora, roteiro das 5 perguntas.",
+  seguranca="Não compartilhe nas redes os conteúdos analisados. Não use manchetes que exponham pessoas reais da comunidade.",
+  procedimento="1. Cada grupo recebe 2 manchetes e escreve, antes de pesquisar, se acha verdadeira ou falsa e por quê.\n2. Aplique as 5 perguntas de checagem (quem, onde, outras fontes, evidência, emoção).\n3. Faça uma estimativa física para testar o número principal da manchete (ordem de grandeza, conservação da energia, distância, tempo).\n4. Dê o veredito (confiável, enganosa, falsa, sem evidência suficiente) e apresente em 2 min.",
+  tabela=(["Manchete", "Palpite inicial", "Pergunta que mais ajudou", "Estimativa física", "Veredito"], 6),
+  analise="1. Quantos palpites iniciais estavam certos?\n2. Que sinal de alerta apareceu mais nas falsas?\n3. A estimativa física foi suficiente sozinha? Quando não foi?\n4. Escreva uma regra pessoal para antes de compartilhar.",
+  esperado="Os palpites iniciais erram com frequência; as perguntas de checagem e as estimativas resolvem a maioria dos casos. Alguns casos ficam como \"sem evidência suficiente\", o que também é uma conclusão válida.",
+  retomada="- Critérios de **fonte confiável** (CE3: comunicar e avaliar informações).\n- **Estimativa** física como ferramenta de checagem.\n- Ciência como processo que se corrige.",
+  sem_laboratorio="A atividade funciona com cartões impressos ou escritos no quadro, sem internet: a checagem se apoia nas perguntas e nas contas.",
+ ),
+ PLANO_B="Escreva no quadro as 5 perguntas e faça a conta da Muralha da China com a turma; depois, cada aluno inventa uma manchete falsa e o colega aponta o sinal de alerta.",
+ SAIDA="\"Cite duas perguntas que você deve fazer antes de compartilhar uma notícia científica.\" (Quem disse? Onde foi publicado? Outras fontes confirmam? Qual a evidência?)",
+)
+
+D_CICLO = d('0 0 330 90', ''.join(p(f'M{x-32} {y-11}h64v22h-64z', 1.5) + t(x, y + 4, n, tam=9) for x, y, n in ((45, 20, 'pergunta'), (165, 20, 'hipótese'), (285, 20, 'previsão'), (285, 70, 'teste'), (165, 70, 'conclusão'), (45, 70, 'revisão')))
+    + s(77, 20, 133, 20, 1.5) + s(197, 20, 253, 20, 1.5) + s(285, 31, 285, 59, 1.5) + s(253, 70, 197, 70, 1.5) + s(133, 70, 77, 70, 1.5) + s(45, 59, 45, 31, 1.5), 330)
+
+GUIAS['ciencia-construcao-humana'] = dict(
+ OBJETIVO="Compreender a ciência como atividade humana, coletiva, diversa e revisável, baseada em evidências testáveis, e diferenciar teoria científica de palpite.",
+ PRE_REQUISITOS="Nenhum.",
+ QUADROS=[("Quadro 1 · A ciência como construção humana", r"""
+## O que é ciência
+
+Forma de conhecer o mundo baseada em **evidências**, feita por **pessoas**, de forma **coletiva** e **revisável**.
+
+## Como funciona
+""" + D_CICLO + r"""
+- Uma ideia só é científica se puder ser **testada**: precisa fazer previsões que poderiam dar errado.
+- Um resultado só é aceito depois de **criticado** por outros pesquisadores e **repetido** por outras equipes.
+
+## Três características
+
+- **Coletiva:** cada pessoa se apoia no trabalho de outras. Ex.: a primeira imagem de um buraco negro (2019) envolveu mais de 200 pesquisadores de vários países.
+- **Revisável:** novas evidências mudam o que sabemos. Ex.: em 2006, Plutão foi reclassificado como planeta anão.
+- **Diversa:** muitos povos contribuíram. Ex.: astronomia da Babilônia, o zero dos matemáticos da Índia, os estudos de óptica de Ibn al-Haytham, a astronomia dos Tupinambá, Marie Curie (radioatividade), César Lattes (méson pi).
+
+## Teoria × palpite
+
+- No dia a dia, "teoria" é um **palpite**.
+- Na ciência, **teoria** é uma explicação **testada muitas vezes** e apoiada por **muitas evidências** (teoria da gravitação, teoria da evolução).
+
+## Por que confiar?
+
+Evidências · repetição por outras equipes · revisão por pares · honestidade sobre o que **ainda não se sabe**.
+
+**Atenção:** ciência não é uma lista de verdades prontas: é um método de perguntar e testar · errar e corrigir faz parte do processo.
+""")],
+ DUVIDAS=[
+  ("Se a ciência muda, como pode ser confiável?", "Ela muda quando aparecem evidências melhores, e o que já foi muito testado tende a permanecer, com ajustes. Saber que pode corrigir-se é uma força, não uma fraqueza."),
+  ("\"É só uma teoria\" quer dizer que não foi provado?", "Não. Na ciência, teoria é o nível mais alto de explicação, apoiado por muitas evidências. Não é um palpite."),
+  ("Ciência é só coisa de europeus?", "Não. Povos da Mesopotâmia, Índia, China, mundo árabe, África e Américas produziram conhecimentos fundamentais. A história contada costuma esquecer muitos deles."),
+  ("Um cientista sozinho pode descobrir algo?", "Pode ter uma ideia nova, mas ela só é aceita depois de ser testada e confirmada por outros. Toda descoberta se apoia em trabalhos anteriores."),
+  ("Tudo que não pode ser testado é mentira?", "Não. Só está fora do que a ciência consegue avaliar. Crenças, valores e arte têm outros critérios."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("Por volta de 240 a.C., Eratóstenes notou que, num mesmo dia ao meio-dia, a sombra no Egito fazia um ângulo de cerca de 7,2° numa cidade e nenhum em outra. Se as cidades distam cerca de 800 km, qual a volta da Terra?",
+   "7,2° é 1/50 de 360°; a volta é cerca de $50 \\cdot 800 = 40\\,000$ km, muito perto do valor atual, com observação e geometria."),
+  ("Uma pessoa diz: \"meu amuleto me dá sorte, mas só funciona quando ninguém está testando\". Essa ideia é científica?",
+   "Não, porque foi feita para não poder ser testada: nenhum resultado poderia mostrar que está errada."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="A caixa-preta",
+  tempo="1 período em grupos de 4",
+  pergunta="Sem abrir, dá para descobrir o que há dentro de uma caixa fechada? Como o grupo chega a um modelo e o defende?",
+  hipoteses="- \"Sem abrir, é impossível saber.\"\n- \"Basta sacudir para descobrir.\"\n- \"Grupos diferentes chegarão ao mesmo modelo.\"",
+  materiais="Caixas de sapato fechadas com fita, preparadas pelo professor, com objetos e divisórias de papelão dentro (uma bolinha, um clipe, um ímã, uma moeda; uma parede no meio); ímã, régua e balança de cozinha disponíveis para \"testes\".",
+  seguranca="Não abra nem rasgue as caixas. Nada cortante dentro delas.",
+  procedimento="1. Observe a caixa sem abrir: incline, sacuda devagar, escute, pese, aproxime o ímã.\n2. Registre cada observação e o que ela sugere.\n3. Desenhe um modelo do interior e escreva uma previsão testável (\"se inclinarmos para a esquerda, vamos ouvir...\").\n4. Teste a previsão e ajuste o modelo.\n5. Troque de caixa com outro grupo e compare modelos. Ao final, o professor decide se abre ou não as caixas (na ciência, nem sempre se pode \"abrir\").",
+  tabela=(["Teste feito", "O que observamos", "O que isso sugere"], 6),
+  analise="1. Qual foi o modelo final do grupo? Ele mudou durante a atividade?\n2. Os dois grupos que analisaram a mesma caixa concordaram? Como resolveram as diferenças?\n3. Quais partes do modelo têm mais evidências? Quais são suposições?\n4. Que relação essa atividade tem com o estudo do átomo ou do interior da Terra?",
+  esperado="Os grupos conseguem modelos parciais e os revisam com novos testes. Grupos diferentes podem chegar a modelos diferentes, e a discussão das evidências aproxima as conclusões. É assim que a ciência estuda o que não se pode ver diretamente (átomo, núcleo da Terra).",
+  retomada="- **Hipótese, previsão e teste.**\n- **Modelo** científico e revisão.\n- Ciência coletiva: comparar e criticar resultados.",
+  sem_laboratorio="Faça a caixa-preta com uma única caixa demonstrada pelo professor: a turma propõe testes, o professor executa e todos discutem o modelo.",
+ ),
+ PLANO_B="Desenhe o ciclo da investigação (Quadro) e discuta o caso de Plutão: que evidência levou à mudança? Monte com a turma uma lista de contribuições de diferentes povos.",
+ SAIDA="\"Qual a diferença entre teoria científica e palpite?\" (Teoria é explicação testada muitas vezes e apoiada por evidências.)",
+)
+
+D_BALAO = d('0 0 330 105', c(70, 45, 22) + c(62, 38, 2, '', '#111') + c(80, 50, 2, '', '#111') + t(70, 100, 'antes', tam=10)
+    + s(110, 45, 150, 45, 2) + c(230, 45, 40) + c(214, 31, 3, '', '#111') + c(250, 59, 3, '', '#111') + l(214, 31, 250, 59, 1, '3 3') + t(230, 100, 'depois: tudo se afastou', tam=10), 330)
+
+GUIAS['origem-vida-terra-universo'] = dict(
+ OBJETIVO="Comparar narrativas de origem e modelos científicos e descrever as evidências da expansão do Universo, da idade da Terra e da origem da vida.",
+ PRE_REQUISITOS="Ciência como construção humana; notação científica.",
+ QUADROS=[("Quadro 1 · De onde viemos?", r"""
+## Narrativas e modelos
+
+- **Narrativas de origem** (iorubá, Guarani Mbyá e de muitos povos): dão sentido ao mundo, vêm da tradição e são preservadas entre gerações. Têm valor cultural.
+- **Modelos científicos:** explicam **como e quando** o mundo se formou, a partir de observações e medidas; **mudam** com novas evidências e precisam fazer **previsões testáveis**.
+
+## Universo: cerca de 13,8 bilhões de anos
+
+- O Universo está em **expansão**: o próprio espaço se estica, e as galáxias distantes se afastam umas das outras.
+""" + D_BALAO + r"""
+- **Big Bang:** o Universo começou muito **quente e denso** e vem se expandindo e esfriando. **Não** foi uma explosão num ponto do espaço.
+- **Evidências:** galáxias se afastando (Hubble, 1929) e a **radiação cósmica de fundo** (descoberta em 1965), o "eco" do Universo jovem.
+
+## Terra: cerca de 4,5 bilhões de anos
+
+- Formou-se de um **disco de gás e poeira** em volta do Sol jovem.
+- A idade é medida pela **radioatividade** de rochas e meteoritos (relógios atômicos naturais).
+
+## Vida
+
+- **Vida vem de vida:** Redi (1668) e Pasteur (1859 a 1862) derrubaram a ideia de geração espontânea.
+- Os fósseis mais antigos têm cerca de 3,5 bilhões de anos.
+- **Como** surgiu a primeira vida ainda é uma **pergunta em aberto** da ciência.
+
+## Calendário cósmico (toda a história do Universo = 1 ano)
+
+Big Bang: 1º de janeiro · Terra: início de setembro · primeira vida: fim de setembro · extinção dos dinossauros: 30 de dezembro · seres humanos: 31 de dezembro, por volta das 23h48.
+
+**Atenção:** "Big Bang" não é explosão num lugar: é a expansão do próprio espaço · "não sabemos ainda" é uma resposta científica honesta.
+""")],
+ DUVIDAS=[
+  ("Se o Universo se expande, para onde ele se expande?", "No modelo científico, não existe um \"fora\": é o próprio espaço que se estica, aumentando as distâncias entre as galáxias."),
+  ("O Big Bang foi uma explosão?", "Não no sentido comum. Não houve um centro nem um espaço vazio em volta: o Universo todo estava quente e denso e foi se expandindo."),
+  ("Como sabem a idade de uma rocha se ninguém estava lá?", "Elementos radioativos se transformam num ritmo conhecido. Medindo quanto se transformou, calcula-se há quanto tempo a rocha se formou."),
+  ("A ciência e as narrativas de origem brigam entre si?", "Respondem a perguntas diferentes. A ciência explica como e quando, com evidências; as narrativas tratam do sentido e da identidade de um povo. Dá para respeitar as duas."),
+  ("Se ninguém sabe como surgiu a vida, a ciência falhou?", "Não. Admitir o que não se sabe é parte da ciência. Há hipóteses sendo testadas em laboratório."),
+ ],
+ EXEMPLOS_EXTRA=[
+  ("No calendário cósmico, toda a história do Universo (13,8 bilhões de anos) cabe em 1 ano. Quantos anos reais vale 1 dia do calendário?",
+   "$13{,}8 \\times 10^{9}/365 \\approx 3{,}8 \\times 10^{7}$ anos: cerca de 38 milhões de anos por dia."),
+  ("A luz da galáxia de Andrômeda leva cerca de 2,5 milhões de anos para chegar até nós. O que isso significa para quem a observa hoje?",
+   "Vemos Andrômeda como ela era há 2,5 milhões de anos: olhar longe no espaço é olhar para o passado."),
+ ],
+ EXPERIMENTO=dict(
+  titulo="O Universo no balão",
+  tempo="1 período em grupos de 4",
+  pergunta="Num balão que enche, como as distâncias entre pontos desenhados mudam? Os pontos mais distantes se afastam mais rápido?",
+  hipoteses="- \"Todos os pontos se afastam igual.\"\n- \"Existe um ponto que fica no centro, parado.\"\n- \"Os mais distantes se afastam mais.\"",
+  materiais="Balões grandes, caneta permanente, fita métrica de costura (ou barbante e régua).",
+  seguranca="Atividade segura. Não encha demais o balão.",
+  procedimento="1. Encha o balão um pouco e desenhe 6 pontos (\"galáxias\"). Escolha um como \"nossa galáxia\" (A).\n2. Meça com a fita a distância de A até cada ponto, sobre a superfície.\n3. Encha mais o balão (alguns sopros) e meça de novo.\n4. Calcule quanto cada distância aumentou.\n5. Repita escolhendo outro ponto como \"nossa galáxia\".",
+  tabela=(["Ponto", "Distância antes (cm)", "Distância depois (cm)", "Aumento (cm)", "Aumento ÷ distância antes"], 5),
+  analise="1. Quais pontos se afastaram mais de A?\n2. O aumento dividido pela distância inicial ficou parecido para todos? O que isso significa?\n3. Escolhendo outro ponto como referência, o resultado mudou?\n4. Onde fica o \"centro\" da expansão na superfície do balão?",
+  esperado="Os pontos mais distantes se afastam mais (aumento proporcional à distância, como na lei de Hubble). Qualquer ponto escolhido vê os outros se afastando do mesmo jeito: não há centro na superfície. O modelo tem limites: o balão tem um \"dentro\", o Universo não.",
+  retomada="- **Expansão do Universo** e afastamento das galáxias.\n- Não há centro da expansão.\n- Limites de um **modelo**.",
+  sem_laboratorio="Use a animação de expansão da aula: escolha uma galáxia, meça a distância a outras em dois instantes e confira que as mais distantes se afastam mais.",
+ ),
+ PLANO_B="Desenhe o calendário cósmico numa linha ocupando todo o quadro e peça para a turma localizar os eventos antes de revelar.",
+ SAIDA="\"Cite uma evidência de que o Universo está em expansão.\" (Galáxias se afastando ou radiação cósmica de fundo.)",
+)

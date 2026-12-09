@@ -1,30 +1,36 @@
-# Conteúdo de quadro · Fake news na ciência
+# Conteúdo de quadro · Quadro 1 · Fake news na ciência
 
-## FAKE NEWS NA CIÊNCIA
+## O que é
 
-**Fake news científica:** informação falsa feita para parecer ciência, ou pesquisa verdadeira contada de forma distorcida.
+**Fake news científica:** informação falsa feita para parecer ciência, ou uma pesquisa verdadeira contada de forma **distorcida** (exagero, conclusão errada, fora de contexto).
 
-## POR QUE SE ESPALHA?
+## Por que se espalha?
 
-- Aparência científica: jaleco, gráficos, "estudo comprova"
-- Emoção: medo, raiva, surpresa
-- Novidade: falsas se espalham mais rápido que verdadeiras (estudo de 2018, cerca de 126 mil histórias)
+- **Aparência científica:** jaleco, gráficos, "estudo comprova", termos difíceis.
+- **Emoção:** medo, raiva, surpresa fazem compartilhar sem pensar.
+- **Novidade:** um estudo de 2018, com cerca de 126 mil histórias no Twitter, mostrou que as falsas se espalhavam mais rápido e mais longe que as verdadeiras.
 
-## ANTES DE COMPARTILHAR, PERGUNTE
+## Antes de compartilhar, pergunte
 
-1. **Quem disse?** É especialista?
-2. **Onde foi publicado?** Revista científica, universidade, órgão oficial?
-3. **Outras fontes confirmam?** Sites de checagem.
-4. **Qual é a evidência?** Quantas pessoas? É um estudo só? Faz sentido fisicamente?
-5. **Mexe com a minha emoção?** Urgência e "repasse" são alertas.
+1. **Quem disse?** É especialista no assunto? Tem interesse em vender algo?
+2. **Onde foi publicado?** Revista científica, universidade, órgão oficial, ou só redes sociais?
+3. **Outras fontes confirmam?** Procure em sites de checagem e em veículos diferentes.
+4. **Qual é a evidência?** Quantas pessoas no estudo? É um estudo só? **Faz sentido fisicamente?**
+5. **Mexe com a minha emoção?** Urgência, "repasse a todos" e "a mídia esconde" são sinais de alerta.
 
-## A CIÊNCIA SE CORRIGE
+## A ciência se corrige
 
-Estudo de 1998 (12 crianças) sobre vacina e autismo: não confirmado por estudos maiores, fraude descoberta, artigo retirado em 2010.
+Um estudo de 1998, com só 12 crianças, ligou vacina a autismo. Estudos muito maiores não confirmaram, descobriu-se fraude e o artigo foi **retirado** em 2010. A correção faz parte da ciência.
 
-## A FÍSICA CHECA
+## A Física checa
 
-Muralha da China vista da Lua: $\dfrac{6\ \text{m}}{3{,}84 \times 10^{8}\ \text{m}} \approx 1{,}6 \times 10^{-8}$, como um fio de cabelo visto a 6 km.
+"A Muralha da China é vista da Lua a olho nu." Largura de cerca de 6 m vista a $3{,}84 \times 10^{8}$ m:
+
+$$\frac{6}{3{,}84 \times 10^{8}} \approx 1{,}6 \times 10^{-8}$$
+
+É como enxergar um fio de cabelo a cerca de 6 km de distância: **impossível** a olho nu.
+
+**Atenção:** ser publicado na internet não é ser científico · um único estudo pequeno não prova nada sozinho.
 
 
 ---
