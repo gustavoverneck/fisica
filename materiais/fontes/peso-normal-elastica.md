@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Peso, normal e força elástica
+# Guia do professor · Peso, normal e força elástica
+
+**Objetivo:** Calcular peso, diferenciar massa de peso, identificar a força normal e aplicar a lei de Hooke.
+
+**Pré-requisitos:** 2ª e 3ª leis de Newton.
+
+## Conteúdo de quadro · Quadro 1 · Peso, normal e força elástica
 
 ## Peso
 
@@ -34,6 +40,96 @@ $$F_{el} = k\,x$$
 
 **Atenção:** "peso 60 kg" é linguagem do dia a dia; na Física, a massa é 60 kg e o peso é 600 N · use $x$ em **metros**.
 
+
+## Dúvidas comuns dos alunos
+
+**“Na Lua eu ficaria mais leve?”** Seu peso seria cerca de 6 vezes menor, mas sua massa continuaria a mesma: seria tão difícil empurrar você para os lados quanto aqui.
+
+**“A balança mede massa ou peso?”** Ela mede a força de compressão (que, parado, é igual ao peso) e converte para kg usando g da Terra. Na Lua, marcaria um valor menor.
+
+**“A normal é sempre igual ao peso?”** Não. Numa rampa, num elevador acelerando ou quando alguém empurra o corpo contra a mesa, a normal muda.
+
+**“Se eu esticar a mola o dobro, a força dobra?”** Sim, enquanto a mola não for deformada demais (limite elástico). Passando disso, ela não volta ao normal.
+
+**“Astronauta na estação espacial não tem peso?”** Tem, a gravidade lá ainda é cerca de 90% da daqui. Ele flutua porque está em queda livre junto com a estação, em órbita.
+
+## Exemplos extras
+
+**Extra 1.** Um astronauta tem 80 kg. Quanto é o peso dele na Terra e na Lua? E a massa na Lua?
+
+*Resolução:* Terra: $80 \cdot 10 = 800$ N; Lua: $80 \cdot 1{,}6 = 128$ N; a massa continua 80 kg.
+
+**Extra 2.** Uma mola estica 4,0 cm com 2,0 N. Qual o k? Quanto esticará com 5,0 N?
+
+*Resolução:* $k = 2{,}0/0{,}040 = 50$ N/m; $x = 5{,}0/50 = 0{,}10$ m $= 10$ cm.
+
+## Atividade experimental investigativa · Construindo e calibrando um dinamômetro
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+A deformação de uma mola (ou elástico) é proporcional à força? Dá para usá-la para medir o peso de objetos?
+
+**Hipóteses que costumam aparecer**
+
+- "Dobrando a carga, a mola estica o dobro."
+- "Elástico e mola se comportam igual."
+- "Funciona para qualquer carga."
+
+**Materiais**
+
+Mola de caderno espiral ou de caneta (ou elástico de dinheiro), saquinhos plásticos, moedas ou pacotes de massa conhecida (por exemplo saquinhos de 50 g de arroz pesados na balança de cozinha), régua, fita, suporte (lápis entre duas carteiras).
+
+**Segurança**
+
+Atividade segura. Não estique além do ponto em que a mola fica deformada.
+
+**Procedimento**
+
+1. Pendure a mola no suporte e meça o comprimento sem carga.
+2. Acrescente cargas de 50 em 50 g e meça o comprimento a cada vez. Calcule a deformação x e a força F = mg.
+3. Faça o gráfico F × x e encontre k.
+4. Pendure um objeto desconhecido (estojo, chaveiro), meça x e calcule seu peso. Confira na balança.
+5. Repita com um elástico e compare.
+
+| m (kg) | F = mg (N) | Comprimento (cm) | x (m) | F/x (N/m) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. O gráfico da mola é uma reta pela origem? E o do elástico?
+2. Qual o valor de k?
+3. Qual o erro ao medir o objeto desconhecido?
+4. O que aconteceria se você pendurasse uma carga muito grande?
+
+**O que se espera encontrar**
+
+A mola dá uma reta pela origem (Hooke) e mede o objeto desconhecido com erro de cerca de 10%. O elástico costuma se afastar da reta em cargas maiores. Carga excessiva deforma a mola permanentemente (limite elástico).
+
+**Retomada dos conceitos**
+
+- **Lei de Hooke** e constante elástica.
+- **Peso** = massa × g.
+- Calibração de instrumentos.
+
+**Sem laboratório**
+
+Use a simulação de molas da aula: pendure massas, registre x e faça o gráfico F × x para duas molas diferentes.
+
+## Sem projetor (plano B)
+
+Desenhe o bloco com peso e normal e a mola com a carga (Quadro); faça a turma calcular o próprio peso na Lua a partir de uma massa inventada.
+
+## Pergunta de saída
+
+"Massa e peso: qual muda se você for para a Lua?" (Só o peso.)
 
 ---
 ```

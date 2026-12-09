@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Ímãs e campo magnético
+# Guia do professor · Ímãs, bússola e campo magnético da Terra
+
+**Objetivo:** Descrever polos e campo magnético de ímãs, representar linhas de campo e explicar a bússola pelo campo magnético da Terra.
+
+**Pré-requisitos:** Ideia de campo (campo elétrico).
+
+## Conteúdo de quadro · Quadro 1 · Ímãs e campo magnético
 
 ## Ímãs
 
@@ -18,7 +24,7 @@
 - A **bússola** é um pequeno ímã: sua ponta norte aponta no sentido das linhas.
 
 
-# Conteúdo de quadro · Quadro 2 · O campo da Terra
+## Conteúdo de quadro · Quadro 2 · O campo da Terra
 
 ## A Terra é um grande ímã
 
@@ -36,6 +42,92 @@
 
 **Atenção:** o polo norte da bússola é atraído por um polo **sul** magnético · ímã não atrai qualquer metal (alumínio e cobre não).
 
+
+## Dúvidas comuns dos alunos
+
+**“Se o norte da bússola aponta para o norte, lá é o polo norte magnético?”** Não. Polos opostos se atraem: o norte da bússola aponta para um **polo sul magnético**, que fica perto do norte geográfico.
+
+**“Se eu cortar o ímã bem no meio, consigo separar o N do S?”** Não. Cada pedaço vira um ímã completo. Até hoje ninguém encontrou um polo magnético isolado.
+
+**“Ímã atrai qualquer metal?”** Não. Atrai ferro, níquel, cobalto e algumas ligas (aço). Alumínio, cobre, ouro e latão não são atraídos.
+
+**“Por que a bússola fica maluca perto do celular ou da mesa de ferro?”** Ímãs do alto-falante e peças de ferro criam campos maiores que o da Terra ali perto; a agulha segue o campo mais forte.
+
+**“O ímã perde a força?”** Pode perder, devagar, com calor, pancadas ou campos opostos fortes. Ímãs de neodímio duram muito à temperatura ambiente.
+
+## Exemplos extras
+
+**Extra 1.** Um ímã em barra é partido em 3 pedaços. Quantos polos existem no total? Desenhe.
+
+*Resolução:* Cada pedaço tem N e S: **6 polos**, alternando N-S, N-S, N-S. Nas faces que estavam juntas, ficam polos opostos (por isso os pedaços se atraem de volta).
+
+**Extra 2.** Um ímã de geladeira produz perto de sua superfície um campo de cerca de 5 mT. Quantas vezes isso é maior que o campo da Terra, de cerca de 25 µT?
+
+*Resolução:* $\dfrac{5 \times 10^{-3}}{25 \times 10^{-6}} = 200$ vezes. Por isso, perto de um ímã, a bússola ignora o campo da Terra.
+
+## Atividade experimental investigativa · Até onde vai o campo de um ímã?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+A que distância um ímã começa a mexer na bússola? Essa distância muda com o número de ímãs?
+
+**Hipóteses que costumam aparecer**
+
+- "Dobrando os ímãs, a distância dobra."
+- "O campo acaba de repente a uma certa distância."
+- "O campo é igual em todas as direções."
+
+**Materiais**
+
+Bússola (ou aplicativo de bússola), 3 ímãs iguais (de geladeira em barra ou pequenos de neodímio), régua de 50 cm, folha A3 ou cartolina, lápis.
+
+**Segurança**
+
+Ímãs de neodímio prendem os dedos e quebram se baterem um no outro. Mantenha longe de celulares (exceto se for usar o aplicativo), cartões e marca-passos.
+
+**Procedimento**
+
+1. Longe de metais, deixe a bússola sobre a folha apontando para o norte e marque.
+2. Aproxime 1 ímã pela régua, alinhado no eixo leste-oeste da bússola, até a agulha desviar 10°. Anote a distância.
+3. Repita com 2 e 3 ímãs empilhados.
+4. Com 1 ímã no centro da folha, desloque a bússola em pequenos passos, marcando para onde a agulha aponta, e desenhe as linhas de campo.
+
+| Nº de ímãs | Distância para desviar 10° (cm) 1ª | 2ª | Média |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. A distância dobrou ao dobrar os ímãs? O que isso indica sobre como o campo cai com a distância?
+2. No mapa, onde as linhas ficaram mais juntas?
+3. Por que longe do ímã a bússola volta a apontar para o norte?
+4. Compare o mapa com o desenho do Quadro 1.
+
+**O que se espera encontrar**
+
+A distância cresce menos que o número de ímãs (o campo de um ímã cai muito rápido com a distância). O mapa mostra linhas saindo de um polo e entrando no outro, mais densas perto dos polos. Longe, o campo do ímã fica menor que o da Terra e a bússola volta ao norte.
+
+**Retomada dos conceitos**
+
+- **Campo magnético** e linhas de campo.
+- **Bússola** como sensor do campo.
+- **Campo da Terra** comparado com o de um ímã.
+
+**Sem laboratório**
+
+Use a simulação de ímã e bússolas: mova a bússola por vários pontos, desenhe as linhas no caderno e compare um ímã com dois ímãs (polos iguais e opostos frente a frente).
+
+## Sem projetor (plano B)
+
+Desenhe o ímã com as linhas e as bússolas (Quadro 1) e a Terra com o polo sul magnético perto do norte geográfico (Quadro 2). Use um ímã de geladeira e clipes para mostrar atração.
+
+## Pergunta de saída
+
+"A ponta norte da bússola aponta para um polo magnético norte ou sul? Por quê?" (Sul: polos opostos se atraem.)
 
 ---
 ```

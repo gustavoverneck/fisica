@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Reflexão e imagem
+# Guia do professor · Reflexão e espelhos planos
+
+**Objetivo:** Aplicar as leis da reflexão, construir a imagem num espelho plano e calcular o número de imagens em espelhos associados.
+
+**Pré-requisitos:** Propagação retilínea da luz.
+
+## Conteúdo de quadro · Quadro 1 · Reflexão e imagem
 
 ## Reflexão da luz
 
@@ -22,7 +28,7 @@
 - **Troca esquerda e direita** (reversa): por isso "AMBULÂNCIA" vem escrito ao contrário.
 
 
-# Conteúdo de quadro · Quadro 2 · Translação e associação
+## Conteúdo de quadro · Quadro 2 · Translação e associação
 
 ## Espelhos em movimento e associados
 
@@ -43,6 +49,95 @@ $$n = \frac{360°}{\alpha} - 1$$
 
 **Atenção:** a imagem não está "na superfície" do espelho, está atrás dele · se afastar do espelho não faz você caber mais nele.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se eu me afastar do espelho, consigo me ver inteiro?”** Não muda: a imagem diminui na mesma proporção que o espelho "parece" diminuir. O que importa é o espelho ter metade da sua altura.
+
+**“Por que o espelho troca esquerda e direita, mas não cima e baixo?”** Na verdade ele troca frente e trás (a imagem fica de frente para você). Como imaginamos a imagem como uma pessoa que se virou, chamamos isso de troca de esquerda e direita.
+
+**“Onde está a imagem: na superfície do espelho?”** Atrás do espelho, à mesma distância que você está dele. Por isso é preciso focar o olho "longe" para ver a imagem nítida.
+
+**“Por que a parede branca não forma imagem se reflete muita luz?”** A superfície é rugosa: a reflexão é difusa, os raios se espalham em todas as direções.
+
+**“Por que o provador da loja mostra infinitas imagens?”** Com dois espelhos frente a frente, cada imagem vira objeto para o outro espelho, várias vezes; as imagens vão ficando mais escuras e distantes.
+
+## Exemplos extras
+
+**Extra 1.** Quantas imagens se formam entre dois espelhos planos a 60°?
+
+*Resolução:* $n = 360/60 - 1 = 5$ imagens.
+
+**Extra 2.** Uma pessoa está a 2,0 m de um espelho e se afasta 1,0 m. A que distância ela fica da própria imagem?
+
+*Resolução:* Fica a 3,0 m do espelho, e a imagem a 3,0 m atrás dele: distância pessoa–imagem $= 6{,}0$ m (antes era 4,0 m).
+
+## Atividade experimental investigativa · Espelhos que multiplicam
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como o número de imagens entre dois espelhos depende do ângulo entre eles?
+
+**Hipóteses que costumam aparecer**
+
+- "Ângulo menor, menos imagens."
+- "O número de imagens é sempre o mesmo."
+- "Há uma regra que liga ângulo e número de imagens."
+
+**Materiais**
+
+2 espelhos planos pequenos (de bolsa ou ladrilho espelhado), fita adesiva (como dobradiça), transferidor desenhado numa folha, uma moeda ou boneco pequeno.
+
+**Segurança**
+
+Espelhos sem bordas cortantes (cubra com fita). Se quebrar, chame o professor.
+
+**Procedimento**
+
+1. Una os espelhos pela borda com fita, formando uma dobradiça.
+2. Coloque-os de pé sobre o transferidor com ângulos de 120°, 90°, 72°, 60°, 45° e 30°.
+3. Ponha a moeda entre eles e conte as imagens.
+4. Para 90°, mude a moeda de lugar e veja se o número muda.
+
+| Ângulo α | Imagens contadas | 360/α | 360/α − 1 |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Compare as imagens contadas com 360/α − 1. A regra funciona?
+2. Em quais ângulos a contagem foi mais difícil? Por quê?
+3. O que aconteceria com os espelhos quase paralelos?
+4. Onde esse efeito é usado (caleidoscópio, provador)?
+
+**O que se espera encontrar**
+
+Contagens: 120° → 2; 90° → 3; 72° → 4; 60° → 5; 45° → 7; 30° → 11, de acordo com 360/α − 1. Em ângulos pequenos é difícil contar (imagens escuras e sobrepostas). Quase paralelos: muitas imagens.
+
+**Retomada dos conceitos**
+
+- **Imagem** de imagem em espelhos associados.
+- **Simetria** da imagem no espelho plano.
+- Teste de uma **regra matemática** com dados.
+
+**Sem laboratório**
+
+Use a simulação de espelho plano: mova o objeto e o observador e trace os raios até o olho; verifique que a imagem fica à mesma distância atrás do espelho.
+
+## Sem projetor (plano B)
+
+Desenhe a construção da imagem com dois raios (Quadro 1). Escreva "AMBULÂNCIA" invertido no quadro e peça a um aluno para ler com o espelho do celular.
+
+## Pergunta de saída
+
+"Você está a 1 m do espelho. A que distância está da sua imagem?" (2 m.)
 
 ---
 ```

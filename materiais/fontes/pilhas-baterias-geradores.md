@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Gerador e força eletromotriz
+# Guia do professor · Pilhas, baterias e geradores elétricos
+
+**Objetivo:** Entender força eletromotriz e resistência interna, usar $U = \varepsilon - ri$ e $i = \varepsilon/(R + r)$, calcular rendimento e associar pilhas.
+
+**Pré-requisitos:** Lei de Ohm, circuitos em série.
+
+## Conteúdo de quadro · Quadro 1 · Gerador e força eletromotriz
 
 ## Geradores elétricos
 
@@ -22,7 +28,7 @@ $$U = \varepsilon - r\,i \qquad\qquad i = \frac{\varepsilon}{R + r}$$
 **Rendimento:** $\eta = \dfrac{U}{\varepsilon}$ (em %).
 
 
-# Conteúdo de quadro · Quadro 2 · Exemplo e associação de pilhas
+## Conteúdo de quadro · Quadro 2 · Exemplo e associação de pilhas
 
 ## Exemplo e baterias
 
@@ -42,6 +48,95 @@ $$U = \varepsilon - r\,i \qquad\qquad i = \frac{\varepsilon}{R + r}$$
 
 **Atenção:** $\varepsilon$ é a tensão sem corrente; com corrente, a tensão nos terminais é menor · mAh mede carga, não energia nem potência.
 
+
+## Dúvidas comuns dos alunos
+
+**“A pilha "guarda" corrente?”** Não. Ela guarda energia química e cria uma ddp. A corrente só existe quando o circuito é fechado.
+
+**“Por que a pilha usada ainda marca 1,5 V no multímetro, mas não funciona no controle?”** O multímetro mede quase sem corrente ($U \approx \varepsilon$). Na pilha gasta, $r$ fica grande: com corrente, $U = \varepsilon - ri$ cai muito.
+
+**“Por que a bateria esquenta quando carrego ou uso muito o celular?”** Corrente passando pela resistência interna gera calor ($r\,i^2$).
+
+**“Juntar pilhas em paralelo dobra a tensão?”** Não. Em paralelo (iguais) a tensão continua a de uma pilha; o que aumenta é quanto tempo duram. Para somar tensão, é em série.
+
+**“O que é o mAh do carregador portátil?”** Carga que ele fornece. Para comparar energia de baterias diferentes, multiplique pela tensão (Wh).
+
+## Exemplos extras
+
+**Extra 1.** Uma bateria de 9,0 V com resistência interna de 1,0 Ω alimenta um resistor de 8,0 Ω. Ache $i$, $U$ e o rendimento.
+
+*Resolução:* $i = 9{,}0/(8{,}0 + 1{,}0) = 1{,}0$ A; $U = 9{,}0 - 1{,}0 \cdot 1{,}0 = 8{,}0$ V; $\eta = 8/9 \approx 89\%$.
+
+**Extra 2.** Qual a corrente de curto-circuito de uma bateria com $\varepsilon = 12$ V e $r = 0{,}50\ \Omega$? Por que é perigoso?
+
+*Resolução:* $i_{cc} = \varepsilon/r = 12/0{,}50 = 24$ A. Toda a energia vira calor dentro da bateria e no fio: risco de aquecimento, vazamento e incêndio.
+
+## Atividade experimental investigativa · Pilha de limão
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Uma fruta com dois metais diferentes funciona como pilha? Como aumentar a tensão?
+
+**Hipóteses que costumam aparecer**
+
+- "A energia vem do limão."
+- "Dois pregos iguais funcionam."
+- "Mais limões em série somam tensão."
+
+**Materiais**
+
+4 limões (ou batatas), 4 pregos galvanizados (zinco), 4 pedaços de fio de cobre grosso descascado (ou plaquinhas de cobre), fios com garra jacaré, multímetro (escala 20 V DC), 1 LED vermelho.
+
+**Segurança**
+
+Não coma os limões depois. Lave as mãos. Pregos com cuidado ao espetar.
+
+**Procedimento**
+
+1. Espete um prego e um cobre num limão, a 2 cm um do outro. Meça a tensão.
+2. Teste com dois pregos (mesmo metal). Meça.
+3. Ligue 2, 3 e 4 limões **em série** (cobre de um no prego do outro) e meça a tensão em cada caso.
+4. Tente acender o LED com 3 e 4 limões.
+
+| Montagem | Tensão (V) | LED acende? |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. Com metais iguais houve tensão? O que isso indica sobre a origem da energia?
+2. A tensão cresceu proporcionalmente ao número de limões?
+3. Por que o LED acende fraco mesmo com tensão suficiente? (Pense na resistência interna.)
+4. De onde vem a energia: do limão ou dos metais?
+
+**O que se espera encontrar**
+
+Cada limão com zinco e cobre dá cerca de 0,8 a 1,0 V; com metais iguais, quase zero. Em série, as tensões se somam (cerca de 3 V com 3 a 4 limões), o suficiente para um LED vermelho acender fraco. A corrente é pequena porque a resistência interna é alta. A energia vem da reação química entre os metais e o ácido; o zinco se desgasta.
+
+**Retomada dos conceitos**
+
+- **Gerador químico** e força eletromotriz.
+- **Associação em série** soma as fem.
+- **Resistência interna** limita a corrente: $U = \varepsilon - ri$.
+
+**Sem laboratório**
+
+Use a simulação de gerador real: com R variando de 1 Ω a 20 Ω, registre i e U, faça o gráfico U × i e encontre ε (corte no eixo U) e r (inclinação).
+
+## Sem projetor (plano B)
+
+Desenhe o gerador real (Quadro 1) e resolva o exemplo. Traga pilhas novas e usadas e discuta por que a usada "tem tensão mas não funciona".
+
+## Pergunta de saída
+
+"Uma bateria de 12 V alimenta um circuito e o voltímetro nos terminais marca 11 V. Para onde foi 1 V?" (Perdido na resistência interna, virando calor.)
 
 ---
 ```

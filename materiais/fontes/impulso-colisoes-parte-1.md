@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Impulso e quantidade de movimento
+# Guia do professor · Impulso e quantidade de movimento · Parte 1
+
+**Objetivo:** Calcular quantidade de movimento e impulso e usar o teorema do impulso para explicar airbags, capacetes e amortecimento.
+
+**Pré-requisitos:** 2ª lei de Newton; vetores.
+
+## Conteúdo de quadro · Quadro 1 · Impulso e quantidade de movimento
 
 ## Quantidade de movimento
 
@@ -29,6 +35,95 @@ $$\vec I = \Delta \vec Q = m\,\vec v_f - m\,\vec v_i \qquad F_{média} = \frac{\
 
 **Atenção:** $Q = mv$ (vetor) não é energia cinética ($mv^2/2$, escalar) · se o corpo **volta**, a variação de velocidade soma os módulos (de +10 m/s para −10 m/s: $\Delta v = -20$ m/s).
 
+
+## Dúvidas comuns dos alunos
+
+**“O airbag diminui a energia da batida?”** Não diminui a variação de quantidade de movimento, que é a mesma. Ele aumenta o tempo da parada, e assim a força sobre a pessoa fica muito menor.
+
+**“Por que dobramos os joelhos ao cair de um pulo?”** Aumenta o tempo de desaceleração e reduz a força nas articulações.
+
+**“Quantidade de movimento e energia cinética são a mesma coisa?”** Não. Q é vetor (mv) e pode ser cancelada por outra em sentido oposto; Ec é escalar (mv²/2) e nunca é negativa.
+
+**“Uma bola que bate e volta sofre mais impulso que uma que para?”** Sim. Se volta com a mesma velocidade, a variação de Q é o dobro da que teria se só parasse.
+
+**“Por que o vidro do celular quebra no chão e não no tapete?”** No tapete o tempo da parada é maior, então a força é menor.
+
+## Exemplos extras
+
+**Extra 1.** Uma pessoa de 60 kg a 10 m/s para em 0,10 s ao bater num airbag. Qual a força média? E se parasse em 0,010 s, sem airbag?
+
+*Resolução:* $\Delta Q = 600$ kg·m/s. Com airbag: $600/0{,}10 = 6\,000$ N. Sem: $600/0{,}010 = 60\,000$ N, dez vezes mais.
+
+**Extra 2.** Uma bola de 0,50 kg bate na parede a 10 m/s e volta a 10 m/s. O contato dura 0,020 s. Qual a força média?
+
+*Resolução:* $\Delta Q = 0{,}50 \cdot (10 - (-10)) = 10$ kg·m/s; $F = 10/0{,}020 = 500$ N.
+
+## Atividade experimental investigativa · Desafio do ovo
+
+*Tempo:* 1 período em grupos de 4 (montagem 20 min, testes 20 min, conclusão 10 min)
+
+**Pergunta investigativa**
+
+Que embalagem faz um ovo sobreviver a uma queda de 2 m? O que ela precisa fazer, fisicamente?
+
+**Hipóteses que costumam aparecer**
+
+- "Basta uma caixa dura."
+- "O importante é algo macio para o ovo parar devagar."
+- "Um paraquedas resolve tudo."
+
+**Materiais**
+
+Por grupo: 1 ovo cru (em saquinho plástico fechado), 10 canudos, 1 folha de jornal, 30 cm de fita crepe, 2 balões, 1 copo plástico. Trena e lona ou sacos de lixo no chão.
+
+**Segurança**
+
+Ovo sempre dentro de saquinho fechado. Quem tem alergia a ovo não manuseia. Faça a queda de uma cadeira firme, segurada por colegas, ou de uma janela do térreo.
+
+**Procedimento**
+
+1. Antes de montar, cada grupo escreve sua hipótese: o que fará o ovo sobreviver?
+2. Montem a embalagem em 20 min com os materiais dados.
+3. Soltem de 1 m. Se o ovo sobreviver, soltem de 2 m.
+4. Anotem o resultado e, se possível, filmem para estimar o tempo de parada.
+
+| Grupo | Estratégia principal | 1 m (sobreviveu?) | 2 m (sobreviveu?) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. O que as embalagens vencedoras têm em comum?
+2. Use o teorema do impulso para explicar: o ΔQ do ovo muda com a embalagem? O que muda?
+3. Por que caixas duras costumam falhar?
+4. Cite três aplicações do mesmo princípio na vida real.
+
+**O que se espera encontrar**
+
+Embalagens que deformam aos poucos (canudos dobrando, balões, jornal amassado) aumentam o tempo de parada e diminuem a força no ovo. O ΔQ é o mesmo para a mesma altura; o que muda é o Δt. Caixas duras param o ovo de repente.
+
+**Retomada dos conceitos**
+
+- $F = \Delta Q/\Delta t$.
+- **Amortecimento:** airbag, capacete, zona de deformação dos carros.
+- Projeto, teste e melhoria (engenharia).
+
+**Sem laboratório**
+
+Use a simulação de impulso da aula: mantenha a variação de velocidade e aumente o tempo de contato; anote a força média e faça o gráfico F × Δt.
+
+## Sem projetor (plano B)
+
+Jogue um ovo cru (em saquinho) num lençol esticado segurado por dois alunos: ele não quebra. Desenhe o gráfico F × t (Quadro).
+
+## Pergunta de saída
+
+"Por que o capacete tem espuma por dentro?" (Aumenta o tempo de parada da cabeça e reduz a força do impacto.)
 
 ---
 ```

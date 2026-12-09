@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Força de atrito
+# Guia do professor · Força de atrito
+
+**Objetivo:** Diferenciar atrito estático e cinético, calcular o atrito máximo e o cinético com $\mu N$ e reconhecer situações em que o atrito é útil.
+
+**Pré-requisitos:** Força normal; 2ª lei de Newton.
+
+## Conteúdo de quadro · Quadro 1 · Força de atrito
 
 ## Força de atrito
 
@@ -40,6 +46,95 @@ Andar, frear, pneus com sulcos, segurar objetos, escrever com lápis. Sem atrito
 
 **Atenção:** atrito nem sempre é contra o movimento do corpo: ao andar, o atrito no pé aponta **para frente** · o atrito estático não é sempre $\mu_e N$.
 
+
+## Dúvidas comuns dos alunos
+
+**“O atrito estático é sempre μN?”** Não. μN é o máximo. Se você empurra com 10 N e a caixa não se move, o atrito vale 10 N.
+
+**“Por que é mais difícil começar a empurrar do que manter?”** Porque o coeficiente estático é maior que o cinético: as superfícies paradas "encaixam" melhor.
+
+**“Pneu careca é perigoso por quê?”** Em pista molhada, os sulcos escoam a água. Sem eles, forma-se uma película de água e o atrito cai muito (aquaplanagem).
+
+**“O atrito depende da área de contato?”** No modelo simples, não: depende dos materiais e da normal. Na prática, há pequenas variações.
+
+**“O atrito é sempre ruim?”** Não. Sem atrito não conseguiríamos andar, frear ou segurar objetos. Ele é ruim quando desgasta peças e gasta energia.
+
+## Exemplos extras
+
+**Extra 1.** Um livro de 2,0 kg está sobre a mesa ($\mu_e = 0{,}4$). Qual o atrito máximo? Se você empurra com 5,0 N, quanto vale o atrito?
+
+*Resolução:* $N = 20$ N; máximo: $0{,}4 \cdot 20 = 8{,}0$ N. Com 5,0 N o livro não se move e o atrito vale 5,0 N.
+
+**Extra 2.** Uma caixa de 50 kg ($\mu_c = 0{,}2$) é puxada no chão. Que força a mantém em velocidade constante? E com 150 N, qual a aceleração?
+
+*Resolução:* $F_{at} = 0{,}2 \cdot 500 = 100$ N: velocidade constante com 100 N. Com 150 N: $a = (150 - 100)/50 = 1{,}0$ m/s².
+
+## Atividade experimental investigativa · Do que depende o atrito?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+O atrito depende do peso? Do tipo de superfície? Da área de contato?
+
+**Hipóteses que costumam aparecer**
+
+- "Mais peso, mais atrito."
+- "Área maior, mais atrito."
+- "Para começar a mover precisa de mais força."
+
+**Materiais**
+
+Caixa de leite ou estojo com carga (livros pequenos ou pacotes), dinamômetro caseiro (mola calibrada) ou elástico com régua, lixa, folha de papel, tecido, fita.
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. Puxe a caixa devagar com o dinamômetro na mesa e anote a força no instante em que ela começa a deslizar (estático máximo) e a força para mantê-la deslizando devagar (cinético).
+2. Repita colocando 1 e 2 cargas iguais dentro (mais peso).
+3. Troque a superfície (lixa, papel, tecido) mantendo a carga.
+4. Deite a caixa de lado (área diferente) mantendo a carga.
+
+| Situação | Peso (N) | F para começar (N) | F deslizando (N) | μ = F/N |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Como o atrito mudou com o peso? Calcule μ em cada caso.
+2. Qual superfície tem maior atrito?
+3. A área de contato mudou muito o resultado?
+4. A força para começar foi maior que para manter? Por quê?
+
+**O que se espera encontrar**
+
+O atrito aumenta quase proporcionalmente ao peso (μ quase constante); muda bastante com a superfície; muda pouco com a área. A força para começar é maior que para manter (μe > μc).
+
+**Retomada dos conceitos**
+
+- $F_{at} = \mu N$ e dependência da **normal**.
+- **Estático × cinético.**
+- Teste de hipóteses do senso comum (área).
+
+**Sem laboratório**
+
+Use a simulação de atrito da aula: aumente aos poucos a força aplicada e registre o atrito até o bloco deslizar; troque o material e repita.
+
+## Sem projetor (plano B)
+
+Desenhe o gráfico de atrito × força aplicada (Quadro) e faça a turma empurrar uma carteira sentindo a diferença entre começar e manter.
+
+## Pergunta de saída
+
+"Uma caixa parada recebe um empurrão de 30 N e não se move. Quanto vale o atrito?" (30 N.)
 
 ---
 ```

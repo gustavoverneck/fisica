@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Índice de refração e Snell
+# Guia do professor · Refração e Lei de Snell
+
+**Objetivo:** Calcular o índice de refração, aplicar a lei de Snell e explicar reflexão total, dispersão e efeitos do dia a dia.
+
+**Pré-requisitos:** Reflexão; velocidade da luz.
+
+## Conteúdo de quadro · Quadro 1 · Índice de refração e Snell
 
 ## Refração da luz
 
@@ -26,7 +32,7 @@ $$n_1\,\text{sen}\,\theta_1 = n_2\,\text{sen}\,\theta_2$$
 **Exemplo.** Ar → água, $\theta_1 = 45°$: $\text{sen}\,\theta_2 = 0{,}707/1{,}33 \approx 0{,}53 \Rightarrow \theta_2 \approx 32°$.
 
 
-# Conteúdo de quadro · Quadro 2 · Reflexão total e dispersão
+## Conteúdo de quadro · Quadro 2 · Reflexão total e dispersão
 
 ## Efeitos da refração
 
@@ -46,6 +52,92 @@ $$\text{sen}\,L = \frac{n_{menor}}{n_{maior}}$$
 
 **Atenção:** o ângulo é com a **normal**, não com a superfície · reflexão total só acontece do meio de $n$ maior para o de $n$ menor.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que a luz muda de direção se só muda de velocidade?”** Pense num carro que sai do asfalto para a areia na diagonal: uma roda chega antes na areia e freia primeiro, e o carro vira. Com a frente de onda da luz acontece algo parecido.
+
+**“A piscina parece mais rasa. Quanto?”** Olhando de cima, a profundidade aparente é a real dividida por cerca de 1,33. Uma piscina de 2,0 m parece ter cerca de 1,5 m. Por isso é perigoso pular sem conhecer a profundidade.
+
+**“Por que o arco-íris aparece de costas para o Sol?”** A luz entra na gota, reflete no fundo dela e volta, separando as cores. Só vemos o arco olhando para o lado oposto ao Sol.
+
+**“Índice de refração pode ser menor que 1?”** Para a luz em materiais comuns, não: nada que conhecemos deixa a luz andar mais rápido que no vácuo.
+
+**“O que é a miragem na estrada?”** O ar perto do asfalto quente tem índice menor e curva a luz do céu para cima: parece uma poça refletindo o céu.
+
+## Exemplos extras
+
+**Extra 1.** Um raio passa do ar para o vidro ($n = 1{,}50$) com 30° de incidência. Qual o ângulo de refração?
+
+*Resolução:* $1{,}00 \cdot \text{sen}\,30° = 1{,}50 \cdot \text{sen}\,\theta_2 \Rightarrow \text{sen}\,\theta_2 = 0{,}50/1{,}50 \approx 0{,}33 \Rightarrow \theta_2 \approx 19{,}5°$.
+
+**Extra 2.** Qual a velocidade da luz na água ($n = 1{,}33$)?
+
+*Resolução:* $v = c/n = 3{,}0 \times 10^8/1{,}33 \approx 2{,}3 \times 10^8$ m/s.
+
+## Atividade experimental investigativa · A moeda que sobe
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Quanto mais raso parece o fundo de um copo com água? A razão profundidade real/aparente é sempre a mesma?
+
+**Hipóteses que costumam aparecer**
+
+- "A água não muda a posição aparente."
+- "Parece mais raso só um pouquinho."
+- "A razão é igual ao índice de refração."
+
+**Materiais**
+
+Copo alto transparente de lados retos (ou pote), água, moeda, régua, um clipe preso a um palito como marcador, fita.
+
+**Segurança**
+
+Atividade segura. Seque a mesa.
+
+**Procedimento**
+
+1. Coloque a moeda no fundo e encha com 4 cm de água.
+2. Olhando de cima, bem na vertical, deslize o marcador por fora do copo até ele parecer estar na mesma altura da moeda (sem paralaxe: mexa a cabeça e veja se continuam alinhados).
+3. Meça a profundidade aparente (da superfície da água ao marcador) e a real (4 cm).
+4. Repita com 8 e 12 cm de água.
+
+| Profundidade real (cm) | Profundidade aparente (cm) | real ÷ aparente |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. A moeda pareceu mais rasa? Quanto?
+2. A razão real ÷ aparente ficou constante? Perto de que valor?
+3. Compare com o índice de refração da água.
+4. Por que é perigoso pular de cabeça em rio ou piscina desconhecida?
+
+**O que se espera encontrar**
+
+A moeda parece mais perto da superfície. A razão real ÷ aparente fica perto de 1,3 (o índice da água, 1,33), com erro de alguns décimos pela dificuldade de alinhar. A água engana a nossa noção de profundidade.
+
+**Retomada dos conceitos**
+
+- **Refração** na superfície água–ar.
+- **Profundidade aparente** ≈ real/n (olhando de cima).
+- **Medida sem paralaxe**.
+
+**Sem laboratório**
+
+Use a simulação de Snell: para ar → água, varie o ângulo de incidência de 10° em 10°, anote o refratado e confira $n_1\,\text{sen}\,\theta_1 = n_2\,\text{sen}\,\theta_2$; inverta os meios e encontre o ângulo limite.
+
+## Sem projetor (plano B)
+
+Faça o truque da moeda no copo opaco: a turma se afasta até não ver a moeda; ao colocar água, ela "aparece". Desenhe os raios (Quadro 1).
+
+## Pergunta de saída
+
+"Ao entrar na água, a luz se aproxima ou se afasta da normal? Por quê?" (Aproxima: a água tem índice maior, a luz fica mais lenta.)
 
 ---
 ```

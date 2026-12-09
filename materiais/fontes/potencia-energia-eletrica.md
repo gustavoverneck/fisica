@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Potência e energia
+# Guia do professor · Potência e energia elétrica
+
+**Objetivo:** Calcular potência ($P = Ui$) e energia ($E = P\Delta t$, em kWh), estimar o consumo e o custo de aparelhos e relacionar corrente, fios e disjuntor.
+
+**Pré-requisitos:** Tensão, corrente e lei de Ohm.
+
+## Conteúdo de quadro · Quadro 1 · Potência e energia
 
 ## Potência elétrica
 
@@ -27,7 +33,7 @@ $$E = P \cdot \Delta t$$
 2. Energia: $5{,}5\ \text{kW} \cdot 7{,}5\ \text{h} \approx 41$ kWh
 
 
-# Conteúdo de quadro · Quadro 2 · Conta de luz, corrente e segurança
+## Conteúdo de quadro · Quadro 2 · Conta de luz, corrente e segurança
 
 ## Usando a energia com cuidado
 
@@ -47,6 +53,97 @@ $$E = P \cdot \Delta t$$
 
 **Atenção:** kW é potência, kWh é energia · converta minutos para horas antes de multiplicar · "gastar 100 W" não faz sentido: o aparelho **tem** 100 W de potência.
 
+
+## Dúvidas comuns dos alunos
+
+**“kWh é "quilowatt por hora"?”** Não: é quilowatt **vezes** hora. É uma unidade de energia: 1 kW funcionando durante 1 h.
+
+**“Aparelho em 220 V gasta menos que em 127 V?”** A energia depende da potência e do tempo, não da tensão. Em 220 V a corrente é menor para a mesma potência, o que permite fios mais finos, mas o consumo é o mesmo.
+
+**“O que gasta mais: chuveiro ou geladeira?”** Depende do tempo. O chuveiro tem potência alta por pouco tempo; a geladeira, potência baixa ligada o dia todo (o motor liga e desliga). Calcule $P \cdot \Delta t$ de cada um.
+
+**“Aparelho em espera (luz vermelha) gasta?”** Gasta pouco, alguns watts, mas o dia inteiro, o mês inteiro. Somando vários aparelhos, faz diferença.
+
+**“Por que o disjuntor desarma quando ligo o chuveiro e o forno juntos?”** As correntes se somam (aparelhos em paralelo). Se passar do limite do disjuntor, ele desliga para proteger os fios.
+
+## Exemplos extras
+
+**Extra 1.** Uma lâmpada LED de 9 W fica acesa 6 h por dia durante 30 dias. Quanta energia gasta? Quanto custa, com tarifa ilustrativa de R$ 0,90 por kWh?
+
+*Resolução:* $E = 9\ \text{W} \cdot 180\ \text{h} = 1\,620$ Wh $= 1{,}62$ kWh; custo $\approx 1{,}62 \cdot 0{,}90 \approx$ R$ 1,46 no mês.
+
+**Extra 2.** Um ferro de passar de 1 000 W é ligado em 127 V. Calcule a corrente e a resistência.
+
+*Resolução:* $i = P/U = 1\,000/127 \approx 7{,}9$ A; $R = U^2/P = 127^2/1\,000 \approx 16\ \Omega$.
+
+## Atividade experimental investigativa · Auditoria de energia
+
+*Tempo:* Coleta em casa (1 semana) + 1 período de análise em grupos
+
+**Pergunta investigativa**
+
+Quais aparelhos mais pesam na conta de luz de uma casa? A estimativa da turma bate com a conta real?
+
+**Hipóteses que costumam aparecer**
+
+- "A geladeira é o que mais gasta."
+- "Carregador de celular pesa muito."
+- "O chuveiro é o maior consumo."
+
+**Materiais**
+
+Etiquetas e manuais dos aparelhos (potência em W), uma conta de luz da família (só o consumo em kWh; não traga nome, endereço nem número de cliente), calculadora.
+
+**Segurança**
+
+Não abra aparelhos nem mexa em tomadas para ler etiquetas; use a etiqueta externa ou o manual. **Não traga dados pessoais** da conta: só o consumo mensal em kWh.
+
+**Procedimento**
+
+1. Em casa, liste 8 aparelhos com a potência (W) e estime as horas de uso por dia (para geladeira, use cerca de 8 h, pois o motor liga e desliga).
+2. Calcule a energia mensal de cada um: $P \cdot h \cdot 30/1\,000$ (kWh).
+3. Some e compare com o consumo da conta.
+4. Em sala, junte os dados do grupo.
+
+| Aparelho | Potência (W) | Horas por dia | kWh no mês | % do total |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual aparelho tem maior consumo? Era o de maior potência?
+2. A soma ficou perto da conta? Por que pode diferir?
+3. Proponha duas mudanças de hábito e calcule quanto economizariam em kWh.
+4. Compare os dados do grupo: o que varia de casa para casa?
+
+**O que se espera encontrar**
+
+O chuveiro elétrico costuma liderar mesmo usado pouco tempo; a geladeira vem em seguida pelo tempo de uso. Carregadores pesam pouco. A soma costuma ficar abaixo ou acima da conta por estimativas de tempo e aparelhos esquecidos.
+
+**Retomada dos conceitos**
+
+- **Energia = potência × tempo**; **kWh**.
+- **Corrente** $i = P/U$ e dimensionamento de fios.
+- **Eficiência** e consumo consciente (ligação com a matriz energética).
+
+**Sem laboratório**
+
+Use a calculadora de consumo da aula: monte uma casa típica com a turma, ajuste os tempos de uso e veja o efeito de reduzir o banho em 5 minutos.
+
+## Sem projetor (plano B)
+
+Faça a conta do chuveiro no quadro (Quadro 1) e monte com a turma uma tabela de aparelhos com potências estimadas, calculando o kWh de cada um.
+
+## Pergunta de saída
+
+"O que consome mais energia: uma lâmpada de 100 W acesa 10 h ou um chuveiro de 5 000 W ligado 10 min?" (Lâmpada: 1 kWh; chuveiro: cerca de 0,83 kWh. A lâmpada.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Queda livre e lançamento vertical
+# Guia do professor · Queda livre e lançamento vertical
+
+**Objetivo:** Aplicar as equações do MUV à queda livre e ao lançamento vertical, interpretar o ponto mais alto e explicar o papel da resistência do ar.
+
+**Pré-requisitos:** Equações do MUV.
+
+## Conteúdo de quadro · Quadro 1 · Queda livre e lançamento vertical
 
 ## Queda livre
 
@@ -33,6 +39,95 @@ No dia a dia, uma folha cai mais devagar que uma pedra por causa do **ar**, não
 
 **Atenção:** "mais pesado cai mais rápido" é falso sem ar · no ponto mais alto a velocidade é zero, a aceleração não.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que a folha cai mais devagar que a pedra?”** Por causa da resistência do ar, que é grande para a folha (muita área, pouca massa). Amassada em bolinha, a folha cai quase junto com a pedra.
+
+**“No ponto mais alto a aceleração é zero?”** Não. A velocidade é zero por um instante, mas o peso continua puxando: a aceleração é g para baixo o tempo todo.
+
+**“Um corpo mais pesado não cai mais rápido?”** Sem ar, não. É mais puxado (mais peso), mas também tem mais inércia (mais massa); os efeitos se compensam e a aceleração é a mesma.
+
+**“Por que usamos 10 e não 9,8?”** Só para simplificar as contas. O valor medido perto da superfície é cerca de 9,8 m/s².
+
+**“Gotas de chuva caindo de quilômetros não chegariam muito rápidas?”** Sem ar, chegariam a centenas de km/h. Com o ar, atingem uma velocidade limite de alguns metros por segundo.
+
+## Exemplos extras
+
+**Extra 1.** Uma bola é lançada para cima a 20 m/s. Qual a altura máxima e o tempo até voltar à mão?
+
+*Resolução:* $t_s = 20/10 = 2$ s; $h_{máx} = 20^2/(2 \cdot 10) = 20$ m; tempo total: 4 s.
+
+**Extra 2.** Uma pedra solta num poço leva 3,0 s para chegar à água (despreze o tempo do som). Qual a profundidade?
+
+*Resolução:* $h = g t^2/2 = 10 \cdot 3^2/2 = 45$ m.
+
+## Atividade experimental investigativa · Tempo de reação com a régua
+
+*Tempo:* 1 período em duplas
+
+**Pergunta investigativa**
+
+Dá para medir o tempo de reação de uma pessoa usando só uma régua em queda livre?
+
+**Hipóteses que costumam aparecer**
+
+- "Reagimos quase instantaneamente."
+- "Todos têm o mesmo tempo de reação."
+- "Com treino, o tempo diminui."
+
+**Materiais**
+
+Régua de 30 cm (ou 50 cm), uma por dupla; caderno para anotar.
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. Um aluno segura a régua pela ponta, na vertical, com o zero embaixo. O outro deixa o polegar e o indicador abertos na altura do zero, sem encostar.
+2. Sem aviso, o primeiro solta a régua; o segundo pega o mais rápido possível.
+3. Anote quantos centímetros a régua caiu.
+4. Faça 5 tentativas cada um e troquem.
+5. Calcule o tempo com $t = \sqrt{2h/g}$ (h em metros).
+
+| Tentativa | Queda h (cm) | h (m) | t (s) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual seu tempo de reação médio?
+2. As tentativas melhoraram com o treino?
+3. Por que o método funciona? Que lei do movimento ele usa?
+4. Um carro a 72 km/h anda quanto durante o seu tempo de reação?
+
+**O que se espera encontrar**
+
+Quedas típicas de 15 a 25 cm, ou seja, tempos de cerca de 0,17 a 0,23 s (20 cm dá 0,20 s). A 72 km/h (20 m/s), o carro anda cerca de 4 m antes de o motorista reagir.
+
+**Retomada dos conceitos**
+
+- **Queda livre:** $h = gt^2/2$.
+- Medir tempo indiretamente por uma distância.
+- Segurança no trânsito.
+
+**Sem laboratório**
+
+Use a simulação de queda livre da aula: solte corpos de massas diferentes com e sem ar e compare os tempos de queda de 20 m.
+
+## Sem projetor (plano B)
+
+Faça a demonstração da folha de papel e da folha amassada caindo juntas; desenhe as posições a cada segundo (Quadro).
+
+## Pergunta de saída
+
+"No ponto mais alto de um lançamento vertical, quanto vale a velocidade? E a aceleração?" (v = 0; a = g, para baixo.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Ondas eletromagnéticas
+# Guia do professor · Espectro eletromagnético
+
+**Objetivo:** Ordenar as faixas do espectro eletromagnético, usar $c = \lambda f$ e distinguir radiação ionizante e não ionizante com seus usos e riscos.
+
+**Pré-requisitos:** Elementos de uma onda.
+
+## Conteúdo de quadro · Quadro 1 · Ondas eletromagnéticas
 
 ## Espectro eletromagnético
 
@@ -24,7 +30,7 @@ $$c = \lambda \cdot f$$
 | Raios X e gama | radiografia, tratamento de câncer |
 
 
-# Conteúdo de quadro · Quadro 2 · Radiação ionizante
+## Conteúdo de quadro · Quadro 2 · Radiação ionizante
 
 ## Riscos e cuidados
 
@@ -39,6 +45,97 @@ $$c = \lambda \cdot f$$
 
 **Atenção:** "radiação" não é sinônimo de perigo: a luz também é radiação · o que define o risco é a energia (frequência) e a dose.
 
+
+## Dúvidas comuns dos alunos
+
+**“O celular dá câncer por emitir radiação?”** O celular emite ondas de rádio, que são não ionizantes e de baixa potência. Os estudos não mostram relação causal clara; o efeito conhecido é um leve aquecimento.
+
+**“Por que o forno de micro-ondas esquenta a comida?”** As micro-ondas fazem as moléculas de água girarem para lá e para cá; esse movimento vira calor. A grade da porta tem furos menores que o comprimento de onda e segura as micro-ondas dentro.
+
+**“A luz e o raio X são a mesma coisa?”** São o mesmo tipo de onda (eletromagnética), com frequências muito diferentes. O raio X tem energia suficiente para atravessar tecidos moles e ionizar.
+
+**“Por que o protetor solar é importante mesmo em dia nublado?”** Parte do ultravioleta atravessa as nuvens. A pele recebe UV mesmo sem sentir o calor.
+
+**“O controle remoto emite luz?”** Emite infravermelho, que nossos olhos não veem. A câmera de muitos celulares consegue mostrar essa luz.
+
+## Exemplos extras
+
+**Extra 1.** Uma rádio FM transmite em 98,1 MHz. Qual o comprimento de onda?
+
+*Resolução:* $\lambda = c/f = 3{,}0 \times 10^8/98{,}1 \times 10^6 \approx 3{,}1$ m.
+
+**Extra 2.** Um raio X tem $\lambda = 1{,}0 \times 10^{-10}$ m. Qual a frequência? Compare com a luz verde.
+
+*Resolução:* $f = 3{,}0 \times 10^8/1{,}0 \times 10^{-10} = 3{,}0 \times 10^{18}$ Hz, cerca de 5 500 vezes a frequência da luz verde ($5{,}5 \times 10^{14}$ Hz).
+
+## Atividade experimental investigativa · Vendo o infravermelho
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+O controle remoto emite luz? Que materiais bloqueiam essa luz e quais deixam passar?
+
+**Hipóteses que costumam aparecer**
+
+- "O controle funciona por som."
+- "O que é opaco para a luz é opaco para o infravermelho."
+- "Nada bloqueia o controle."
+
+**Materiais**
+
+Controle remoto de TV, câmera de celular (a frontal costuma funcionar melhor), TV ou aparelho que responda ao controle, materiais: folha de papel, saco plástico preto, papel-alumínio, copo de vidro, copo com água, tecido, mão.
+
+**Segurança**
+
+Atividade segura. Não aponte o controle para os olhos de perto por longo tempo.
+
+**Procedimento**
+
+1. Olhe o LED do controle pela câmera do celular e aperte um botão: o que aparece?
+2. Coloque cada material na frente do controle e veja pela câmera se a luz passa.
+3. Teste também se a TV responde com o material na frente.
+4. Aponte o controle para uma parede ou espelho e tente acionar a TV pela reflexão.
+
+| Material | Luz visível passa? | IV passa (câmera)? | TV responde? |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. O que a câmera mostrou que o olho não vê?
+2. Algum material bloqueia a luz visível mas deixa passar o IV? Qual?
+3. O IV reflete na parede ou no espelho? Que propriedade de onda é essa?
+4. Por que o IV não faz mal, mas o UV pode fazer?
+
+**O que se espera encontrar**
+
+A câmera mostra o LED piscando (lilás ou branco). Papel-alumínio e a mão bloqueiam; vidro e plástico transparente deixam passar; o saco plástico preto pode deixar passar parte do IV mesmo sendo opaco à luz visível. O sinal reflete em paredes e espelhos (reflexão).
+
+**Retomada dos conceitos**
+
+- O **espectro** vai além do que vemos.
+- Ondas eletromagnéticas **refletem** e podem ser **absorvidas** de modo diferente em cada faixa.
+- **Ionizante × não ionizante**.
+
+**Sem laboratório**
+
+Use a simulação do espectro: percorra as faixas registrando λ e f de um exemplo de cada, e confira $c = \lambda f$ em três delas.
+
+## Sem projetor (plano B)
+
+Desenhe a faixa do espectro com os usos (Quadro 1). Se houver controle remoto, faça só a parte da câmera do celular, na frente da turma.
+
+## Pergunta de saída
+
+"Por que o raio X é perigoso e a onda de rádio não, se as duas são ondas eletromagnéticas?" (O raio X tem frequência e energia muito maiores: é ionizante.)
 
 ---
 ```

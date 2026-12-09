@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Temperatura e equilíbrio (período 1)
+# Guia do professor · Temperatura e escalas termométricas
+
+**Objetivo:** Diferenciar temperatura, calor e energia interna, aplicar a lei zero e converter temperaturas e variações entre Celsius, Fahrenheit e kelvin.
+
+**Pré-requisitos:** Energia cinética (1ª série); proporção.
+
+## Conteúdo de quadro · Quadro 1 · Temperatura e equilíbrio (período 1)
 
 ## Temperatura, calor e equilíbrio
 
@@ -17,7 +23,7 @@
 **Tato engana:** metal e madeira na mesma temperatura parecem diferentes porque o metal tira calor da mão mais rápido.
 
 
-# Conteúdo de quadro · Quadro 2 · Escalas termométricas (período 2)
+## Conteúdo de quadro · Quadro 2 · Escalas termométricas (período 2)
 
 ## Escalas e conversões
 
@@ -39,6 +45,93 @@ $$\Delta T\ (\text{K}) = \Delta t_C\ (°\text{C}) \qquad \Delta t_F = 1{,}8\,\De
 
 **Atenção:** **não** some 273 a uma **variação** · 20 °C não é "o dobro do calor" de 10 °C (só em kelvin as razões têm sentido físico).
 
+
+## Dúvidas comuns dos alunos
+
+**“Calor e temperatura são a mesma coisa?”** Não. Temperatura é o estado do corpo; calor é energia passando de um corpo para outro por diferença de temperatura.
+
+**“Se o metal da carteira parece mais frio que a madeira, ele está mais frio?”** Não, se estão no mesmo ambiente há tempo, estão à mesma temperatura. O metal conduz melhor e tira calor da sua mão mais depressa.
+
+**“Por que kelvin não tem "grau"?”** Porque é a escala absoluta do Sistema Internacional, que começa no zero absoluto. Escreve-se só K (300 K).
+
+**“Dá para chegar abaixo do zero absoluto?”** Não. Zero kelvin é o limite: não há como tirar mais energia de agitação. Laboratórios chegam muito perto, mas nunca exatamente.
+
+**“Por que um intervalo de 10 °C é também 10 K?”** As duas escalas têm o mesmo tamanho de grau; só a origem é diferente. Ao subtrair, o 273,15 se cancela.
+
+## Exemplos extras
+
+**Extra 1.** A temperatura normal do corpo é cerca de 37 °C. Quanto é em °F e em K?
+
+*Resolução:* $t_F = 1{,}8 \cdot 37 + 32 = 98{,}6$ °F; $T = 37 + 273{,}15 = 310{,}15$ K.
+
+**Extra 2.** Num dia, a temperatura em Vitória vai de 15 °C para 30 °C. Qual a variação em K e em °F?
+
+*Resolução:* $\Delta T = 15$ K; $\Delta t_F = 1{,}8 \cdot 15 = 27$ °F.
+
+## Atividade experimental investigativa · Termômetro de garrafa
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Dá para construir um termômetro que funcione? Como calibrar sua escala?
+
+**Hipóteses que costumam aparecer**
+
+- "O nível sobe sempre a mesma quantidade por grau."
+- "Qualquer garrafa serve igual."
+- "Não dá para medir sem termômetro de verdade."
+
+**Materiais**
+
+Garrafa pequena de vidro ou PET, canudo transparente, massinha de modelar, água com corante, régua, 3 bacias (água gelada, ambiente e morna, até cerca de 45 °C), um termômetro de referência (culinário ou de laboratório).
+
+**Segurança**
+
+Água no máximo morna (cerca de 45 °C). Nada de fogo.
+
+**Procedimento**
+
+1. Encha a garrafa com água colorida, ponha o canudo (cerca de 5 cm dentro) e vede com massinha. O nível deve subir um pouco no canudo.
+2. Coloque a garrafa na bacia gelada, espere 3 min, marque a altura no canudo e anote a temperatura do termômetro de referência.
+3. Repita na bacia ambiente e na morna.
+4. Use o seu termômetro para medir uma água de temperatura "desconhecida" e confira com o de referência.
+
+| Banho | T de referência (°C) | Altura no canudo (cm) |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico altura × temperatura. É aproximadamente uma reta?
+2. Quantos centímetros o nível sobe por °C?
+3. Qual temperatura seu termômetro indicou para a água desconhecida? Qual o erro?
+4. Que propriedade da matéria o termômetro usa? Por que é preciso esperar alguns minutos (equilíbrio térmico)?
+
+**O que se espera encontrar**
+
+O nível sobe com a temperatura, de modo aproximadamente linear (dilatação da água e do ar preso). Com dois pontos de calibração se monta a escala; o erro na água desconhecida costuma ser de 1 a 3 °C. É preciso esperar o equilíbrio térmico (lei zero).
+
+**Retomada dos conceitos**
+
+- **Termômetro:** propriedade que muda com a temperatura.
+- **Calibração** com pontos de referência (como Celsius fez com gelo e água fervente).
+- **Equilíbrio térmico** e lei zero.
+
+**Sem laboratório**
+
+Use a simulação de termômetros da aula: converta 5 temperaturas entre as três escalas e confira no gráfico; discuta por que dois termômetros diferentes concordam (lei zero).
+
+## Sem projetor (plano B)
+
+Desenhe os três termômetros lado a lado (Quadro 2). Faça o teste do metal e da madeira com a mão (mesa e chave) e discuta sem termômetro.
+
+## Pergunta de saída
+
+"Um aumento de 20 °C corresponde a quantos kelvin? E a quantos °F?" (20 K; 36 °F.)
 
 ---
 ```

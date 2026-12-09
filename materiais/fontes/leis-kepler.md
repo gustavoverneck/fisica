@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · 1ª e 2ª leis
+# Guia do professor · Leis de Kepler
+
+**Objetivo:** Enunciar e aplicar as três leis de Kepler, incluindo $T^2/a^3$ constante, e relacionar velocidade orbital com a distância ao Sol.
+
+**Pré-requisitos:** Modelos planetários; elipse (noção geométrica).
+
+## Conteúdo de quadro · Quadro 1 · 1ª e 2ª leis
 
 ## Leis de Kepler
 
@@ -17,7 +23,7 @@ Kepler (início do séc. XVII) usou as medidas de Tycho Brahe para descrever **c
 - Consequência: **perto do Sol (periélio) o planeta é mais rápido; longe (afélio), mais lento.**
 
 
-# Conteúdo de quadro · Quadro 2 · 3ª lei
+## Conteúdo de quadro · Quadro 2 · 3ª lei
 
 ## 3ª lei (períodos)
 
@@ -41,6 +47,95 @@ $$\frac{T^2}{a^3} = \text{constante (para todos os planetas do Sol)}$$
 
 **Atenção:** as leis de Kepler valem para qualquer sistema com um astro central (luas de Júpiter, satélites da Terra), mas a constante muda de um sistema para outro.
 
+
+## Dúvidas comuns dos alunos
+
+**“A Terra está mais perto do Sol no verão?”** Não. A Terra passa mais perto do Sol no início de janeiro, que é verão no sul e inverno no norte. As estações vêm da inclinação do eixo, não da distância.
+
+**“Se a órbita é elíptica, por que os desenhos parecem tão achatados?”** Para mostrar a ideia. A órbita da Terra é quase um círculo: a diferença entre a maior e a menor distância ao Sol é de poucos por cento.
+
+**“Por que o planeta acelera perto do Sol?”** A gravidade puxa mais forte quando ele se aproxima e o faz ganhar velocidade, como uma bola descendo uma ladeira; ao se afastar, ele perde velocidade.
+
+**“A 3ª lei vale para a Lua e os satélites?”** Vale, mas com outra constante, porque o astro central é a Terra, não o Sol.
+
+**“Kepler explicou por que os planetas se movem assim?”** Não. Ele descreveu com precisão. A explicação (a gravidade) veio com Newton, décadas depois.
+
+## Exemplos extras
+
+**Extra 1.** Júpiter está a 5,2 UA do Sol. Qual o seu período?
+
+*Resolução:* $T = \sqrt{a^3} = \sqrt{5{,}2^3} \approx 11{,}9$ anos.
+
+**Extra 2.** Marte leva 1,88 ano para dar uma volta no Sol. Qual o raio médio da órbita?
+
+*Resolução:* $a^3 = T^2 = 1{,}88^2 \approx 3{,}53 \Rightarrow a \approx 1{,}52$ UA.
+
+## Atividade experimental investigativa · A 3ª lei nos dados reais
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Existe uma relação simples entre a distância de um planeta ao Sol e o tempo que ele leva para dar uma volta?
+
+**Hipóteses que costumam aparecer**
+
+- "O dobro da distância dá o dobro do tempo."
+- "Não há relação simples."
+- "Mais longe, mais tempo, mas cresce mais rápido que a distância."
+
+**Materiais**
+
+Tabela de dados (abaixo), calculadora, papel quadriculado. Opcional: barbante, 2 percevejos e papelão para desenhar elipses.
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. Use os dados (valores médios): Mercúrio 0,387 UA e 0,241 ano; Vênus 0,723 e 0,615; Terra 1,000 e 1,000; Marte 1,524 e 1,881; Júpiter 5,203 e 11,86; Saturno 9,537 e 29,46.
+2. Faça o gráfico T × a. É uma reta?
+3. Calcule $T/a$, $T/a^2$ e $T^2/a^3$ para cada planeta.
+4. (Opcional) Desenhe elipses com barbante e dois percevejos e veja como a distância entre os focos muda o achatamento.
+
+| Planeta | a (UA) | T (anos) | T/a | T²/a³ |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. O gráfico T × a é uma reta? O que isso indica?
+2. Qual das razões fica constante?
+3. Use a regra encontrada para prever o período de um corpo a 30 UA (Netuno) e confira: cerca de 165 anos.
+4. Por que a tabela usa UA e anos?
+
+**O que se espera encontrar**
+
+O gráfico T × a é uma curva que sobe cada vez mais rápido. $T/a$ e $T/a^2$ variam; $T^2/a^3$ fica igual a 1,00 (com variação no 3º algarismo) para todos: é a 3ª lei. Para 30 UA, $T = \sqrt{27\,000} \approx 164$ anos, próximo do valor de Netuno.
+
+**Retomada dos conceitos**
+
+- **3ª lei de Kepler:** $T^2/a^3$ constante.
+- **Análise de dados:** testar razões e potências.
+- Mais longe → mais lento e com volta muito mais longa.
+
+**Sem laboratório**
+
+A atividade já é de análise de dados. Para complementar, use a simulação de Kepler: arraste o planeta para órbitas diferentes e anote período e distância.
+
+## Sem projetor (plano B)
+
+Desenhe a elipse com o Sol no foco e as áreas iguais (Quadro 1). Monte a tabela dos planetas (Quadro 2) e faça a turma calcular $T^2$ e $a^3$.
+
+## Pergunta de saída
+
+"Um planeta a 4 UA leva quantos anos para dar uma volta no Sol?" (8 anos.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Série e paralelo
+# Guia do professor · Circuitos em série, paralelo e misto
+
+**Objetivo:** Calcular resistência equivalente, correntes e tensões em associações em série, em paralelo e mistas, e explicar a instalação elétrica de uma casa.
+
+**Pré-requisitos:** Lei de Ohm e potência elétrica.
+
+## Conteúdo de quadro · Quadro 1 · Série e paralelo
 
 ## Associação de resistores
 
@@ -21,7 +27,7 @@
 - Se um ramo queima, **os outros continuam** (tomadas da casa).
 
 
-# Conteúdo de quadro · Quadro 2 · Circuito misto e casa
+## Conteúdo de quadro · Quadro 2 · Circuito misto e casa
 
 ## Resolvendo um circuito misto
 
@@ -38,6 +44,94 @@
 
 **Atenção:** em série, $R_{eq}$ é maior que a maior; em paralelo, menor que a menor · confira se as correntes dos ramos somam a total.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que no paralelo a resistência equivalente diminui se estou colocando mais resistores?”** Cada resistor novo abre mais um caminho para a corrente. Mais caminhos, mais fácil passar: a resistência total cai (como abrir mais caixas num supermercado).
+
+**“Em série, a primeira lâmpada brilha mais porque recebe a corrente primeiro?”** Não. A corrente é a mesma em todo o caminho. Lâmpadas iguais em série brilham igual.
+
+**“Por que as tomadas de casa são em paralelo?”** Para cada aparelho receber a tensão completa e funcionar independente dos outros.
+
+**“Benjamim ("T") com muitos aparelhos é perigoso?”** Sim: os aparelhos ficam em paralelo e as correntes se somam no mesmo fio e tomada, que podem esquentar.
+
+**“Como saber se está em série ou paralelo num desenho confuso?”** Siga a corrente: se ela não tem escolha, é série; se ela se divide entre pontos comuns, é paralelo.
+
+## Exemplos extras
+
+**Extra 1.** Resistores de 10, 20 e 30 Ω em série ligados a 12 V. Ache a corrente e a tensão em cada um.
+
+*Resolução:* $R_{eq} = 60\ \Omega$; $i = 12/60 = 0{,}20$ A; $U_{10} = 2{,}0$ V, $U_{20} = 4{,}0$ V, $U_{30} = 6{,}0$ V (soma 12 V).
+
+**Extra 2.** Resistores de 6 Ω e 12 Ω em paralelo, ligados a 12 V. Ache $R_{eq}$ e as correntes.
+
+*Resolução:* $R_{eq} = \dfrac{6 \cdot 12}{18} = 4{,}0\ \Omega$; $i_6 = 12/6 = 2{,}0$ A; $i_{12} = 12/12 = 1{,}0$ A; total $3{,}0$ A $= 12/4$ ✓.
+
+## Atividade experimental investigativa · Pisca-pisca ou tomada?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+O que acontece com o brilho das lâmpadas e com o circuito quando ligamos lâmpadas em série e em paralelo e quando uma delas é retirada?
+
+**Hipóteses que costumam aparecer**
+
+- "A primeira lâmpada brilha mais."
+- "Em paralelo, cada lâmpada brilha menos porque divide a energia."
+- "Tirar uma lâmpada apaga todas sempre."
+
+**Materiais**
+
+Suporte com 2 pilhas AA, 3 lâmpadas pequenas de lanterna (3 V) com soquete, ou 3 LEDs com resistor de 100 Ω cada, fios com garra jacaré, multímetro (opcional, escala de 200 mA).
+
+**Segurança**
+
+Só pilhas. Não ligue os fios da pilha diretamente um no outro (curto-circuito esquenta).
+
+**Procedimento**
+
+1. Ligue 1 lâmpada e observe o brilho (referência).
+2. Ligue 2 e depois 3 lâmpadas **em série**. Compare o brilho. Retire uma: o que acontece?
+3. Ligue 2 e depois 3 lâmpadas **em paralelo**. Compare. Retire uma.
+4. Se houver multímetro, meça a corrente que sai da pilha em cada caso.
+
+| Montagem | Nº de lâmpadas | Brilho (comparado a 1 sozinha) | Ao tirar uma | Corrente da pilha (mA) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Em série, o brilho aumenta ou diminui com mais lâmpadas? Por quê?
+2. Em paralelo, o brilho de cada uma mudou? E a corrente da pilha?
+3. Qual montagem gasta a pilha mais rápido?
+4. Qual montagem é a da sua casa? E a de um pisca-pisca antigo?
+
+**O que se espera encontrar**
+
+Em série, mais lâmpadas → brilho menor (R total aumenta, corrente cai) e tirar uma apaga todas. Em paralelo, cada lâmpada mantém praticamente o brilho de uma sozinha, a corrente da pilha aumenta (soma dos ramos) e tirar uma não apaga as outras. Pilhas reais perdem um pouco de tensão com corrente alta.
+
+**Retomada dos conceitos**
+
+- **Série:** mesma corrente, tensões somam, $R_{eq}$ maior.
+- **Paralelo:** mesma tensão, correntes somam, $R_{eq}$ menor.
+- **Casa** em paralelo; **disjuntor** e corrente total.
+
+**Sem laboratório**
+
+Use a simulação de circuitos: monte série, paralelo e misto com as mesmas lâmpadas, registre brilho e correntes e preveja o que acontece ao queimar uma lâmpada antes de testar.
+
+## Sem projetor (plano B)
+
+Desenhe os dois circuitos (Quadro 1) e faça a turma "ser" a corrente: pergunte em cada ponto se ela tem escolha de caminho. Resolva o misto do Quadro 2 passo a passo.
+
+## Pergunta de saída
+
+"Por que, quando uma lâmpada da sua casa queima, as outras continuam acesas?" (Estão em paralelo: cada uma tem seu ramo.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Campo elétrico
+# Guia do professor · Campo elétrico
+
+**Objetivo:** Entender o campo elétrico como propriedade do espaço em volta de uma carga, calcular $E$ de uma carga puntiforme e a força $F = qE$, e ler linhas de campo.
+
+**Pré-requisitos:** Lei de Coulomb.
+
+## Conteúdo de quadro · Quadro 1 · Campo elétrico
 
 ## Campo elétrico
 
@@ -21,7 +27,7 @@ $$E = k\,\frac{|Q|}{d^2} \qquad k = 9{,}0 \times 10^9\ \text{N·m}^2/\text{C}^2$
 2. Carga de $-2$ nC nesse ponto: $F = 2 \times 10^{-9} \cdot 9{,}0 \times 10^5 = 1{,}8 \times 10^{-3}$ N, **para $Q$** (é negativa).
 
 
-# Conteúdo de quadro · Quadro 2 · Linhas de campo
+## Conteúdo de quadro · Quadro 2 · Linhas de campo
 
 ## Linhas de campo
 
@@ -40,6 +46,96 @@ $$E = k\,\frac{|Q|}{d^2} \qquad k = 9{,}0 \times 10^9\ \text{N·m}^2/\text{C}^2$
 
 **Atenção:** $E$ não depende da carga de prova; $F$ depende · converta µC e cm para C e m.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se eu tirar a carga de prova, o campo some?”** Não. O campo é criado por $Q$ e existe no espaço. A carga de prova só serve para revelar e medir o campo.
+
+**“Por que dividir a força pela carga?”** Para ter uma grandeza que não depende de quem está sendo testado. Cargas diferentes sentem forças diferentes, mas $F/q$ é o mesmo no mesmo ponto.
+
+**“A carga segue a linha de campo?”** Não necessariamente. A força aponta ao longo da linha, mas a trajetória depende também da velocidade que a carga já tinha.
+
+**“Qual a diferença entre a fórmula do campo e a de Coulomb?”** Coulomb dá a força entre duas cargas. O campo usa só a carga que o cria: $E = k|Q|/d^2$. Multiplicando por $q$, volta-se a Coulomb.
+
+**“Por que o celular perde o sinal no elevador?”** A caixa metálica funciona como blindagem (gaiola de Faraday): as ondas de rádio quase não entram.
+
+## Exemplos extras
+
+**Extra 1.** Calcule o campo a 30 cm de uma carga de $-6\ \mu$C e diga o sentido.
+
+*Resolução:* $E = 9 \times 10^9 \cdot 6 \times 10^{-6}/0{,}30^2 = 6{,}0 \times 10^5$ N/C, apontando **para a carga** (ela é negativa).
+
+**Extra 2.** Um elétron está num campo uniforme de $1{,}0 \times 10^4$ N/C. Calcule a força e a aceleração ($m = 9{,}1 \times 10^{-31}$ kg).
+
+*Resolução:* $F = 1{,}6 \times 10^{-19} \cdot 1{,}0 \times 10^4 = 1{,}6 \times 10^{-15}$ N, oposta ao campo. $a = F/m \approx 1{,}8 \times 10^{15}$ m/s²: enorme, porque a massa é minúscula.
+
+## Atividade experimental investigativa · A gaiola de Faraday do celular
+
+*Tempo:* 1 período em grupos de 4 (um celular por grupo, emprestado com autorização)
+
+**Pergunta investigativa**
+
+Que tipo de invólucro impede um celular de receber uma chamada? O que eles têm em comum?
+
+**Hipóteses que costumam aparecer**
+
+- "Qualquer coisa grossa bloqueia."
+- "Só metal bloqueia."
+- "Nada bloqueia o sinal do celular."
+
+**Materiais**
+
+Um celular por grupo (de alguém da equipe, com autorização), outro celular para ligar, saco plástico, caixa de papelão, papel-alumínio, panela com tampa (ou lata de biscoito metálica), pote de plástico com tampa.
+
+**Segurança**
+
+Não use micro-ondas como gaiola. Devolva os celulares aos donos ao fim. Não molhe os aparelhos.
+
+**Procedimento**
+
+1. Confira que o celular recebe chamadas sem nada em volta.
+2. Coloque-o dentro de cada invólucro, bem fechado, e ligue para ele.
+3. Anote se tocou e quantas barras de sinal havia antes de fechar.
+4. No papel-alumínio, teste 1 camada e depois 3 camadas, sem frestas.
+
+| Invólucro | Material | Fechado sem frestas? | Recebeu a chamada? |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Quais invólucros bloquearam? Que material eles têm?
+2. O papel-alumínio com frestas bloqueou? O que isso indica?
+3. Por que o plástico grosso não bloqueia e o alumínio fino bloqueia?
+4. Relacione com o carro numa tempestade e com o elevador.
+
+**O que se espera encontrar**
+
+Plástico e papelão não bloqueiam. A lata ou panela metálica fechada costuma bloquear; o papel-alumínio bloqueia quando envolve sem frestas (com frestas, o sinal entra). O que importa é ser condutor e fechado, não a espessura.
+
+**Retomada dos conceitos**
+
+- **Blindagem eletrostática:** cargas livres do condutor se rearranjam e anulam o campo dentro.
+- **Condutores x isolantes** (aula 1).
+- As ondas do celular são **ondas eletromagnéticas** (campos elétricos e magnéticos), assunto da 2ª série.
+
+**Sem laboratório**
+
+Use a simulação de campo elétrico: com carga de prova positiva e negativa, registre o sentido da força em 4 pontos e compare com o desenho das linhas. Discuta o caso do elevador e do carro a partir da ideia de blindagem.
+
+## Sem projetor (plano B)
+
+Desenhe as linhas de uma carga positiva, de uma negativa e de placas paralelas (Quadro 2) e pergunte, ponto a ponto, para onde iria uma carga positiva e uma negativa.
+
+## Pergunta de saída
+
+"Num ponto, o campo aponta para a direita. Para onde vai a força num elétron colocado ali?" (Para a esquerda.)
 
 ---
 ```

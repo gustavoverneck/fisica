@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Três processos (período 1)
+# Guia do professor · Propagação do calor
+
+**Objetivo:** Explicar condução, convecção e radiação, calcular o fluxo de calor por condução e analisar isolantes térmicos e a garrafa térmica.
+
+**Pré-requisitos:** Temperatura e calor.
+
+## Conteúdo de quadro · Quadro 1 · Três processos (período 1)
 
 ## Propagação do calor
 
@@ -16,7 +22,7 @@ $$P = \frac{Q}{\Delta t} = \frac{k\,A\,\Delta T}{L}$$
 **Exemplo.** Isolante com $k = 0{,}04$, $A = 2{,}0$ m², $\Delta T = 20$ K, $L = 0{,}08$ m: $P = \dfrac{0{,}04 \cdot 2{,}0 \cdot 20}{0{,}08} = 20$ W.
 
 
-# Conteúdo de quadro · Quadro 2 · Convecção, radiação e isolamento (período 2)
+## Conteúdo de quadro · Quadro 2 · Convecção, radiação e isolamento (período 2)
 
 ## Mais dois processos
 
@@ -37,6 +43,94 @@ $$P = \frac{Q}{\Delta t} = \frac{k\,A\,\Delta T}{L}$$
 
 **Atenção:** agasalho não "dá" calor: diminui a perda · condução precisa de contato; radiação não.
 
+
+## Dúvidas comuns dos alunos
+
+**“O cobertor esquenta?”** Não produz calor. Ele é isolante: segura o ar parado e diminui a perda do calor do seu corpo.
+
+**“Por que o ar-condicionado fica no alto e o aquecedor embaixo?”** Ar frio é mais denso e desce; ar quente sobe. Assim a convecção espalha o ar pelo ambiente.
+
+**“Por que casas no litoral do ES costumam ter cores claras?”** Superfícies claras refletem mais radiação do Sol e esquentam menos.
+
+**“Como o calor do Sol chega se no espaço não há ar?”** Por radiação: ondas eletromagnéticas atravessam o vácuo.
+
+**“Por que o piso frio parece mais frio que o tapete na mesma temperatura?”** A cerâmica conduz melhor e tira calor do pé mais rápido; o tapete, com ar preso, é isolante.
+
+## Exemplos extras
+
+**Extra 1.** Uma janela de vidro ($k = 0{,}8$ W/(m·K)) tem 1,5 m² e 4 mm de espessura. Dentro faz 10 K a mais que fora. Qual o fluxo de calor?
+
+*Resolução:* $P = 0{,}8 \cdot 1{,}5 \cdot 10/0{,}004 = 3\,000$ W. Muito! Por isso vidro duplo (com ar no meio) isola bem melhor.
+
+**Extra 2.** Uma parede de tijolo ($k \approx 0{,}7$) com 10 m², 15 cm de espessura e 10 K de diferença: qual o fluxo?
+
+*Resolução:* $P = 0{,}7 \cdot 10 \cdot 10/0{,}15 \approx 470$ W.
+
+## Atividade experimental investigativa · Qual material isola melhor?
+
+*Tempo:* 1 período em grupos de 4 (ou 2 grupos de dados combinados)
+
+**Pergunta investigativa**
+
+Que material mantém a água quente por mais tempo?
+
+**Hipóteses que costumam aparecer**
+
+- "Papel-alumínio isola melhor porque é brilhante."
+- "Jornal não isola nada."
+- "Lã é a melhor porque é quente."
+
+**Materiais**
+
+5 latas ou copos iguais, materiais para envolver: jornal (várias folhas), papel-alumínio, lã ou tecido grosso, isopor, nada (controle); água quente da garrafa térmica (cerca de 60 °C), termômetro culinário, cronômetro, elástico.
+
+**Segurança**
+
+Água quente até cerca de 60 °C, servida pelo professor. Não segure a lata sem proteção.
+
+**Procedimento**
+
+1. Envolva cada lata com um material, mesma espessura aproximada; deixe uma sem nada.
+2. Coloque o mesmo volume de água quente em cada uma e tampe com papelão.
+3. Meça a temperatura a cada 3 min por 21 min.
+4. Calcule a queda total de temperatura de cada uma.
+
+| Material | T inicial (°C) | T após 9 min | T após 21 min | Queda total (°C) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Ordene os materiais do melhor ao pior isolante.
+2. Por que a lata sem nada é importante (controle)?
+3. O que lã, jornal e isopor têm em comum? (Ar preso.)
+4. Por que o papel-alumínio ajuda pouco sozinho, mas é usado na garrafa térmica?
+
+**O que se espera encontrar**
+
+Isopor, lã e várias folhas de jornal costumam reduzir bem a queda de temperatura (prendem ar, que conduz pouco). Papel-alumínio sozinho ajuda pouco (é condutor; só reduz a radiação). A lata sem nada esfria mais rápido.
+
+**Retomada dos conceitos**
+
+- **Condução** e materiais isolantes ($k$ baixo).
+- **Radiação** e superfícies espelhadas.
+- **Controle experimental** e variável única.
+
+**Sem laboratório**
+
+Use a simulação de condução da aula: varie k, A, ΔT e L, uma de cada vez, e registre P; confira que dobrar L divide P pela metade.
+
+## Sem projetor (plano B)
+
+Desenhe os três processos (Quadro 1) e a garrafa térmica (Quadro 2). Peça para a turma classificar 10 situações do dia a dia como condução, convecção ou radiação.
+
+## Pergunta de saída
+
+"Por que o cobertor nos mantém aquecidos se ele não produz calor?" (É isolante: diminui a perda de calor do corpo.)
 
 ---
 ```

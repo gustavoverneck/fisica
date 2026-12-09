@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Fake news na ciência
+# Guia do professor · Fake news na ciência
+
+**Objetivo:** Reconhecer características de desinformação científica, aplicar perguntas de checagem a fontes e usar estimativas físicas para avaliar afirmações.
+
+**Pré-requisitos:** Notação científica (para as estimativas).
+
+## Conteúdo de quadro · Quadro 1 · Fake news na ciência
 
 ## O que é
 
@@ -32,6 +38,95 @@ $$\frac{6}{3{,}84 \times 10^{8}} \approx 1{,}6 \times 10^{-8}$$
 
 **Atenção:** ser publicado na internet não é ser científico · um único estudo pequeno não prova nada sozinho.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se um médico ou cientista falou, é verdade?”** Não necessariamente. Vale a evidência apresentada e se outros especialistas confirmam. Um especialista fora da sua área, ou com interesse em vender algo, pode errar.
+
+**“A ciência muda de ideia; então não dá para confiar?”** Mudar com novas evidências é justamente o que a torna confiável. O que tem muitas evidências acumuladas raramente muda por inteiro.
+
+**“Se muita gente compartilhou, deve ser verdade?”** Não. Quantidade de compartilhamentos mede alcance, não veracidade; notícias falsas costumam se espalhar até mais rápido.
+
+**“Como saber se um site é confiável?”** Veja quem assina, se cita fontes verificáveis, se é de universidade, órgão oficial ou veículo com correções públicas; desconfie de sites que só existem para viralizar.
+
+**“Agência de checagem também pode errar?”** Pode, por isso elas mostram as fontes usadas. Compare mais de uma e veja o raciocínio, não só o selo "falso".
+
+## Exemplos extras
+
+**Extra 1.** Um vídeo diz que um asteroide "passará a 400 mil km da Terra e pode atingir o planeta". O que a distância indica?
+
+*Resolução:* $4 \times 10^{5}$ km é mais que a distância da Lua ($3{,}84 \times 10^{5}$ km): passa longe. A manchete usa um número real para causar medo.
+
+**Extra 2.** Uma postagem anuncia um "gerador que produz mais energia do que consome, sem combustível". Que princípio físico ele contraria?
+
+*Resolução:* A conservação da energia: nenhuma máquina tira energia do nada nem tem rendimento acima de 100%. É sinal claro de golpe ou erro.
+
+## Atividade experimental investigativa · Investigação de manchetes
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Usando as perguntas de checagem e uma estimativa física, conseguimos decidir se uma manchete é confiável?
+
+**Hipóteses que costumam aparecer**
+
+- "Dá para saber só pelo título."
+- "Se tem números, é científico."
+- "Com as 5 perguntas, sempre se chega a uma conclusão."
+
+**Materiais**
+
+Cartões com 6 manchetes preparadas pelo professor (3 verdadeiras, 3 falsas ou distorcidas, todas com números conferíveis), celular com internet por grupo (opcional), calculadora, roteiro das 5 perguntas.
+
+**Segurança**
+
+Não compartilhe nas redes os conteúdos analisados. Não use manchetes que exponham pessoas reais da comunidade.
+
+**Procedimento**
+
+1. Cada grupo recebe 2 manchetes e escreve, antes de pesquisar, se acha verdadeira ou falsa e por quê.
+2. Aplique as 5 perguntas de checagem (quem, onde, outras fontes, evidência, emoção).
+3. Faça uma estimativa física para testar o número principal da manchete (ordem de grandeza, conservação da energia, distância, tempo).
+4. Dê o veredito (confiável, enganosa, falsa, sem evidência suficiente) e apresente em 2 min.
+
+| Manchete | Palpite inicial | Pergunta que mais ajudou | Estimativa física | Veredito |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Quantos palpites iniciais estavam certos?
+2. Que sinal de alerta apareceu mais nas falsas?
+3. A estimativa física foi suficiente sozinha? Quando não foi?
+4. Escreva uma regra pessoal para antes de compartilhar.
+
+**O que se espera encontrar**
+
+Os palpites iniciais erram com frequência; as perguntas de checagem e as estimativas resolvem a maioria dos casos. Alguns casos ficam como "sem evidência suficiente", o que também é uma conclusão válida.
+
+**Retomada dos conceitos**
+
+- Critérios de **fonte confiável** (CE3: comunicar e avaliar informações).
+- **Estimativa** física como ferramenta de checagem.
+- Ciência como processo que se corrige.
+
+**Sem laboratório**
+
+A atividade funciona com cartões impressos ou escritos no quadro, sem internet: a checagem se apoia nas perguntas e nas contas.
+
+## Sem projetor (plano B)
+
+Escreva no quadro as 5 perguntas e faça a conta da Muralha da China com a turma; depois, cada aluno inventa uma manchete falsa e o colega aponta o sinal de alerta.
+
+## Pergunta de saída
+
+"Cite duas perguntas que você deve fazer antes de compartilhar uma notícia científica." (Quem disse? Onde foi publicado? Outras fontes confirmam? Qual a evidência?)
 
 ---
 ```

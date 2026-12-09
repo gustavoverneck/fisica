@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Calor sensível (período 1)
+# Guia do professor · Calor sensível
+
+**Objetivo:** Calcular calor sensível ($Q = mc\Delta T$), interpretar calor específico e capacidade térmica e resolver trocas de calor em calorímetros.
+
+**Pré-requisitos:** Temperatura, calor e equilíbrio térmico.
+
+## Conteúdo de quadro · Quadro 1 · Calor sensível (período 1)
 
 ## Calor sensível
 
@@ -23,7 +29,7 @@ $$Q = m\,c\,\Delta T$$
 **Exemplo.** 0,50 kg de água recebe 84 kJ: $\Delta T = \dfrac{84\,000}{0{,}50 \cdot 4\,200} = 40$ K. De 20 °C vai a 60 °C.
 
 
-# Conteúdo de quadro · Quadro 2 · Calorimetria (período 2)
+## Conteúdo de quadro · Quadro 2 · Calorimetria (período 2)
 
 ## Trocas de calor
 
@@ -46,6 +52,94 @@ $$0{,}50\,T_f = 16 + 6 \Rightarrow T_f = 44\ °\text{C}$$
 
 **Atenção:** a temperatura final não é a média simples (só se as capacidades térmicas forem iguais) · calor não é algo que o corpo "contém".
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que a água demora tanto para ferver?”** O calor específico da água é alto: é preciso muita energia para cada grau. Por isso ela também segura a temperatura (o mar regula o clima do litoral).
+
+**“Calor específico e capacidade térmica são a mesma coisa?”** Não. O calor específico é do material (por kg). A capacidade térmica é do corpo todo ($C = mc$): uma panela grande tem capacidade maior que uma pequena do mesmo material.
+
+**“Por que a temperatura final não é a média?”** Só seria a média com quantidades e materiais iguais. Quem tem mais massa (ou c maior) "puxa" a temperatura final para perto da sua.
+
+**“Frio passa de um corpo para outro?”** Não existe "frio" passando. O calor sai do corpo quente para o frio; o frio é a falta de energia térmica relativa.
+
+**“Por que no deserto faz muito calor de dia e frio à noite?”** Areia e ar seco têm pouca capacidade de segurar energia e quase não há água para regular: esquentam e esfriam rápido.
+
+## Exemplos extras
+
+**Extra 1.** Quanta energia é preciso para aquecer 2,0 L de água (2,0 kg) de 20 °C a 100 °C? Com uma fonte de 1 500 W, sem perdas, quanto tempo leva?
+
+*Resolução:* $Q = 2{,}0 \cdot 4\,200 \cdot 80 = 672\,000$ J; $\Delta t = Q/P = 672\,000/1\,500 = 448$ s, cerca de 7,5 min (na prática mais, por perdas).
+
+**Extra 2.** Misturam-se 1,0 kg de água a 20 °C e 0,50 kg de água a 50 °C. Qual a temperatura final (sem perdas)?
+
+*Resolução:* $1{,}0\,(T_f - 20) + 0{,}50\,(T_f - 50) = 0 \Rightarrow 1{,}5\,T_f = 45 \Rightarrow T_f = 30$ °C.
+
+## Atividade experimental investigativa · Previsão e medida numa mistura
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+A equação $\sum Q = 0$ prevê a temperatura de uma mistura de água quente e fria? De onde vem a diferença?
+
+**Hipóteses que costumam aparecer**
+
+- "A temperatura final é sempre a média."
+- "O copo não interfere."
+- "A previsão acerta exatamente."
+
+**Materiais**
+
+2 copos de isopor (um dentro do outro, com tampa de papelão), termômetro culinário, copo medidor (ou balança de cozinha), água gelada e água quente da torneira ou garrafa térmica (até cerca de 60 °C).
+
+**Segurança**
+
+Água quente **até 60 °C**, manuseada pelo professor ou com cuidado. Copos firmes na mesa.
+
+**Procedimento**
+
+1. Meça 100 mL (100 g) de água fria e anote a temperatura.
+2. Meça 100 mL de água quente e anote a temperatura.
+3. Preveja a temperatura final com $\sum Q = 0$.
+4. Misture no copo de isopor, tampe, mexa e anote a temperatura após 1 min.
+5. Repita com 50 mL quente + 150 mL fria.
+
+| Mistura | m fria (g) | T fria (°C) | m quente (g) | T quente (°C) | T prevista (°C) | T medida (°C) |
+|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. A temperatura medida ficou acima ou abaixo da prevista? Por quê?
+2. Na mistura 50 + 150 mL, o resultado ficou mais perto de qual temperatura? Explique.
+3. Para onde foi a energia "perdida"?
+4. Como melhorar o calorímetro?
+
+**O que se espera encontrar**
+
+A medida fica 1 a 3 °C abaixo da previsão: parte do calor vai para o copo, o termômetro e o ar. Com mais água fria, o resultado fica mais perto da temperatura fria (maior capacidade térmica). Tampa e copo duplo diminuem as perdas.
+
+**Retomada dos conceitos**
+
+- $\sum Q = 0$ em sistema isolado.
+- **Capacidade térmica** decide quem "puxa" a temperatura final.
+- **Calorímetro** e perdas reais.
+
+**Sem laboratório**
+
+Use a simulação de calorimetria da aula: misture massas e temperaturas diferentes, preveja $T_f$ antes de rodar e anote o erro de cada previsão.
+
+## Sem projetor (plano B)
+
+Desenhe o gráfico T × Q e o calorímetro (Quadro 1) e resolva a mistura do Quadro 2 passo a passo. Discuta areia × mar com exemplo das praias do ES.
+
+## Pergunta de saída
+
+"Por que a areia da praia esquenta mais que a água do mar, recebendo a mesma luz do Sol?" (A água tem calor específico muito maior.)
 
 ---
 ```

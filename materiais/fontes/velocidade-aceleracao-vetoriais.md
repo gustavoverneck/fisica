@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Velocidade e aceleração vetoriais
+# Guia do professor · Velocidade e aceleração vetoriais
+
+**Objetivo:** Diferenciar velocidade média escalar e vetorial, reconhecer a velocidade tangente à trajetória e calcular a aceleração centrípeta.
+
+**Pré-requisitos:** Vetores; velocidade média.
+
+## Conteúdo de quadro · Quadro 1 · Velocidade e aceleração vetoriais
 
 ## Velocidade média: escalar × vetorial
 
@@ -31,6 +37,95 @@ $$a_{cp} = \frac{v^2}{R}$$
 
 **Atenção:** um carro fazendo curva com o velocímetro parado **tem** aceleração · dobrar a velocidade quadruplica a aceleração centrípeta.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se o velocímetro não muda, como pode haver aceleração?”** Porque a direção da velocidade está mudando, e velocidade é vetor. Essa é a aceleração centrípeta.
+
+**“Para onde vai uma pedra solta de uma funda girando?”** Pela tangente, na direção que a velocidade tinha no instante em que foi solta, não para fora em linha radial.
+
+**“A velocidade média vetorial pode ser zero com o carro andando?”** Sim, se ele voltar ao ponto de partida: o deslocamento é zero.
+
+**“Por que as curvas fechadas exigem velocidade baixa?”** Com raio pequeno, $v^2/R$ fica grande; é preciso força grande para fazer a curva, e o atrito dos pneus tem limite.
+
+**“A aceleração centrípeta é a mesma coisa que força centrífuga?”** Não. A aceleração centrípeta aponta para dentro. A sensação de ser jogado para fora é a inércia do seu corpo querendo seguir em linha reta.
+
+## Exemplos extras
+
+**Extra 1.** Uma pessoa dá meia volta numa praça circular de raio 20 m em 30 s. Qual o módulo da velocidade média vetorial? (Use π ≈ 3,14.)
+
+*Resolução:* Deslocamento = diâmetro = 40 m: $|\vec v_m| = 40/30 \approx 1{,}3$ m/s. A escalar: $\pi \cdot 20/30 \approx 2{,}1$ m/s.
+
+**Extra 2.** Um carro faz uma rotatória de raio 20 m a 10 m/s. Qual a aceleração centrípeta?
+
+*Resolução:* $a_{cp} = 10^2/20 = 5$ m/s².
+
+## Atividade experimental investigativa · Para onde a bolinha escapa?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Quando uma bolinha que gira em círculo deixa de ser guiada, em que direção ela sai?
+
+**Hipóteses que costumam aparecer**
+
+- "Sai para fora, afastando-se do centro."
+- "Continua fazendo curva."
+- "Sai pela tangente."
+
+**Materiais**
+
+Prato descartável de papel (ou tampa de pizza) cortado em meia-lua ou com um trecho removido, bolinha de gude, folha de papel grande, caneta, régua.
+
+**Segurança**
+
+Atividade segura. Faça no chão ou numa mesa com borda.
+
+**Procedimento**
+
+1. Corte cerca de 1/4 da borda do prato.
+2. Apoie o prato sobre a folha e role a bolinha encostada na borda interna, dando voltas.
+3. Quando ela chegar ao trecho cortado, sai do prato: marque na folha o caminho que ela fez.
+4. Desenhe o círculo do prato e a reta tangente no ponto de saída. Compare.
+5. Repita girando o prato para mudar o ponto de saída.
+
+| Tentativa | A bolinha saiu pela tangente? (s/n) | Desvio aproximado (°) |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. O caminho da bolinha foi reto ou curvo depois de sair?
+2. Coincidiu com a tangente ou com a linha que sai do centro?
+3. Que força fazia a bolinha curvar enquanto estava no prato? Para onde ela apontava?
+4. Por que, ao fazer uma curva de carro, parecemos ser jogados para fora?
+
+**O que se espera encontrar**
+
+A bolinha sai em linha reta, praticamente pela tangente. Enquanto está no prato, a borda empurra para o centro (força centrípeta). A sensação de "ser jogado para fora" é a inércia.
+
+**Retomada dos conceitos**
+
+- Velocidade **tangente** à trajetória.
+- Aceleração **centrípeta** aponta para o centro.
+- Inércia (prepara as leis de Newton).
+
+**Sem laboratório**
+
+Use a simulação de movimento circular da aula: veja as setas de velocidade e aceleração, varie v e R e anote $a_{cp}$.
+
+## Sem projetor (plano B)
+
+Desenhe a curva com as setas (Quadro) e resolva o exemplo da caminhada em L calculando as duas velocidades médias.
+
+## Pergunta de saída
+
+"Numa curva com velocidade constante há aceleração? Para onde ela aponta?" (Sim, centrípeta, para o centro da curva.)
 
 ---
 ```

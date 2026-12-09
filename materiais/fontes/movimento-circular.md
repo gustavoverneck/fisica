@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Movimento circular uniforme
+# Guia do professor · Movimento circular e força centrípeta
+
+**Objetivo:** Descrever o MCU (período, frequência, velocidades linear e angular), calcular a aceleração e a força centrípeta e identificar quem faz o papel dessa força.
+
+**Pré-requisitos:** Velocidade e aceleração vetoriais; 2ª lei de Newton (1ª série).
+
+## Conteúdo de quadro · Quadro 1 · Movimento circular uniforme
 
 ## Movimento circular uniforme (MCU)
 
@@ -23,7 +29,7 @@ $$a_{cp} = \frac{v^2}{R}$$
 **Exemplo.** Roda de 0,35 m com 2 voltas/s: $T = 0{,}5$ s; $\omega = 4\pi \approx 12{,}6$ rad/s; $v = \omega R \approx 4{,}4$ m/s.
 
 
-# Conteúdo de quadro · Quadro 2 · Força centrípeta
+## Conteúdo de quadro · Quadro 2 · Força centrípeta
 
 ## Força centrípeta
 
@@ -47,6 +53,92 @@ $$F_{cp} = \frac{m\,v^2}{R}$$
 
 **Atenção:** dobrar a velocidade quadruplica a força necessária · a "força centrífuga" que sentimos no carro é a nossa inércia, não uma força para fora.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a rapidez é constante, como pode ter aceleração?”** Aceleração é mudança de velocidade, e velocidade tem direção. No MCU a direção muda o tempo todo: a aceleração aponta para o centro.
+
+**“O que me joga para fora na curva do ônibus?”** Nada te empurra para fora. Seu corpo tende a seguir reto (inércia) enquanto o ônibus vira; para você, parece um empurrão para fora.
+
+**“Se cortar o fio, a pedra sai voando para fora (radialmente)?”** Não. Sai pela **tangente**, na direção da velocidade que tinha naquele instante.
+
+**“Por que estrada com curva fechada tem limite de velocidade baixo?”** A força necessária cresce com $v^2$. Se o atrito não der conta (pista molhada), o carro sai pela tangente.
+
+**“Rpm e Hz são a mesma coisa?”** Medem a mesma ideia (voltas por tempo): rpm por minuto, Hz por segundo. Divida rpm por 60 para obter Hz.
+
+## Exemplos extras
+
+**Extra 1.** Um ventilador gira a 1 200 rpm e as pás têm 0,30 m. Ache $f$, $T$ e a velocidade da ponta da pá.
+
+*Resolução:* $f = 1\,200/60 = 20$ Hz; $T = 0{,}05$ s; $v = 2\pi R f = 2\pi \cdot 0{,}30 \cdot 20 \approx 38$ m/s (cerca de 136 km/h).
+
+**Extra 2.** Uma pedra de 0,20 kg gira presa a um fio de 0,50 m a 3,0 m/s numa mesa lisa. Qual a tração no fio?
+
+*Resolução:* A tração faz o papel de centrípeta: $T = mv^2/R = 0{,}20 \cdot 3{,}0^2/0{,}50 = 3{,}6$ N.
+
+## Atividade experimental investigativa · A rolha que gira
+
+*Tempo:* 1 período em grupos de 4 (no pátio ou espaço livre)
+
+**Pergunta investigativa**
+
+Mantendo a mesma força no fio, como a velocidade da rolha depende do raio da volta?
+
+**Hipóteses que costumam aparecer**
+
+- "Raio maior exige girar mais devagar."
+- "A velocidade não muda com o raio."
+- "Raio maior, mais rápido."
+
+**Materiais**
+
+Tubo de caneta vazio (liso), 1,5 m de linha de náilon, uma rolha ou bolinha de borracha, 5 arruelas iguais (ou porcas), fita colorida para marcar o raio, cronômetro, régua.
+
+**Segurança**
+
+Gire acima da cabeça, longe dos colegas. Use rolha ou borracha (nada duro ou pontudo).
+
+**Procedimento**
+
+1. Amarre a rolha numa ponta da linha, passe a linha pelo tubo e pendure as arruelas na outra ponta (elas fornecem a força centrípeta).
+2. Marque com fita o raio de 30 cm na linha, logo abaixo do tubo.
+3. Gire a rolha num círculo horizontal, ajustando a rapidez até a marca ficar parada junto ao tubo.
+4. Cronometre 10 voltas. Repita para raios de 50 cm e 70 cm.
+
+| Raio R (m) | Tempo de 10 voltas (s) | T (s) | v = 2πR/T (m/s) | v²/R (m/s²) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. A rolha precisou girar mais rápido ou mais devagar com raio maior?
+2. A coluna $v^2/R$ ficou aproximadamente constante? Por quê? (A força, o peso das arruelas, não mudou.)
+3. Com o dobro de arruelas e o mesmo raio, o que você espera para $v$?
+4. Quem faz o papel da força centrípeta na rolha?
+
+**O que se espera encontrar**
+
+Com raio maior a rolha precisa de velocidade maior, e $v^2/R$ fica aproximadamente constante (a força das arruelas é a mesma). Diferenças vêm do atrito no tubo e de o círculo não ser exatamente horizontal. Quem faz a força centrípeta é a tração da linha.
+
+**Retomada dos conceitos**
+
+- **MCU:** $v = 2\pi R/T$.
+- **Força centrípeta** $F_{cp} = mv^2/R$ feita por uma força real (tração).
+- Medida de período por **várias voltas** (reduz erro).
+
+**Sem laboratório**
+
+Use a simulação de MCU: fixe o raio e aumente a velocidade, observe a força necessária; depois solte o objeto e veja a saída pela tangente.
+
+## Sem projetor (plano B)
+
+Gire um balde com um pouco de água (ou uma bolinha num barbante) e desenhe as setas de velocidade e de força (Quadros 1 e 2). Discuta a curva do ônibus.
+
+## Pergunta de saída
+
+"Se uma pedra girando no fio se solta, em que direção ela sai?" (Pela tangente, na direção da velocidade naquele instante.)
 
 ---
 ```

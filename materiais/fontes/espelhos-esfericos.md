@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Espelhos côncavo e convexo
+# Guia do professor · Espelhos esféricos
+
+**Objetivo:** Construir imagens em espelhos côncavos e convexos, usar a equação de Gauss e o aumento linear, e reconhecer aplicações.
+
+**Pré-requisitos:** Reflexão e espelho plano.
+
+## Conteúdo de quadro · Quadro 1 · Espelhos côncavo e convexo
 
 ## Espelhos esféricos
 
@@ -24,7 +30,7 @@
 **Convexo:** imagem sempre **virtual, direita e menor**, com campo de visão maior (retrovisor, espelho de garagem).
 
 
-# Conteúdo de quadro · Quadro 2 · Equação de Gauss
+## Conteúdo de quadro · Quadro 2 · Equação de Gauss
 
 ## Cálculos
 
@@ -43,6 +49,93 @@ $$\frac{1}{f} = \frac{1}{p} + \frac{1}{p'} \qquad A = \frac{i}{o} = -\frac{p'}{p
 
 **Atenção:** no convexo, $f$ entra **negativo** · confira o sinal de $p'$ antes de dizer se é real ou virtual.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que no retrovisor está escrito que os objetos estão mais perto do que parecem?”** O espelho convexo forma imagens menores, e o cérebro interpreta "menor" como "mais longe".
+
+**“Imagem real e virtual: qual a diferença na prática?”** A real é formada pelos próprios raios e pode ser projetada numa tela. A virtual é formada pelos prolongamentos: só se vê olhando o espelho.
+
+**“Por que na colher eu apareço de cabeça para baixo?”** A parte funda é um espelho côncavo e você está longe do foco: a imagem é real e invertida. Pela parte de trás (convexa), aparece direita e menor.
+
+**“Para que serve o sinal negativo?”** Ele carrega informação: $p'$ negativo = imagem virtual; $A$ negativo = imagem invertida; $f$ negativo = espelho convexo.
+
+**“Objeto exatamente no foco do côncavo forma imagem onde?”** Os raios saem paralelos e não se encontram: a imagem fica "no infinito" (é o princípio do farol, ao contrário).
+
+## Exemplos extras
+
+**Extra 1.** Espelho côncavo com $f = 20$ cm e objeto a 60 cm. Ache a imagem.
+
+*Resolução:* $\dfrac{1}{p'} = \dfrac{1}{20} - \dfrac{1}{60} = \dfrac{2}{60} \Rightarrow p' = 30$ cm; $A = -30/60 = -0{,}5$: real, invertida, metade do tamanho.
+
+**Extra 2.** Espelho convexo com $f = -30$ cm e objeto a 30 cm. Ache a imagem.
+
+*Resolução:* $\dfrac{1}{p'} = -\dfrac{1}{30} - \dfrac{1}{30} \Rightarrow p' = -15$ cm; $A = +15/30 = +0{,}5$: virtual, direita, metade do tamanho.
+
+## Atividade experimental investigativa · O foco do espelho de maquiagem
+
+*Tempo:* 1 período em grupos de 4 (sala com janela iluminada ou lâmpada)
+
+**Pergunta investigativa**
+
+A equação de Gauss prevê onde se forma a imagem real de um espelho côncavo?
+
+**Hipóteses que costumam aparecer**
+
+- "A imagem sempre fica no foco."
+- "Objeto mais perto, imagem mais longe."
+- "A imagem real é sempre invertida."
+
+**Materiais**
+
+Espelho côncavo de maquiagem (lado de aumento), folha branca como tela, trena, uma lâmpada acesa (ou vela com supervisão), fita.
+
+**Segurança**
+
+Não reflita a luz do Sol nos olhos de ninguém nem em papel (pode queimar). Vela só com o professor.
+
+**Procedimento**
+
+1. **Foco:** aponte o espelho para uma janela distante e mova a folha até a imagem ficar nítida. A distância espelho–folha é $f$.
+2. Coloque a lâmpada a 3 distâncias $p$ maiores que $f$ (por exemplo 2f, 3f, 4f).
+3. Para cada uma, ache a posição da tela com imagem nítida e meça $p'$.
+4. Anote se a imagem é direita ou invertida, maior ou menor.
+
+| p (cm) | p' medido (cm) | p' previsto por Gauss (cm) | Imagem: invertida? maior? |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Compare $p'$ medido com o previsto. Qual a diferença em %?
+2. O que acontece com $p'$ quando o objeto se aproxima do foco?
+3. Por que, com o objeto entre F e o espelho, não se consegue projetar a imagem?
+4. Onde fica a lâmpada num farol de carro?
+
+**O que se espera encontrar**
+
+O foco de espelhos de maquiagem costuma ficar entre 10 e 25 cm. Os $p'$ medidos ficam a poucos centímetros do previsto. Ao aproximar o objeto do foco, a imagem se afasta e cresce; dentro do foco a imagem é virtual e não se projeta. No farol, a lâmpada fica no foco.
+
+**Retomada dos conceitos**
+
+- **Equação de Gauss** e aumento.
+- **Imagem real** (projetável) × **virtual**.
+- Aplicações: farol, espelho de maquiagem.
+
+**Sem laboratório**
+
+Use a simulação de banco óptico: mova o objeto ao longo do eixo do espelho côncavo e anote a natureza da imagem em 5 posições; repita com o convexo.
+
+## Sem projetor (plano B)
+
+Use uma colher de inox: a turma olha o próprio reflexo nos dois lados. Desenhe os raios notáveis (Quadro 1) e resolva os dois casos do Quadro 2.
+
+## Pergunta de saída
+
+"Por que o retrovisor do lado do passageiro é convexo?" (Mostra uma região maior; as imagens ficam menores e direitas.)
 
 ---
 ```

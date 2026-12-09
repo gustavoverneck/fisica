@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Fenômenos sonoros
+# Guia do professor · Fenômenos sonoros e efeito Doppler
+
+**Objetivo:** Explicar reflexão (eco), absorção, difração, interferência e ressonância do som e calcular a frequência percebida no efeito Doppler (fonte móvel).
+
+**Pré-requisitos:** Ondas sonoras e $v = \lambda f$.
+
+## Conteúdo de quadro · Quadro 1 · Fenômenos sonoros
 
 ## O som e os obstáculos
 
@@ -18,7 +24,7 @@ $$d = \frac{v\,\Delta t}{2}$$
 - $\Delta t$: tempo de ida e volta; dividir por 2 porque o som vai e volta. Usado no sonar e no ultrassom.
 
 
-# Conteúdo de quadro · Quadro 2 · Efeito Doppler
+## Conteúdo de quadro · Quadro 2 · Efeito Doppler
 
 ## Efeito Doppler
 
@@ -44,6 +50,94 @@ $$\text{aproximação: } f_o = f\,\frac{v}{v - v_f} \qquad \text{afastamento: } 
 
 **Atenção:** confira o resultado: aproximando, $f_o > f$ · no eco, divida o tempo por 2.
 
+
+## Dúvidas comuns dos alunos
+
+**“A sirene muda de som de verdade quando passa?”** Não. Ela emite sempre a mesma frequência. O que muda é a frequência que chega ao seu ouvido, por causa do movimento.
+
+**“Por que dividir por 2 no eco?”** O tempo medido é de ida e volta. A distância até o obstáculo é só a ida.
+
+**“Por que ouço a música da festa vizinha, mas só os graves?”** Os sons graves (λ grande) contornam melhor os obstáculos (difração) e são menos absorvidos pelas paredes.
+
+**“Por que o banheiro faz minha voz soar melhor?”** Paredes lisas refletem muito (reverberação) e reforçam algumas frequências (ressonância do ambiente).
+
+**“O Doppler só acontece com som?”** Não. Acontece com qualquer onda: radar da polícia (ondas de rádio) e luz de galáxias, que fica mais avermelhada quando elas se afastam.
+
+## Exemplos extras
+
+**Extra 1.** Você grita diante de um paredão e ouve o eco 0,50 s depois. A que distância está o paredão? ($v = 340$ m/s)
+
+*Resolução:* $d = \dfrac{340 \cdot 0{,}50}{2} = 85$ m.
+
+**Extra 2.** A mesma sirene de 450 Hz se afasta a 34 m/s. Que frequência o observador percebe?
+
+*Resolução:* $f_o = 450 \cdot \dfrac{340}{340 + 34} = 450 \cdot \dfrac{340}{374} \approx 409$ Hz, mais grave que 450 Hz.
+
+## Atividade experimental investigativa · Medindo a velocidade do som com palmas
+
+*Tempo:* 1 período, com a turma no pátio ou quadra (precisa de um muro grande)
+
+**Pergunta investigativa**
+
+É possível medir a velocidade do som só com um muro, uma trena e um cronômetro?
+
+**Hipóteses que costumam aparecer**
+
+- "O som é instantâneo, não dá para medir."
+- "Vamos achar algo perto de 340 m/s."
+- "O vento muda muito o resultado."
+
+**Materiais**
+
+Muro grande e plano (muro da escola, prédio), trena ou passos medidos, cronômetro do celular, caderno.
+
+**Segurança**
+
+Faça em área livre da escola, longe da rua. Combine sinais para não atrapalhar outras turmas.
+
+**Procedimento**
+
+1. Fique a cerca de 50 m do muro e meça a distância $d$ (passos de 1 m ou trena).
+2. Um aluno bate palmas num ritmo que faça cada palma coincidir com o eco da anterior.
+3. Outro cronometra 20 palmas nesse ritmo.
+4. O intervalo entre palmas ($T$ = tempo total ÷ 20) é o tempo de ida e volta: $v = 2d/T$.
+5. Repita 3 vezes com alunos diferentes.
+
+| Tentativa | Distância d (m) | Tempo de 20 palmas (s) | T (s) | v = 2d/T (m/s) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Calcule a média das velocidades. Ficou perto do valor de referência (cerca de 340 m/s)?
+2. Por que cronometrar 20 palmas, e não só uma?
+3. Quais são as maiores fontes de erro (ritmo, distância, reação)?
+4. O que mudaria num dia muito quente?
+
+**O que se espera encontrar**
+
+Valores entre cerca de 300 e 380 m/s, com média próxima de 340 m/s. Cronometrar várias palmas reduz o erro de reação. Erros: acertar o ritmo exato, medir a distância, eco de outras paredes. Em dias mais quentes o som é um pouco mais rápido.
+
+**Retomada dos conceitos**
+
+- **Reflexão** e **eco**: $d = v\,\Delta t/2$.
+- O som tem **velocidade finita**, que depende do meio.
+- **Medida** com média e discussão de erros.
+
+**Sem laboratório**
+
+Use a simulação de Doppler: com a fonte parada, aproximando e afastando, registre a frequência percebida para 3 velocidades e compare com a fórmula. Depois resolva o eco com o tempo do trovão (3 s por km).
+
+## Sem projetor (plano B)
+
+Desenhe as frentes de onda da fonte em movimento (Quadro 2) e imite uma sirene passando. Para eco, use a regra do trovão.
+
+## Pergunta de saída
+
+"Uma ambulância passa por você. O som fica mais agudo antes ou depois de passar?" (Antes, enquanto se aproxima.)
 
 ---
 ```

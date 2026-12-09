@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · O que é o som
+# Guia do professor · Ondas sonoras e qualidades do som
+
+**Objetivo:** Caracterizar o som como onda mecânica longitudinal, relacionar altura, intensidade e timbre às grandezas da onda e usar $v = \lambda f$.
+
+**Pré-requisitos:** Elementos de uma onda (2ª série): amplitude, frequência, comprimento de onda.
+
+## Conteúdo de quadro · Quadro 1 · O que é o som
 
 ## Som: uma onda mecânica
 
@@ -20,7 +26,7 @@ $$v = \lambda\,f \qquad T = \frac{1}{f}$$
 **Exemplo.** $f = 425$ Hz no ar: $\lambda = 340/425 = 0{,}80$ m.
 
 
-# Conteúdo de quadro · Quadro 2 · Qualidades do som
+## Conteúdo de quadro · Quadro 2 · Qualidades do som
 
 ## Altura, intensidade e timbre
 
@@ -37,6 +43,93 @@ $$v = \lambda\,f \qquad T = \frac{1}{f}$$
 
 **Atenção:** "alto" em Física quer dizer **agudo**, não forte · aumentar o volume muda a amplitude, não a frequência.
 
+
+## Dúvidas comuns dos alunos
+
+**“No espaço dá para ouvir uma explosão?”** Não. No vácuo não há meio para o som se propagar. Nos filmes, o barulho é acrescentado.
+
+**“"Fala mais alto" é o mesmo que "fala mais agudo"?”** No dia a dia, "alto" quer dizer forte. Em Física, alto é **agudo** (frequência maior) e forte é **intensidade** (amplitude maior).
+
+**“O ar vai junto com o som até meu ouvido?”** Não. Cada camada de ar vibra no lugar e empurra a seguinte. O que viaja é a energia (a perturbação).
+
+**“Por que o som chega antes pelo trilho do que pelo ar?”** O som é mais rápido em sólidos: as partículas estão mais ligadas e passam a vibração mais depressa.
+
+**“Por que reconheço a voz de alguém mesmo na mesma nota de outra pessoa?”** Pelo timbre: cada voz mistura frequências de um jeito próprio.
+
+## Exemplos extras
+
+**Extra 1.** Um som de 170 Hz se propaga no ar (340 m/s). Qual o comprimento de onda?
+
+*Resolução:* $\lambda = v/f = 340/170 = 2{,}0$ m.
+
+**Extra 2.** Você vê um relâmpago e ouve o trovão 3,0 s depois. A que distância caiu o raio? (A luz chega quase instantaneamente.)
+
+*Resolução:* $d = v\,\Delta t = 340 \cdot 3{,}0 \approx 1\,000$ m, cerca de 1 km. Regra prática: cerca de 3 segundos por quilômetro.
+
+## Atividade experimental investigativa · Garrafas musicais
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como a quantidade de água numa garrafa muda o som produzido ao soprar e ao bater nela?
+
+**Hipóteses que costumam aparecer**
+
+- "Mais água, sempre mais agudo."
+- "Soprar e bater dão o mesmo resultado."
+- "A garrafa vazia é a mais aguda."
+
+**Materiais**
+
+5 garrafas de vidro iguais, água, régua, colher de metal, celular com aplicativo afinador ou analisador de frequência (gratuito; opcional).
+
+**Segurança**
+
+Cuidado com vidro: bata de leve, com a colher, e mantenha as garrafas na mesa. Se uma trincar, pare e avise.
+
+**Procedimento**
+
+1. Coloque alturas de água diferentes nas garrafas (0, 5, 10, 15 e 20 cm) e meça também a altura da coluna de ar acima da água.
+2. Sopre na boca de cada garrafa e anote a frequência (aplicativo) ou ordene do mais grave ao mais agudo pelo ouvido.
+3. Bata em cada garrafa com a colher e repita.
+
+| Altura da água (cm) | Coluna de ar (cm) | Soprando: frequência (Hz) ou ordem | Batendo: frequência (Hz) ou ordem |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Soprando, o som fica mais agudo com mais ou menos água? E batendo?
+2. Por que os dois resultados são opostos? (O que vibra em cada caso?)
+3. Soprando, faça o gráfico frequência × coluna de ar. Que relação aparece?
+4. Como um músico afinaria essas garrafas para tocar uma escala?
+
+**O que se espera encontrar**
+
+Soprando, vibra a **coluna de ar**: menos ar (mais água) → som mais agudo. Batendo, vibra o **vidro com a água**: mais água → som mais grave (mais massa vibrando). A frequência ao soprar cresce quando a coluna de ar diminui (aproximadamente inversamente proporcional).
+
+**Retomada dos conceitos**
+
+- **Altura** depende da **frequência**.
+- O som é produzido por algo que **vibra** e precisa de **meio**.
+- $v = \lambda f$: coluna de ar menor → $\lambda$ menor → $f$ maior.
+
+**Sem laboratório**
+
+Use a simulação de som da aula: varie a frequência mantendo a amplitude e depois a amplitude mantendo a frequência; registre o que muda no gráfico e na sensação (grave/agudo, forte/fraco).
+
+## Sem projetor (plano B)
+
+Desenhe compressões e rarefações (Quadro 1) e a tabela das qualidades (Quadro 2). Use um elástico esticado ou régua vibrando na beira da mesa para mostrar grave e agudo.
+
+## Pergunta de saída
+
+"Se eu aumentar o volume de uma música, a nota fica mais aguda?" (Não: muda a amplitude, não a frequência.)
 
 ---
 ```

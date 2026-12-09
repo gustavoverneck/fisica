@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Pesando pela órbita
+# Guia do professor · Matéria e energia escura
+
+**Objetivo:** Explicar como a velocidade das órbitas revela a massa, interpretar a curva de rotação das galáxias como evidência de matéria escura e conhecer a energia escura.
+
+**Pré-requisitos:** Gravitação universal e satélites ($v = \sqrt{GM/r}$).
+
+## Conteúdo de quadro · Quadro 1 · Pesando pela órbita
 
 ## Como \"pesar\" um astro
 
@@ -14,7 +20,7 @@ $$v = \sqrt{\frac{G\,M}{r}} \qquad \Rightarrow \qquad M = \frac{v^2\,r}{G}$$
 **Exemplo.** Terra: $v = 3 \times 10^4$ m/s e $r = 1{,}5 \times 10^{11}$ m → $M = \dfrac{(3 \times 10^4)^2 \cdot 1{,}5 \times 10^{11}}{6{,}67 \times 10^{-11}} \approx 2 \times 10^{30}$ kg (a massa do Sol).
 
 
-# Conteúdo de quadro · Quadro 2 · Matéria escura e energia escura
+## Conteúdo de quadro · Quadro 2 · Matéria escura e energia escura
 
 ## O que não vemos
 
@@ -32,6 +38,97 @@ $$v = \sqrt{\frac{G\,M}{r}} \qquad \Rightarrow \qquad M = \frac{v^2\,r}{G}$$
 
 **Atenção:** matéria escura não é buraco negro nem poeira escura · "não sabemos" é uma resposta honesta e o começo de pesquisa.
 
+
+## Dúvidas comuns dos alunos
+
+**“Matéria escura é só poeira ou gás escuro?”** Não. Poeira e gás absorvem ou emitem luz em algum tipo de radiação e já foram contados. A matéria escura não interage com a luz.
+
+**“Se ninguém viu, por que acreditar que existe?”** Várias medidas independentes (rotação de galáxias, lentes gravitacionais, radiação de fundo) apontam para a mesma massa extra. Mas é uma hipótese em teste: há quem proponha mudar a lei da gravidade em vez disso.
+
+**“Matéria escura e energia escura são a mesma coisa?”** Não. A matéria escura atrai (gravidade) e segura galáxias. A energia escura está ligada à expansão acelerada do Universo.
+
+**“A matéria escura está aqui na sala?”** Provavelmente sim, atravessando tudo sem interagir. Experimentos subterrâneos tentam detectá-la.
+
+**“Os cientistas já erraram assim antes?”** Sim, dos dois jeitos: anomalias na órbita de Urano levaram à descoberta de Netuno (1846); anomalias em Mercúrio levaram a supor um planeta, Vulcano, que nunca existiu (a resposta foi uma nova teoria da gravidade).
+
+## Exemplos extras
+
+**Extra 1.** Uma estrela gira em volta do centro de uma galáxia a 220 km/s, a $2{,}5 \times 10^{20}$ m do centro. Qual a massa dentro da órbita (em massas solares de $2 \times 10^{30}$ kg)?
+
+*Resolução:* $M = v^2 r/G = (2{,}2 \times 10^5)^2 \cdot 2{,}5 \times 10^{20}/6{,}67 \times 10^{-11} \approx 1{,}8 \times 10^{41}$ kg, cerca de $9 \times 10^{10}$ massas solares.
+
+**Extra 2.** Na borda de uma galáxia, $v$ é a mesma a uma distância $r$ e a $5r$. Como se compara a massa interna?
+
+*Resolução:* $M = v^2 r/G$: com $v$ igual, $M$ é proporcional a $r$. A $5r$ há **5 vezes** mais massa, mesmo que quase não haja estrelas lá: é a matéria escura.
+
+## Atividade experimental investigativa · A curva de rotação do Sistema Solar
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como a velocidade dos planetas cai com a distância? Como seria essa curva se houvesse massa escondida espalhada?
+
+**Hipóteses que costumam aparecer**
+
+- "A velocidade cai em linha reta com a distância."
+- "Planetas longe são mais rápidos porque a órbita é maior."
+- "Se houvesse massa escondida, ninguém perceberia."
+
+**Materiais**
+
+Dados (valores médios): Mercúrio 0,39 UA, 47,4 km/s; Vênus 0,72, 35,0; Terra 1,00, 29,8; Marte 1,52, 24,1; Júpiter 5,20, 13,1; Saturno 9,54, 9,7; Urano 19,2, 6,8; Netuno 30,1, 5,4. Papel quadriculado, calculadora.
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. Faça o gráfico v × r com os 8 planetas.
+2. Calcule $v \cdot \sqrt{r}$ para cada planeta.
+3. Desenhe, no mesmo gráfico, como seria a curva se todos os planetas tivessem 30 km/s (curva "plana").
+4. Discuta que massa seria necessária para isso.
+
+| Planeta | r (UA) | v (km/s) | √r | v · √r |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. A velocidade cai em linha reta? Que forma tem a curva?
+2. O produto $v\sqrt{r}$ ficou constante? O que isso diz sobre onde está a massa?
+3. Se Netuno tivesse 30 km/s, haveria mais ou menos massa dentro da órbita dele? Quanto mais?
+4. Por que esse gráfico é diferente do de uma galáxia?
+
+**O que se espera encontrar**
+
+A velocidade cai em curva, como $1/\sqrt{r}$: $v\sqrt{r}$ fica perto de 30 em todos (massa concentrada no Sol). Uma curva plana exigiria massa crescendo com $r$ (para Netuno a 30 km/s, cerca de 30 vezes a massa do Sol dentro da órbita). Nas galáxias a curva é quase plana: a massa continua aumentando longe do centro, onde quase não há estrelas.
+
+**Retomada dos conceitos**
+
+- $v = \sqrt{GM/r}$ e $M = v^2 r/G$.
+- **Curva de rotação** como evidência de matéria escura.
+- Leitura de gráfico e teste de relações.
+
+**Sem laboratório**
+
+A atividade é de dados. Complemente com a simulação de curva de rotação da aula: ligue e desligue o halo de matéria escura e compare as curvas.
+
+## Sem projetor (plano B)
+
+Desenhe as duas curvas (esperada e medida) no quadro (Quadro 2) e faça a analogia do carrossel: se a borda gira tão rápido quanto o meio, alguém está segurando.
+
+## Pergunta de saída
+
+"Como os astrônomos sabem que existe matéria escura se ela é invisível?" (Pela gravidade: as estrelas giram rápido demais para a massa que brilha.)
 
 ---
 ```

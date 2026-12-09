@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Vetores
+# Guia do professor · Vetores
+
+**Objetivo:** Diferenciar grandezas escalares e vetoriais, somar vetores em casos simples e decompor um vetor em componentes.
+
+**Pré-requisitos:** Teorema de Pitágoras; seno e cosseno (introduzidos na aula).
+
+## Conteúdo de quadro · Quadro 1 · Vetores
 
 ## Grandezas escalares e vetoriais
 
@@ -31,6 +37,93 @@ Barco a 4 m/s atravessando um rio cuja correnteza é 3 m/s, perpendicular: $v = 
 
 **Atenção:** vetores não se somam como números comuns: 3 + 4 pode dar qualquer valor de 1 a 7 · o ângulo $\theta$ deve ser medido em relação ao eixo $x$ para usar as fórmulas acima.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que 3 N + 4 N pode dar 5 N?”** Porque força é vetor: se as forças forem perpendiculares, a resultante vale 5 N (Pitágoras). Só dá 7 N se tiverem o mesmo sentido.
+
+**“Velocidade e rapidez são a mesma coisa?”** No dia a dia, sim. Na Física, velocidade inclui direção e sentido; a "rapidez" é só o módulo.
+
+**“Temperatura é vetor?”** Não. Não tem direção nem sentido: 30 °C é só um número com unidade.
+
+**“Como saber se uso seno ou cosseno?”** A componente do lado do ângulo (adjacente) usa cosseno; a oposta usa seno.
+
+**“Dois vetores iguais em módulo podem dar resultante zero?”** Sim, se tiverem a mesma direção e sentidos opostos.
+
+## Exemplos extras
+
+**Extra 1.** Duas forças perpendiculares de 6 N (leste) e 8 N (norte) puxam uma caixa. Qual a resultante?
+
+*Resolução:* $R = \sqrt{6^2 + 8^2} = 10$ N, inclinada entre leste e norte.
+
+**Extra 2.** Uma bola sai do pé a 10 m/s, 60° acima do chão. Quais as componentes da velocidade?
+
+*Resolução:* $v_x = 10 \cdot \cos 60° = 5{,}0$ m/s; $v_y = 10 \cdot \text{sen}\,60° \approx 8{,}7$ m/s.
+
+## Atividade experimental investigativa · A mesa de forças com elásticos
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Duas forças de 3 e 4 unidades somam sempre 7? Como o ângulo entre elas muda a resultante?
+
+**Hipóteses que costumam aparecer**
+
+- "A resultante é sempre a soma dos valores."
+- "Quanto maior o ângulo, maior a resultante."
+- "Com 90°, dá 5."
+
+**Materiais**
+
+3 elásticos iguais (de dinheiro) ou 3 dinamômetros simples, 1 argola (chaveiro), papel A3 ou cartolina, transferidor, régua, percevejos ou fita.
+
+**Segurança**
+
+Elásticos podem escapar: estique com cuidado e longe do rosto.
+
+**Procedimento**
+
+1. Calibre os elásticos: meça quanto cada um estica com 1, 2, 3 e 4 moedas (ou use dinamômetros). Use o esticamento como medida da força.
+2. Prenda dois elásticos na argola e puxe com forças "3" e "4", formando 0°, 60°, 90° e 120°.
+3. O terceiro elástico equilibra a argola: meça a força dele e desenhe as três forças no papel.
+4. Compare a força do terceiro com a soma geométrica das duas primeiras.
+
+| Ângulo entre F₁ e F₂ | F₁ | F₂ | F₃ medida | R calculada |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Em que ângulo a resultante foi maior? E menor?
+2. A 90°, o valor ficou perto de 5?
+3. Desenhe as setas ponta com cauda. Elas fecham um triângulo?
+4. Por que dizemos que força é uma grandeza vetorial?
+
+**O que se espera encontrar**
+
+A resultante diminui conforme o ângulo aumenta: perto de 7 a 0°, cerca de 5 a 90° e menor ainda a 120°. As setas desenhadas ponta com cauda fecham aproximadamente um triângulo (equilíbrio). Desvios vêm de atrito e da leitura dos elásticos.
+
+**Retomada dos conceitos**
+
+- **Soma vetorial** e regra do polígono.
+- Pitágoras para vetores perpendiculares.
+- **Equilíbrio:** resultante nula.
+
+**Sem laboratório**
+
+Use a simulação de soma de vetores da aula: fixe os módulos em 3 e 4, gire um deles de 0° a 180° e anote a resultante a cada 30°.
+
+## Sem projetor (plano B)
+
+Desenhe no quadro os três casos de soma (Quadro) e faça o problema do barco atravessando o rio com setas.
+
+## Pergunta de saída
+
+"Duas forças de 5 N e 12 N perpendiculares. Qual a resultante?" (13 N.)
 
 ---
 ```

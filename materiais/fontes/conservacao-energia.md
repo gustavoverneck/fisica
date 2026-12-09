@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Conservação da energia
+# Guia do professor · Conservação da energia mecânica
+
+**Objetivo:** Aplicar a conservação da energia mecânica em quedas, rampas e montanhas-russas e calcular a energia dissipada quando há atrito.
+
+**Pré-requisitos:** Energia cinética e potencial.
+
+## Conteúdo de quadro · Quadro 1 · Conservação da energia
 
 ## Energia mecânica
 
@@ -34,6 +40,94 @@ $$E_{dissipada} = E_{mec,inicial} - E_{mec,final}$$
 
 **Atenção:** "conservar" não é "ficar parado": as formas mudam, a soma fica · energia não "acaba", ela se transforma em formas menos aproveitáveis.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a energia se conserva, por que o balanço para sozinho?”** A energia mecânica vira térmica (atrito no eixo e resistência do ar). A energia total continua existindo, só não está mais na forma de movimento.
+
+**“Um corpo mais pesado chega mais rápido no fim da rampa?”** Sem atrito, não: $v = \sqrt{2gh}$ não depende da massa.
+
+**“Por que o primeiro morro da montanha-russa é o mais alto?”** Porque o carrinho só tem a energia que ganhou ao ser levado até lá. Sem motor, não pode passar de uma altura maior que a inicial.
+
+**“A forma da rampa muda a velocidade final?”** Sem atrito, não: só a altura importa. Muda o tempo do percurso.
+
+**“Energia térmica é energia perdida?”** Não se perdeu: só deixou de ser útil para o movimento. A energia total do sistema é a mesma.
+
+## Exemplos extras
+
+**Extra 1.** Uma bola cai de 5,0 m de altura, sem resistência do ar. Com que velocidade chega ao chão?
+
+*Resolução:* $v = \sqrt{2 \cdot 10 \cdot 5{,}0} = 10$ m/s.
+
+**Extra 2.** Um carrinho de 2,0 kg é solto de 5,0 m e chega embaixo a 8,0 m/s. Quanta energia foi dissipada?
+
+*Resolução:* Inicial: $2{,}0 \cdot 10 \cdot 5{,}0 = 100$ J. Final: $2{,}0 \cdot 8{,}0^2/2 = 64$ J. Dissipada: 36 J.
+
+## Atividade experimental investigativa · Altura e velocidade no pé da rampa
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+A velocidade no fim da rampa segue $v = \sqrt{2gh}$? Quanto da energia se perde?
+
+**Hipóteses que costumam aparecer**
+
+- "Dobrando a altura, a velocidade dobra."
+- "A bolinha chega com a velocidade prevista."
+- "Uma bolinha mais pesada chega mais rápido."
+
+**Materiais**
+
+Calha ou trilho com uma parte inclinada e um trecho plano de 50 cm no fim, bolinha de gude (e uma de aço ou maior), livros, trena, cronômetro (ou vídeo em câmera lenta do celular).
+
+**Segurança**
+
+Atividade segura. Caixa no fim do trilho para segurar a bolinha.
+
+**Procedimento**
+
+1. Solte a bolinha do repouso de uma altura h = 5 cm (medida na vertical).
+2. Meça o tempo que ela leva para percorrer os 50 cm planos e calcule v.
+3. Repita para h = 10, 20 e 40 cm (3 medidas cada).
+4. Compare com $v = \sqrt{2gh}$ e calcule a fração de energia que chegou: $v_{medida}^2/v_{prevista}^2$.
+5. Repita uma altura com a outra bolinha.
+
+| h (m) | t nos 50 cm (s) | v medida (m/s) | v prevista (m/s) | Fração de energia |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Quadruplicando a altura, a velocidade dobrou?
+2. A velocidade medida ficou menor que a prevista? Quanto?
+3. Para onde foi a energia que faltou?
+4. A massa da bolinha mudou o resultado?
+
+**O que se espera encontrar**
+
+Quadruplicar a altura dobra a velocidade, como prevê $\sqrt{2gh}$. A velocidade medida fica uns 10 a 20% abaixo, porque parte da energia vai para o giro da bolinha e para o atrito. Bolinhas de massas diferentes chegam com velocidades parecidas.
+
+**Retomada dos conceitos**
+
+- $mgh = mv^2/2$ e independência da massa.
+- Energia **dissipada** e rotação.
+- Comparação entre modelo e medida.
+
+**Sem laboratório**
+
+Use a simulação de montanha-russa da aula: veja as barras de energia, ligue o atrito e calcule a energia dissipada em uma volta.
+
+## Sem projetor (plano B)
+
+Faça um pêndulo com um estojo preso num barbante: solte encostado no nariz de um voluntário (sem empurrar) e mostre que ele não volta mais alto. Desenhe a montanha-russa (Quadro).
+
+## Pergunta de saída
+
+"Uma bola é solta de 20 m de altura. Com que velocidade chega ao chão, sem ar?" (20 m/s.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Aceleração e MUV
+# Guia do professor · Aceleração e MUV
+
+**Objetivo:** Calcular aceleração média, interpretar os sinais de v e a e usar as equações do MUV, inclusive a de Torricelli.
+
+**Pré-requisitos:** Movimento uniforme; potências e raiz quadrada.
+
+## Conteúdo de quadro · Quadro 1 · Aceleração e MUV
 
 ## Aceleração
 
@@ -37,6 +43,93 @@ Parte do repouso em $s_0 = 10$ m, com $a = 2$ m/s², durante 4 s:
 
 **Atenção:** freando, $a$ tem sinal oposto a $v$ · $t^2$: eleve o tempo ao quadrado antes de multiplicar.
 
+
+## Dúvidas comuns dos alunos
+
+**“Aceleração negativa é sempre frear?”** Não. Só freia se v e a tiverem sinais opostos. Com v negativa e a negativa, o corpo acelera no sentido negativo.
+
+**“Se a velocidade é zero, a aceleração também é?”** Não. No instante em que uma bola lançada para cima para no alto, v = 0 mas a aceleração continua sendo g.
+
+**“Por que m/s²?”** Porque é variação de velocidade (m/s) por tempo (s): (m/s)/s = m/s².
+
+**“Quando uso Torricelli?”** Quando o problema não dá nem pede o tempo: por exemplo, distância de frenagem a partir da velocidade.
+
+**“Um carro rápido tem aceleração grande?”** Não necessariamente. Aceleração é mudar de velocidade rápido; um carro a 100 km/h constantes tem aceleração zero.
+
+## Exemplos extras
+
+**Extra 1.** Um carro a 72 km/h freia com $a = -5$ m/s². Quanto tempo leva para parar e que distância percorre?
+
+*Resolução:* $v_0 = 20$ m/s. $t = 20/5 = 4$ s. Torricelli: $0 = 20^2 - 2 \cdot 5 \cdot \Delta s \Rightarrow \Delta s = 40$ m.
+
+**Extra 2.** Uma moto vai de 0 a 30 m/s em 6 s. Qual a aceleração e o deslocamento?
+
+*Resolução:* $a = 30/6 = 5$ m/s²; $\Delta s = 5 \cdot 6^2/2 = 90$ m.
+
+## Atividade experimental investigativa · A rampa de Galileu
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Uma bolinha descendo uma rampa percorre distâncias iguais em tempos iguais? Como a distância cresce com o tempo?
+
+**Hipóteses que costumam aparecer**
+
+- "A bolinha desce com velocidade constante."
+- "A distância dobra quando o tempo dobra."
+- "A distância cresce mais rápido que o tempo."
+
+**Materiais**
+
+Calha (meia cana de PVC, régua de 1 m com canaleta ou trilho de cortina), bolinha de gude, livros para inclinar pouco, fita crepe, cronômetro, metrônomo de celular (opcional).
+
+**Segurança**
+
+Atividade segura. Uma caixa no fim da rampa para segurar a bolinha.
+
+**Procedimento**
+
+1. Monte a rampa bem pouco inclinada (1 ou 2 livros).
+2. Solte a bolinha do repouso e meça o tempo para percorrer 25, 50, 75 e 100 cm (3 medidas para cada, use a média).
+3. Opcional: com o metrônomo a 1 batida por segundo, marque com fita onde a bolinha está em cada batida.
+4. Calcule $t^2$ para cada distância.
+
+| d (cm) | t₁ (s) | t₂ (s) | t₃ (s) | t médio (s) | t² (s²) |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico d × t. É uma reta?
+2. Faça o gráfico d × t². O que mudou?
+3. Use $d = a t^2/2$ para estimar a aceleração da bolinha.
+4. Se o tempo dobra, a distância fica quantas vezes maior?
+
+**O que se espera encontrar**
+
+O gráfico d × t é uma curva; d × t² fica quase reto: a distância é proporcional a t² (MUV). Dobrando o tempo, a distância fica 4 vezes maior. A aceleração é pequena (algumas dezenas de cm/s²) por causa da pouca inclinação.
+
+**Retomada dos conceitos**
+
+- **MUV:** $s = s_0 + v_0 t + at^2/2$.
+- Linearização (gráfico com $t^2$).
+- Galileu e o estudo da queda com planos inclinados.
+
+**Sem laboratório**
+
+Use a simulação de MUV da aula: registre a posição a cada segundo, faça os gráficos s × t e s × t² e calcule a aceleração.
+
+## Sem projetor (plano B)
+
+Desenhe as marcas da bolinha em tempos iguais (Quadro) e resolva o carro freando com a turma.
+
+## Pergunta de saída
+
+"Um carro vai de 10 m/s para 30 m/s em 5 s. Qual a aceleração?" (4 m/s².)
 
 ---
 ```

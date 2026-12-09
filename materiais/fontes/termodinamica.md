@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Trabalho de um gás (período 1)
+# Guia do professor · Leis da Termodinâmica, máquinas térmicas e entropia
+
+**Objetivo:** Aplicar a 1ª lei ($\Delta U = Q - W$) a transformações e ciclos, calcular rendimento de máquinas térmicas e o limite de Carnot, e interpretar a 2ª lei e a entropia.
+
+**Pré-requisitos:** Estudo dos gases; calor sensível.
+
+## Conteúdo de quadro · Quadro 1 · Trabalho de um gás (período 1)
 
 ## Trabalho na expansão
 
@@ -14,7 +20,7 @@ $$W = p\,\Delta V$$
 **Exemplo.** A 200 kPa, o gás vai de 2,0 L para 5,0 L: $W = 200 \cdot 3{,}0 = 600$ J.
 
 
-# Conteúdo de quadro · Quadro 2 · Primeira lei (período 2)
+## Conteúdo de quadro · Quadro 2 · Primeira lei (período 2)
 
 ## Conservação da energia
 
@@ -33,7 +39,7 @@ $$\Delta U = Q - W$$
 **Exemplo.** Recebe 600 J de calor e realiza 200 J de trabalho: $\Delta U = 600 - 200 = +400$ J (esquenta).
 
 
-# Conteúdo de quadro · Quadro 3 · Máquinas térmicas (período 3)
+## Conteúdo de quadro · Quadro 3 · Máquinas térmicas (período 3)
 
 ## Motores e geladeiras
 
@@ -56,7 +62,7 @@ $$COP = \frac{Q_f}{W}$$
 **Exemplo.** Recebe 1 000 J, rejeita 700 J: $W = 300$ J; $\eta = 30\%$.
 
 
-# Conteúdo de quadro · Quadro 4 · Segunda lei e entropia (período 4)
+## Conteúdo de quadro · Quadro 4 · Segunda lei e entropia (período 4)
 
 ## Por que nem tudo é possível
 
@@ -76,6 +82,94 @@ $$\Delta S = \frac{Q}{T} \quad (\text{J/K}, T \text{ em kelvin})$$
 
 **Atenção:** energia sempre se conserva (1ª lei); o que a 2ª lei limita é **como** ela pode se transformar.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a energia se conserva, por que existe "crise de energia"?”** A energia não some, mas se degrada: vira calor espalhado, difícil de aproveitar. O que é escasso é energia útil (com baixa entropia).
+
+**“Por que o motor do carro não tem rendimento de 100%?”** A 2ª lei exige rejeitar calor para a fonte fria (escapamento, radiador). Além disso, há atritos e perdas.
+
+**“Abrir a geladeira esfria a cozinha?”** Não, esquenta um pouco: a geladeira joga atrás dela todo o calor que retira mais o trabalho do motor.
+
+**“Comprimir um gás rapidamente esquenta por quê?”** Num processo rápido (adiabático) não há tempo de trocar calor; o trabalho feito sobre o gás vira energia interna: a bomba de bicicleta esquenta.
+
+**“A entropia sempre aumenta, então nada pode ficar organizado?”** Pode, localmente, com gasto de energia (uma geladeira, um ser vivo). Mas a entropia total, contando o ambiente, aumenta.
+
+## Exemplos extras
+
+**Extra 1.** Um gás a 200 kPa expande de 2,0 L para 5,0 L recebendo 1 000 J de calor. Calcule W e ΔU.
+
+*Resolução:* $W = 200 \cdot 3{,}0 = 600$ J; $\Delta U = Q - W = 1\,000 - 600 = 400$ J.
+
+**Extra 2.** Qual o rendimento máximo de uma máquina entre 327 °C e 27 °C?
+
+*Resolução:* Em kelvin: 600 K e 300 K. $\eta_C = 1 - 300/600 = 0{,}50 = 50\%$. Uma máquina real terá menos.
+
+## Atividade experimental investigativa · Trabalho vira calor (Joule com areia)
+
+*Tempo:* 1 período em grupos de 4 (todos sacodem, revezando)
+
+**Pergunta investigativa**
+
+Sacudir areia num pote aumenta a temperatura dela? O aumento depende do número de sacudidas?
+
+**Hipóteses que costumam aparecer**
+
+- "Sacudir não muda a temperatura."
+- "O calor das mãos é que esquenta."
+- "Mais sacudidas, mais aquecimento, na mesma proporção."
+
+**Materiais**
+
+Garrafa PET de 600 mL ou pote plástico com tampa, 300 g de areia seca, termômetro culinário (de preferência digital com 0,1 °C), luvas ou pano (para isolar das mãos), cronômetro.
+
+**Segurança**
+
+Atividade segura. Tampa bem fechada para a areia não espalhar.
+
+**Procedimento**
+
+1. Deixe a areia no pote em equilíbrio com o ambiente e meça a temperatura.
+2. Segurando o pote com o pano (para não aquecer com a mão), sacuda vigorosamente 100 vezes (ida e volta de cerca de 30 cm).
+3. Abra, meça a temperatura rápido e feche.
+4. Repita até 400 sacudidas. Faça também um controle: segure o pote o mesmo tempo sem sacudir.
+
+| Nº de sacudidas | T (°C) | ΔT acumulado (°C) |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. A temperatura subiu? Quanto por 100 sacudidas?
+2. O controle (sem sacudir) mudou a temperatura? O que isso descarta?
+3. Estime a energia: cada queda de 30 cm dá $mgh$ por sacudida. Compare com $Q = mc\Delta T$ ($c_{areia} \approx 800$ J/(kg·K)).
+4. Por que é fácil transformar trabalho em calor e difícil fazer o contrário?
+
+**O que se espera encontrar**
+
+A areia esquenta pouco, algumas décimas de grau a cerca de 1 °C depois de algumas centenas de sacudidas, de forma aproximadamente proporcional. O controle quase não muda, descartando o calor das mãos. A estimativa com $mgh$ dá a mesma ordem de grandeza, com perdas para o pote e o ar. Trabalho vira calor com facilidade; o contrário exige máquina e rejeição de calor (2ª lei).
+
+**Retomada dos conceitos**
+
+- **1ª lei:** trabalho e calor são formas de transferir energia.
+- **Equivalência** trabalho–calor (experiência de Joule).
+- **2ª lei:** a conversão inversa é limitada.
+
+**Sem laboratório**
+
+Use a simulação de ciclo da aula: monte um ciclo retangular no gráfico p × V, calcule o trabalho pela área e o rendimento; compare com Carnot para as mesmas temperaturas.
+
+## Sem projetor (plano B)
+
+Desenhe o ciclo p × V e o esquema da máquina térmica (Quadro 3). Use a bomba de bicicleta esquentando como exemplo de compressão adiabática.
+
+## Pergunta de saída
+
+"Por que nenhum motor tem rendimento de 100%?" (A 2ª lei obriga a rejeitar calor para uma fonte fria.)
 
 ---
 ```

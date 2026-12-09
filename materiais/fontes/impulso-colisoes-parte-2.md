@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Conservação e colisões
+# Guia do professor · Quantidade de movimento e colisões · Parte 2
+
+**Objetivo:** Aplicar a conservação da quantidade de movimento em colisões e recuos e classificar colisões pela conservação da energia cinética.
+
+**Pré-requisitos:** Quantidade de movimento e impulso (parte 1).
+
+## Conteúdo de quadro · Quadro 1 · Conservação e colisões
 
 ## Sistema isolado
 
@@ -34,6 +40,93 @@ Começam juntos e parados: $Q = 0$ antes, então depois $m_A v_A' = -\,m_B v_B'$
 
 **Atenção:** Q sempre se conserva em colisões de sistema isolado; Ec **nem sempre** · cuidado com o sinal das velocidades.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a energia cinética diminui, a quantidade de movimento não deveria diminuir também?”** Não. São grandezas diferentes. A Q é vetor e se conserva em sistemas isolados; a Ec pode virar outras formas de energia (calor, deformação).
+
+**“Por que a espingarda dá um coice?”** Antes do tiro, Q = 0. A bala sai para frente com Q; a arma precisa ganhar Q igual para trás.
+
+**“Na sinuca, a bola branca para e a outra sai com a mesma velocidade. Por quê?”** Colisão quase elástica entre massas iguais: as velocidades se trocam.
+
+**“Atrito com o chão não estraga a conservação?”** Durante a colisão, que é muito curta, as forças internas são muito maiores que o atrito; por isso o modelo funciona bem nesse instante.
+
+**“Colisão perfeitamente elástica existe?”** Quase: bolas de sinuca e de aço chegam perto. Entre átomos, pode ser exata.
+
+## Exemplos extras
+
+**Extra 1.** Uma arma de 4,0 kg dispara uma bala de 0,010 kg a 400 m/s. Qual a velocidade de recuo da arma?
+
+*Resolução:* $0 = 0{,}010 \cdot 400 + 4{,}0\,v \Rightarrow v = -1{,}0$ m/s: 1,0 m/s para trás.
+
+**Extra 2.** Um carrinho de 2,0 kg a 3,0 m/s bate em outro de 1,0 kg parado e eles grudam. Qual a velocidade final e a perda de energia?
+
+*Resolução:* $6{,}0 = 3{,}0\,v' \Rightarrow v' = 2{,}0$ m/s. Ec: 9,0 J antes, 6,0 J depois; perda de 3,0 J.
+
+## Atividade experimental investigativa · Colisões de bolinhas de gude
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+O que acontece com as velocidades quando uma bolinha bate em outra parada? E quando elas grudam?
+
+**Hipóteses que costumam aparecer**
+
+- "As duas saem juntas com metade da velocidade."
+- "A primeira para e a segunda sai."
+- "Se grudarem, a velocidade cai pela metade."
+
+**Materiais**
+
+Régua com canaleta (ou duas réguas paralelas formando um trilho), bolinhas de gude iguais e uma maior, massinha de modelar, livros para uma pequena rampa, celular para filmar (opcional), fita crepe.
+
+**Segurança**
+
+Atividade segura. Cuidado com bolinhas no chão (escorregão).
+
+**Procedimento**
+
+1. Monte uma pequena rampa que solta a bolinha A sempre com a mesma velocidade no trilho.
+2. Coloque a bolinha B parada no trilho e solte A. Observe (filme se possível) quem se move depois e meça a distância que cada uma percorre em 1 s (ou o tempo em 30 cm).
+3. Repita com 2 bolinhas paradas encostadas, depois com uma bolinha maior parada.
+4. Cole massinha na frente de B (para grudarem) e repita.
+
+| Situação | v de A antes | v de A depois | v de B depois | Q antes | Q depois |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Com bolinhas iguais, o que aconteceu com A? E com B?
+2. A soma m·v antes ficou parecida com a soma depois?
+3. Quando grudaram, qual foi a velocidade final comparada com a inicial?
+4. Em qual caso houve mais perda de energia cinética?
+
+**O que se espera encontrar**
+
+Bolinhas iguais quase trocam de velocidade (A quase para, B sai). Com massinha, saem juntas com cerca de metade da velocidade (massas iguais): Q se conserva, mas metade da Ec se perde. As somas m·v antes e depois ficam próximas.
+
+**Retomada dos conceitos**
+
+- **Conservação de Q** em sistemas isolados.
+- Colisão **elástica** × **perfeitamente inelástica**.
+- Energia dissipada na deformação.
+
+**Sem laboratório**
+
+Use a simulação de colisões da aula: compare uma colisão elástica e uma perfeitamente inelástica com as mesmas massas e anote Q e Ec antes e depois.
+
+## Sem projetor (plano B)
+
+Faça a demonstração das moedas: numa mesa lisa, uma moeda deslizando bate numa fila de moedas encostadas e a última sai. Desenhe o antes e depois (Quadro).
+
+## Pergunta de saída
+
+"Dois patinadores parados se empurram. A soma das quantidades de movimento depois é quanto?" (Zero: saem em sentidos opostos.)
 
 ---
 ```

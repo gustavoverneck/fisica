@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Potencial e tensão
+# Guia do professor · Potencial elétrico e descargas atmosféricas
+
+**Objetivo:** Interpretar potencial e diferença de potencial (tensão) como energia por carga, calcular $W = qU$ e $U = Ed$, e explicar raios e para-raios.
+
+**Pré-requisitos:** Campo elétrico; energia potencial gravitacional (1ª série) como analogia.
+
+## Conteúdo de quadro · Quadro 1 · Potencial e tensão
 
 ## Potencial elétrico e tensão
 
@@ -26,7 +32,7 @@ $$W = q\,U \qquad\qquad U = E \cdot d \ \ (\text{campo uniforme})$$
 **Exemplo.** Carga de 2 µC atravessa 12 V: $W = 2 \times 10^{-6} \cdot 12 = 2{,}4 \times 10^{-5}$ J.
 
 
-# Conteúdo de quadro · Quadro 2 · Raios e para-raios
+## Conteúdo de quadro · Quadro 2 · Raios e para-raios
 
 ## Descargas atmosféricas
 
@@ -44,6 +50,98 @@ $$W = q\,U \qquad\qquad U = E \cdot d \ \ (\text{campo uniforme})$$
 
 **Atenção:** tensão é diferença de potencial, medida **entre dois pontos** · volt = joule por coulomb.
 
+
+## Dúvidas comuns dos alunos
+
+**“Qual a diferença entre potencial e tensão?”** Potencial é de um ponto (em relação a uma referência); tensão é a **diferença** entre dois pontos. Na prática, o que importa e o que o voltímetro mede é a tensão.
+
+**“Se a pilha tem 1,5 V e a tomada 127 V, a tomada dá mais choque por isso?”** Sim, a tensão maior empurra mais corrente pelo corpo, e é a corrente que causa o dano. Por isso pilhas não dão choque perceptível.
+
+**“Passarinho no fio de alta tensão não leva choque. Por quê?”** Os dois pés estão no mesmo fio, praticamente no mesmo potencial: a tensão entre eles é quase zero e quase não passa corrente pelo corpo.
+
+**“O para-raios atrai raios?”** Ele não cria o raio; oferece um caminho preferencial e seguro para a terra quando a descarga acontece por perto, protegendo a construção.
+
+**“Dentro do carro é seguro porque o pneu isola?”** Não é o pneu. É a carroceria metálica fechada (blindagem): a corrente passa pela lataria e vai ao solo.
+
+## Exemplos extras
+
+**Extra 1.** Uma carga de $3{,}0\ \mu$C vai de um ponto a 100 V para outro a $-20$ V. Qual o trabalho da força elétrica?
+
+*Resolução:* $U = 100 - (-20) = 120$ V; $W = qU = 3{,}0 \times 10^{-6} \cdot 120 = 3{,}6 \times 10^{-4}$ J.
+
+**Extra 2.** Qual o potencial a 30 cm de uma carga de $2{,}0\ \mu$C?
+
+*Resolução:* $V = kQ/d = 9 \times 10^9 \cdot 2{,}0 \times 10^{-6}/0{,}30 = 6{,}0 \times 10^4$ V.
+
+## Atividade experimental investigativa · Mapa de potencial no papel
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como a tensão varia ao longo de uma faixa de grafite ligada a uma bateria? Existem pontos com a mesma tensão?
+
+**Hipóteses que costumam aparecer**
+
+- "A tensão é a mesma em toda a faixa."
+- "Cai de forma uniforme de um lado ao outro."
+- "Só tem tensão nas pontas."
+
+**Materiais**
+
+Folha sulfite, lápis 6B ou 8B (grafite macia), régua, bateria de 9 V, 2 clipes, fita adesiva, multímetro na escala de 20 V DC.
+
+**Segurança**
+
+Use só a bateria de 9 V. Não deixe os clipes se tocarem (curto-circuito esquenta a bateria).
+
+**Procedimento**
+
+1. Pinte bem escuro um retângulo de 4 cm × 16 cm com o lápis (várias camadas).
+2. Prenda um clipe em cada ponta curta e ligue à bateria.
+3. Encoste a ponta preta do multímetro no clipe do −. Com a ponta vermelha, meça a tensão a cada 2 cm ao longo do comprimento.
+4. Meça também pontos na mesma distância, mas em lados diferentes da largura.
+
+| Distância ao clipe − (cm) | Tensão (V) | Tensão no outro lado da faixa (V) |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico tensão × distância. Que forma tem?
+2. Pontos à mesma distância têm a mesma tensão? Desenhe as equipotenciais.
+3. Calcule a variação de tensão por centímetro. Que grandeza é essa?
+4. Por que pintar mais escuro muda a corrente, mas não a forma do gráfico?
+
+**O que se espera encontrar**
+
+A tensão cresce quase linearmente do clipe − ao clipe +. Pontos à mesma distância (atravessando a largura) têm tensões iguais: as equipotenciais são linhas perpendiculares ao comprimento. A inclinação do gráfico é o campo elétrico ($E = U/d$), em V/cm.
+
+**Retomada dos conceitos**
+
+- **ddp** entre dois pontos; **equipotenciais**.
+- **Campo uniforme:** $U = E\,d$.
+- A grafite é um condutor (aula 1) com resistência (próximas aulas).
+
+**Sem laboratório**
+
+Use a simulação de potencial da aula: posicione o medidor em 6 pontos sobre uma linha reta, anote os valores e localize duas equipotenciais. Compare uma carga e um par de cargas opostas.
+
+## Sem projetor (plano B)
+
+Use a analogia da ladeira: desenhe uma rampa com bolinhas (gravidade) ao lado das placas com cargas (Quadro 1). Depois desenhe a nuvem e o para-raios (Quadro 2) e discuta as regras de segurança com exemplos do ES (praias, campos de futebol).
+
+## Pergunta de saída
+
+"Por que o passarinho no fio não leva choque, mas uma pessoa encostando no fio e no chão leva?" (Só há corrente quando há diferença de potencial entre dois pontos do corpo.)
 
 ---
 ```

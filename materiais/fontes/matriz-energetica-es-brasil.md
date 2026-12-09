@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Matriz elétrica do Brasil e do ES
+# Guia do professor · Matriz energética do ES e do Brasil
+
+**Objetivo:** Interpretar dados da matriz elétrica do Brasil e do Espírito Santo, comparar fontes pelos impactos e calcular energia importada e gerada.
+
+**Pré-requisitos:** Potência e energia (kWh); transformações de energia (1ª série).
+
+## Conteúdo de quadro · Quadro 1 · Matriz elétrica do Brasil e do ES
 
 ## Matriz elétrica
 
@@ -19,7 +25,7 @@
 - O ES **importa** parte da eletricidade pelo sistema interligado nacional (SIN).
 
 
-# Conteúdo de quadro · Quadro 2 · Impactos e cálculo
+## Conteúdo de quadro · Quadro 2 · Impactos e cálculo
 
 ## Comparando fontes
 
@@ -38,6 +44,95 @@
 
 **Atenção:** potência instalada (MW) não é energia gerada (MWh): usinas não funcionam o tempo todo · GWh $= 10^6$ kWh.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se o ES tem tanta solar, por que ainda importa energia?”** A solar gera só de dia e conforme o tempo. Capacidade instalada (MW) não é energia gerada ao longo do ano (MWh). À noite e em dias nublados, a rede supre a diferença.
+
+**“Hidrelétrica não polui, então é perfeita?”** Não emite fumaça na operação, mas alaga grandes áreas, muda o rio, afeta peixes e comunidades, e depende de chuva.
+
+**“Termelétrica é sempre ruim?”** Ela polui e emite CO₂, mas pode ser ligada quando falta chuva ou sol. Funciona como segurança do sistema.
+
+**“Qual a diferença entre matriz elétrica e energética?”** A elétrica é só eletricidade. A energética inclui tudo: gasolina, diesel, gás de cozinha, lenha. No Brasil, a energética é bem menos renovável que a elétrica.
+
+**“Painel solar na minha casa diminui a conta?”** Sim: a energia gerada é descontada do consumo (geração distribuída). Ainda há taxas mínimas, e o investimento leva alguns anos para se pagar.
+
+## Exemplos extras
+
+**Extra 1.** Suponha que cada painel solar de uma casa gere, em média, 2,0 kWh por dia. Quantos painéis cobrem um consumo de 150 kWh por mês?
+
+*Resolução:* Por mês, cada painel gera $2{,}0 \cdot 30 = 60$ kWh. $150/60 = 2{,}5$: são precisos **3 painéis** (arredonda para cima).
+
+**Extra 2.** Uma termelétrica de 500 MW funciona 24 h. Quanta energia gera? Compare com o consumo médio diário do ES (13 380 GWh por ano).
+
+*Resolução:* $E = 500\ \text{MW} \cdot 24\ \text{h} = 12\,000$ MWh $= 12$ GWh. O ES consome em média $13\,380/365 \approx 37$ GWh por dia: essa usina cobriria cerca de um terço.
+
+## Atividade experimental investigativa · Onde colocar o painel solar?
+
+*Tempo:* 1 período em grupos de 4, em dia de sol (ou com lâmpada forte)
+
+**Pergunta investigativa**
+
+Como o ângulo e a sombra afetam a energia elétrica de um painel solar?
+
+**Hipóteses que costumam aparecer**
+
+- "Tanto faz o ângulo, se estiver no sol."
+- "Um pouco de sombra tira um pouco de energia."
+- "Deitado é sempre melhor."
+
+**Materiais**
+
+Mini painel solar (de luminária de jardim, cerca de R$ 10) ou de calculadora, multímetro (escala 20 V DC e 200 mA), transferidor, cartolina para fazer sombra.
+
+**Segurança**
+
+Não olhe diretamente para o sol. Se usar lâmpada, não toque nela quente.
+
+**Procedimento**
+
+1. Meça a tensão e a corrente do painel apontado direto para o sol (perpendicular aos raios).
+2. Incline o painel 30°, 60° e 90° em relação a essa posição e meça de novo.
+3. Com o painel direto ao sol, cubra 1/4 e 1/2 da superfície com cartolina e meça.
+
+| Situação | Ângulo ou sombra | Tensão (V) | Corrente (mA) | Potência U × i (mW) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Em que posição a potência foi máxima?
+2. Como a potência caiu com o ângulo? E com a sombra?
+3. Uma sombra pequena teve efeito pequeno ou grande? (Células em série!)
+4. Que conselho você daria para quem vai instalar painéis numa casa no ES?
+
+**O que se espera encontrar**
+
+A potência é máxima com o painel perpendicular aos raios e cai com a inclinação (perto de zero a 90°). A sombra derruba a potência mais do que a fração coberta, porque as células estão em série. Conclusão prática: telhado sem sombra, voltado para o norte no Brasil, com inclinação próxima à latitude.
+
+**Retomada dos conceitos**
+
+- **Transformação** luz → eletricidade; **potência** $P = Ui$.
+- **Série** de células (uma sombreada limita todas).
+- Por que a solar varia ao longo do dia e não substitui sozinha as outras fontes.
+
+**Sem laboratório**
+
+Use a simulação da matriz do ES: compare a capacidade (MW) de cada fonte com a energia que ela gera, discuta por que são diferentes e calcule a energia importada para outro ano.
+
+## Sem projetor (plano B)
+
+Desenhe a barra 61,7% × 38,3% (Quadro 1) e monte com a turma a tabela de vantagens e impactos (Quadro 2), pedindo exemplos do ES (usinas do Rio Doce, térmicas, painéis nos bairros).
+
+## Pergunta de saída
+
+"O ES tem mais potência solar instalada que térmica. Isso quer dizer que gera mais energia solar? Por quê?" (Não necessariamente: a solar só gera com sol; potência não é energia.)
 
 ---
 ```

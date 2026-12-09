@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Ação e reação
+# Guia do professor · Força e as Leis de Newton · Parte 2 (ação e reação)
+
+**Objetivo:** Aplicar a 3ª lei de Newton (ação e reação), identificar pares de forças em corpos diferentes e combinar a 3ª lei com a 2ª.
+
+**Pré-requisitos:** 1ª e 2ª leis de Newton.
+
+## Conteúdo de quadro · Quadro 1 · Ação e reação
 
 ## 3ª lei de Newton
 
@@ -30,6 +36,93 @@ As **forças** são iguais, mas as **acelerações** dependem das massas: $a = F
 
 **Atenção:** peso e normal de um livro na mesa **não** são par de ação e reação (agem no mesmo corpo) · "ação" e "reação" acontecem ao mesmo tempo; nenhuma vem antes.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se as forças são iguais e opostas, por que o cavalo consegue puxar a carroça?”** Porque as duas forças agem em corpos diferentes. Para saber se a carroça anda, olhe só as forças na carroça: a do cavalo é maior que o atrito sobre ela.
+
+**“Numa batida entre um caminhão e um carro, quem faz mais força?”** Os dois fazem forças de mesmo valor. O carro sofre mais porque tem menos massa: aceleração (e estrago) maior.
+
+**“Se a Terra me puxa e eu puxo a Terra, por que ela não se move?”** Move, mas a massa dela é imensa: a aceleração é tão pequena que não dá para perceber.
+
+**“Peso e normal são ação e reação?”** Não. Estão no mesmo corpo. A reação do peso está na Terra (você puxa a Terra); a reação da normal está na mesa (você empurra a mesa).
+
+**“Como o foguete anda no espaço, se não tem ar para empurrar?”** Ele empurra os próprios gases para trás; os gases empurram o foguete para frente. Não precisa de ar.
+
+## Exemplos extras
+
+**Extra 1.** Uma pessoa de 60 kg, num bote parado, empurra o cais com 120 N. Qual a aceleração dela (com o bote de massa desprezível)?
+
+*Resolução:* O cais empurra a pessoa com 120 N (reação): $a = 120/60 = 2{,}0$ m/s², afastando-se do cais.
+
+**Extra 2.** Uma bola de 0,5 kg cai e a Terra a puxa com 5 N. Com que força a bola puxa a Terra? E a aceleração da Terra ($6 \times 10^{24}$ kg)?
+
+*Resolução:* Também 5 N, para cima. $a = 5/(6 \times 10^{24}) \approx 8 \times 10^{-25}$ m/s², imperceptível.
+
+## Atividade experimental investigativa · O balão-foguete
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+O que faz o balão andar? O ar que sai empurra o ar de fora? Como mudar a distância percorrida?
+
+**Hipóteses que costumam aparecer**
+
+- "O balão anda porque o ar que sai empurra o ar da sala."
+- "Mais ar dentro, mais longe ele vai."
+- "A força no balão é para o mesmo lado que o ar sai."
+
+**Materiais**
+
+Balões de festa, barbante liso de 5 m, canudo, fita adesiva, trena, 2 cadeiras.
+
+**Segurança**
+
+Atividade segura. Cuidado com o barbante esticado na altura das pessoas.
+
+**Procedimento**
+
+1. Passe o barbante pelo canudo e estique-o entre duas cadeiras.
+2. Encha o balão, segure a boca, prenda-o ao canudo com fita e solte.
+3. Meça a distância percorrida.
+4. Repita enchendo o balão com 10, 15 e 20 sopros (ou medindo o diâmetro do balão). Faça 2 tentativas por enchimento.
+5. Desenhe as forças: do balão no ar que sai e do ar que sai no balão.
+
+| Enchimento (nº de sopros) | Distância 1 (m) | Distância 2 (m) | Média (m) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Em que sentido o ar sai? E em que sentido o balão se move?
+2. Identifique o par de ação e reação.
+3. Como a quantidade de ar influenciou a distância?
+4. O balão funcionaria no vácuo? Por quê?
+
+**O que se espera encontrar**
+
+O balão anda no sentido oposto ao do ar que sai. O par é: balão empurra o ar para trás, ar empurra o balão para frente. Mais ar dá mais tempo de empurrão e maior distância. Funcionaria no vácuo: não depende do ar de fora (é o princípio do foguete).
+
+**Retomada dos conceitos**
+
+- **3ª lei:** forças em corpos diferentes.
+- Propulsão de foguetes.
+- Combinação com a 2ª lei.
+
+**Sem laboratório**
+
+Use a simulação de ação e reação da aula: varie as massas dos patinadores, mantenha a força e compare as acelerações.
+
+## Sem projetor (plano B)
+
+Peça a dois alunos em cadeiras de rodinha (ou de skate, com cuidado) que se empurrem; desenhe os pares de forças do Quadro.
+
+## Pergunta de saída
+
+"Quando você anda, quem empurra você para frente?" (O chão, como reação ao pé que empurra o chão para trás.)
 
 ---
 ```

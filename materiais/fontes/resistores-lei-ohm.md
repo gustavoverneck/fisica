@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · 1ª lei de Ohm
+# Guia do professor · Resistores e Lei de Ohm
+
+**Objetivo:** Usar a 1ª lei de Ohm ($U = Ri$) e a 2ª ($R = \rho L/A$), ler gráficos $U \times i$ e explicar a chave verão/inverno do chuveiro.
+
+**Pré-requisitos:** Corrente e tensão.
+
+## Conteúdo de quadro · Quadro 1 · 1ª lei de Ohm
 
 ## Resistência elétrica
 
@@ -21,7 +27,7 @@ $$U = R \cdot i$$
 **Exemplo.** Resistor de 11 $\Omega$ ligado a 12 V: $i = U/R = 12/11 \approx 1{,}1$ A.
 
 
-# Conteúdo de quadro · Quadro 2 · 2ª lei de Ohm e chuveiro
+## Conteúdo de quadro · Quadro 2 · 2ª lei de Ohm e chuveiro
 
 ## Do que depende a resistência
 
@@ -45,6 +51,95 @@ $$R = \rho\,\frac{L}{A}$$
 
 **Atenção:** no chuveiro, $R$ menor esquenta mais (porque $U$ é fixa) · converta mm² para m².
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a resistência atrapalha a corrente, por que o chuveiro esquenta mais com resistência menor?”** Porque a tensão da casa é fixa: com $R$ menor passa **mais corrente** e $P = U^2/R$ aumenta. Mais potência, mais calor.
+
+**“Resistor e resistência são a mesma coisa?”** Resistor é o componente (a peça); resistência é a grandeza, medida em ohms.
+
+**“Todo material segue a lei de Ohm?”** Não. Vale bem para metais em temperatura constante. Lâmpadas de filamento, LEDs e o corpo humano não têm $R$ constante.
+
+**“Por que fio de chuveiro é grosso?”** Para ter **pouca resistência** e não esquentar: a corrente é alta (25 A ou mais), e fio fino esquentaria e poderia derreter a capa.
+
+**“Dá para medir a resistência do corpo?”** Dá, com multímetro: é alta com a pele seca (dezenas de milhares de ohms) e cai muito com a pele molhada. Por isso não se mexe em aparelhos com as mãos molhadas.
+
+## Exemplos extras
+
+**Extra 1.** Um resistor de 220 $\Omega$ está ligado a uma bateria de 9,0 V. Qual a corrente?
+
+*Resolução:* $i = U/R = 9{,}0/220 \approx 0{,}041$ A $= 41$ mA.
+
+**Extra 2.** Qual a resistência de 10 m de fio de cobre com seção de 2,5 mm² ($\rho = 1{,}7 \times 10^{-8}\ \Omega\cdot$m)?
+
+*Resolução:* $A = 2{,}5 \times 10^{-6}$ m²; $R = 1{,}7 \times 10^{-8} \cdot 10/2{,}5 \times 10^{-6} \approx 0{,}068\ \Omega$. Bem pequena: por isso cobre serve para fios.
+
+## Atividade experimental investigativa · Resistor de grafite
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como a resistência de um traço de grafite depende do seu comprimento e da sua largura?
+
+**Hipóteses que costumam aparecer**
+
+- "O comprimento não importa."
+- "Dobrar o comprimento dobra a resistência."
+- "Traço mais largo resiste mais."
+
+**Materiais**
+
+Folha sulfite, lápis 6B ou 8B, régua, multímetro na escala de resistência (200 kΩ ou 2 MΩ).
+
+**Segurança**
+
+Atividade segura (o multímetro mede resistência com bateria interna pequena).
+
+**Procedimento**
+
+1. Pinte uma faixa de 1 cm de largura e 20 cm de comprimento, bem escura e uniforme.
+2. Encoste as pontas do multímetro na faixa com 5, 10, 15 e 20 cm de distância entre elas. Anote.
+3. Pinte faixas de 10 cm com larguras de 0,5, 1 e 2 cm e meça a resistência entre as pontas.
+
+| Comprimento (cm) | Largura (cm) | R medida (kΩ) | R ÷ comprimento |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico R × comprimento. É aproximadamente uma reta?
+2. O que acontece com R quando a largura dobra?
+3. Compare com $R = \rho L/A$. A largura faz o papel de quê?
+4. Por que é difícil repetir o mesmo valor? (Pressão das pontas, camadas de grafite.)
+
+**O que se espera encontrar**
+
+R cresce aproximadamente em proporção ao comprimento (R ÷ comprimento quase constante) e diminui quando a largura aumenta (a faixa larga tem área de passagem maior). Os valores ficam na faixa de dezenas a centenas de kΩ e variam com a pressão das pontas.
+
+**Retomada dos conceitos**
+
+- **2ª lei de Ohm:** $R \propto L$ e $R \propto 1/A$.
+- A grafite é **condutora**, mas com resistividade bem maior que a dos metais.
+- **Erros de medida** e por que repetir.
+
+**Sem laboratório**
+
+Use a simulação de resistor: para três valores de R, varie a tensão, anote U e i, monte o gráfico U × i e calcule R pela inclinação.
+
+## Sem projetor (plano B)
+
+Desenhe os dois gráficos U × i (Quadro 1) e os dois fios (Quadro 2). Se houver um chuveiro desmontado ou foto da resistência, mostre os três terminais e a chave verão/inverno.
+
+## Pergunta de saída
+
+"Por que o inverno do chuveiro usa um pedaço menor da resistência?" (R menor, com U fixa, aumenta a corrente e a potência.)
 
 ---
 ```

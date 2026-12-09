@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Força, inércia e F = ma
+# Guia do professor · Força e as Leis de Newton · Parte 1 (inércia e 2ª lei)
+
+**Objetivo:** Entender força como interação, calcular a força resultante e aplicar a 1ª lei (inércia) e a 2ª lei ($F_R = ma$).
+
+**Pré-requisitos:** Vetores (soma de forças); aceleração.
+
+## Conteúdo de quadro · Quadro 1 · Força, inércia e F = ma
 
 ## Força
 
@@ -33,6 +39,93 @@ $$F_R = m\,a$$
 
 **Atenção:** movimento **não** precisa de força para continuar; precisa de força para **mudar** · velocidade constante significa $F_R = 0$, não "força zero em tudo".
 
+
+## Dúvidas comuns dos alunos
+
+**“Se eu paro de empurrar, o carrinho para. Então precisa de força para andar?”** Ele para por causa do atrito. Sem atrito (como num disco de hóquei no gelo), continuaria andando: a força é necessária para mudar o movimento.
+
+**“No ônibus que freia, que força me joga para frente?”** Nenhuma. Seu corpo tende a continuar com a velocidade que tinha (inércia); quem muda de velocidade é o ônibus.
+
+**“Um carro a 100 km/h constantes tem força resultante?”** Não. Velocidade constante em linha reta significa $F_R = 0$: a força do motor equilibra atrito e resistência do ar.
+
+**“Massa e peso são a mesma coisa?”** Não. Massa (kg) mede a inércia; peso (N) é a força com que a Terra puxa o corpo. Veremos isso na próxima aula.
+
+**“Se a força dobra, a velocidade dobra?”** Não: a aceleração dobra. A velocidade depende de quanto tempo a força age.
+
+## Exemplos extras
+
+**Extra 1.** Um carro de 1 000 kg vai de 0 a 20 m/s em 10 s. Qual a força resultante média sobre ele?
+
+*Resolução:* $a = 20/10 = 2{,}0$ m/s²; $F_R = 1\,000 \cdot 2{,}0 = 2\,000$ N.
+
+**Extra 2.** Uma caixa de 5,0 kg é puxada com 30 N e o atrito vale 10 N. Qual a aceleração?
+
+*Resolução:* $F_R = 30 - 10 = 20$ N; $a = 20/5{,}0 = 4{,}0$ m/s², no sentido da força de 30 N.
+
+## Atividade experimental investigativa · Elástico e carrinho: força, massa e aceleração
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Puxando um carrinho sempre com a mesma força, como a aceleração muda quando aumentamos a massa?
+
+**Hipóteses que costumam aparecer**
+
+- "A massa não importa, só a força."
+- "Dobrando a massa, a aceleração cai à metade."
+- "Carrinho mais pesado anda mais rápido porque tem mais impulso."
+
+**Materiais**
+
+Carrinho de brinquedo (ou caixa de sapato com lápis roliços como rodas), elástico de dinheiro, régua, garrafinhas de água de 200 g como carga, fita crepe, cronômetro; para inércia: copo, cartão e moeda.
+
+**Segurança**
+
+Atividade segura. Elástico esticado sempre longe do rosto.
+
+**Procedimento**
+
+1. Demonstração rápida de inércia: moeda sobre um cartão em cima do copo; puxe o cartão rápido e veja a moeda cair no copo.
+2. Prenda o elástico no carrinho e puxe mantendo sempre o mesmo esticamento (por exemplo 5 cm, medido com a régua presa à mão).
+3. Meça o tempo para percorrer 1,0 m a partir do repouso. Calcule $a = 2d/t^2$.
+4. Repita com 1, 2 e 3 garrafinhas no carrinho.
+
+| Massa total (kg) | t para 1,0 m (s) | a = 2d/t² (m/s²) | m · a |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Como a aceleração mudou com a massa?
+2. O produto m·a ficou aproximadamente constante? O que ele representa?
+3. Por que é importante manter o elástico sempre com o mesmo esticamento?
+4. Explique o truque da moeda com a 1ª lei.
+
+**O que se espera encontrar**
+
+Com mais massa, a aceleração diminui; o produto m·a fica aproximadamente constante (é a força resultante, igual em todos os casos, se o atrito for pequeno). A moeda cai no copo porque, por inércia, fica onde estava.
+
+**Retomada dos conceitos**
+
+- **1ª lei:** inércia.
+- **2ª lei:** $a = F_R/m$.
+- Controle de variáveis (mesma força).
+
+**Sem laboratório**
+
+Use a simulação de forças da aula: aplique a mesma força a massas diferentes e registre a aceleração; depois mantenha a massa e dobre a força.
+
+## Sem projetor (plano B)
+
+Faça a demonstração da moeda no copo e desenhe o bloco com as forças (Quadro), resolvendo o exemplo do carrinho.
+
+## Pergunta de saída
+
+"Um corpo de 4 kg recebe uma força resultante de 12 N. Qual a aceleração?" (3 m/s².)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Vida de uma estrela
+# Guia do professor · Evolução estelar
+
+**Objetivo:** Descrever o ciclo de vida das estrelas, relacionar a massa com o tempo de vida e o destino final, e explicar a origem dos elementos químicos.
+
+**Pré-requisitos:** Gravitação; noção de energia nuclear (fusão).
+
+## Conteúdo de quadro · Quadro 1 · Vida de uma estrela
 
 ## Evolução estelar
 
@@ -17,7 +23,7 @@ $$t \approx 10^{10}\ \text{anos} \cdot \left(\frac{M}{M_\odot}\right)^{-2{,}5}$$
 **Exemplo.** Estrela de 4 massas solares: $t \approx 10^{10}/4^{2{,}5} = 10^{10}/32 \approx 3 \times 10^8$ anos.
 
 
-# Conteúdo de quadro · Quadro 2 · O fim e a origem dos elementos
+## Conteúdo de quadro · Quadro 2 · O fim e a origem dos elementos
 
 ## Dois destinos
 
@@ -37,6 +43,94 @@ $$t \approx 10^{10}\ \text{anos} \cdot \left(\frac{M}{M_\odot}\right)^{-2{,}5}$$
 
 **Atenção:** estrela grande vive **menos**, não mais · o Sol não vai virar buraco negro.
 
+
+## Dúvidas comuns dos alunos
+
+**“Estrela maior tem mais combustível. Por que vive menos?”** Porque queima muito mais rápido: a gravidade maior aquece o centro e acelera a fusão. É como um carro com tanque maior, mas que gasta muito mais por quilômetro.
+
+**“O Sol vai explodir em supernova?”** Não. Ele tem pouca massa para isso. Daqui a cerca de 5 bilhões de anos vai virar gigante vermelha e depois anã branca.
+
+**“Estrela de nêutrons é feita só de nêutrons?”** Principalmente. A densidade é tão grande que prótons e elétrons se combinam em nêutrons. O que existe no centro ainda é pesquisa atual.
+
+**“Buraco negro é um buraco no espaço?”** É uma região com tanta massa concentrada que nem a luz escapa. Não "suga" tudo do Universo: longe dele, a gravidade é a de qualquer massa igual.
+
+**“Como sabemos do que as estrelas são feitas se nunca fomos lá?”** Pela luz: cada elemento deixa marcas (linhas) próprias no espectro. Analisando o espectro, sabemos composição e temperatura.
+
+## Exemplos extras
+
+**Extra 1.** Estime o tempo de vida de uma estrela de 2 massas solares.
+
+*Resolução:* $t \approx 10^{10} \cdot 2^{-2{,}5} = 10^{10}/5{,}66 \approx 1{,}8 \times 10^9$ anos (cerca de 1,8 bilhão de anos).
+
+**Extra 2.** O Sol tem 4,6 bilhões de anos e deve viver cerca de 10 bilhões na sequência principal. Que fração já passou? Quanto falta?
+
+*Resolução:* Fração: $4{,}6/10 = 46\%$. Faltam cerca de 5,4 bilhões de anos nessa fase.
+
+## Atividade experimental investigativa · Espectroscópio de CD
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+A luz de lâmpadas diferentes se separa nas mesmas cores? O que isso tem a ver com saber do que uma estrela é feita?
+
+**Hipóteses que costumam aparecer**
+
+- "Toda luz branca tem as mesmas cores."
+- "A lâmpada fluorescente dá um arco-íris contínuo."
+- "Não dá para saber nada pela luz."
+
+**Materiais**
+
+CD ou DVD velho (cortado em pedaço), caixa de sapato ou tubo de papelão, fita isolante, estilete (uso do professor), lâmpada incandescente ou halógena (se houver), lâmpada fluorescente, lâmpada LED, celular para fotografar.
+
+**Segurança**
+
+**Nunca** aponte para o Sol. O professor faz os cortes com estilete. O CD cortado tem bordas afiadas: cubra com fita.
+
+**Procedimento**
+
+1. Faça uma fenda fina (1 mm) numa ponta da caixa; na outra, cole o pedaço de CD inclinado e faça um furo de visão.
+2. Aponte a fenda para cada lâmpada e observe (ou fotografe) as cores.
+3. Desenhe o espectro de cada uma: contínuo (faixa sem falhas) ou com linhas separadas?
+4. Observe também o céu claro durante o dia (sem apontar para o Sol).
+
+| Fonte de luz | Espectro contínuo ou com linhas? | Cores mais fortes | Observações |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Quais fontes deram espectro contínuo? Quais deram linhas?
+2. Por que a lâmpada fluorescente mostra linhas brilhantes? (Gás de mercúrio excitado.)
+3. Se cada elemento tem linhas próprias, como isso permite saber a composição de uma estrela?
+4. O céu (luz do Sol espalhada) se parece mais com qual lâmpada?
+
+**O que se espera encontrar**
+
+Incandescente e céu: espectro contínuo (sólido ou gás denso quente). Fluorescente: linhas brilhantes separadas (verde, azul, laranja) do gás. LED branco: faixa azul forte e uma faixa larga amarela. Com espectroscópios melhores, o espectro do Sol mostra linhas escuras dos elementos de sua atmosfera.
+
+**Retomada dos conceitos**
+
+- **Espectro** como "impressão digital" dos elementos.
+- Composição e **temperatura** das estrelas medidas pela luz.
+- Ligação com a **origem dos elementos** nas estrelas.
+
+**Sem laboratório**
+
+Use a simulação do diagrama de estrelas: compare estrelas de massas diferentes (cor, brilho, tempo de vida) e preencha uma tabela com o destino de cada uma.
+
+## Sem projetor (plano B)
+
+Desenhe o ciclo de vida com os dois caminhos (Quadro 2). Calcule com a turma o tempo de vida de estrelas de 1, 2 e 10 massas solares.
+
+## Pergunta de saída
+
+"Uma estrela de 10 massas solares vive mais ou menos que o Sol? Como ela termina?" (Menos; supernova, deixando estrela de nêutrons ou buraco negro.)
 
 ---
 ```

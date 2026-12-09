@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Variáveis e equação de estado (período 1)
+# Guia do professor · Estudo dos gases
+
+**Objetivo:** Descrever o estado de um gás (p, V, T, n), aplicar a equação de Clapeyron e as transformações isotérmica, isobárica e isocórica, usando sempre temperatura absoluta.
+
+**Pré-requisitos:** Temperatura absoluta (kelvin); pressão (força por área).
+
+## Conteúdo de quadro · Quadro 1 · Variáveis e equação de estado (período 1)
 
 ## Gases ideais
 
@@ -22,7 +28,7 @@ $$p\,V = n\,R\,T \qquad R \approx 8{,}31\ \text{J/(mol·K)}$$
 **Exemplo.** 1,0 mol a 300 K em 10 L: $p = \dfrac{1 \cdot 8{,}31 \cdot 300}{10} \approx 249$ kPa.
 
 
-# Conteúdo de quadro · Quadro 2 · Transformações (período 2)
+## Conteúdo de quadro · Quadro 2 · Transformações (período 2)
 
 ## Transformações gasosas (n constante)
 
@@ -40,7 +46,7 @@ $$\frac{p_1 V_1}{T_1} = \frac{p_2 V_2}{T_2}$$
 **Exemplo.** 10 L, 100 kPa, 300 K → 200 kPa e 450 K: $V_2 = 10 \cdot \dfrac{100}{200} \cdot \dfrac{450}{300} = 7{,}5$ L.
 
 
-# Conteúdo de quadro · Quadro 3 · Pressão absoluta e energia interna (período 3)
+## Conteúdo de quadro · Quadro 3 · Pressão absoluta e energia interna (período 3)
 
 ## Cuidados e interpretação
 
@@ -60,6 +66,94 @@ $$U = \frac{3}{2}\,n\,R\,T$$
 
 **Atenção:** converta °C para K **antes** de usar as fórmulas · use pressão absoluta · L e m³: $1\ \text{m}^3 = 1\,000$ L.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que tem que usar kelvin e não Celsius?”** As leis dos gases dizem que V ou p são proporcionais a T a partir do zero absoluto. Em Celsius o zero é arbitrário: 0 °C não é "sem agitação".
+
+**“O que cria a pressão do gás?”** As colisões das partículas com as paredes. Mais partículas, mais rápidas ou num espaço menor: mais colisões por segundo, mais pressão.
+
+**“Por que o pneu fica mais cheio depois de rodar?”** O atrito esquenta o pneu e o ar dentro; com volume quase constante, a pressão aumenta. Por isso se calibra com o pneu frio.
+
+**“Se eu tirar o ar de uma garrafa, ela amassa. Quem amassa?”** A pressão atmosférica de fora, que não é mais equilibrada pela de dentro.
+
+**“O gás real se comporta como o ideal?”** Em pressão baixa e temperatura não muito baixa, sim, bem aproximadamente. Perto de virar líquido, o modelo falha.
+
+## Exemplos extras
+
+**Extra 1.** Um pneu é calibrado a 200 kPa (manômetro) a 27 °C. Depois de rodar, o ar chega a 57 °C, volume constante. Qual a nova leitura do manômetro? ($p_{atm} = 101$ kPa)
+
+*Resolução:* Absoluta inicial: 301 kPa; $T$: 300 K → 330 K. $p_2 = 301 \cdot 330/300 \approx 331$ kPa absoluta. Manômetro: $331 - 101 = 230$ kPa.
+
+**Extra 2.** Quantos mols de ar há numa sala de 6 m × 8 m × 3 m a 100 kPa e 300 K?
+
+*Resolução:* $V = 144$ m³; $n = pV/RT = 1{,}0 \times 10^5 \cdot 144/(8{,}31 \cdot 300) \approx 5{,}8 \times 10^3$ mol.
+
+## Atividade experimental investigativa · A seringa de Boyle
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Ao apertar o ar preso numa seringa, como o volume depende da pressão?
+
+**Hipóteses que costumam aparecer**
+
+- "Dobrando a força, o volume cai pela metade."
+- "O volume cai em linha reta."
+- "O ar não pode ser comprimido."
+
+**Materiais**
+
+Seringa de 20 mL ou 60 mL sem agulha, tampa (ou cola quente na ponta), livros iguais ou pacotes de 1 kg de arroz, régua para medir o diâmetro do êmbolo, uma tábua para apoiar os pesos sobre o êmbolo.
+
+**Segurança**
+
+Sem agulha. Equilibre bem os livros para não caírem.
+
+**Procedimento**
+
+1. Puxe o êmbolo até 20 mL e tampe a ponta.
+2. Meça o diâmetro do êmbolo e calcule a área A.
+3. Coloque a seringa em pé, apoie a tábua sobre o êmbolo e ponha 0, 1, 2, 3 e 4 kg. Anote o volume em cada caso.
+4. Calcule $p = p_{atm} + mg/A$ (use $p_{atm} \approx 101$ kPa).
+
+| Massa (kg) | F = mg (N) | p (kPa) | V (mL) | p · V (kPa·mL) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico p × V. É uma reta?
+2. O produto p·V ficou aproximadamente constante?
+3. Por que é preciso somar a pressão atmosférica?
+4. Que fatores atrapalham (atrito do êmbolo, vazamento, temperatura)?
+
+**O que se espera encontrar**
+
+O volume diminui menos que proporcionalmente à massa colocada, porque a pressão já começa em cerca de 101 kPa. Somando $p_{atm}$, o produto p·V fica aproximadamente constante (variação de 5 a 10%, por atrito e vazamento): é a lei de Boyle.
+
+**Retomada dos conceitos**
+
+- **Isotérmica:** $pV$ constante.
+- **Pressão absoluta** = manométrica + atmosférica.
+- Erros: atrito e vazamento.
+
+**Sem laboratório**
+
+Use a simulação de gases da aula: com T fixa, registre p para 5 volumes e calcule pV; depois fixe V e varie T em kelvin.
+
+## Sem projetor (plano B)
+
+Desenhe o pistão com as partículas e a isoterma (Quadro 1). Faça a demonstração da garrafa PET amassando ao esfriar (ponha um pouco de água quente, tampe e deixe esfriar).
+
+## Pergunta de saída
+
+"Por que nas leis dos gases a temperatura precisa estar em kelvin?" (A proporção vale a partir do zero absoluto.)
 
 ---
 ```

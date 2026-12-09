@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Notação científica
+# Guia do professor · Notação científica e ordem de grandeza
+
+**Objetivo:** Escrever números em notação científica, operar com potências de 10 e estimar ordens de grandeza.
+
+**Pré-requisitos:** Potências; multiplicação e divisão de decimais.
+
+## Conteúdo de quadro · Quadro 1 · Notação científica
 
 ## Notação científica
 
@@ -42,6 +48,95 @@ A potência de 10 **mais próxima** do valor. Escreva $a \times 10^n$ e compare 
 
 **Atenção:** $10^{-3} = 0{,}001$ é **positivo** · $10^0 = 1$ · na calculadora, "E" significa "vezes 10 elevado a".
 
+
+## Dúvidas comuns dos alunos
+
+**“Expoente negativo quer dizer número negativo?”** Não. $10^{-3} = 0{,}001$, um número positivo e pequeno. O sinal do expoente diz para que lado a vírgula andou.
+
+**“Por que $1 \le a < 10$?”** É uma convenção: assim cada número tem um único jeito de ser escrito e fica fácil comparar tamanhos olhando o expoente.
+
+**“Por que comparar com 3,16 para a ordem de grandeza?”** Porque 3,16 ≈ √10 é o "meio" entre $10^0$ e $10^1$ numa escala de potências: acima disso, o número está mais perto da potência seguinte.
+
+**“Ao multiplicar, somo ou multiplico os expoentes?”** Soma: $10^3 \times 10^5 = 10^8$. Os expoentes só se multiplicam quando se eleva uma potência a outra, $(10^3)^2 = 10^6$.
+
+**“Para que serve isso fora da Física?”** Em química (quantidade de partículas), biologia (tamanho de células), informática (bytes), economia (orçamentos de bilhões).
+
+## Exemplos extras
+
+**Extra 1.** Escreva em notação científica: 0,00045 m e 384 000 km.
+
+*Resolução:* $4{,}5 \times 10^{-4}$ m; $3{,}84 \times 10^{5}$ km.
+
+**Extra 2.** Estime a ordem de grandeza do número de batidas do coração em 70 anos, a 70 batidas por minuto.
+
+*Resolução:* $70 \cdot 60 \cdot 24 \cdot 365 \cdot 70 \approx 2{,}6 \times 10^{9}$; como 2,6 < 3,16, OG $= 10^{9}$ (cerca de bilhões de batidas).
+
+## Atividade experimental investigativa · Medindo o que a régua não mede
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como medir a espessura de uma folha de papel, se ela é muito menor que o menor traço da régua?
+
+**Hipóteses que costumam aparecer**
+
+- "Não dá para medir com régua."
+- "Uma folha tem uns 0,1 mm."
+- "Medir muitas folhas juntas dá um resultado melhor."
+
+**Materiais**
+
+Pacote de folhas sulfite (resma de 500 folhas, com a gramatura na embalagem), livro grosso, régua, grãos de arroz, linha de costura, lápis.
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. Meça a espessura de 100 folhas apertadas e divida por 100. Repita com 200 e com a resma inteira (500).
+2. Faça o mesmo com as páginas de um livro (conte as folhas, não as páginas).
+3. Enfileire 20 grãos de arroz encostados, meça e divida por 20.
+4. Enrole a linha 20 voltas num lápis, bem juntinhas, meça a largura e calcule a espessura da linha.
+5. Escreva todos os resultados em metros e em notação científica.
+
+| Objeto | Medida do conjunto (mm) | Nº de unidades | Medida de 1 (m) | Notação científica |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Por que medir muitas folhas juntas melhora a medida?
+2. As medidas com 100, 200 e 500 folhas deram o mesmo valor por folha?
+3. Qual a ordem de grandeza da espessura de uma folha? E de um grão de arroz?
+4. Quantas folhas seriam necessárias para atingir a altura da sua sala?
+
+**O que se espera encontrar**
+
+Uma folha sulfite comum tem cerca de 0,1 mm = 1 × 10⁻⁴ m (OG 10⁻⁴ m); o arroz, alguns milímetros (OG 10⁻² m). Medir o conjunto divide o erro da régua pelo número de unidades. Para 3 m de altura, cerca de 3 × 10⁴ folhas.
+
+**Retomada dos conceitos**
+
+- **Notação científica** e unidades.
+- **Ordem de grandeza** e estimativas.
+- Reduzir o erro de medida.
+
+**Sem laboratório**
+
+Use a régua de potências de 10 da aula: posicione 8 objetos (bactéria, celular, prédio, estádio, Lua...) e escreva a ordem de grandeza de cada um.
+
+## Sem projetor (plano B)
+
+Desenhe a régua de potências de 10 (Quadro) e faça um jogo de estimativas: a turma estima e depois calcula (número de grãos num quilo de arroz, segundos num ano).
+
+## Pergunta de saída
+
+"Escreva 0,0072 em notação científica e dê sua ordem de grandeza." ($7{,}2 \times 10^{-3}$; OG $10^{-2}$.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · O Universo em expansão
+# Guia do professor · Modelos cosmológicos
+
+**Objetivo:** Interpretar a lei de Hubble-Lemaître, comparar os modelos do Big Bang e do estado estacionário pelas evidências e estimar a idade do Universo.
+
+**Pré-requisitos:** Matéria e energia escura; noção de ano-luz.
+
+## Conteúdo de quadro · Quadro 1 · O Universo em expansão
 
 ## Modelos cosmológicos
 
@@ -20,7 +26,7 @@ $$v = H_0 \cdot d$$
 **Linha do tempo:** 1917 Einstein (Universo estático) · 1922 Friedmann e 1927 Lemaître (Universo em expansão) · 1929 Hubble (galáxias se afastando) · 1948 modelo do estado estacionário · 1965 radiação cósmica de fundo · 1998 expansão acelerando.
 
 
-# Conteúdo de quadro · Quadro 2 · Big Bang e idade do Universo
+## Conteúdo de quadro · Quadro 2 · Big Bang e idade do Universo
 
 ## Big Bang × estado estacionário
 
@@ -40,6 +46,95 @@ $$v = H_0 \cdot d$$
 
 **Atenção:** o Big Bang não foi uma explosão num ponto do espaço; foi a expansão do próprio espaço · "Big Bang" foi um apelido dado por um crítico do modelo.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se tudo se afasta de nós, estamos no centro do Universo?”** Não. Num espaço que se estica por igual, qualquer observador vê tudo se afastando de si. Faça o teste com pontos num balão.
+
+**“O que havia antes do Big Bang?”** A física atual não consegue responder: as teorias que temos deixam de valer nas condições do início. É uma pergunta em aberto.
+
+**“O Big Bang foi uma explosão?”** Não como uma bomba num lugar. Foi o início da expansão do próprio espaço, que estava muito quente e denso em toda parte.
+
+**“Se o Universo tem 13,8 bilhões de anos, o que está a 20 bilhões de anos-luz?”** Por causa da expansão, regiões cuja luz saiu há muito tempo estão hoje mais longe do que 13,8 bilhões de anos-luz. Distância e tempo de viagem da luz não são a mesma coisa num Universo em expansão.
+
+**“Nossa galáxia está se expandindo também?”** Não. Dentro das galáxias e dos aglomerados a gravidade domina. A expansão aparece nas grandes distâncias, entre grupos de galáxias.
+
+## Exemplos extras
+
+**Extra 1.** Com $H_0 \approx 21$ km/s por milhão de anos-luz, qual a velocidade de afastamento de uma galáxia a 300 milhões de anos-luz?
+
+*Resolução:* $v = 21 \cdot 300 = 6\,300$ km/s.
+
+**Extra 2.** Uma galáxia se afasta a 7 000 km/s. A que distância ela está?
+
+*Resolução:* $d = v/H_0 = 7\,000/21 \approx 330$ milhões de anos-luz.
+
+## Atividade experimental investigativa · O balão que se expande
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Num espaço que se estica por igual, como a velocidade de afastamento depende da distância?
+
+**Hipóteses que costumam aparecer**
+
+- "Todos os pontos se afastam com a mesma velocidade."
+- "Só os pontos perto da \"explosão\" se afastam."
+- "Quem está mais longe se afasta mais rápido."
+
+**Materiais**
+
+Balão (bexiga) grande, caneta permanente, fita métrica de costura (ou barbante e régua), cronômetro.
+
+**Segurança**
+
+Não encha demais o balão (pode estourar perto do rosto).
+
+**Procedimento**
+
+1. Encha o balão até uns 15 cm de diâmetro, sem amarrar (prenda com um prendedor).
+2. Desenhe 6 pontos ("galáxias") e escolha um como "nossa galáxia". Meça a distância (sobre a superfície) até cada outro ponto.
+3. Encha mais por 5 s e meça de novo.
+4. Calcule a "velocidade" de cada ponto: (distância final − inicial) ÷ 5 s.
+5. Repita escolhendo outro ponto como "nossa galáxia".
+
+| Ponto | Distância inicial (cm) | Distância final (cm) | Velocidade (cm/s) | v ÷ d inicial |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico v × d. É uma reta pela origem?
+2. O valor de v ÷ d ficou constante? Que grandeza ele representa?
+3. Ao mudar a "nossa galáxia", o resultado mudou? O que isso diz sobre o centro?
+4. Os pontos desenhados cresceram? (Em que o modelo falha.)
+
+**O que se espera encontrar**
+
+v cresce proporcionalmente a d (reta pela origem): é a lei de Hubble, e v ÷ d é a "constante de Hubble" do balão. Qualquer ponto escolhido vê o mesmo padrão: não há centro na superfície. Limitação: os pontos desenhados também esticam, mas galáxias reais não.
+
+**Retomada dos conceitos**
+
+- **Lei de Hubble-Lemaître:** $v = H_0\,d$.
+- Expansão do **espaço**, sem centro.
+- **Modelos** físicos têm limites (o balão é 2D, as galáxias não crescem).
+
+**Sem laboratório**
+
+Use a simulação de expansão da aula: escolha galáxias a distâncias diferentes, anote as velocidades, faça o gráfico v × d e calcule $1/H_0$ como estimativa de idade.
+
+## Sem projetor (plano B)
+
+Desenhe pontos num círculo pequeno e num grande (Quadro 1) e mostre que todas as distâncias aumentaram. Monte a tabela Big Bang × estado estacionário (Quadro 2).
+
+## Pergunta de saída
+
+"Que observação de 1965 fez os cientistas preferirem o Big Bang ao estado estacionário?" (A radiação cósmica de fundo.)
 
 ---
 ```

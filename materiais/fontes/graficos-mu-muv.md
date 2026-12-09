@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Gráficos do movimento
+# Guia do professor · Gráficos do MU e do MUV
+
+**Objetivo:** Ler e construir os gráficos s × t, v × t e a × t do MU e do MUV, usando inclinação e área.
+
+**Pré-requisitos:** MU e MUV; área de retângulo e triângulo.
+
+## Conteúdo de quadro · Quadro 1 · Gráficos do movimento
 
 ## Gráficos do MU e do MUV
 
@@ -34,6 +40,96 @@ Um carro vai de 0 a 20 m/s em 4 s e depois segue 6 s a 20 m/s.
 
 **Atenção:** leia sempre o que está em cada eixo antes de interpretar · no gráfico v × t, uma linha cruzando o eixo $t$ significa que o corpo **inverteu** o sentido.
 
+
+## Dúvidas comuns dos alunos
+
+**“Reta horizontal significa que o corpo está parado?”** Depende do gráfico. No s × t, sim (posição não muda). No v × t, significa velocidade constante (MU).
+
+**“Por que a área do v × t dá o deslocamento?”** Porque velocidade × tempo = deslocamento; a área de cada fatia fina é v·Δt, e somando tudo dá Δs.
+
+**“O gráfico subindo quer dizer que o objeto subiu?”** Não. Só quer dizer que a grandeza do eixo vertical aumentou com o tempo.
+
+**“Como achar a velocidade num gráfico s × t curvo?”** Num instante, é a inclinação da reta que toca a curva naquele ponto (reta tangente).
+
+**“Se a linha do v × t passa para baixo do eixo, o que acontece?”** A velocidade ficou negativa: o corpo passou a andar no sentido contrário.
+
+## Exemplos extras
+
+**Extra 1.** No gráfico v × t, a velocidade cai em linha reta de 10 m/s para 0 em 5 s. Qual a aceleração e o deslocamento?
+
+*Resolução:* $a = (0 - 10)/5 = -2$ m/s²; área do triângulo: $\Delta s = 5 \cdot 10/2 = 25$ m.
+
+**Extra 2.** No gráfico s × t, a posição vai em linha reta de 10 m para 50 m em 4 s. Qual a velocidade? Como fica o v × t?
+
+*Resolução:* $v = 40/4 = 10$ m/s, constante: no v × t, uma reta horizontal em 10 m/s.
+
+## Atividade experimental investigativa · Gráfico humano
+
+*Tempo:* 1 período (turma toda no pátio, depois grupos de 4)
+
+**Pergunta investigativa**
+
+Como deve andar uma pessoa para "desenhar" um gráfico s × t dado? E como seria o gráfico de um jeito de andar?
+
+**Hipóteses que costumam aparecer**
+
+- "Reta horizontal no s × t é andar devagar."
+- "Curva para cima é subir uma rampa."
+- "Andar para trás dá velocidade negativa."
+
+**Materiais**
+
+Trena, fita crepe, cronômetro, giz para marcar o chão; cartões com 4 gráficos s × t desenhados pelo professor.
+
+**Segurança**
+
+Caminhada, sem corrida. Piso seco.
+
+**Procedimento**
+
+1. Marque no chão uma reta com marcas a cada 1 m (de 0 a 10 m).
+2. Um aluno anda conforme o professor pede (devagar constante, parado, rápido, voltando, acelerando). A cada 2 s, um colega bate palma e outro anota a posição.
+3. Os grupos fazem o gráfico s × t com os dados.
+4. Depois, invertam: cada grupo recebe um cartão com um gráfico e um voluntário tenta andá-lo para a turma adivinhar.
+
+| t (s) | s (m) · movimento 1 | s (m) · movimento 2 | s (m) · movimento 3 |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Que trecho do gráfico mostra o aluno parado? E andando mais rápido?
+2. Como ficou o gráfico quando ele voltou?
+3. Calcule a velocidade em cada trecho reto.
+4. Esboce o gráfico v × t de um dos movimentos.
+
+**O que se espera encontrar**
+
+Parado: trecho horizontal; mais rápido: mais inclinado; voltando: reta descendo; acelerando: curva. A turma percebe que o gráfico não é o caminho no chão (a reta no chão gera gráficos bem diferentes).
+
+**Retomada dos conceitos**
+
+- Inclinação do s × t = **velocidade**.
+- Gráfico ≠ **trajetória**.
+- Passagem do s × t para o v × t.
+
+**Sem laboratório**
+
+Use a simulação de gráficos da aula: mova o carrinho e observe os três gráficos sendo desenhados; peça para a turma prever o gráfico antes de cada movimento.
+
+## Sem projetor (plano B)
+
+Desenhe os gráficos (Quadro) e resolva o exemplo com triângulo e retângulo; peça para a turma inventar uma história para um gráfico.
+
+## Pergunta de saída
+
+"No gráfico v × t, uma reta horizontal em 5 m/s durante 10 s. Qual o deslocamento?" (50 m, área do retângulo.)
 
 ---
 ```

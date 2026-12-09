@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Oersted e fio reto
+# Guia do professor · Campo magnético de correntes: Oersted, espira e solenoide
+
+**Objetivo:** Reconhecer que corrente elétrica cria campo magnético (Oersted), calcular o campo de fio reto e de solenoide e explicar o eletroímã.
+
+**Pré-requisitos:** Ímãs e campo magnético; corrente elétrica.
+
+## Conteúdo de quadro · Quadro 1 · Oersted e fio reto
 
 ## Corrente cria campo magnético
 
@@ -20,7 +26,7 @@ $$B = \frac{\mu_0\, i}{2\pi d} \qquad \mu_0 = 4\pi \times 10^{-7}\ \text{T·m/A}
 **Exemplo.** 10 A a 5 cm: $B = \dfrac{4\pi \times 10^{-7} \cdot 10}{2\pi \cdot 0{,}05} = 4{,}0 \times 10^{-5}$ T (parecido com o campo da Terra).
 
 
-# Conteúdo de quadro · Quadro 2 · Espira, solenoide e eletroímã
+## Conteúdo de quadro · Quadro 2 · Espira, solenoide e eletroímã
 
 ## Enrolando o fio
 
@@ -39,6 +45,96 @@ $$B = \mu_0\,\frac{N\,i}{L}$$
 
 **Atenção:** as linhas do fio são círculos **em volta** dele, não apontam para o fio · dobrar $N$ e dobrar $i$ multiplica $B$ por 4.
 
+
+## Dúvidas comuns dos alunos
+
+**“Só ímã cria campo magnético?”** Não. Toda corrente cria. O magnetismo dos próprios ímãs vem do movimento dos elétrons nos átomos.
+
+**“O campo do fio aponta para o fio?”** Não. As linhas são círculos em volta do fio. Uma bússola perto do fio fica tangente a esses círculos.
+
+**“Por que o núcleo de ferro aumenta tanto o campo?”** O ferro é formado por pequenas regiões magnéticas que se alinham com o campo da bobina e somam o seu campo ao dela.
+
+**“O fio da tomada da minha casa é um ímã?”** Cria um campo, mas fraco e alternado (muda de sentido 120 vezes por segundo), e o fio de ida e o de volta estão juntos, então os campos quase se cancelam.
+
+**“Como lembrar a regra da mão direita?”** Segure o fio com a mão direita, polegar apontando a corrente: os dedos se fecham no sentido das linhas de campo.
+
+## Exemplos extras
+
+**Extra 1.** Qual o campo magnético a 2,0 cm de um fio com corrente de 5,0 A?
+
+*Resolução:* $B = \dfrac{4\pi \times 10^{-7} \cdot 5{,}0}{2\pi \cdot 0{,}020} = 5{,}0 \times 10^{-5}$ T.
+
+**Extra 2.** Um solenoide tem 300 voltas em 15 cm e corrente de 0,50 A. Qual o campo dentro dele?
+
+*Resolução:* $B = 4\pi \times 10^{-7} \cdot \dfrac{300 \cdot 0{,}50}{0{,}15} \approx 1{,}3 \times 10^{-3}$ T (cerca de 1,3 mT).
+
+## Atividade experimental investigativa · O eletroímã mais forte
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como o número de voltas e a corrente afetam a força de um eletroímã?
+
+**Hipóteses que costumam aparecer**
+
+- "Mais voltas, mais força, na mesma proporção."
+- "O prego sozinho já atrai."
+- "Mais pilhas não mudam nada."
+
+**Materiais**
+
+Prego grande de ferro (cerca de 10 cm), 3 m de fio de cobre esmaltado fino (ou fio comum fino), 2 pilhas AA com suporte, fita adesiva, lixa (para descascar as pontas), uma caixinha de clipes.
+
+**Segurança**
+
+O fio esquenta: ligue só por **5 segundos** de cada vez e solte. Não use tomada. Desconecte entre as medidas.
+
+**Procedimento**
+
+1. Teste o prego sem fio: ele atrai clipes?
+2. Enrole 10 voltas no prego, ligue a 1 pilha por 5 s e conte quantos clipes ele levanta.
+3. Repita com 20, 30 e 40 voltas (1 pilha).
+4. Com 40 voltas, use 2 pilhas em série.
+5. Desligue: os clipes caem? Algum fica preso?
+
+| Voltas | Pilhas | Clipes (1ª) | Clipes (2ª) | Média |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico clipes × voltas. O número de clipes cresce em proporção?
+2. O que aumentar a corrente (2 pilhas) fez?
+3. Por que alguns clipes ficam presos depois de desligar? (Imantação residual do prego.)
+4. Compare com $B = \mu_0 N i/L$.
+
+**O que se espera encontrar**
+
+Sem corrente, o prego quase não atrai. O número de clipes cresce com as voltas e com a corrente (2 pilhas), mas não exatamente em proporção (o ferro satura e as pilhas perdem tensão com a corrente). Ao desligar, quase todos caem; o prego pode ficar levemente imantado.
+
+**Retomada dos conceitos**
+
+- **Corrente cria campo** (Oersted).
+- **Solenoide**: $B \propto N\,i$.
+- **Núcleo de ferro** e usos do eletroímã.
+
+**Sem laboratório**
+
+Use a simulação de Oersted: aumente a corrente no fio e no solenoide, registre a leitura do campo para 5 correntes e verifique que $B$ é proporcional a $i$.
+
+## Sem projetor (plano B)
+
+Faça a experiência de Oersted com uma pilha, um fio e uma bússola sobre a mesa (ligar só por segundos). Desenhe o fio com círculos e o solenoide (Quadro 1 e 2).
+
+## Pergunta de saída
+
+"Como transformar um prego comum num ímã que liga e desliga?" (Enrolar fio e passar corrente: eletroímã.)
 
 ---
 ```

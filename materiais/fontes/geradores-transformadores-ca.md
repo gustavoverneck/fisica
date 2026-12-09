@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Gerador e corrente alternada
+# Guia do professor · Geradores, transformadores e corrente alternada
+
+**Objetivo:** Explicar como um gerador produz corrente alternada, usar $V_s/V_p = N_s/N_p$ e justificar a transmissão em alta tensão.
+
+**Pré-requisitos:** Indução eletromagnética e Lei de Faraday.
+
+## Conteúdo de quadro · Quadro 1 · Gerador e corrente alternada
 
 ## Gerador de corrente alternada
 
@@ -17,7 +23,7 @@ Numa usina, a turbina (água, vapor, vento) faz **bobinas girarem num campo magn
 **Transformações de energia na usina:** hidrelétrica (potencial da água → movimento → elétrica); termelétrica (química → térmica → movimento → elétrica); eólica (vento → movimento → elétrica).
 
 
-# Conteúdo de quadro · Quadro 2 · Transformador e transmissão
+## Conteúdo de quadro · Quadro 2 · Transformador e transmissão
 
 ## Transformador
 
@@ -39,6 +45,96 @@ $$\frac{V_s}{V_p} = \frac{N_s}{N_p} \qquad V_p\,i_p \approx V_s\,i_s \ (\text{id
 
 **Atenção:** transformador não cria energia · não funciona com pilha.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que a tomada é alternada e não contínua?”** Porque o gerador girando já produz CA naturalmente e porque só com CA os transformadores funcionam, permitindo transmitir em alta tensão com pouca perda.
+
+**“O transformador elevador aumenta a energia?”** Não. Aumenta a tensão e diminui a corrente; a potência fica igual (no real, um pouco menor).
+
+**“O que quer dizer 60 Hz?”** A corrente muda de sentido e volta 60 vezes por segundo. A tensão completa 60 ciclos de senoide a cada segundo.
+
+**“Por que o carregador de celular esquenta?”** Ele tem um conversor que abaixa a tensão e transforma CA em CC; parte da energia vira calor.
+
+**“Se a alta tensão é perigosa, por que usar?”** Porque reduz muito as perdas nos fios. Por isso as linhas ficam altas, isoladas e longe das pessoas, e a tensão é abaixada antes de chegar às casas.
+
+## Exemplos extras
+
+**Extra 1.** Um transformador tem 120 voltas no primário e 1 200 no secundário. Ligado a 12 V (CA) com 2,0 A no primário, quais a tensão e a corrente no secundário (ideal)?
+
+*Resolução:* $V_s = 12 \cdot 1\,200/120 = 120$ V (elevador); $i_s = 2{,}0 \cdot 120/1\,200 = 0{,}20$ A. Potência: 24 W nos dois lados.
+
+**Extra 2.** Uma linha com resistência de 5,0 Ω transmite 1,0 MW. Calcule a perda nos fios a 10 kV e a 100 kV.
+
+*Resolução:* A 10 kV: $i = 100$ A, perda $= 5{,}0 \cdot 100^2 = 50$ kW (5%). A 100 kV: $i = 10$ A, perda $= 5{,}0 \cdot 10^2 = 500$ W (0,05%). Tensão 10 vezes maior, perda 100 vezes menor.
+
+## Atividade experimental investigativa · Girando um motor para gerar eletricidade
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Um motor de brinquedo pode funcionar ao contrário, como gerador? A tensão depende da rapidez do giro?
+
+**Hipóteses que costumam aparecer**
+
+- "Motor só consome energia, não gera."
+- "Girar mais rápido dá mais tensão."
+- "O sentido do giro não importa."
+
+**Materiais**
+
+Motor de corrente contínua de brinquedo (3 a 6 V), barbante de 50 cm enrolado no eixo (ou um carretel colado), LED vermelho, multímetro (escala 20 V DC), cronômetro.
+
+**Segurança**
+
+Atividade segura. Cuidado para o barbante não enroscar nos dedos.
+
+**Procedimento**
+
+1. Ligue o multímetro aos fios do motor.
+2. Puxe o barbante devagar (cerca de 2 s) e anote a tensão máxima.
+3. Puxe em 1 s e depois o mais rápido possível. Anote.
+4. Gire no sentido contrário: o sinal da tensão muda?
+5. Troque o multímetro pelo LED e tente acendê-lo.
+
+| Puxada | Tempo da puxada (s) | Tensão máxima (V) | Sinal (+ ou −) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. A tensão aumentou com a rapidez do giro? Relacione com $\varepsilon = N\,\Delta\Phi/\Delta t$.
+2. Por que o sinal inverte ao girar ao contrário?
+3. O LED acende só para um lado? Por quê?
+4. Que transformações de energia aconteceram?
+
+**O que se espera encontrar**
+
+Girar mais rápido dá tensão maior (o fluxo varia mais depressa). Inverter o giro inverte o sinal. O LED só acende num sentido (deixa passar corrente num sentido só). Energia: movimento da mão → elétrica → luz e calor.
+
+**Retomada dos conceitos**
+
+- **Indução** e Lei de Faraday no gerador.
+- **Motor e gerador** são a mesma máquina funcionando ao contrário.
+- **Transformações de energia** na usina.
+
+**Sem laboratório**
+
+Use a simulação de gerador e transformador: veja a senoide no modo gerador; no transformador, varie Np e Ns, registre Vs para 4 combinações e confira $V_s/V_p = N_s/N_p$; troque por pilha e explique o zero.
+
+## Sem projetor (plano B)
+
+Desenhe a senoide e o transformador (Quadros 1 e 2) e faça com a turma a tabela da transmissão (10 kV × 100 kV), mostrando a perda cair. Uma foto de transformador de poste ajuda.
+
+## Pergunta de saída
+
+"Por que um transformador ligado numa pilha não funciona?" (Com corrente contínua o fluxo não varia: não há indução.)
 
 ---
 ```

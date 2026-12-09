@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Aplicações das leis de Newton
+# Guia do professor · Aplicações das Leis de Newton: blocos, polias e Máquina de Atwood
+
+**Objetivo:** Resolver sistemas de corpos com as leis de Newton: blocos encostados, mesa com polia, máquina de Atwood e elevador.
+
+**Pré-requisitos:** Leis de Newton; peso, normal e atrito.
+
+## Conteúdo de quadro · Quadro 1 · Aplicações das leis de Newton
 
 ## Método
 
@@ -34,6 +40,94 @@ Pessoa de massa $m$ sobre a balança: $N - P = m\,a$ (positivo para cima).
 
 **Atenção:** a tração **não** é igual ao peso do bloco pendurado quando há aceleração · desenhe as forças **antes** de escrever qualquer conta.
 
+
+## Dúvidas comuns dos alunos
+
+**“A tração no fio é sempre o peso do bloco pendurado?”** Só se o sistema estiver parado ou em velocidade constante. Acelerando, a tração é menor que o peso do bloco que desce.
+
+**“Por que os corpos ligados têm a mesma aceleração?”** Porque o fio não estica: se um anda 10 cm, o outro também anda 10 cm no mesmo tempo.
+
+**“No elevador, meu peso muda?”** Não. Muda a normal (o que a balança marca). Seu peso continua sendo mg.
+
+**“Para que serve a polia?”** Muda a direção da força do fio sem mudar seu valor (polia ideal).
+
+**“Por que somar as equações?”** Porque as trações aparecem com sinais opostos e se cancelam, sobrando só a aceleração.
+
+## Exemplos extras
+
+**Extra 1.** Dois blocos encostados, de 3,0 kg e 2,0 kg, são empurrados por 20 N numa mesa sem atrito (força no de 3,0 kg). Calcule a aceleração e a força entre eles.
+
+*Resolução:* $a = 20/5{,}0 = 4{,}0$ m/s²; o bloco de 2,0 kg recebe $F = 2{,}0 \cdot 4{,}0 = 8{,}0$ N.
+
+**Extra 2.** Uma pessoa de 60 kg está sobre uma balança num elevador que sobe acelerando a 2,0 m/s². Quanto a balança marca?
+
+*Resolução:* $N - 600 = 60 \cdot 2{,}0 \Rightarrow N = 720$ N; a balança indica o equivalente a 72 kg.
+
+## Atividade experimental investigativa · Máquina de Atwood de garrafinhas
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Com duas cargas penduradas numa polia, como a aceleração depende da diferença entre as massas?
+
+**Hipóteses que costumam aparecer**
+
+- "Com massas iguais, o sistema não se move."
+- "A aceleração depende só da diferença de massas."
+- "O lado mais pesado cai em queda livre."
+
+**Materiais**
+
+Carretel de linha ou roldana de varal fixada a um suporte alto (ou cabo de vassoura entre duas carteiras), barbante, 2 garrafinhas de 500 mL com água em volumes diferentes (balança de cozinha), trena, cronômetro.
+
+**Segurança**
+
+Prenda bem o suporte. Coloque um pano no chão sob a garrafa que desce.
+
+**Procedimento**
+
+1. Passe o barbante pela polia e prenda uma garrafinha em cada ponta.
+2. Com massas iguais, empurre levemente: o que acontece?
+3. Deixe uma garrafa com 50 g a mais. Solte do repouso e meça o tempo para descer 1,0 m. Calcule $a = 2d/t^2$.
+4. Repita com diferenças de 100 g e 150 g (mantendo a massa total aproximadamente igual).
+5. Compare com $a = (m_2 - m_1)g/(m_1 + m_2)$.
+
+| m₁ (kg) | m₂ (kg) | t (s) | a medida (m/s²) | a prevista (m/s²) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Com massas iguais, o sistema ficou parado ou em movimento constante?
+2. Dobrando a diferença de massas, a aceleração dobrou?
+3. A medida ficou maior ou menor que a prevista? Por quê (atrito da polia)?
+4. Por que a aceleração é bem menor que g?
+
+**O que se espera encontrar**
+
+Com massas iguais o sistema fica parado ou mantém o movimento (1ª lei). A aceleração cresce proporcionalmente à diferença de massas e fica um pouco abaixo da prevista por causa do atrito na polia. Ela é menor que g porque o peso extra precisa acelerar as duas massas.
+
+**Retomada dos conceitos**
+
+- Isolar corpos e $F_R = ma$ em cada um.
+- **Tração** e aceleração comum.
+- Atwood: medir g "em câmera lenta".
+
+**Sem laboratório**
+
+Use a simulação da máquina de Atwood da aula: varie as massas e registre a aceleração e a tração; confira que, com massas iguais, a tração é igual ao peso.
+
+## Sem projetor (plano B)
+
+Desenhe a máquina de Atwood e a mesa com polia (Quadro) e resolva o exemplo isolando cada bloco com cores diferentes de giz.
+
+## Pergunta de saída
+
+"Num elevador que sobe com velocidade constante, a balança marca mais, menos ou o mesmo que parado?" (O mesmo: N = P.)
 
 ---
 ```

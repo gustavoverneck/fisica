@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Movimento uniforme
+# Guia do professor · Movimento Uniforme
+
+**Objetivo:** Usar a função horária $s = s_0 + vt$, interpretar o sinal da velocidade e o gráfico s × t, e resolver problemas de encontro.
+
+**Pré-requisitos:** Velocidade média; posição e deslocamento.
+
+## Conteúdo de quadro · Quadro 1 · Movimento uniforme
 
 ## Movimento uniforme (MU)
 
@@ -35,6 +41,96 @@ Dois móveis se encontram quando estão **na mesma posição no mesmo instante**
 
 **Atenção:** o gráfico s × t **não** é o desenho do caminho · converta unidades antes de substituir.
 
+
+## Dúvidas comuns dos alunos
+
+**“Velocidade negativa é o carro andando de ré?”** Não. Quer dizer que ele anda no sentido contrário ao que escolhemos como positivo. Trocando o sentido da trajetória, o sinal muda.
+
+**“Se o gráfico s × t é uma reta subindo, o carro está subindo uma ladeira?”** Não. O gráfico mostra como a posição muda com o tempo, não a forma da estrada.
+
+**“Existe MU de verdade?”** Aproximadamente: um carro em piloto automático numa reta, uma bolha num tubo de água. É um modelo útil.
+
+**“Como saber quem é mais rápido olhando o gráfico?”** A reta mais inclinada (em módulo) é a de maior velocidade.
+
+**“No encontro, preciso igualar as velocidades?”** Não: iguale as posições. As velocidades podem ser bem diferentes.
+
+## Exemplos extras
+
+**Extra 1.** Dois carros estão a 300 m um do outro e andam em sentidos opostos: A sai de $s = 0$ a 20 m/s e B sai de $s = 300$ m a −10 m/s. Quando e onde se encontram?
+
+*Resolução:* $20t = 300 - 10t \Rightarrow t = 10$ s; posição: $s = 20 \cdot 10 = 200$ m.
+
+**Extra 2.** Um carro a 90 km/h constantes percorre quanto em 8 s?
+
+*Resolução:* $90$ km/h $= 25$ m/s; $\Delta s = 25 \cdot 8 = 200$ m.
+
+## Atividade experimental investigativa · A bolha que anda em MU
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+A bolha de ar numa mangueira com água sobe com velocidade constante? A velocidade depende da inclinação?
+
+**Hipóteses que costumam aparecer**
+
+- "A bolha acelera enquanto sobe."
+- "Quanto mais em pé o tubo, mais rápido."
+- "A velocidade é constante."
+
+**Materiais**
+
+Mangueira transparente de cerca de 1 m (ou garrafa PET longa) cheia de água com uma bolha, tampada nas pontas; fita crepe; régua; cronômetro; caderno como apoio para inclinar.
+
+**Segurança**
+
+Atividade segura. Vede bem para não molhar a sala.
+
+**Procedimento**
+
+1. Marque na mangueira posições a cada 10 cm (0, 10, 20... 60 cm).
+2. Incline a mangueira (cerca de 30°) e vire para a bolha começar a subir.
+3. Dispare o cronômetro quando a bolha passar no 0 e anote o tempo em cada marca (use a função de volta do cronômetro).
+4. Repita com uma inclinação maior.
+
+| s (cm) | t (s) · inclinação 1 | t (s) · inclinação 2 |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico s × t das duas inclinações. As linhas são retas?
+2. Calcule a velocidade de cada uma pela inclinação.
+3. A bolha percorre distâncias iguais em tempos iguais?
+4. Escreva a função horária $s = s_0 + vt$ de cada caso.
+
+**O que se espera encontrar**
+
+Os pontos ficam quase alinhados: a bolha sobe em MU. A velocidade muda com a inclinação (costuma ser maior em inclinações intermediárias do que em pé). Pequenos desvios vêm do tempo de reação.
+
+**Retomada dos conceitos**
+
+- **MU:** deslocamentos iguais em tempos iguais.
+- **Gráfico s × t** e inclinação.
+- Função horária com dados reais.
+
+**Sem laboratório**
+
+Use a simulação de MU da aula: escolha $s_0$ e $v$, anote a posição a cada 2 s, faça o gráfico e confira a inclinação.
+
+## Sem projetor (plano B)
+
+Desenhe os dois gráficos (Quadro) e resolva o problema de encontro com a turma, desenhando os carros na reta.
+
+## Pergunta de saída
+
+"Escreva a função horária de um carro que parte do km 10 a 60 km/h, no sentido positivo." ($s = 10 + 60t$, em km e h.)
 
 ---
 ```

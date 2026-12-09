@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Fases da Lua e eclipses
+# Guia do professor · Sistema Solar, eclipses e marés
+
+**Objetivo:** Explicar as fases da Lua, os eclipses e as marés a partir das posições de Sol, Terra e Lua e da gravitação.
+
+**Pré-requisitos:** Gravitação universal.
+
+## Conteúdo de quadro · Quadro 1 · Fases da Lua e eclipses
 
 ## Sistema Solar, Lua e eclipses
 
@@ -22,7 +28,7 @@
 - Não há eclipse todo mês porque a órbita da Lua é **inclinada cerca de 5°** em relação à da Terra.
 
 
-# Conteúdo de quadro · Quadro 2 · Marés
+## Conteúdo de quadro · Quadro 2 · Marés
 
 ## Marés
 
@@ -44,6 +50,103 @@
 
 **Atenção:** as fases **não** são causadas pela sombra da Terra · o bojo do lado oposto à Lua não é causado pela Lua "empurrando".
 
+
+## Dúvidas comuns dos alunos
+
+**“A fase da Lua é a sombra da Terra?”** Não. A sombra da Terra na Lua só acontece no eclipse lunar. As fases mostram quanto da metade iluminada da Lua está virada para nós.
+
+**“Por que não há eclipse toda Lua nova e toda Lua cheia?”** A órbita da Lua é inclinada cerca de 5°; na maioria dos meses ela passa um pouco acima ou abaixo da linha Sol–Terra.
+
+**“Se a Lua puxa a água, por que tem maré alta também do lado oposto?”** A Lua puxa o centro da Terra mais que a água do lado oposto, que fica "para trás". O que importa é a diferença de atração entre os lados.
+
+**“Por que a maré alta não é no mesmo horário todo dia?”** Enquanto a Terra gira, a Lua anda na órbita; a praia leva cerca de 24 h 50 min para voltar à mesma posição em relação à Lua.
+
+**“Lua cheia muda o comportamento das pessoas ou faz cabelo crescer?”** Não há evidência científica confiável disso. A Lua cheia só reflete mais luz para nós.
+
+## Exemplos extras
+
+**Extra 1.** Hoje é Lua cheia. Daqui a quanto tempo será a próxima? E a próxima Lua nova?
+
+*Resolução:* Próxima cheia: cerca de 29,5 dias. Lua nova: cerca de metade disso, uns 15 dias.
+
+**Extra 2.** Numa maquete em que o Sol é uma bola de 1 m, qual o tamanho da Lua (diâmetro real 3 474 km; Sol 1 390 000 km) e a distância Terra–Lua (384 000 km)?
+
+*Resolução:* Escala: 1 m para $1{,}39 \times 10^6$ km. Lua: $3\,474/1{,}39 \times 10^6 \approx 0{,}0025$ m = 2,5 mm. Distância: $384\,000/1{,}39 \times 10^6 \approx 0{,}28$ m.
+
+## Atividade experimental investigativa · A maré do porto de Vitória
+
+*Tempo:* 1 período em grupos de 4 (dados preparados antes)
+
+**Pergunta investigativa**
+
+Os horários e as alturas das marés seguem um padrão? Ele combina com as fases da Lua?
+
+**Hipóteses que costumam aparecer**
+
+- "A maré alta é sempre no mesmo horário."
+- "A maré é igual todos os dias."
+- "A Lua cheia dá as maiores marés."
+
+**Materiais**
+
+Tábua de marés oficial do porto de Vitória (ou outro porto do ES) para 2 semanas, publicada pelo Centro de Hidrografia da Marinha (imprima ou projete), calendário das fases da Lua do mesmo período, papel quadriculado.
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. Para cada dia, anote os horários e alturas das marés altas e baixas.
+2. Calcule o intervalo entre marés altas sucessivas.
+3. Calcule a amplitude de cada dia (maior alta − menor baixa).
+4. Faça o gráfico amplitude × dia e marque nele as fases da Lua.
+
+| Dia | Fase da Lua | Horário da 1ª maré alta | Intervalo até a próxima alta | Amplitude (m) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual o intervalo médio entre marés altas? Compare com 12 h 25 min.
+2. Quanto o horário da maré alta "atrasa" de um dia para o outro?
+3. Em que fases da Lua a amplitude foi maior? E menor?
+4. Explique com a sizígia e a quadratura.
+
+**O que se espera encontrar**
+
+Intervalo médio perto de 12 h 25 min; atraso diário de cerca de 50 min. Amplitudes maiores perto da Lua nova e da cheia (marés vivas) e menores perto dos quartos (marés mortas). Pode haver atraso de um ou dois dias entre a fase e a maior maré, por efeitos do oceano e da costa.
+
+**Retomada dos conceitos**
+
+- **Marés** pela diferença de atração da Lua (e do Sol).
+- **Sizígia e quadratura**.
+- Fenômeno periódico: leitura de tabela e gráfico.
+
+**Sem laboratório**
+
+A atividade usa dados, não precisa de laboratório. Sem os dados impressos, use a simulação de marés: mude a posição da Lua e do Sol e registre o tamanho da maré em %.
+
+## Sem projetor (plano B)
+
+Desenhe a Terra com a Lua nas 4 posições e o Sol de um lado (Quadro 1); depois os dois bojos (Quadro 2). Use uma bola e uma lanterna para as fases.
+
+## Pergunta de saída
+
+"Na Lua cheia, onde está a Lua em relação à Terra e ao Sol?" (Do lado oposto ao Sol: a Terra fica entre os dois.)
 
 ---
 ```

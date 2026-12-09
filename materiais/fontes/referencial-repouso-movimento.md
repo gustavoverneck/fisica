@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Referencial e deslocamento
+# Guia do professor · Referencial, repouso e movimento
+
+**Objetivo:** Reconhecer que movimento e repouso dependem do referencial, distinguir ponto material de corpo extenso e diferenciar deslocamento de distância percorrida.
+
+**Pré-requisitos:** Números negativos e reta numérica.
+
+## Conteúdo de quadro · Quadro 1 · Referencial e deslocamento
 
 ## Referencial, repouso e movimento
 
@@ -33,6 +39,95 @@ Caminho formado pelas posições sucessivas do corpo. **Também depende do refer
 
 **Atenção:** $\Delta$ (delta) significa "final menos inicial" · deslocamento e distância só são iguais quando o corpo anda sempre no mesmo sentido.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se estou sentado, estou parado?”** Depende do referencial. Em relação à sala, sim; em relação ao Sol, a Terra (e você com ela) se move a cerca de 30 km/s.
+
+**“O Sol nasce e se põe porque gira em volta da Terra?”** Não. Do nosso referencial na Terra parece que o Sol se move; na verdade é a Terra que gira em torno de si mesma.
+
+**“Deslocamento pode ser zero mesmo depois de andar muito?”** Sim: se você volta ao ponto de partida, $\Delta s = 0$, mas a distância percorrida é tudo o que andou.
+
+**“Ponto material é um corpo muito pequeno?”** Não necessariamente. Um planeta pode ser tratado como ponto material na órbita em torno do Sol: o que importa é o tamanho comparado às distâncias da situação.
+
+**“Posição negativa quer dizer que o corpo "está para trás"?”** Quer dizer que está do lado negativo da origem que escolhemos. Mudando a origem, o número muda, mas o deslocamento continua o mesmo.
+
+## Exemplos extras
+
+**Extra 1.** Um estudante dá uma volta completa numa pista de 400 m. Qual a distância percorrida e o deslocamento?
+
+*Resolução:* $d = 400$ m; como volta ao ponto de partida, $\Delta s = 0$.
+
+**Extra 2.** Um ônibus sai do km 120 da BR-101 e chega ao km 40. Qual o deslocamento?
+
+*Resolução:* $\Delta s = 40 - 120 = -80$ km: o sinal negativo indica o sentido dos marcos decrescentes; a distância é 80 km (sem voltas).
+
+## Atividade experimental investigativa · Que trajetória a bolinha faz?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Uma bolinha solta por alguém que anda em linha reta cai em linha reta ou em curva? Depende de quem observa?
+
+**Hipóteses que costumam aparecer**
+
+- "A bolinha cai sempre na vertical."
+- "Ela fica para trás de quem anda."
+- "Cada observador vê uma trajetória diferente."
+
+**Materiais**
+
+Bolinha de papel amassado ou de tênis, celular para filmar (um por grupo, opcional), fita crepe para marcar o chão, trena ou fita métrica.
+
+**Segurança**
+
+Faça no pátio ou no corredor livre. Quem anda deve olhar para frente.
+
+**Procedimento**
+
+1. Um aluno anda em linha reta em ritmo constante e, ao passar por uma marca no chão, solta a bolinha na altura do ombro.
+2. Outro aluno caminha ao lado dele (mesma velocidade) e observa. Um terceiro fica parado na lateral e observa (ou filma).
+3. Marque onde a bolinha cai em relação à marca de soltura e em relação aos pés de quem andou.
+4. Repita 3 vezes andando mais rápido.
+
+| Tentativa | Ritmo | Distância da queda à marca (m) | Caiu perto dos pés de quem andou? (s/n) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Desenhe a trajetória vista por quem andava junto e por quem estava parado.
+2. A bolinha caiu na marca de soltura? Por quê?
+3. Por que andando mais rápido ela cai mais longe da marca?
+4. Qual trajetória é a "verdadeira"?
+
+**O que se espera encontrar**
+
+A bolinha cai perto dos pés de quem andou, à frente da marca de soltura. Para quem acompanha, ela cai em linha reta; para quem está parado, faz uma curva. As duas descrições estão certas: a trajetória depende do referencial.
+
+**Retomada dos conceitos**
+
+- **Referencial** e relatividade do movimento.
+- A **trajetória** depende do observador.
+- Conexão futura com **inércia** e lançamento horizontal.
+
+**Sem laboratório**
+
+Use a simulação de referenciais da aula: troque entre o referencial do ônibus e o da calçada e desenhe as duas trajetórias no caderno.
+
+## Sem projetor (plano B)
+
+Desenhe a estrada com os marcos (Quadro) e faça a turma calcular deslocamento e distância de três trajetos inventados por ela.
+
+## Pergunta de saída
+
+"Você dá uma volta no quarteirão e volta para casa. Seu deslocamento é zero? E a distância?" (Deslocamento zero; distância é o perímetro andado.)
 
 ---
 ```

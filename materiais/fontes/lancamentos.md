@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Lançamentos
+# Guia do professor · Lançamento horizontal e oblíquo
+
+**Objetivo:** Analisar lançamentos horizontais e oblíquos pela independência dos movimentos: MU na horizontal e queda livre na vertical.
+
+**Pré-requisitos:** MU, queda livre e decomposição de vetores.
+
+## Conteúdo de quadro · Quadro 1 · Lançamentos
 
 ## Princípio da independência
 
@@ -32,6 +38,94 @@ $$v_x = v_0 \cos\theta \ (\text{constante}) \qquad v_{y0} = v_0\,\text{sen}\,\th
 
 **Atenção:** a velocidade no ponto mais alto **não** é zero (sobra $v_x$) · não use $v_0$ inteiro na vertical: use a componente.
 
+
+## Dúvidas comuns dos alunos
+
+**“A bola chutada para frente demora mais para cair que a solta?”** Não. Da mesma altura, as duas chegam juntas: o movimento horizontal não interfere no vertical.
+
+**“No ponto mais alto a bola para?”** Só a parte vertical da velocidade é zero; a horizontal continua. Por isso a bola segue em frente.
+
+**“Por que 45° dá o maior alcance?”** É o equilíbrio entre ficar mais tempo no ar (ângulos altos) e andar mais rápido na horizontal (ângulos baixos). Isso vale sem ar e com saída e chegada no mesmo nível.
+
+**“Ângulos de 30° e 60° dão o mesmo alcance?”** Sim, ângulos complementares dão o mesmo alcance (sem ar), mas o de 60° sobe mais e demora mais.
+
+**“Na vida real a trajetória é uma parábola perfeita?”** Não exatamente: a resistência do ar encurta o alcance, principalmente em bolas leves e rápidas.
+
+## Exemplos extras
+
+**Extra 1.** Uma pedra é lançada horizontalmente a 15 m/s do alto de um prédio de 20 m. Quanto tempo leva e a que distância cai?
+
+*Resolução:* $20 = 5t^2 \Rightarrow t = 2{,}0$ s; $x = 15 \cdot 2{,}0 = 30$ m. Chega com $v_y = 20$ m/s.
+
+**Extra 2.** Uma bola é lançada a 10 m/s, 45° acima do chão. Calcule a altura máxima e o alcance ($\cos 45° = \text{sen}\,45° \approx 0{,}71$).
+
+*Resolução:* $v_x = v_{y0} \approx 7{,}1$ m/s. $t_s \approx 0{,}71$ s; $h = 7{,}1^2/20 \approx 2{,}5$ m; $A = 7{,}1 \cdot 1{,}42 \approx 10$ m.
+
+## Atividade experimental investigativa · Prever onde a bolinha cai
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Sabendo a altura da mesa e a velocidade da bolinha, dá para prever onde ela vai cair?
+
+**Hipóteses que costumam aparecer**
+
+- "Ela cai logo abaixo da borda."
+- "Quanto mais rápida, mais tempo demora para cair."
+- "Dá para acertar o alvo com a conta."
+
+**Materiais**
+
+Rampa (calha ou régua com canaleta) apoiada na mesa, bolinha de gude, fita crepe, trena, cronômetro, papel com papel-carbono (ou farinha numa bandeja) para marcar a queda, um copo como alvo.
+
+**Segurança**
+
+Atividade segura. Bandeja ou caixa para segurar a bolinha.
+
+**Procedimento**
+
+1. Solte a bolinha sempre do mesmo ponto da rampa; ela rola na mesa e sai pela borda.
+2. Meça a velocidade na mesa: tempo para percorrer os últimos 50 cm antes da borda.
+3. Meça a altura da mesa e calcule o tempo de queda e o alcance $x = v_0 t$.
+4. Coloque o copo no ponto previsto e solte a bolinha. Marque onde caiu (média de 3).
+5. Repita soltando de outro ponto da rampa.
+
+| Soltura | v₀ (m/s) | h (m) | t queda (s) | x previsto (m) | x medido (m) |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual o erro entre previsto e medido?
+2. Dobrando v₀, o alcance dobrou? E o tempo de queda mudou?
+3. Quais as fontes de erro (cronometragem, rolamento, ar)?
+4. Desenhe a trajetória com as posições a cada 0,1 s.
+
+**O que se espera encontrar**
+
+Para mesas de 0,75 m, o tempo de queda é cerca de 0,39 s, independentemente da velocidade; o alcance é proporcional a v₀. O erro costuma ficar entre 5 e 15%, principalmente pela cronometragem.
+
+**Retomada dos conceitos**
+
+- **Independência** dos movimentos.
+- Tempo de queda depende **só da altura**.
+- Previsão e teste com margem de erro.
+
+**Sem laboratório**
+
+Use a simulação de lançamentos da aula: dispare com ângulos de 15° a 75° (de 15 em 15) e anote o alcance; confira os pares de mesmo alcance e o máximo a 45°.
+
+## Sem projetor (plano B)
+
+Faça a demonstração de soltar uma moeda e empurrar outra da borda da mesa ao mesmo tempo (o som das duas caindo junto). Desenhe as trajetórias (Quadro).
+
+## Pergunta de saída
+
+"Uma bola é solta e outra é lançada horizontalmente da mesma altura, ao mesmo tempo. Qual chega primeiro?" (Chegam juntas.)
 
 ---
 ```

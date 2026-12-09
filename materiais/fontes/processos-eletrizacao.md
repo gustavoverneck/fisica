@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Atrito e contato
+# Guia do professor · Processos de eletrização
+
+**Objetivo:** Descrever e prever o sinal das cargas nos três processos de eletrização (atrito, contato e indução) e explicar por que um corpo neutro é atraído.
+
+**Pré-requisitos:** Carga elétrica, condutores e isolantes (aula anterior).
+
+## Conteúdo de quadro · Quadro 1 · Atrito e contato
 
 ## Processos de eletrização
 
@@ -23,7 +29,7 @@ Eletrizar é fazer um corpo **ganhar ou perder elétrons**. A carga total sempre
 3. Final: A $= +3$, B $= +1{,}5$, C $= +1{,}5\ \mu$C. Total $= +6$ (igual ao início).
 
 
-# Conteúdo de quadro · Quadro 2 · Indução e atração de neutros
+## Conteúdo de quadro · Quadro 2 · Indução e atração de neutros
 
 ## Indução (sem encostar)
 
@@ -43,6 +49,97 @@ Eletrizar é fazer um corpo **ganhar ou perder elétrons**. A carga total sempre
 
 **Atenção:** no atrito, sinais opostos; no contato, mesmo sinal; na indução, sinal oposto ao do indutor.
 
+
+## Dúvidas comuns dos alunos
+
+**“Esfregar dois pedaços do mesmo material eletriza?”** Quase nada. O atrito eletriza bem quando os materiais são diferentes, pois um prende elétrons com mais força que o outro.
+
+**“No contato com esferas de tamanhos diferentes também divide ao meio?”** Não. A maior fica com mais carga. A divisão ao meio só vale para esferas iguais.
+
+**“Na indução, por que tem que desligar a terra antes de afastar o bastão?”** Se afastar primeiro, os elétrons que vieram da terra voltam para ela e o condutor fica neutro de novo.
+
+**“Se o papel picado é neutro, por que ele é atraído?”** Polarização: as cargas do papel se deslocam um pouco. O lado de sinal oposto fica mais perto do pente, e a força elétrica é maior quando a distância é menor.
+
+**“Dá para eletrizar um metal segurando na mão?”** Por atrito, quase não: a carga escoa pelo corpo para a terra. Com cabo isolante, sim.
+
+## Exemplos extras
+
+**Extra 1.** Duas esferas iguais, A com $-4\ \mu$C e B com $+10\ \mu$C, se tocam. Qual a carga final de cada uma? Quantos elétrons A perdeu?
+
+*Resolução:* Cada uma: $(-4 + 10)/2 = +3\ \mu$C. A variou $+7\ \mu$C, então perdeu $n = 7 \times 10^{-6}/1{,}6 \times 10^{-19} \approx 4{,}4 \times 10^{13}$ elétrons.
+
+**Extra 2.** A esfera A ($+12\ \mu$C) toca a B (neutra) e depois a C (neutra); todas iguais. Cargas finais?
+
+*Resolução:* A com B: $+6$ e $+6$. A com C: $(+6 + 0)/2 = +3$ cada. Final: A $= +3$, B $= +6$, C $= +3\ \mu$C; total $+12$, conservado.
+
+## Atividade experimental investigativa · Que par de materiais eletriza mais?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+O material usado para esfregar muda a quantidade de carga no canudo? Como medir isso sem aparelho?
+
+**Hipóteses que costumam aparecer**
+
+- "Qualquer pano eletriza igual."
+- "Quanto mais esfregar, mais carga."
+- "Papel eletriza mais porque é áspero."
+
+**Materiais**
+
+Canudos plásticos, pedaços de lã ou flanela, papel toalha, saco plástico, papel-alumínio picado ou papel picado bem fino (cerca de 5 mm), régua.
+
+**Segurança**
+
+Atividade segura. Evite fazer perto de equipamentos eletrônicos sensíveis.
+
+**Procedimento**
+
+1. Espalhe 20 pedacinhos de papel sobre a mesa.
+2. Esfregue o canudo 10 vezes com o primeiro material.
+3. Aproxime o canudo a 2 cm dos papeizinhos por 3 s e conte quantos subiram.
+4. Descarregue o canudo (passe a mão nele), repita 3 vezes e faça a média.
+5. Repita com os outros materiais e depois com 20 esfregadas.
+
+| Material | Esfregadas | Papéis (1ª) | Papéis (2ª) | Papéis (3ª) | Média |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual material deixou o canudo mais carregado? Como você sabe?
+2. Dobrar as esfregadas dobrou o número de papéis?
+3. Por que repetir 3 vezes?
+4. Por que os papéis, que são neutros, sobem?
+5. Em dias úmidos o resultado muda? Por quê?
+
+**O que se espera encontrar**
+
+A lã ou flanela costuma dar mais papéis que o papel toalha; o saco plástico (material parecido com o canudo) quase não eletriza. Mais esfregadas aumentam a carga até um limite. A variação entre tentativas é grande: por isso a média.
+
+**Retomada dos conceitos**
+
+- **Atrito** entre materiais diferentes transfere elétrons.
+- **Polarização** explica a atração do papel neutro.
+- A **umidade** descarrega o canudo (o ar úmido conduz um pouco).
+
+**Sem laboratório**
+
+Use a simulação de eletrização da aula: faça os três processos e registre, numa tabela, o sinal final de cada corpo. Depois responda: em qual processo os corpos terminam com sinais iguais?
+
+## Sem projetor (plano B)
+
+Faça o experimento do canudo com papel picado na frente da turma e desenhe os três processos (Quadros 1 e 2), pedindo para a turma prever o sinal final em cada etapa.
+
+## Pergunta de saída
+
+"Esfreguei um balão no cabelo e ele ficou negativo. Com que sinal ficou o cabelo? Por quê?" (Positivo: perdeu os elétrons que o balão ganhou.)
 
 ---
 ```

@@ -292,8 +292,39 @@ def html_ficha(F):
 def markdown_professor(F):
     cab = f"```\n{ESCOLA}\nDisciplina: Física  Turma: ________  Data: ___/___/____\nProfessor(a): {PROFESSOR}  Aluno(a): ________________________\n```"
     out = []
+    out += [f'# Guia do professor · {F.TEMA}', '']
+    for campo, rot in (('OBJETIVO', 'Objetivo'), ('PRE_REQUISITOS', 'Pré-requisitos')):
+        if getattr(F, campo, None):
+            out += [f'**{rot}:** {getattr(F, campo)}', '']
     for titulo, texto in blocos_quadro(F):
-        out += [f'# Conteúdo de quadro · {titulo}', texto, '']
+        out += [f'## Conteúdo de quadro · {titulo}', texto, '']
+    if getattr(F, 'DUVIDAS', None):
+        out += ['## Dúvidas comuns dos alunos', '']
+        for q, r in F.DUVIDAS:
+            out += [f'**“{q}”** {r}', '']
+    if getattr(F, 'EXEMPLOS_EXTRA', None):
+        out += ['## Exemplos extras', '']
+        for k, (e, r) in enumerate(F.EXEMPLOS_EXTRA, 1):
+            out += [f'**Extra {k}.** {e}', '', f'*Resolução:* {r}', '']
+    E = getattr(F, 'EXPERIMENTO', None)
+    if E:
+        out += [f"## Atividade experimental investigativa · {E.get('titulo', '')}", '']
+        if E.get('tempo'):
+            out += [f"*Tempo:* {E['tempo']}", '']
+        for chave, rot in (('pergunta', 'Pergunta investigativa'), ('hipoteses', 'Hipóteses que costumam aparecer'), ('materiais', 'Materiais'),
+                           ('seguranca', 'Segurança'), ('procedimento', 'Procedimento')):
+            if E.get(chave):
+                out += [f'**{rot}**', '', E[chave], '']
+        if E.get('tabela'):
+            cols, n = E['tabela']
+            out += ['| ' + ' | '.join(cols) + ' |', '|' + '---|' * len(cols)] + ['|' + '   |' * len(cols)] * n + ['']
+        for chave, rot in (('analise', 'Análise dos dados'), ('esperado', 'O que se espera encontrar'), ('retomada', 'Retomada dos conceitos'),
+                           ('sem_laboratorio', 'Sem laboratório')):
+            if E.get(chave):
+                out += [f'**{rot}**', '', E[chave], '']
+    for campo, rot in (('DEMONSTRACAO', 'Demonstração com material simples'), ('PLANO_B', 'Sem projetor (plano B)'), ('SAIDA', 'Pergunta de saída')):
+        if getattr(F, campo, None):
+            out += [f'## {rot}', '', getattr(F, campo), '']
     out += ['---', cab, '', f'# Lista de exercícios · {F.TEMA}', '', f'Habilidades: {F.CODIGOS}', '']
     for i, (enun, alts, resp, res) in enumerate(F.Q, 1):
         out += [f'**{i}.** {enun}', '']

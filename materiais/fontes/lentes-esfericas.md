@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Lentes convergentes e divergentes
+# Guia do professor · Lentes esféricas
+
+**Objetivo:** Construir imagens em lentes convergentes e divergentes, usar Gauss e a vergência (dioptria) e reconhecer usos de lentes.
+
+**Pré-requisitos:** Refração; equação de Gauss nos espelhos.
+
+## Conteúdo de quadro · Quadro 1 · Lentes convergentes e divergentes
 
 ## Lentes esféricas
 
@@ -22,7 +28,7 @@
 **Divergente:** imagem sempre **virtual, direita, menor**.
 
 
-# Conteúdo de quadro · Quadro 2 · Gauss e vergência
+## Conteúdo de quadro · Quadro 2 · Gauss e vergência
 
 ## Cálculos
 
@@ -43,6 +49,93 @@ $$\frac{1}{f} = \frac{1}{p} + \frac{1}{p'} \qquad A = -\frac{p'}{p} \qquad V = \
 
 **Atenção:** dioptria exige $f$ em **metros** · lupa só aumenta com o objeto **dentro** da distância focal.
 
+
+## Dúvidas comuns dos alunos
+
+**“Lupa pode queimar papel? Por quê?”** Pode: ela concentra os raios do Sol (quase paralelos) no foco, num ponto pequeno e muito quente. Por isso não se deve deixar lupas ao sol nem fazer isso sem supervisão.
+
+**“O que quer dizer "3 graus" nos óculos?”** É a vergência: 3 dioptrias, ou seja, distância focal de 1/3 m (cerca de 33 cm). Positivo para convergente, negativo para divergente.
+
+**“Uma lente convergente sempre aumenta?”** Não. Com o objeto longe, a imagem é real e menor (é o que acontece no olho e na câmera). Só aumenta (como lupa) com o objeto entre o foco e a lente.
+
+**“Por que a lente de óculos de miopia deixa os olhos da pessoa menores na foto?”** É divergente: forma imagens menores. As de hipermetropia, convergentes, aumentam os olhos.
+
+**“Lente de vidro dentro da água continua convergente?”** Continua, mas fraca, porque o vidro e a água têm índices mais próximos. Por isso enxergamos mal debaixo d'água sem máscara.
+
+## Exemplos extras
+
+**Extra 1.** Lente convergente com $f = 10$ cm e objeto a 30 cm. Onde fica a imagem e como ela é?
+
+*Resolução:* $\dfrac{1}{p'} = \dfrac{1}{10} - \dfrac{1}{30} \Rightarrow p' = 15$ cm (real, do outro lado); $A = -0{,}5$: invertida e com metade do tamanho.
+
+**Extra 2.** Uma lente tem vergência de +2,5 di. Qual a distância focal? É convergente ou divergente?
+
+*Resolução:* $f = 1/V = 1/2{,}5 = 0{,}40$ m = 40 cm; vergência positiva: **convergente**.
+
+## Atividade experimental investigativa · Medindo uma lupa
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Qual a distância focal de uma lupa? A equação de Gauss prevê onde a imagem se forma?
+
+**Hipóteses que costumam aparecer**
+
+- "A imagem se forma sempre no foco."
+- "Objeto mais longe, imagem mais longe."
+- "Toda imagem de lupa é aumentada."
+
+**Materiais**
+
+Lupa (lente convergente), folha branca como tela, trena, lâmpada acesa ou janela iluminada, fita.
+
+**Segurança**
+
+**Nunca** aponte a lupa para o Sol com papel ou pele no foco (queima). Não olhe o Sol pela lupa.
+
+**Procedimento**
+
+1. **Foco:** projete na folha a imagem de uma janela distante; a distância lente–folha é $f$. Calcule a vergência em di.
+2. Coloque a lâmpada a 3 distâncias $p$ maiores que $f$ e ache $p'$ (imagem nítida na tela).
+3. Anote se a imagem é direita ou invertida, maior ou menor.
+4. Olhe um texto pela lupa com ela a menos de $f$ do papel: como é a imagem?
+
+| p (cm) | p' medido (cm) | p' previsto (cm) | Imagem (invertida? maior?) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual a vergência da sua lupa?
+2. Os valores de $p'$ batem com Gauss?
+3. Por que a imagem do texto (objeto dentro do foco) não aparece na tela?
+4. Que tipo de imagem se forma na retina do olho? E no sensor do celular?
+
+**O que se espera encontrar**
+
+Lupas comuns têm f entre 5 e 15 cm (cerca de +7 a +20 di). As imagens projetadas são reais e invertidas, com $p'$ próximo do previsto. Com o texto dentro do foco, a imagem é virtual, direita e maior: só se vê olhando pela lente. No olho e na câmera, as imagens são reais, invertidas e menores.
+
+**Retomada dos conceitos**
+
+- **Gauss** e **vergência**.
+- **Imagem real × virtual**.
+- A lente do olho e da câmera.
+
+**Sem laboratório**
+
+Use a simulação de banco óptico com a lente: registre a imagem para objeto em 3f, 2f, 1,5f e 0,5f; repita com a lente divergente.
+
+## Sem projetor (plano B)
+
+Desenhe as duas lentes com os raios (Quadro 1). Use uma garrafa PET com água como lente para mostrar texto aumentado ou invertido.
+
+## Pergunta de saída
+
+"Óculos de −2 graus: a lente é convergente ou divergente? Qual a distância focal?" (Divergente; 0,5 m.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Velocidade média
+# Guia do professor · Velocidade média
+
+**Objetivo:** Calcular a velocidade média, converter km/h e m/s e diferenciar velocidade média de instantânea.
+
+**Pré-requisitos:** Deslocamento; divisão e frações.
+
+## Conteúdo de quadro · Quadro 1 · Velocidade média
 
 ## Velocidade média
 
@@ -27,6 +33,95 @@ Uma viagem tem três trechos: 60 km a 100 km/h, uma parada de 30 min e 40 km a 8
 
 **Atenção:** velocidade média **não** é a média das velocidades (só seria se os tempos fossem iguais) · converta as unidades **antes** de calcular · minuto não é decimal de hora: 30 min = 0,5 h; 15 min = 0,25 h.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se fui a 60 km/h e voltei a 40 km/h, a média não é 50 km/h?”** Não. A volta demora mais tempo, então pesa mais. Calcule pelo deslocamento ou distância total dividido pelo tempo total.
+
+**“Por que dividir por 3,6?”** Porque 1 km tem 1 000 m e 1 h tem 3 600 s: 1 000/3 600 = 1/3,6.
+
+**“A parada entra no tempo?”** Sim: a velocidade média usa o tempo total da viagem, do começo ao fim.
+
+**“O radar da estrada mede velocidade média?”** O radar fixo mede a instantânea. Já alguns sistemas medem o tempo entre dois pontos e calculam a média.
+
+**“Velocidade média pode ser maior que a máxima do trajeto?”** Não. A média fica sempre entre a menor e a maior velocidade do trajeto.
+
+## Exemplos extras
+
+**Extra 1.** Uma viagem de 180 km dura 2 h 30 min. Qual a velocidade média em km/h e em m/s?
+
+*Resolução:* $v_m = 180/2{,}5 = 72$ km/h; em m/s: $72/3{,}6 = 20$ m/s.
+
+**Extra 2.** Um carro vai 120 km a 60 km/h e volta os 120 km a 40 km/h. Qual a velocidade escalar média na viagem toda?
+
+*Resolução:* Tempos: 2 h e 3 h. Distância total 240 km em 5 h: $240/5 = 48$ km/h (não 50 km/h).
+
+## Atividade experimental investigativa · Qual é a nossa velocidade?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Qual a velocidade média de uma pessoa andando, andando rápido e correndo? Como medir com uma trena e um cronômetro?
+
+**Hipóteses que costumam aparecer**
+
+- "Andando, fazemos uns 10 km/h."
+- "Correndo, dá o dobro de andar."
+- "Medidas repetidas dão sempre o mesmo valor."
+
+**Materiais**
+
+Trena (ou barbante de 10 m medido), fita crepe, cronômetro do celular.
+
+**Segurança**
+
+Use o pátio ou a quadra, sem obstáculos. A corrida é leve, sem disputa. Quem não puder correr fica como cronometrista.
+
+**Procedimento**
+
+1. Marque um trecho reto de 20 m.
+2. Um voluntário percorre o trecho andando normal, depois andando rápido e depois correndo leve, começando antes da linha de partida (para já estar em movimento).
+3. Dois cronometristas medem cada tempo; use a média dos dois.
+4. Repita 2 vezes cada ritmo.
+
+| Ritmo | Δs (m) | Δt (s) | v (m/s) | v (km/h) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Calcule as velocidades em m/s e converta para km/h.
+2. Os dois cronometristas mediram igual? De onde vem a diferença?
+3. Por que começar antes da linha?
+4. Quanto tempo você levaria para andar 1 km no ritmo normal?
+
+**O que se espera encontrar**
+
+Andar normal dá cerca de 1,2 a 1,5 m/s (4 a 5 km/h); correr leve, 3 a 4 m/s. Os cronometristas diferem por alguns décimos de segundo (tempo de reação). Começar antes evita contar a arrancada.
+
+**Retomada dos conceitos**
+
+- $v_m = \Delta s/\Delta t$ e **conversão** de unidades.
+- **Incerteza** da medida (tempo de reação).
+- Estimativas do dia a dia.
+
+**Sem laboratório**
+
+Use dados de um trajeto conhecido (casa–escola, pelo mapa do celular, e o tempo gasto) para calcular velocidades médias de a pé, de bicicleta e de ônibus, contando as paradas.
+
+## Sem projetor (plano B)
+
+Resolva no quadro a viagem em três trechos e peça para cada aluno estimar a velocidade média do seu caminho para a escola.
+
+## Pergunta de saída
+
+"Converta 54 km/h para m/s." (15 m/s.)
 
 ---
 ```

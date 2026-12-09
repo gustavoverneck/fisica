@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Lei de Coulomb
+# Guia do professor · Lei de Coulomb
+
+**Objetivo:** Calcular a força entre cargas pela Lei de Coulomb e prever como ela muda com a distância (inverso do quadrado).
+
+**Pré-requisitos:** Carga elétrica, notação científica e prefixos (µ, n).
+
+## Conteúdo de quadro · Quadro 1 · Lei de Coulomb
 
 ## Lei de Coulomb
 
@@ -25,7 +31,7 @@ $$F = k\,\frac{|q_1 \cdot q_2|}{d^2}$$
 2. $F = 9 \times 10^9 \cdot \dfrac{2 \times 10^{-6} \cdot 3 \times 10^{-6}}{0{,}30^2} = 0{,}60$ N (repulsão)
 
 
-# Conteúdo de quadro · Quadro 2 · Inverso do quadrado
+## Conteúdo de quadro · Quadro 2 · Inverso do quadrado
 
 ## Como a força muda com a distância
 
@@ -47,6 +53,94 @@ Se uma das cargas dobra, a força dobra (é diretamente proporcional a cada carg
 
 **Atenção:** eleve a distância **ao quadrado** · use o módulo das cargas e decida atração ou repulsão pelos sinais.
 
+
+## Dúvidas comuns dos alunos
+
+**“A carga maior faz mais força na menor do que a menor faz na maior?”** Não. Pela 3ª lei de Newton, as forças têm o mesmo módulo e sentidos opostos.
+
+**“Por que $d^2$ e não $d$?”** O efeito da carga se espalha em todas as direções, por uma esfera cuja área cresce com $d^2$. É a mesma ideia da luz de uma lâmpada, que enfraquece com o quadrado da distância.
+
+**“Coloco o sinal negativo das cargas na conta?”** Use o módulo para calcular o valor da força. O sinal serve só para decidir se é atração ou repulsão.
+
+**“Se a força elétrica é tão forte, por que não sinto o celular me puxando?”** Os objetos do dia a dia são praticamente neutros: as cargas positivas e negativas se cancelam.
+
+**“Por que $k$ vale $9 \times 10^9$?”** Porque o coulomb é uma carga enorme. Duas cargas de 1 C a 1 m se empurrariam com $9 \times 10^9$ N; na prática lidamos com µC e nC.
+
+## Exemplos extras
+
+**Extra 1.** Cargas de $+4\ \mu$C e $-5\ \mu$C estão a 20 cm. Calcule a força e diga se é atração ou repulsão.
+
+*Resolução:* $F = 9 \times 10^9 \cdot \dfrac{4 \times 10^{-6} \cdot 5 \times 10^{-6}}{0{,}20^2} = 4{,}5$ N, **atração** (sinais opostos).
+
+**Extra 2.** Duas cargas a 10 cm se repelem com 1,8 N. Qual a força se a distância passar para 30 cm?
+
+*Resolução:* A distância triplica, a força cai $3^2 = 9$ vezes: $1{,}8/9 = 0{,}20$ N.
+
+## Atividade experimental investigativa · Quanto mais perto, mais forte?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como o desvio de um pêndulo leve depende da distância até um canudo carregado?
+
+**Hipóteses que costumam aparecer**
+
+- "O desvio diminui pela metade quando a distância dobra."
+- "Não muda com a distância."
+- "Muda muito mais perto do que longe."
+
+**Materiais**
+
+Bolinha de papel-alumínio (cerca de 1 cm) pendurada por linha de costura de 30 cm num suporte (lápis preso entre livros), canudo plástico, flanela, régua, folha quadriculada colada atrás do pêndulo para medir o desvio.
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. Encoste o canudo carregado na bolinha uma vez (ela fica com carga de mesmo sinal) e recarregue o canudo.
+2. Segure o canudo na altura da bolinha a 10 cm do ponto onde ela pende parada.
+3. Meça na folha quadriculada o desvio horizontal da bolinha.
+4. Repita a 8, 6, 4 e 3 cm, recarregando o canudo a cada medida (10 esfregadas).
+
+| Distância canudo–bolinha (cm) | Desvio 1 (mm) | Desvio 2 (mm) | Média (mm) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico desvio × distância. É uma reta?
+2. Quando a distância cai pela metade, o desvio dobra, mais que dobra ou menos?
+3. Que fatores atrapalham a medida (carga que escapa, mão tremendo)?
+4. O resultado combina com $F \propto 1/d^2$?
+
+**O que se espera encontrar**
+
+O desvio cresce bem mais que proporcionalmente ao aproximar: ao reduzir a distância à metade, costuma mais que dobrar. O gráfico é uma curva que sobe rápido perto do canudo, compatível qualitativamente com o inverso do quadrado (a medida é imprecisa: a carga muda a cada recarga).
+
+**Retomada dos conceitos**
+
+- **Lei de Coulomb:** a força depende de $1/d^2$.
+- **Repulsão** entre cargas de mesmo sinal (a bolinha foi carregada por contato).
+- **Limites da medida:** carga variável, umidade, erro de leitura.
+
+**Sem laboratório**
+
+Use a simulação de Coulomb da aula: registre o valor da força para d = 1, 2, 3 e 4 (unidades da simulação), calcule $F \cdot d^2$ em cada caso e verifique que fica constante.
+
+## Sem projetor (plano B)
+
+Monte no quadro a tabela distância × força (Quadro 2) a partir de $F = 0{,}60$ N em 30 cm e peça à turma para completar 60 cm, 90 cm e 15 cm antes de conferir.
+
+## Pergunta de saída
+
+"Se eu aproximar duas cargas até a metade da distância, a força fica quantas vezes maior?" (4 vezes.)
 
 ---
 ```

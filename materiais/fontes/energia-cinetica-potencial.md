@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Energia cinética (período 1)
+# Guia do professor · Energia cinética e energia potencial
+
+**Objetivo:** Calcular energia cinética, potencial gravitacional e potencial elástica e aplicar o teorema da energia cinética.
+
+**Pré-requisitos:** Trabalho; potências (elevar ao quadrado).
+
+## Conteúdo de quadro · Quadro 1 · Energia cinética (período 1)
 
 ## Energia
 
@@ -32,7 +38,7 @@ A 40 m/s, a energia fica 4 vezes maior e a distância de frenagem também: 100 m
 **Atenção:** eleve a velocidade ao quadrado **antes** de multiplicar · converta km/h para m/s.
 
 
-# Conteúdo de quadro · Quadro 2 · Energias potenciais (período 2)
+## Conteúdo de quadro · Quadro 2 · Energias potenciais (período 2)
 
 ## Energia potencial gravitacional
 
@@ -66,6 +72,94 @@ $$E_{pel} = \frac{k\,x^2}{2}$$
 
 **Atenção:** use $x$ em metros (10 cm = 0,10 m) · energia é escalar: não tem direção.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que a velocidade conta mais que a massa?”** Porque aparece ao quadrado. Por isso pequenos aumentos de velocidade no trânsito aumentam muito a energia de uma batida e a distância de frenagem.
+
+**“Um livro no chão tem energia potencial zero?”** Depende do nível de referência. Se o zero for o chão da sala, sim; se for o térreo e você estiver no 2º andar, não. As diferenças é que importam.
+
+**“Energia cinética pode ser negativa?”** Não: massa é positiva e v² também. Já a variação ΔEc pode ser negativa (o corpo freia).
+
+**“Energia e força são a mesma coisa?”** Não. Força é uma interação (N); energia é uma grandeza que se transforma e se transfere (J). Força realizando trabalho transfere energia.
+
+**“Onde fica a energia da mola esticada?”** Na deformação do material: as partículas ficam fora da posição de equilíbrio e tendem a voltar.
+
+## Exemplos extras
+
+**Extra 1.** Uma bola de 0,40 kg chutada a 10 m/s tem que energia cinética? E a 20 m/s?
+
+*Resolução:* $E_c = 0{,}40 \cdot 10^2/2 = 20$ J; a 20 m/s: $0{,}40 \cdot 400/2 = 80$ J (4 vezes mais).
+
+**Extra 2.** Um estilingue tem k = 200 N/m e é esticado 0,20 m. Qual a energia armazenada?
+
+*Resolução:* $E_{pel} = 200 \cdot 0{,}20^2/2 = 4{,}0$ J.
+
+## Atividade experimental investigativa · Crateras na farinha
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Uma bolinha solta de alturas diferentes faz crateras diferentes. Como a profundidade depende da altura e da massa?
+
+**Hipóteses que costumam aparecer**
+
+- "Dobrando a altura, a cratera dobra."
+- "A bolinha mais pesada faz cratera maior."
+- "A massa não importa, só a altura."
+
+**Materiais**
+
+Bandeja ou caixa de sapato com 5 cm de farinha (ou areia fina) alisada, 2 bolinhas de mesmo tamanho e massas diferentes (gude e bolinha de pingue-pongue com massinha, por exemplo), trena, palito e régua para medir a profundidade.
+
+**Segurança**
+
+Atividade segura. Forre a mesa com jornal.
+
+**Procedimento**
+
+1. Alise a farinha. Solte a bolinha de 20 cm de altura e meça a profundidade e o diâmetro da cratera.
+2. Repita para 40, 60, 80 e 100 cm (alisando a cada vez).
+3. Repita a série com a outra bolinha.
+4. Calcule a energia potencial inicial $mgh$ de cada soltura (massa na balança de cozinha).
+
+| h (m) | mgh bolinha 1 (J) | Profundidade 1 (cm) | mgh bolinha 2 (J) | Profundidade 2 (cm) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. A profundidade aumentou com a altura? Dobrou quando a altura dobrou?
+2. Faça o gráfico profundidade × energia (mgh) das duas bolinhas juntas. Os pontos se alinham?
+3. Para onde foi a energia da bolinha?
+4. Por que a energia potencial vira cinética na queda?
+
+**O que se espera encontrar**
+
+A cratera cresce com a altura e com a massa, mas não proporcionalmente (dobrar a altura aumenta menos que o dobro). Colocando no gráfico contra mgh, as duas bolinhas ficam numa mesma tendência: o que importa é a energia. A energia vira deformação, calor e som na farinha.
+
+**Retomada dos conceitos**
+
+- $E_{pg} = mgh$ e conversão em $E_c$.
+- O efeito depende da **energia**.
+- Gráficos para comparar variáveis.
+
+**Sem laboratório**
+
+Use a simulação de energias da aula: varie massa, altura e velocidade e registre cada energia; confira que dobrar v quadruplica Ec.
+
+## Sem projetor (plano B)
+
+Desenhe o gráfico Ec × v e o bloco na altura h (Quadro 1); calcule a distância de frenagem a 20 e 40 m/s e discuta velocidade no trânsito.
+
+## Pergunta de saída
+
+"Se um carro dobra a velocidade, o que acontece com a energia cinética?" (Fica 4 vezes maior.)
 
 ---
 ```

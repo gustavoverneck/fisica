@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · De onde viemos?
+# Guia do professor · Origem da Vida, da Terra e do Universo
+
+**Objetivo:** Comparar narrativas de origem e modelos científicos e descrever as evidências da expansão do Universo, da idade da Terra e da origem da vida.
+
+**Pré-requisitos:** Ciência como construção humana; notação científica.
+
+## Conteúdo de quadro · Quadro 1 · De onde viemos?
 
 ## Narrativas e modelos
 
@@ -33,6 +39,95 @@ Big Bang: 1º de janeiro · Terra: início de setembro · primeira vida: fim de 
 
 **Atenção:** "Big Bang" não é explosão num lugar: é a expansão do próprio espaço · "não sabemos ainda" é uma resposta científica honesta.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se o Universo se expande, para onde ele se expande?”** No modelo científico, não existe um "fora": é o próprio espaço que se estica, aumentando as distâncias entre as galáxias.
+
+**“O Big Bang foi uma explosão?”** Não no sentido comum. Não houve um centro nem um espaço vazio em volta: o Universo todo estava quente e denso e foi se expandindo.
+
+**“Como sabem a idade de uma rocha se ninguém estava lá?”** Elementos radioativos se transformam num ritmo conhecido. Medindo quanto se transformou, calcula-se há quanto tempo a rocha se formou.
+
+**“A ciência e as narrativas de origem brigam entre si?”** Respondem a perguntas diferentes. A ciência explica como e quando, com evidências; as narrativas tratam do sentido e da identidade de um povo. Dá para respeitar as duas.
+
+**“Se ninguém sabe como surgiu a vida, a ciência falhou?”** Não. Admitir o que não se sabe é parte da ciência. Há hipóteses sendo testadas em laboratório.
+
+## Exemplos extras
+
+**Extra 1.** No calendário cósmico, toda a história do Universo (13,8 bilhões de anos) cabe em 1 ano. Quantos anos reais vale 1 dia do calendário?
+
+*Resolução:* $13{,}8 \times 10^{9}/365 \approx 3{,}8 \times 10^{7}$ anos: cerca de 38 milhões de anos por dia.
+
+**Extra 2.** A luz da galáxia de Andrômeda leva cerca de 2,5 milhões de anos para chegar até nós. O que isso significa para quem a observa hoje?
+
+*Resolução:* Vemos Andrômeda como ela era há 2,5 milhões de anos: olhar longe no espaço é olhar para o passado.
+
+## Atividade experimental investigativa · O Universo no balão
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Num balão que enche, como as distâncias entre pontos desenhados mudam? Os pontos mais distantes se afastam mais rápido?
+
+**Hipóteses que costumam aparecer**
+
+- "Todos os pontos se afastam igual."
+- "Existe um ponto que fica no centro, parado."
+- "Os mais distantes se afastam mais."
+
+**Materiais**
+
+Balões grandes, caneta permanente, fita métrica de costura (ou barbante e régua).
+
+**Segurança**
+
+Atividade segura. Não encha demais o balão.
+
+**Procedimento**
+
+1. Encha o balão um pouco e desenhe 6 pontos ("galáxias"). Escolha um como "nossa galáxia" (A).
+2. Meça com a fita a distância de A até cada ponto, sobre a superfície.
+3. Encha mais o balão (alguns sopros) e meça de novo.
+4. Calcule quanto cada distância aumentou.
+5. Repita escolhendo outro ponto como "nossa galáxia".
+
+| Ponto | Distância antes (cm) | Distância depois (cm) | Aumento (cm) | Aumento ÷ distância antes |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Quais pontos se afastaram mais de A?
+2. O aumento dividido pela distância inicial ficou parecido para todos? O que isso significa?
+3. Escolhendo outro ponto como referência, o resultado mudou?
+4. Onde fica o "centro" da expansão na superfície do balão?
+
+**O que se espera encontrar**
+
+Os pontos mais distantes se afastam mais (aumento proporcional à distância, como na lei de Hubble). Qualquer ponto escolhido vê os outros se afastando do mesmo jeito: não há centro na superfície. O modelo tem limites: o balão tem um "dentro", o Universo não.
+
+**Retomada dos conceitos**
+
+- **Expansão do Universo** e afastamento das galáxias.
+- Não há centro da expansão.
+- Limites de um **modelo**.
+
+**Sem laboratório**
+
+Use a animação de expansão da aula: escolha uma galáxia, meça a distância a outras em dois instantes e confira que as mais distantes se afastam mais.
+
+## Sem projetor (plano B)
+
+Desenhe o calendário cósmico numa linha ocupando todo o quadro e peça para a turma localizar os eventos antes de revelar.
+
+## Pergunta de saída
+
+"Cite uma evidência de que o Universo está em expansão." (Galáxias se afastando ou radiação cósmica de fundo.)
 
 ---
 ```

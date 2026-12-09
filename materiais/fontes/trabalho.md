@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Trabalho de uma força
+# Guia do professor · Trabalho de uma força
+
+**Objetivo:** Calcular o trabalho de uma força ($W = Fd\cos\theta$), interpretar seu sinal e usar a área do gráfico F × d.
+
+**Pré-requisitos:** Forças; decomposição de vetores.
+
+## Conteúdo de quadro · Quadro 1 · Trabalho de uma força
 
 ## Trabalho
 
@@ -38,6 +44,93 @@ Uma mala é puxada 10 m com 50 N a 60° do chão ($\cos 60° = 0{,}5$), com atri
 
 **Atenção:** segurar um peso parado cansa, mas o trabalho físico é **zero** (sem deslocamento) · trabalho não é vetor.
 
+
+## Dúvidas comuns dos alunos
+
+**“Segurar uma mochila parada não é trabalho?”** Na Física, não: sem deslocamento, $W = 0$. O cansaço vem dos músculos que se contraem e relaxam o tempo todo, gastando energia do corpo.
+
+**“Carregar a mochila andando no plano tem trabalho?”** A força que você faz é para cima e o deslocamento é horizontal: o trabalho dessa força é zero (θ = 90°).
+
+**“Trabalho negativo existe?”** Sim: quando a força é contra o movimento, como o atrito. Ela retira energia do corpo.
+
+**“Subir uma rampa dá menos trabalho que subir na vertical?”** A força é menor, mas a distância é maior: o trabalho contra o peso é o mesmo (mgh). A rampa só facilita.
+
+**“Trabalho e energia têm a mesma unidade?”** Sim, joule. Trabalho é justamente energia sendo transferida.
+
+## Exemplos extras
+
+**Extra 1.** Que trabalho é feito para levantar uma mochila de 5,0 kg do chão até 1,2 m de altura, devagar?
+
+*Resolução:* $W = m g h = 5{,}0 \cdot 10 \cdot 1{,}2 = 60$ J.
+
+**Extra 2.** Uma caixa é arrastada 5,0 m por uma força horizontal de 40 N. Qual o trabalho dessa força? E do peso?
+
+*Resolução:* Força: $40 \cdot 5{,}0 = 200$ J. Peso: zero (perpendicular ao deslocamento).
+
+## Atividade experimental investigativa · A rampa economiza trabalho?
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Levantar uma carga pela rampa exige menos força. Exige também menos trabalho?
+
+**Hipóteses que costumam aparecer**
+
+- "Pela rampa o trabalho é menor."
+- "A força é menor, mas a distância é maior."
+- "O trabalho é o mesmo."
+
+**Materiais**
+
+Tábua ou pasta rígida (rampa de cerca de 1 m), livros para apoiar, carrinho de brinquedo ou estojo com rodinhas carregado, dinamômetro caseiro (mola calibrada) ou elástico com régua, trena.
+
+**Segurança**
+
+Atividade segura. Rampa firme.
+
+**Procedimento**
+
+1. Meça o peso da carga com o dinamômetro (levantando na vertical).
+2. Monte a rampa até uma altura de 20 cm. Puxe a carga rampa acima devagar e com velocidade constante, paralelo à rampa, e anote a força e o comprimento da rampa.
+3. Repita com rampas mais inclinadas (mesma altura de 20 cm, rampa mais curta) e mais suaves.
+4. Calcule o trabalho em cada caso ($F \cdot d$) e compare com $P \cdot h$.
+
+| Comprimento da rampa d (m) | Força (N) | W = F·d (J) | P·h (J) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. A força foi menor nas rampas mais longas?
+2. O trabalho F·d ficou parecido com P·h?
+3. Por que o trabalho medido costuma ser um pouco maior que P·h?
+4. Onde usamos rampas para facilitar o esforço?
+
+**O que se espera encontrar**
+
+A força diminui com rampas mais longas, mas F·d fica próximo de P·h (um pouco maior, por causa do atrito). A rampa troca força por distância: não economiza trabalho.
+
+**Retomada dos conceitos**
+
+- $W = F d \cos\theta$.
+- Trabalho do peso: **não depende do caminho**.
+- Máquinas simples e atrito.
+
+**Sem laboratório**
+
+Use a simulação de trabalho da aula: puxe o bloco com ângulos de 0°, 30°, 60° e 90° e anote o trabalho; explique por que a 90° ele é nulo.
+
+## Sem projetor (plano B)
+
+Desenhe a mala com a força inclinada (Quadro) e resolva o exemplo com as três contas; peça exemplos de trabalho motor, resistente e nulo na sala.
+
+## Pergunta de saída
+
+"Você carrega a mochila andando no chão plano. A força que você faz para segurá-la realiza trabalho?" (Não: é perpendicular ao deslocamento.)
 
 ---
 ```

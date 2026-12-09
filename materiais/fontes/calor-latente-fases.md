@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Mudanças de fase (período 1)
+# Guia do professor · Calor latente e mudanças de fase
+
+**Objetivo:** Interpretar mudanças de fase e patamares de temperatura, calcular calor latente ($Q = mL$) e resolver processos com várias etapas.
+
+**Pré-requisitos:** Calor sensível e calorimetria.
+
+## Conteúdo de quadro · Quadro 1 · Mudanças de fase (período 1)
 
 ## Mudanças de fase
 
@@ -18,7 +24,7 @@ $$|Q| = m\,L$$
 **Exemplo.** Derreter 0,20 kg de gelo a 0 °C: $Q = 0{,}20 \cdot 334 = 66{,}8$ kJ.
 
 
-# Conteúdo de quadro · Quadro 2 · Curva de aquecimento (período 2)
+## Conteúdo de quadro · Quadro 2 · Curva de aquecimento (período 2)
 
 ## Várias etapas
 
@@ -43,6 +49,104 @@ $$|Q| = m\,L$$
 
 **Atenção:** no patamar há calor entrando, só não há aumento de temperatura · em misturas com gelo, confira se há energia para derreter todo o gelo.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se continuo esquentando a água fervendo, por que ela não passa de 100 °C?”** A energia extra vai para transformar água em vapor, não para aumentar a temperatura. Aumentar o fogo só faz ferver mais rápido.
+
+**“Por que o suor refresca?”** Para evaporar, a água precisa de energia, e tira essa energia da pele. Em dias úmidos, o suor evapora menos e o alívio é menor.
+
+**“Queimadura de vapor é pior que de água fervente?”** Sim. Ao condensar na pele, o vapor libera o calor latente de vaporização, além do calor sensível.
+
+**“Evaporação e ebulição são a mesma coisa?”** São vaporizações. A evaporação acontece na superfície, em qualquer temperatura; a ebulição forma bolhas no líquido todo, numa temperatura que depende da pressão.
+
+**“Por que colocamos sal no gelo para gelar bebidas mais rápido?”** O sal faz o gelo derreter abaixo de 0 °C; para derreter, ele tira calor das latas e do ambiente, e a mistura fica abaixo de zero.
+
+## Exemplos extras
+
+**Extra 1.** Quanta energia é preciso para vaporizar 0,10 kg de água já a 100 °C ($L_v = 2\,256$ kJ/kg)?
+
+*Resolução:* $Q = 0{,}10 \cdot 2\,256 = 225{,}6$ kJ (mais de 3 vezes o necessário para derreter 0,20 kg de gelo).
+
+**Extra 2.** Quanto gelo a 0 °C derrete se 0,30 kg de água a 40 °C esfriar até 0 °C?
+
+*Resolução:* Calor cedido: $0{,}30 \cdot 4\,200 \cdot 40 = 50\,400$ J. Gelo derretido: $m = 50\,400/334\,000 \approx 0{,}15$ kg.
+
+## Atividade experimental investigativa · O patamar do gelo
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+O que acontece com a temperatura do gelo picado enquanto ele derrete? E depois que todo o gelo derrete?
+
+**Hipóteses que costumam aparecer**
+
+- "A temperatura sobe o tempo todo."
+- "Fica parada enquanto há gelo."
+- "O gelo derrete a temperaturas diferentes conforme o tamanho."
+
+**Materiais**
+
+Gelo picado (de preferência retirado do congelador na hora), copo, termômetro culinário (que meça abaixo de 0 °C), cronômetro, uma bacia com água morna (banho-maria) ou o próprio ambiente.
+
+**Segurança**
+
+Atividade segura. Água morna, não quente.
+
+**Procedimento**
+
+1. Encha o copo com gelo picado e mergulhe o termômetro no meio.
+2. Anote a temperatura a cada minuto. Coloque o copo no banho-maria morno (ou deixe no ambiente).
+3. Mexa devagar. Anote quando ainda há gelo e quando todo derreteu.
+4. Continue anotando por 5 min depois de derreter tudo.
+
+| Tempo (min) | T (°C) | Ainda há gelo? (s/n) |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. Faça o gráfico T × t. Identifique os trechos inclinados e o patamar.
+2. A que temperatura ficou o patamar? Por quê?
+3. O gelo começou abaixo de 0 °C? O que isso mostra?
+4. Se o banho fornece energia num ritmo constante, por que a temperatura não sobe no patamar?
+
+**O que se espera encontrar**
+
+Se o gelo sair do congelador, começa abaixo de 0 °C e sobe até 0 °C; fica num patamar perto de 0 °C enquanto há gelo e água juntos; depois de derreter todo, volta a subir. No patamar, a energia recebida vai para a fusão (calor latente).
+
+**Retomada dos conceitos**
+
+- **Patamar** de mudança de fase.
+- $Q = mL$ e $Q = mc\Delta T$ em etapas.
+- Leitura de **gráfico** T × t.
+
+**Sem laboratório**
+
+Use a simulação de mudança de fase: aqueça o gelo com potência constante, registre o tempo de cada trecho e calcule a razão entre o tempo da fusão e o do aquecimento da água de 0 a 100 °C.
+
+## Sem projetor (plano B)
+
+Desenhe a curva de aquecimento (Quadro 2) e resolva o exemplo em etapas. Discuta o suor, a moringa e a panela de pressão.
+
+## Pergunta de saída
+
+"Por que a temperatura da água fervendo não passa de 100 °C, mesmo com o fogo alto?" (A energia vai para a vaporização: calor latente.)
 
 ---
 ```

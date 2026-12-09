@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Reflexão, refração e difração
+# Guia do professor · Fenômenos ondulatórios
+
+**Objetivo:** Reconhecer reflexão, refração, difração, interferência, ressonância e polarização em situações do dia a dia.
+
+**Pré-requisitos:** Elementos de uma onda e $v = \lambda f$.
+
+## Conteúdo de quadro · Quadro 1 · Reflexão, refração e difração
 
 ## Fenômenos ondulatórios
 
@@ -20,7 +26,7 @@
 
 
 
-# Conteúdo de quadro · Quadro 2 · Interferência, ressonância e polarização
+## Conteúdo de quadro · Quadro 2 · Interferência, ressonância e polarização
 
 ## Ondas que se encontram
 
@@ -36,6 +42,96 @@
 
 **Atenção:** na refração a frequência é a mesma · difração não é "a onda dobrar por ser refletida": é a onda se espalhando ao passar pela borda.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que ouço a pessoa atrás da porta mas não a vejo?”** O som tem comprimento de onda parecido com o tamanho da porta e difrata bastante. A luz tem comprimento de onda muito menor e quase não contorna.
+
+**“Duas ondas que se cancelam somem para sempre?”** Não. Elas se anulam só naquele ponto e instante. Depois de se cruzarem, cada uma continua; a energia vai para os pontos de interferência construtiva.
+
+**“Por que o soldado não marcha sobre a ponte?”** Para evitar ressonância: passos no ritmo da frequência natural da ponte poderiam fazê-la oscilar muito.
+
+**“Óculos polarizados escurecem tudo igual?”** Não. Eles cortam muito a luz refletida por superfícies como água e asfalto, que fica polarizada, e reduzem o ofuscamento.
+
+**“Na refração a onda muda de cor (de frequência)?”** Não. A frequência é dada pela fonte e se mantém. Por isso a cor da luz não muda ao entrar na água.
+
+## Exemplos extras
+
+**Extra 1.** Duas fontes em fase produzem ondas de $\lambda = 2{,}0$ cm. Um ponto está a 10 cm de uma e a 13 cm da outra. A interferência é construtiva ou destrutiva?
+
+*Resolução:* Diferença de caminho: 3,0 cm $= 1{,}5\,\lambda$ (meio comprimento a mais). Chega crista com vale: **destrutiva**.
+
+**Extra 2.** Ondas de 4,0 Hz andam a 0,32 m/s na água funda e a 0,20 m/s na rasa. Qual o comprimento de onda em cada parte?
+
+*Resolução:* Funda: $\lambda = 0{,}32/4{,}0 = 0{,}080$ m (8,0 cm). Rasa: $\lambda = 0{,}20/4{,}0 = 0{,}050$ m (5,0 cm). A frequência não mudou.
+
+## Atividade experimental investigativa · Cuba de ondas caseira
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como o tamanho de uma abertura muda o espalhamento das ondas que passam por ela?
+
+**Hipóteses que costumam aparecer**
+
+- "Abertura maior espalha mais."
+- "A onda só passa em linha reta."
+- "Abertura pequena bloqueia a onda."
+
+**Materiais**
+
+Travessa de vidro transparente, água (1 a 2 cm), folha branca embaixo, lanterna do celular por cima, régua (para gerar ondas retas), 2 réguas ou blocos para formar uma fenda, um objeto para obstáculo.
+
+**Segurança**
+
+Não deixe celulares perto da água. Seque a mesa ao final.
+
+**Procedimento**
+
+1. Com a lanterna acima, veja as sombras das ondas no papel.
+2. Gere ondas retas batendo a régua na água num ritmo constante.
+3. **Reflexão:** coloque um bloco inclinado e observe a onda refletida.
+4. **Difração:** monte uma fenda com aberturas de 4 cm, 2 cm e 1 cm. Desenhe a forma das ondas depois da fenda.
+5. Bata a régua mais rápido (λ menor) com a fenda de 2 cm e compare.
+
+| Abertura (cm) | Ritmo da régua | Ondas depois da fenda: retas ou circulares? | Espalham muito ou pouco? |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Com que abertura as ondas mais se espalharam?
+2. O que muda quando o comprimento de onda fica menor?
+3. Formule uma regra comparando abertura e comprimento de onda.
+4. Use a regra para explicar por que o som passa pela porta e a luz quase não difrata.
+
+**O que se espera encontrar**
+
+Abertura grande: as ondas passam quase retas, com bordas pouco curvas. Abertura pequena (próxima do comprimento de onda): saem quase circulares, espalhando muito. Diminuindo λ (batendo mais rápido) com a mesma fenda, espalha menos. Regra: difração forte quando a abertura é comparável ou menor que λ.
+
+**Retomada dos conceitos**
+
+- **Difração** depende da razão abertura/λ.
+- **Reflexão** com ângulos iguais.
+- Por que som e luz se comportam diferente nas mesmas portas.
+
+**Sem laboratório**
+
+Use a simulação de cuba de ondas: varie a largura da fenda e o comprimento de onda e registre o espalhamento; ative duas fontes e localize linhas de interferência destrutiva.
+
+## Sem projetor (plano B)
+
+Desenhe a fenda com ondas retas virando circulares e as duas fontes com círculos se cruzando (Quadro 1). Demonstre ressonância com dois pêndulos de barbante presos num mesmo fio.
+
+## Pergunta de saída
+
+"Por que ouvimos alguém falando no corredor mesmo sem vê-lo?" (O som difrata ao passar pela porta; a luz, com λ muito pequeno, quase não.)
 
 ---
 ```

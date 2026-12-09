@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · O olho
+# Guia do professor · O olho humano e os defeitos da visão
+
+**Objetivo:** Explicar o olho como sistema óptico, a acomodação, os defeitos de visão e o tipo de lente que corrige cada um, calculando o grau.
+
+**Pré-requisitos:** Lentes esféricas e vergência.
+
+## Conteúdo de quadro · Quadro 1 · O olho
 
 ## O olho humano
 
@@ -14,7 +20,7 @@
   - **Ponto próximo:** o mais perto (olho normal jovem: cerca de 25 cm).
 
 
-# Conteúdo de quadro · Quadro 2 · Defeitos e correção
+## Conteúdo de quadro · Quadro 2 · Defeitos e correção
 
 ## Defeitos de visão
 
@@ -33,6 +39,96 @@
 
 **Atenção:** quem é míope usa grau **negativo** · óculos não "curam", só corrigem enquanto estão no rosto.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a imagem na retina é invertida, por que vemos tudo direito?”** O cérebro interpreta os sinais e já aprendeu a montar a imagem certa. Não há nada "de cabeça para baixo" para nós.
+
+**“Usar óculos piora a vista?”** Não. A lente corrige o foco; a mudança de grau com o tempo vem do crescimento do olho ou da idade, não dos óculos.
+
+**“Ficar muito no celular causa miopia?”** Pesquisas associam muito tempo de visão de perto e pouco tempo ao ar livre a mais miopia em crianças e jovens. Pausas e atividades ao ar livre ajudam.
+
+**“Por que os mais velhos afastam o livro para ler?”** É a presbiopia: o cristalino fica menos flexível e o ponto próximo se afasta.
+
+**“Óculos de outra pessoa servem?”** Não é recomendado. O grau, o astigmatismo e a distância entre os olhos variam; usar o grau errado causa dor de cabeça e cansaço.
+
+## Exemplos extras
+
+**Extra 1.** Um hipermetrope tem ponto próximo a 1,0 m e quer ler a 25 cm. Que lente precisa?
+
+*Resolução:* A lente deve formar, de um objeto a 0,25 m, uma imagem virtual a 1,0 m: $V = \dfrac{1}{0{,}25} - \dfrac{1}{1{,}0} = 4 - 1 = +3{,}0$ di (convergente).
+
+**Extra 2.** Um míope tem ponto remoto a 2,0 m. Qual o grau da lente?
+
+*Resolução:* $f = -2{,}0$ m → $V = 1/f = -0{,}5$ di (divergente).
+
+## Atividade experimental investigativa · Ponto próximo e ponto cego
+
+*Tempo:* 1 período em duplas (dados juntados na turma, sem nomes)
+
+**Pergunta investigativa**
+
+Qual é o ponto próximo dos olhos da turma? Todo mundo tem um ponto cego?
+
+**Hipóteses que costumam aparecer**
+
+- "Todos enxergam nítido a 10 cm."
+- "O ponto próximo é igual para todos."
+- "Ponto cego só existe em quem tem problema de visão."
+
+**Materiais**
+
+Régua de 30 cm (ou trena), cartão com texto pequeno impresso, cartão com uma cruz e um ponto a 8 cm de distância.
+
+**Segurança**
+
+Atividade segura. Quem usa óculos faz com os óculos. Participação voluntária; registre os dados **sem nomes**.
+
+**Procedimento**
+
+1. **Ponto próximo:** feche um olho e aproxime o texto até começar a borrar. O colega mede a distância até o olho. Repita 2 vezes.
+2. **Ponto cego:** feche o olho esquerdo, olhe fixo para a cruz com o direito e aproxime o cartão devagar. Meça a distância em que o ponto desaparece.
+3. Junte os dados da turma no quadro.
+
+| Dupla (número) | Ponto próximo 1 (cm) | Ponto próximo 2 (cm) | Ponto cego some a (cm) | Usa óculos? (s/n) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual a média e a variação do ponto próximo da turma?
+2. Todos encontraram o ponto cego? Por que não o percebemos no dia a dia?
+3. Como seria o ponto próximo de um adulto de 50 anos? Por quê?
+4. Que tipo de lente ajudaria quem tem ponto próximo muito longe?
+
+**O que se espera encontrar**
+
+Em jovens, o ponto próximo costuma ficar entre 8 e 15 cm, com variação entre pessoas. Todos têm ponto cego (onde o nervo óptico sai da retina, sem células de luz); o cérebro "preenche" a falha e usamos os dois olhos. Com a idade o ponto próximo se afasta (presbiopia), corrigido com lente convergente.
+
+**Retomada dos conceitos**
+
+- **Acomodação** e ponto próximo.
+- **Retina** e ponto cego.
+- **Presbiopia** e hipermetropia: lente convergente.
+
+**Sem laboratório**
+
+A atividade não precisa de laboratório. Complemente com a simulação do olho: escolha miopia ou hipermetropia, ponha a lente certa e ajuste o grau até a imagem cair na retina.
+
+## Sem projetor (plano B)
+
+Desenhe o olho com a imagem antes e depois da retina e as lentes de correção (Quadros 1 e 2). Faça o teste do ponto cego com a turma usando um desenho no quadro.
+
+## Pergunta de saída
+
+"Um míope enxerga mal de perto ou de longe? Que lente ele usa?" (De longe; divergente, grau negativo.)
 
 ---
 ```

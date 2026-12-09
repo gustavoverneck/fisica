@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Modelos do céu
+# Guia do professor · Modelos planetários
+
+**Objetivo:** Comparar modelos planetários (Ptolomeu, Copérnico, Tycho, Kepler) e julgar cada um pelas evidências que explica ou não explica.
+
+**Pré-requisitos:** Movimento aparente do Sol e da Lua no céu (conhecimento do dia a dia).
+
+## Conteúdo de quadro · Quadro 1 · Modelos do céu
 
 ## Modelos planetários
 
@@ -16,7 +22,7 @@
 **Movimento retrógrado de Marte:** às vezes Marte parece "voltar" no céu. No heliocêntrico, é efeito da Terra ultrapassando Marte na órbita.
 
 
-# Conteúdo de quadro · Quadro 2 · Evidências e ciência em construção
+## Conteúdo de quadro · Quadro 2 · Evidências e ciência em construção
 
 ## O que as observações decidiram
 
@@ -37,6 +43,96 @@
 
 **Atenção:** "Copérnico estava certo e Ptolomeu errado" é simplificar demais: cada modelo respondia às evidências de sua época.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se Ptolomeu estava errado, como o modelo dele funcionou por mais de mil anos?”** Ele previa bem as posições dos planetas no céu. Um modelo pode prever bem e ainda assim ter uma ideia errada sobre como as coisas são.
+
+**“Por que demorou tanto para aceitarem o Sol no centro?”** Não sentimos a Terra se mover, e não havia instrumentos para medir evidências decisivas. A luneta (1610) e as leis de Kepler e de Newton mudaram o quadro.
+
+**“Movimento retrógrado quer dizer que Marte anda para trás?”** Não. É aparente: a Terra, mais rápida, ultrapassa Marte, e ele parece recuar no fundo de estrelas, como um carro mais lento visto de outro que o ultrapassa.
+
+**“O modelo de Tycho era bobo?”** Não. Ele explicava as fases de Vênus e mantinha a Terra imóvel, o que parecia de acordo com a experiência. Foi superado por outras evidências e pela física de Newton.
+
+**“Hoje o Sol é o centro do Universo?”** Não. O Sol é o centro do Sistema Solar; ele mesmo gira em torno do centro da nossa galáxia, que é uma entre bilhões.
+
+## Exemplos extras
+
+**Extra 1.** Um telescópio mostra Vênus quase "cheia" e pequena (longe). Que modelos sobrevivem a esse dado?
+
+*Resolução:* Copérnico e Tycho (Vênus gira em torno do Sol e pode ficar do lado oposto, mostrando a face iluminada). Ptolomeu clássico não: nele Vênus fica sempre entre a Terra e o Sol e só mostraria fases finas.
+
+**Extra 2.** Explique o movimento retrógrado de Marte com uma analogia de trânsito.
+
+*Resolução:* Dois carros na mesma direção: quando o seu, mais rápido (Terra), ultrapassa outro (Marte), o outro parece andar para trás em relação às árvores ao fundo (estrelas). Depois volta a parecer avançar.
+
+## Atividade experimental investigativa · As fases de Vênus na sala
+
+*Tempo:* 1 período em grupos de 4 (sala escurecida)
+
+**Pergunta investigativa**
+
+Que fases um observador na Terra veria em Vênus em cada modelo? Os desenhos de Galileu combinam com qual?
+
+**Hipóteses que costumam aparecer**
+
+- "Vênus muda de fase igual à Lua em qualquer modelo."
+- "No modelo de Ptolomeu, Vênus aparece cheia."
+- "O tamanho aparente não muda."
+
+**Materiais**
+
+Uma lâmpada ou lanterna forte (Sol) no centro da mesa, uma bola de isopor branca num palito (Vênus), celular para fotografar do ponto da "Terra", régua.
+
+**Segurança**
+
+Não olhe direto para a lâmpada. Cuidado com fios no chão.
+
+**Procedimento**
+
+1. **Modelo heliocêntrico:** Vênus gira em volta da lâmpada a 40 cm; a câmera (Terra) fica fixa a 1 m da lâmpada. Fotografe Vênus em 6 posições da órbita.
+2. **Modelo de Ptolomeu:** Vênus sempre entre a Terra e o Sol, num pequeno epiciclo. Fotografe 4 posições.
+3. Meça, nas fotos, o tamanho aparente de Vênus e anote a fase.
+
+| Modelo | Posição | Fase vista (nova, crescente, quarto, quase cheia) | Tamanho aparente (mm na foto) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Em qual modelo aparecem fases quase cheias?
+2. Quando Vênus aparece quase cheia, ela está grande ou pequena? Por quê?
+3. Galileu viu Vênus quase cheia e pequena. Que modelo isso elimina?
+4. Esse dado decide entre Copérnico e Tycho? Por quê?
+
+**O que se espera encontrar**
+
+No heliocêntrico aparecem todas as fases, e a fase quase cheia vem com Vênus pequena (lado oposto do Sol, longe). No ptolomaico só aparecem fases finas (crescente). O dado de Galileu elimina Ptolomeu clássico, mas não distingue Copérnico de Tycho.
+
+**Retomada dos conceitos**
+
+- **Modelo** como ferramenta de previsão.
+- **Evidência** decide entre modelos; às vezes não decide sozinha.
+- Fases dependem da posição relativa Sol, astro e observador (igual à Lua).
+
+**Sem laboratório**
+
+Use a simulação de modelos da aula: alterne entre geocêntrico e heliocêntrico, observe as fases de Vênus e o laço de Marte e registre o que cada modelo prevê.
+
+## Sem projetor (plano B)
+
+Desenhe os três arranjos (Quadro 1) e o Vênus em volta do Sol com suas fases (Quadro 2). Use uma bola e uma lanterna na frente da turma.
+
+## Pergunta de saída
+
+"Que observação de Galileu derrubou o modelo de Ptolomeu?" (As fases completas de Vênus.)
 
 ---
 ```

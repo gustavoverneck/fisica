@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Lei da gravitação universal
+# Guia do professor · Lei da Gravitação Universal
+
+**Objetivo:** Aplicar a lei da gravitação universal, explicar por que a Lua não cai na Terra e relacionar o peso ao campo gravitacional $g$.
+
+**Pré-requisitos:** Leis de Kepler; força peso e 2ª lei de Newton.
+
+## Conteúdo de quadro · Quadro 1 · Lei da gravitação universal
 
 ## Gravitação universal (Newton)
 
@@ -18,7 +24,7 @@ $$F = G\,\frac{m_1\,m_2}{d^2} \qquad G = 6{,}67 \times 10^{-11}\ \text{N·m}^2/\
 **A Lua está caindo:** a gravidade da Terra puxa a Lua para o centro (força centrípeta). Como a Lua tem velocidade lateral, ela "cai em volta" da Terra sem nunca chegar ao chão, como no canhão de Newton.
 
 
-# Conteúdo de quadro · Quadro 2 · Peso e campo gravitacional
+## Conteúdo de quadro · Quadro 2 · Peso e campo gravitacional
 
 ## O peso é a gravitação
 
@@ -36,6 +42,96 @@ $$P = m\,g \qquad g = \frac{G\,M}{R^2}$$
 
 **Atenção:** massa (kg) não é peso (N) · $d$ é entre centros, não entre superfícies.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se toda massa atrai, por que não sinto a atração do colega ao lado?”** Ela existe, mas é minúscula (cerca de $10^{-7}$ N) porque $G$ é muito pequeno. Só massas enormes, como a Terra, dão forças perceptíveis.
+
+**“No espaço não tem gravidade?”** Tem. A 400 km de altura, na estação espacial, $g$ ainda é cerca de 90% do valor no chão. Os astronautas flutuam porque estão em queda livre junto com a estação.
+
+**“A Terra puxa a maçã com mais força do que a maçã puxa a Terra?”** Não. As forças são iguais. A Terra quase não se move porque sua massa é gigantesca.
+
+**“Por que a Lua não cai na Terra?”** Ela cai o tempo todo, mas tem velocidade lateral suficiente para "errar" a Terra continuamente: é uma órbita.
+
+**“Peso e massa mudam na Lua?”** A massa (quantidade de matéria) não muda. O peso, que é a força da gravidade, fica cerca de 6 vezes menor.
+
+## Exemplos extras
+
+**Extra 1.** Calcule a força entre a Terra ($5{,}97 \times 10^{24}$ kg) e a Lua ($7{,}35 \times 10^{22}$ kg), a $3{,}84 \times 10^8$ m.
+
+*Resolução:* $F = 6{,}67 \times 10^{-11} \cdot \dfrac{5{,}97 \times 10^{24} \cdot 7{,}35 \times 10^{22}}{(3{,}84 \times 10^8)^2} \approx 2{,}0 \times 10^{20}$ N.
+
+**Extra 2.** Marte tem massa $6{,}42 \times 10^{23}$ kg e raio $3{,}39 \times 10^6$ m. Qual o $g$ em Marte? Quanto pesaria lá uma pessoa de 60 kg?
+
+*Resolução:* $g = GM/R^2 = 6{,}67 \times 10^{-11} \cdot 6{,}42 \times 10^{23}/(3{,}39 \times 10^6)^2 \approx 3{,}7$ m/s². Peso: $60 \cdot 3{,}7 \approx 220$ N (na Terra, cerca de 590 N).
+
+## Atividade experimental investigativa · Medindo g com um pêndulo
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+É possível medir a aceleração da gravidade com um barbante, uma porca e um cronômetro?
+
+**Hipóteses que costumam aparecer**
+
+- "Uma porca mais pesada balança mais rápido."
+- "Balançar mais aberto muda o tempo."
+- "O comprimento do fio é o que mais importa."
+
+**Materiais**
+
+Barbante, 2 porcas de tamanhos diferentes, fita, trena, cronômetro do celular, transferidor.
+
+**Segurança**
+
+Atividade segura. Prenda bem o fio (porta, mesa alta).
+
+**Procedimento**
+
+1. Pendure a porca com 1,00 m de fio (do ponto de apoio ao centro da porca).
+2. Afaste 10° e solte. Cronometre 10 oscilações completas (ida e volta). Repita 3 vezes.
+3. Repita com 0,50 m e com 0,25 m.
+4. Com 1,00 m, troque a porca por outra mais pesada e depois solte com 20°.
+5. Calcule $g = 4\pi^2 L/T^2$.
+
+| L (m) | Porca | Ângulo | Tempo de 10 oscilações (s) | T (s) | g (m/s²) |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. A massa da porca mudou o período? E o ângulo (pequeno)?
+2. O que aconteceu com T ao reduzir L para 1/4?
+3. Qual a média de g? Compare com 9,8 m/s².
+4. Quais as fontes de erro? Por que medir 10 oscilações?
+
+**O que se espera encontrar**
+
+O período quase não depende da massa nem do ângulo (se pequeno). Com L = 1,00 m, T ≈ 2,0 s; reduzir L para 1/4 reduz T à metade. Os valores de g ficam perto de 9,8 m/s², com erro de alguns por cento (reação no cronômetro, medida de L).
+
+**Retomada dos conceitos**
+
+- **Gravidade** dá a todos os corpos a mesma aceleração (massa não importa).
+- $g = GM/R^2$ é o **campo gravitacional** da Terra.
+- **Medida experimental:** repetição, média e erro.
+
+**Sem laboratório**
+
+Use a simulação de gravitação: varie as massas e a distância, registre a força em 4 casos e verifique o inverso do quadrado (dobrar d divide F por 4).
+
+## Sem projetor (plano B)
+
+Desenhe as duas massas com forças iguais (Quadro 1) e o canhão de Newton. Compare pesos na Terra, na Lua e em Marte com uma tabela no quadro.
+
+## Pergunta de saída
+
+"Por que a Lua não cai na Terra se a Terra a atrai?" (Ela cai o tempo todo, mas tem velocidade lateral: fica em órbita.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · A ciência como construção humana
+# Guia do professor · A ciência como construção humana
+
+**Objetivo:** Compreender a ciência como atividade humana, coletiva, diversa e revisável, baseada em evidências testáveis, e diferenciar teoria científica de palpite.
+
+**Pré-requisitos:** Nenhum.
+
+## Conteúdo de quadro · Quadro 1 · A ciência como construção humana
 
 ## O que é ciência
 
@@ -30,6 +36,96 @@ Evidências · repetição por outras equipes · revisão por pares · honestida
 
 **Atenção:** ciência não é uma lista de verdades prontas: é um método de perguntar e testar · errar e corrigir faz parte do processo.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a ciência muda, como pode ser confiável?”** Ela muda quando aparecem evidências melhores, e o que já foi muito testado tende a permanecer, com ajustes. Saber que pode corrigir-se é uma força, não uma fraqueza.
+
+**“"É só uma teoria" quer dizer que não foi provado?”** Não. Na ciência, teoria é o nível mais alto de explicação, apoiado por muitas evidências. Não é um palpite.
+
+**“Ciência é só coisa de europeus?”** Não. Povos da Mesopotâmia, Índia, China, mundo árabe, África e Américas produziram conhecimentos fundamentais. A história contada costuma esquecer muitos deles.
+
+**“Um cientista sozinho pode descobrir algo?”** Pode ter uma ideia nova, mas ela só é aceita depois de ser testada e confirmada por outros. Toda descoberta se apoia em trabalhos anteriores.
+
+**“Tudo que não pode ser testado é mentira?”** Não. Só está fora do que a ciência consegue avaliar. Crenças, valores e arte têm outros critérios.
+
+## Exemplos extras
+
+**Extra 1.** Por volta de 240 a.C., Eratóstenes notou que, num mesmo dia ao meio-dia, a sombra no Egito fazia um ângulo de cerca de 7,2° numa cidade e nenhum em outra. Se as cidades distam cerca de 800 km, qual a volta da Terra?
+
+*Resolução:* 7,2° é 1/50 de 360°; a volta é cerca de $50 \cdot 800 = 40\,000$ km, muito perto do valor atual, com observação e geometria.
+
+**Extra 2.** Uma pessoa diz: "meu amuleto me dá sorte, mas só funciona quando ninguém está testando". Essa ideia é científica?
+
+*Resolução:* Não, porque foi feita para não poder ser testada: nenhum resultado poderia mostrar que está errada.
+
+## Atividade experimental investigativa · A caixa-preta
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Sem abrir, dá para descobrir o que há dentro de uma caixa fechada? Como o grupo chega a um modelo e o defende?
+
+**Hipóteses que costumam aparecer**
+
+- "Sem abrir, é impossível saber."
+- "Basta sacudir para descobrir."
+- "Grupos diferentes chegarão ao mesmo modelo."
+
+**Materiais**
+
+Caixas de sapato fechadas com fita, preparadas pelo professor, com objetos e divisórias de papelão dentro (uma bolinha, um clipe, um ímã, uma moeda; uma parede no meio); ímã, régua e balança de cozinha disponíveis para "testes".
+
+**Segurança**
+
+Não abra nem rasgue as caixas. Nada cortante dentro delas.
+
+**Procedimento**
+
+1. Observe a caixa sem abrir: incline, sacuda devagar, escute, pese, aproxime o ímã.
+2. Registre cada observação e o que ela sugere.
+3. Desenhe um modelo do interior e escreva uma previsão testável ("se inclinarmos para a esquerda, vamos ouvir...").
+4. Teste a previsão e ajuste o modelo.
+5. Troque de caixa com outro grupo e compare modelos. Ao final, o professor decide se abre ou não as caixas (na ciência, nem sempre se pode "abrir").
+
+| Teste feito | O que observamos | O que isso sugere |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+**Análise dos dados**
+
+1. Qual foi o modelo final do grupo? Ele mudou durante a atividade?
+2. Os dois grupos que analisaram a mesma caixa concordaram? Como resolveram as diferenças?
+3. Quais partes do modelo têm mais evidências? Quais são suposições?
+4. Que relação essa atividade tem com o estudo do átomo ou do interior da Terra?
+
+**O que se espera encontrar**
+
+Os grupos conseguem modelos parciais e os revisam com novos testes. Grupos diferentes podem chegar a modelos diferentes, e a discussão das evidências aproxima as conclusões. É assim que a ciência estuda o que não se pode ver diretamente (átomo, núcleo da Terra).
+
+**Retomada dos conceitos**
+
+- **Hipótese, previsão e teste.**
+- **Modelo** científico e revisão.
+- Ciência coletiva: comparar e criticar resultados.
+
+**Sem laboratório**
+
+Faça a caixa-preta com uma única caixa demonstrada pelo professor: a turma propõe testes, o professor executa e todos discutem o modelo.
+
+## Sem projetor (plano B)
+
+Desenhe o ciclo da investigação (Quadro) e discuta o caso de Plutão: que evidência levou à mudança? Monte com a turma uma lista de contribuições de diferentes povos.
+
+## Pergunta de saída
+
+"Qual a diferença entre teoria científica e palpite?" (Teoria é explicação testada muitas vezes e apoiada por evidências.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Potência e rendimento
+# Guia do professor · Potência e rendimento
+
+**Objetivo:** Calcular potência como rapidez de transferência de energia, usar o kWh e calcular rendimento de máquinas.
+
+**Pré-requisitos:** Trabalho e energia.
+
+## Conteúdo de quadro · Quadro 1 · Potência e rendimento
 
 ## Potência
 
@@ -31,6 +37,93 @@ Elevador de 800 kg sobe 15 m em 20 s: $P_{útil} = \dfrac{800 \cdot 10 \cdot 15}
 
 **Atenção:** kW é potência; kWh é **energia** · rendimento maior que 100% é impossível (criaria energia do nada).
 
+
+## Dúvidas comuns dos alunos
+
+**“kW e kWh são a mesma coisa?”** Não. kW é potência (rapidez); kWh é energia (potência × tempo). A conta de luz cobra kWh.
+
+**“Um aparelho de potência maior gasta mais energia?”** Por segundo, sim. Mas a energia total depende também do tempo ligado: o chuveiro tem grande potência, mas a geladeira fica ligada o dia todo.
+
+**“Lâmpada LED gasta menos por quê?”** Ela tem rendimento maior: transforma mais da energia elétrica em luz e menos em calor. Para a mesma luz, precisa de menos potência.
+
+**“Existe máquina com 100% de rendimento?”** Não. Sempre há perdas por atrito, aquecimento e outras transformações.
+
+**“O cavalo-vapor ainda é usado?”** Sim, em motores de carro (cv). 1 cv equivale a cerca de 735 W.
+
+## Exemplos extras
+
+**Extra 1.** Uma pessoa de 50 kg sobe uma escada de 3,0 m de altura em 4,0 s. Qual a potência útil?
+
+*Resolução:* $P = 50 \cdot 10 \cdot 3{,}0/4{,}0 = 375$ W, quase meio cavalo-vapor.
+
+**Extra 2.** Um motor recebe 2 000 W e tem rendimento de 80%. Qual a potência útil e a dissipada?
+
+*Resolução:* Útil: $0{,}80 \cdot 2\,000 = 1\,600$ W; dissipada: 400 W.
+
+## Atividade experimental investigativa · O rendimento da chaleira elétrica
+
+*Tempo:* 1 período (demonstração do professor com análise em grupos de 4)
+
+**Pergunta investigativa**
+
+Que fração da energia elétrica de uma chaleira vai de fato para a água?
+
+**Hipóteses que costumam aparecer**
+
+- "Toda a energia vai para a água."
+- "Metade se perde."
+- "A chaleira com tampa é mais eficiente."
+
+**Materiais**
+
+Chaleira ou ebulidor elétrico com potência na etiqueta, 0,50 L de água (medida com copo medidor), termômetro culinário, cronômetro. Dado: a água precisa de cerca de 4 200 J para aquecer 1 kg em 1 °C.
+
+**Segurança**
+
+Somente o professor manuseia a chaleira e a água quente. Aqueça só até cerca de **60 °C**. Mantenha a turma afastada da tomada e do fio.
+
+**Procedimento**
+
+1. Anote a potência da etiqueta e a temperatura inicial da água.
+2. Ligue a chaleira e dispare o cronômetro.
+3. Desligue quando a água chegar a cerca de 60 °C, mexa e anote a temperatura e o tempo.
+4. Calcule a energia que entrou: $E = P \cdot \Delta t$.
+5. Calcule a energia útil (aquecer a água): $E_{útil} = 0{,}50 \cdot 4\,200 \cdot \Delta T$.
+6. Repita com a tampa aberta, se possível.
+
+| Situação | P (W) | Δt (s) | E fornecida (J) | ΔT (°C) | E útil (J) | η (%) |
+|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual o rendimento da chaleira?
+2. Para onde foi a energia que não aqueceu a água?
+3. Por que a tampa muda o resultado?
+4. Quanto custaria aquecer essa água se 1 kWh custa cerca de R$ 1,00?
+
+**O que se espera encontrar**
+
+Rendimentos típicos de 70 a 90%: a energia restante aquece a própria chaleira e o ar. Sem tampa, o rendimento cai (mais perda para o ar). O custo é de poucos centavos.
+
+**Retomada dos conceitos**
+
+- $P = E/\Delta t$ e kWh.
+- **Rendimento** sempre menor que 100%.
+- Economia de energia em casa.
+
+**Sem laboratório**
+
+Use as etiquetas de potência de aparelhos (fotos ou a tabela da aula): calcule o consumo mensal em kWh de chuveiro, geladeira, TV e carregador de celular e compare.
+
+## Sem projetor (plano B)
+
+Resolva o exemplo do elevador e calcule com a turma o consumo mensal do chuveiro; discuta a etiqueta do Procel.
+
+## Pergunta de saída
+
+"Dois guindastes levantam a mesma carga à mesma altura; um em 10 s, outro em 20 s. Qual tem maior potência?" (O de 10 s, o dobro.)
 
 ---
 ```

@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · O que é uma onda
+# Guia do professor · Elementos e classificação das ondas
+
+**Objetivo:** Identificar amplitude, comprimento de onda, período e frequência, usar $v = \lambda f$ e diferenciar ondas mecânicas e eletromagnéticas, transversais e longitudinais.
+
+**Pré-requisitos:** MCU (período e frequência).
+
+## Conteúdo de quadro · Quadro 1 · O que é uma onda
 
 ## Ondas
 
@@ -22,7 +28,7 @@
 - **Comprimento de onda** ($\lambda$): distância entre duas cristas seguidas (m).
 
 
-# Conteúdo de quadro · Quadro 2 · Frequência e velocidade
+## Conteúdo de quadro · Quadro 2 · Frequência e velocidade
 
 ## Equação fundamental
 
@@ -44,6 +50,97 @@ $$v = \lambda \cdot f$$
 
 **Atenção:** amplitude não muda a velocidade · balançar mais rápido aumenta $f$ e diminui $\lambda$, mas não muda $v$ no mesmo meio.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se eu balançar a corda mais rápido, a onda anda mais rápido?”** Não. Você aumenta a frequência; a velocidade depende da corda (tensão e massa). O que muda é o comprimento de onda, que diminui.
+
+**“A onda do mar leva a água até a praia?”** Longe da praia, a água principalmente sobe e desce (e gira um pouco). O que viaja é a energia. Perto da praia a onda "quebra" e aí a água avança.
+
+**“Qual a diferença entre amplitude e comprimento de onda?”** Amplitude é a altura (para cima e para baixo); comprimento de onda é a distância horizontal entre duas cristas.
+
+**“Luz é onda igual ao som?”** As duas são ondas, mas a luz é eletromagnética (não precisa de meio, transversal) e o som é mecânica (precisa de meio, longitudinal no ar).
+
+**“Hz é o mesmo que "por segundo"?”** Sim: 1 Hz = 1 oscilação por segundo = 1/s.
+
+## Exemplos extras
+
+**Extra 1.** Numa corda, uma onda tem frequência de 5,0 Hz e comprimento de onda de 0,40 m. Qual a velocidade?
+
+*Resolução:* $v = \lambda f = 0{,}40 \cdot 5{,}0 = 2{,}0$ m/s.
+
+**Extra 2.** Ondas do mar chegam a cada 8,0 s e a distância entre cristas é de 100 m. Ache a frequência e a velocidade.
+
+*Resolução:* $f = 1/T = 1/8{,}0 = 0{,}125$ Hz; $v = \lambda f = 100 \cdot 0{,}125 = 12{,}5$ m/s (cerca de 45 km/h).
+
+## Atividade experimental investigativa · Ondas na mola
+
+*Tempo:* 1 período em grupos de 4 (corredor ou pátio)
+
+**Pergunta investigativa**
+
+A velocidade de uma onda depende de como a mola está esticada? E da força do movimento da mão?
+
+**Hipóteses que costumam aparecer**
+
+- "Mexer mais forte deixa a onda mais rápida."
+- "Esticar mais a mola deixa a onda mais rápida."
+- "A velocidade é sempre a mesma na mesma mola."
+
+**Materiais**
+
+Mola maluca (slinky) de plástico ou metal, ou corda grossa de 5 m, fita crepe, trena, cronômetro (ou vídeo do celular).
+
+**Segurança**
+
+Não solte a mola esticada (ela volta com força). Faça no chão liso.
+
+**Procedimento**
+
+1. Dois alunos esticam a mola no chão a 3,0 m. Marque as pontas com fita.
+2. Um aluno dá um pulso lateral rápido. Cronometre o tempo do pulso ir e voltar. Repita 3 vezes.
+3. Dê pulsos pequenos e grandes (amplitude). Cronometre.
+4. Estique a 4,0 m e repita.
+5. Calcule $v = 2L/t$ (ida e volta).
+6. Faça ondas contínuas com a mão, devagar e depois rápido, e conte quantas cristas cabem na mola.
+
+| Comprimento L (m) | Amplitude | Tempo ida e volta (s) | v = 2L/t (m/s) |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. A amplitude mudou a velocidade?
+2. Esticar mais mudou a velocidade? Para mais ou para menos?
+3. Com a mão mais rápida (frequência maior), o comprimento de onda aumentou ou diminuiu?
+4. Qual hipótese da turma os dados derrubaram?
+
+**O que se espera encontrar**
+
+A amplitude quase não muda a velocidade. Esticando mais (mais tensão), o pulso fica mais rápido. Aumentando a frequência da mão, cabem mais cristas: o comprimento de onda diminui, como prevê $\lambda = v/f$.
+
+**Retomada dos conceitos**
+
+- **O meio** decide a velocidade; **a fonte**, a frequência.
+- $v = \lambda f$.
+- Onda transporta energia, não matéria (a mola não sai do lugar).
+
+**Sem laboratório**
+
+Use a simulação de corda: mude frequência, amplitude e tensão, uma de cada vez, e registre o que acontece com $\lambda$ e com a velocidade.
+
+## Sem projetor (plano B)
+
+Faça a "ola" com a turma (cada aluno levanta e senta) para mostrar que a onda anda e as pessoas ficam. Desenhe a onda com A e λ (Quadro 1).
+
+## Pergunta de saída
+
+"Se você balançar uma corda com o dobro da frequência, o que acontece com o comprimento de onda?" (Cai pela metade; a velocidade não muda.)
 
 ---
 ```

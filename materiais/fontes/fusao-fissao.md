@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Energia do núcleo
+# Guia do professor · Fusão e fissão nuclear
+
+**Objetivo:** Diferenciar fusão e fissão nuclear, usar $E = mc^2$ e discutir vantagens e riscos da energia nuclear (Angra).
+
+**Pré-requisitos:** Modelo atômico (núcleo); evolução estelar.
+
+## Conteúdo de quadro · Quadro 1 · Energia do núcleo
 
 ## Energia nuclear
 
@@ -23,7 +29,7 @@ $$E = m\,c^2 \qquad c = 3{,}0 \times 10^8\ \text{m/s}$$
 **Exemplo.** 1 g convertido: $E = 10^{-3} \cdot (3 \times 10^8)^2 = 9 \times 10^{13}$ J.
 
 
-# Conteúdo de quadro · Quadro 2 · Fissão e usinas
+## Conteúdo de quadro · Quadro 2 · Fissão e usinas
 
 ## Fissão nuclear
 
@@ -44,6 +50,93 @@ Um **nêutron** atinge um núcleo pesado (urânio-235), que se **parte** em dois
 
 **Atenção:** fusão junta, fissão parte · a usina nuclear não explode como bomba (o urânio não é enriquecido o suficiente).
 
+
+## Dúvidas comuns dos alunos
+
+**“Massa vira energia mesmo? Some matéria?”** Some uma fração pequena da massa, que aparece como energia (calor e radiação). O número de prótons e nêutrons se conserva; o que muda é a energia de ligação entre eles.
+
+**“Por que não usamos fusão nas usinas se é mais limpa?”** Manter um gás a milhões de graus confinado e produzir mais energia do que se gasta ainda é um desafio tecnológico. Há grandes experimentos em andamento.
+
+**“Uma usina nuclear pode explodir como uma bomba atômica?”** Não. O combustível de usina tem pouco urânio-235 e a reação é controlada. Acidentes graves (como Chernobyl e Fukushima) foram de superaquecimento, incêndio e vazamento, não explosão nuclear.
+
+**“A energia nuclear é renovável?”** Não: o urânio é um recurso mineral finito. Mas emite pouco CO₂ na operação, por isso entra no debate sobre clima.
+
+**“Por que o Sol não explode como uma bomba?”** A própria gravidade do Sol segura o gás; a fusão acontece de forma lenta e equilibrada no centro.
+
+## Exemplos extras
+
+**Extra 1.** Na fusão do hidrogênio em hélio, cerca de 0,7% da massa vira energia. Quanta energia sai da fusão de 1 kg de hidrogênio?
+
+*Resolução:* Massa convertida: $0{,}007$ kg. $E = 0{,}007 \cdot (3 \times 10^8)^2 = 6{,}3 \times 10^{14}$ J.
+
+**Extra 2.** Angra 1 gera cerca de 640 MW de potência elétrica. A energia elétrica de um dia corresponde a quanta massa em $E = mc^2$?
+
+*Resolução:* $E = 640 \times 10^6 \cdot 86\,400 \approx 5{,}5 \times 10^{13}$ J; $m = E/c^2 \approx 6 \times 10^{-4}$ kg, cerca de 0,6 g. (A massa realmente convertida é maior, porque só parte do calor vira eletricidade.)
+
+## Atividade experimental investigativa · Reação em cadeia com dominós
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+Como a forma de arrumar as peças muda a rapidez de uma reação em cadeia? Como controlá-la?
+
+**Hipóteses que costumam aparecer**
+
+- "Tanto faz o arranjo, o tempo é o mesmo."
+- "Se cada peça derrubar duas, tudo cai bem mais rápido."
+- "Tirar algumas peças para a reação toda."
+
+**Materiais**
+
+32 dominós (ou retângulos de papelão dobrado), mesa lisa, cronômetro do celular (ou vídeo em câmera lenta).
+
+**Segurança**
+
+Atividade segura.
+
+**Procedimento**
+
+1. **Linha:** 16 peças em fila; derrube a primeira e cronometre até a última cair.
+2. **Árvore:** arrume 16 peças de modo que cada uma derrube duas (1, 2, 4, 8...). Cronometre.
+3. **Controle:** repita a árvore retirando algumas peças de um ramo ("barras de controle").
+4. Repita cada montagem 3 vezes.
+
+| Arranjo | Peças | Tempo 1 (s) | Tempo 2 (s) | Tempo 3 (s) | Média (s) | Peças que caíram |
+|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual arranjo derrubou todas mais rápido? Por quê?
+2. Na árvore, quantas peças caem em cada "geração"? Que tipo de crescimento é esse?
+3. O que as peças retiradas representam numa usina?
+4. Qual arranjo lembra uma usina e qual lembra uma bomba?
+
+**O que se espera encontrar**
+
+Na árvore, o número de peças caindo dobra a cada etapa e o tempo total é menor que na linha (crescimento exponencial). Retirar peças interrompe ramos, como as barras de controle absorvendo nêutrons. Usina: reação mantida estável (cada fissão provoca, em média, uma nova); bomba: crescimento descontrolado.
+
+**Retomada dos conceitos**
+
+- **Fissão** e **reação em cadeia** (cada fissão libera 2 ou 3 nêutrons).
+- **Barras de controle**.
+- Crescimento exponencial.
+
+**Sem laboratório**
+
+Use a simulação de fissão e fusão: dispare nêutrons com e sem controle e registre quantos núcleos se partem em 5 s; na fusão, aumente a temperatura até as reações começarem.
+
+## Sem projetor (plano B)
+
+Desenhe fusão e fissão lado a lado (Quadro 1) e a usina (Quadro 2). Monte com a turma a tabela de prós e contras e faça um debate rápido.
+
+## Pergunta de saída
+
+"Qual a diferença entre fusão e fissão? Qual delas acontece no Sol?" (Fusão junta núcleos leves, fissão parte pesados; no Sol, fusão.)
 
 ---
 ```

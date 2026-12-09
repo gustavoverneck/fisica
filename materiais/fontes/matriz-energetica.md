@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Usinas e transformações (período 1)
+# Guia do professor · Matriz energética e usinas
+
+**Objetivo:** Descrever as cadeias de transformação de energia nas usinas, diferenciar matriz energética e elétrica e avaliar impactos e sustentabilidade das fontes.
+
+**Pré-requisitos:** Formas de energia; potência e rendimento.
+
+## Conteúdo de quadro · Quadro 1 · Usinas e transformações (período 1)
 
 ## Usinas: cadeias de transformação
 
@@ -25,7 +31,7 @@ Em toda transformação, parte da energia é dissipada: o rendimento é **sempre
 **Exemplo.** Numa hidrelétrica, 100 000 kg de água descem 50 m a cada segundo: $P = \dfrac{m g h}{\Delta t} = \dfrac{100\,000 \cdot 10 \cdot 50}{1} = 5{,}0 \times 10^7$ W $= 50$ MW. Com 90% de rendimento: 45 MW.
 
 
-# Conteúdo de quadro · Quadro 2 · Matriz e impactos (período 2)
+## Conteúdo de quadro · Quadro 2 · Matriz e impactos (período 2)
 
 ## Matriz energética × matriz elétrica
 
@@ -54,6 +60,97 @@ Em toda transformação, parte da energia é dissipada: o rendimento é **sempre
 
 **Atenção:** matriz elétrica e energética são diferentes: o Brasil tem eletricidade muito renovável, mas ainda usa muito petróleo nos transportes.
 
+
+## Dúvidas comuns dos alunos
+
+**“Se a eletricidade do Brasil é quase toda renovável, por que dizem que usamos muito petróleo?”** Porque a matriz energética inclui os transportes (gasolina, diesel), que usam muito petróleo. A matriz elétrica é só uma parte.
+
+**“Hidrelétrica não polui, então não tem impacto?”** Quase não emite gases na operação, mas alaga grandes áreas, muda rios, afeta peixes e pode deslocar comunidades.
+
+**“Por que não usamos só energia solar?”** Ela só gera de dia e varia com nuvens; precisa de armazenamento ou de outras fontes junto. Por isso se diversifica a matriz.
+
+**“Usina nuclear pode explodir como bomba?”** Não da mesma forma. O combustível de usina não tem a concentração de uma bomba. Os riscos são vazamento de radiação e o destino dos rejeitos.
+
+**“Energia renovável é infinita?”** A fonte se renova, mas a quantidade que podemos captar num lugar e momento é limitada (vento, sol, chuvas).
+
+## Exemplos extras
+
+**Extra 1.** Uma hidrelétrica recebe 200 m³ de água por segundo ($2{,}0 \times 10^5$ kg/s), que cai 100 m. Qual a potência disponível? E com 90% de rendimento?
+
+*Resolução:* $P = 2{,}0 \times 10^5 \cdot 10 \cdot 100 = 2{,}0 \times 10^8$ W $= 200$ MW; útil: 180 MW.
+
+**Extra 2.** Um painel solar de 2,0 m² recebe 1 000 W/m² de luz e tem rendimento de 20%. Que potência gera? Quanta energia em 5 h?
+
+*Resolução:* $P = 0{,}20 \cdot 2{,}0 \cdot 1\,000 = 400$ W; $E = 0{,}40\ \text{kW} \cdot 5\ \text{h} = 2{,}0$ kWh.
+
+## Atividade experimental investigativa · De onde vem e para onde vai a energia de casa?
+
+*Tempo:* 1 período em grupos de 4 (análise de dados)
+
+**Pergunta investigativa**
+
+Quais aparelhos mais consomem energia elétrica numa casa típica? Que fonte gerou essa energia?
+
+**Hipóteses que costumam aparecer**
+
+- "A geladeira é a que mais consome."
+- "O carregador de celular gasta muito."
+- "O chuveiro é o vilão da conta."
+
+**Materiais**
+
+Tabela com potências típicas de aparelhos (chuveiro, geladeira, TV, ferro, lâmpadas LED, ventilador, carregador), uma conta de luz modelo (sem dados pessoais) mostrando kWh e tarifa, calculadora, dados da matriz elétrica (Quadro 2).
+
+**Segurança**
+
+Atividade segura. Não traga contas com nome ou endereço; use o modelo do professor.
+
+**Procedimento**
+
+1. Para cada aparelho, estime o tempo de uso diário numa casa típica (discussão no grupo).
+2. Calcule o consumo mensal: $E = P \cdot t$ (kWh) e o custo com a tarifa da conta modelo.
+3. Ordene os aparelhos do maior para o menor consumo.
+4. Use a matriz elétrica para estimar quantos kWh do total vieram de fonte hidráulica, eólica e solar.
+5. Proponha duas mudanças de hábito e calcule a economia.
+
+| Aparelho | P (W) | Uso por dia (h) | kWh por mês | Custo (R$) |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual aparelho mais consumiu? Era o que vocês esperavam?
+2. Por que a geladeira, de potência menor que o chuveiro, também pesa na conta?
+3. Quantos kWh do consumo mensal vieram de fontes renováveis?
+4. Qual mudança de hábito dá mais economia?
+
+**O que se espera encontrar**
+
+O chuveiro elétrico costuma liderar (grande potência), seguido da geladeira (ligada o tempo todo); o carregador de celular consome muito pouco. Cerca de 87% da energia veio de fontes renováveis. Reduzir o tempo de banho é a medida de maior impacto.
+
+**Retomada dos conceitos**
+
+- Energia = potência × tempo (kWh).
+- Matriz elétrica brasileira.
+- Eficiência e economia como sustentabilidade.
+
+**Sem laboratório**
+
+Esta atividade já funciona sem laboratório; com projetor, use o painel da matriz elétrica da aula para comparar com outros países.
+
+## Sem projetor (plano B)
+
+Desenhe a cadeia da hidrelétrica (Quadro 1) e peça para a turma montar as cadeias de outras usinas; monte no quadro a tabela de impactos.
+
+## Pergunta de saída
+
+"Qual a diferença entre matriz energética e matriz elétrica?" (A energética inclui todas as fontes; a elétrica, só as usadas para gerar eletricidade.)
 
 ---
 ```

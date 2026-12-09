@@ -1,4 +1,10 @@
-# Conteúdo de quadro · Quadro 1 · Dilatação linear (período 1)
+# Guia do professor · Dilatação térmica
+
+**Objetivo:** Calcular dilatação linear, superficial e volumétrica, explicar juntas de dilatação e o comportamento anômalo da água.
+
+**Pré-requisitos:** Temperatura e escalas.
+
+## Conteúdo de quadro · Quadro 1 · Dilatação linear (período 1)
 
 ## Dilatação térmica
 
@@ -19,7 +25,7 @@ $$\Delta L = L_0\,\alpha\,\Delta T \qquad L = L_0 + \Delta L$$
 **Dilatação impedida:** se a peça não pode crescer, surgem forças enormes (trilho entortado, piso que estufa). Por isso existem **juntas de dilatação** em pontes, trilhos, calçadas e prédios.
 
 
-# Conteúdo de quadro · Quadro 2 · Área, volume e a água (período 2)
+## Conteúdo de quadro · Quadro 2 · Área, volume e a água (período 2)
 
 ## Superfícies e volumes
 
@@ -39,6 +45,94 @@ $$\Delta A = A_0\,\beta\,\Delta T \quad (\beta \approx 2\alpha) \qquad \Delta V 
 
 **Atenção:** use $\beta \approx 2\alpha$ e $\gamma \approx 3\alpha$, nunca $\alpha$ direto para área ou volume.
 
+
+## Dúvidas comuns dos alunos
+
+**“Por que os fios de luz ficam mais "barrigudos" no verão?”** O metal dilata com o calor, o fio fica mais comprido e cede mais entre os postes.
+
+**“O furo de uma arruela diminui quando ela esquenta?”** Não, aumenta: a chapa toda se expande, inclusive em volta do furo, como uma foto ampliada.
+
+**“Por que copo grosso de vidro racha com água fervente?”** A parte de dentro esquenta e dilata antes da de fora; a diferença cria tensões que trincam o vidro. Vidros de laboratório e de forno dilatam muito menos.
+
+**“Por que o gelo flutua?”** Ao congelar, a água forma uma estrutura com mais espaço vazio: o gelo é menos denso que a água líquida.
+
+**“O termômetro de mercúrio funciona por dilatação?”** Sim: o líquido dilata mais que o vidro e sobe no tubo fino, que amplifica a variação.
+
+## Exemplos extras
+
+**Extra 1.** Um trilho de aço de 12 m ($\alpha = 12 \times 10^{-6}$ K⁻¹) passa de 10 °C para 50 °C. Quanto aumenta? Que folga deixar?
+
+*Resolução:* $\Delta L = 12 \cdot 12 \times 10^{-6} \cdot 40 \approx 5{,}8 \times 10^{-3}$ m, cerca de 6 mm: a junta deve ter pelo menos isso.
+
+**Extra 2.** Uma chapa de alumínio ($\alpha = 23 \times 10^{-6}$ K⁻¹) tem um furo de 10,000 cm de diâmetro. Qual o diâmetro após aquecer 100 K?
+
+*Resolução:* O diâmetro se comporta como um comprimento: $\Delta d = 10{,}000 \cdot 23 \times 10^{-6} \cdot 100 = 0{,}023$ cm. Novo diâmetro: 10,023 cm (o furo aumenta).
+
+## Atividade experimental investigativa · Vendo um fio crescer
+
+*Tempo:* 1 período em grupos de 4
+
+**Pergunta investigativa**
+
+É possível ver a dilatação de um fio de metal? Metais diferentes dilatam igual?
+
+**Hipóteses que costumam aparecer**
+
+- "Um fio aquecido com secador não muda de tamanho visível."
+- "Todos os metais dilatam igual."
+- "O fio volta ao tamanho ao esfriar."
+
+**Materiais**
+
+Fio de cobre e fio de alumínio (cerca de 1 m cada, desencapados), 2 cadeiras ou suportes, um peso pequeno (garrafinha de água), uma agulha de costura, um canudo cortado como ponteiro, transferidor, secador de cabelo, régua.
+
+**Segurança**
+
+Use só **secador de cabelo** (nada de chama). O fio fica quente: não toque logo após aquecer.
+
+**Procedimento**
+
+1. Prenda uma ponta do fio numa cadeira. A outra passa por cima da agulha (apoiada sobre uma superfície lisa) e segura o peso, mantendo o fio esticado. Uma volta do fio enrola na agulha.
+2. Cole o canudo na agulha como ponteiro e coloque o transferidor atrás.
+3. Aqueça o fio com o secador por 1 min e anote o giro do ponteiro.
+4. Desligue e veja o ponteiro voltar. Repita com o outro metal.
+5. Calcule $\Delta L = r\,\theta$ ($r$: raio da agulha; $\theta$ em radianos).
+
+| Metal | Giro do ponteiro (°) | ΔL estimado (mm) | Voltou ao início? |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+**Análise dos dados**
+
+1. Qual metal girou mais o ponteiro? Compare com os coeficientes (cobre ≈ 17 × 10⁻⁶; alumínio ≈ 23 × 10⁻⁶ K⁻¹).
+2. Estime $\Delta T$ do fio com $\Delta L = L_0\alpha\Delta T$. É razoável para um secador?
+3. Por que usar a agulha e o ponteiro?
+4. Cite uma estrutura que precisa de junta de dilatação.
+
+**O que se espera encontrar**
+
+O ponteiro gira visivelmente, mais no alumínio (maior α). O ΔL é de décimos de milímetro, que a agulha transforma em giro visível. Ao esfriar, o ponteiro volta. Estimativas de ΔT ficam entre 20 e 60 K, compatíveis com um secador.
+
+**Retomada dos conceitos**
+
+- $\Delta L = L_0\alpha\Delta T$ e dependência do **material**.
+- **Amplificação** de medidas pequenas.
+- **Juntas de dilatação**.
+
+**Sem laboratório**
+
+Use a simulação de dilatação da aula: varie L₀, α e ΔT, uma de cada vez, e registre ΔL; confira que dobrar qualquer um dobra ΔL.
+
+## Sem projetor (plano B)
+
+Desenhe a barra fria e quente (Quadro 1) e uma junta de dilatação de ponte. Mostre o truque da tampa de vidro emperrada (água quente na tampa).
+
+## Pergunta de saída
+
+"Por que pontes e calçadas têm fendas entre as partes?" (Juntas de dilatação: dão espaço para o material crescer com o calor.)
 
 ---
 ```
