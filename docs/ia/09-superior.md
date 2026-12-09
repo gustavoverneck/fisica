@@ -6,7 +6,7 @@ A área de ensino superior (`superior/`) deduz, de forma explícita, as equaçõ
 
 ```
 assets/data/superior.js        catálogo: ÁREA → CAPÍTULO → DERIVAÇÃO (= sumário do livro)
-superior/index.html            página central (abas por área, busca, filtro por nível)
+superior/index.html            página central (grade de áreas, atalhos de capítulo, busca, filtro por nível)
 superior/fontes/<área>/<id>.md fonte de cada derivação (o que se edita)
 superior/<área>/<id>.html      página gerada (não editar à mão)
 superior/livro.html (.pdf)     rascunho do livro com todas as derivações publicadas
