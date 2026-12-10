@@ -261,30 +261,6 @@
       desenha();
     },
 
-    /* Dois pêndulos: comprimento 4 vezes maior, período 2 vezes maior */
-    'dois-pendulos'(area){
-      const W = 360, H = 230, pivs = [{x: 110, L: 180, cor: '#2d5bff', n: '4L'}, {x: 260, L: 45, cor: '#ff4f3a', n: 'L'}], th0 = 0.35;
-      const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, class: 'fig-svg', role: 'img', 'aria-label': 'Dois pêndulos: o de comprimento quatro vezes maior demora o dobro do tempo para ir e voltar'}, area);
-      el('line', {x1: 30, y1: 20, x2: 330, y2: 20, stroke: '#111', 'stroke-width': 4}, svg);
-      const ps = pivs.map(p => ({p, fio: el('line', {x1: p.x, y1: 20, stroke: '#111', 'stroke-width': 2}, svg), bola: el('circle', {r: 11, fill: p.cor, stroke: '#111', 'stroke-width': 2.5}, svg),
-        rot: txt(svg, p.x + 34, 20 + p.L / 2, p.n, {class: 'fig-t', 'text-anchor': 'middle'})}));
-      const ctr = document.createElement('div'); ctr.className = 'fig-ctr'; area.appendChild(ctr);
-      ctr.innerHTML = '<button type="button" class="fig-bt">▶ Soltar</button><div class="fig-leitura" aria-live="polite"></div>';
-      const bt = ctr.querySelector('button'), out = ctr.querySelector('.fig-leitura');
-      let t = 0, rodando = false, ult = 0;
-      const T = L => 2 * Math.sqrt(L / 180) * 2;       /* 4 s para o maior, 2 s para o menor (em escala) */
-      function desenha(){
-        ps.forEach(({p, fio, bola}) => { const a = th0 * Math.cos(2 * Math.PI * t / T(p.L)), x = p.x + p.L * Math.sin(a), y = 20 + p.L * Math.cos(a);
-          fio.setAttribute('x2', x); fio.setAttribute('y2', y); bola.setAttribute('cx', x); bola.setAttribute('cy', y); });
-        out.innerHTML = `<span>idas e voltas completas: azul <b>${String(Math.floor(t / T(180))).padStart(2, ' ')}</b> · vermelho <b>${String(Math.floor(t / T(45))).padStart(2, ' ')}</b></span>`
-          + '<span class="fig-sinal">o vermelho faz 2 idas e voltas para cada 1 do azul: com 1/4 do comprimento, metade do período</span>';
-      }
-      function quadro(ms){ if (!rodando) return; if (ult) t += Math.min(0.05, (ms - ult) / 1000); ult = ms; desenha(); requestAnimationFrame(quadro); }
-      bt.addEventListener('click', () => { rodando = !rodando; bt.textContent = rodando ? '❚❚ Pausar' : '▶ Continuar'; ult = 0; if (rodando) requestAnimationFrame(quadro); });
-      desenha();
-    },
-
-
     /* Ciclo î → ĵ → k̂ → î: seguir a seta dá +, contra a seta dá − */
     'ciclo-versores'(area){
       const W = 360, H = 220, C = {x: 120, y: 115}, R = 70;
