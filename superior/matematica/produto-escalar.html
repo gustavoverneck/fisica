@@ -6,7 +6,7 @@
 <title>Produto escalar em componentes · Física · Ensino superior</title>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="../../assets/css/superior.css?v=100">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=103">
 </head>
 <body class="deriv" style="--cor:#ffcc00;--tinta:#111">
 <!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/matematica/produto-escalar.md: edite a fonte, não este arquivo. -->
@@ -38,7 +38,7 @@
 <li><strong>\(\theta = 0°\) e \(\theta = 180°\):</strong> a sombra é o próprio \(\vec B\), e o produto vale \(+AB\) ou \(-AB\).</li>
 </ul>
 <p>A conta é simétrica: projetar \(\vec A\) sobre a direção de \(\vec B\) dá \(B\,(A\cos\theta)\), o mesmo número.</p></figcaption></figure><section class="passo"><h3><span class="passo-n">Passo 2</span> Montar um triângulo com os dois vetores</h3><p>Colocando \(\vec A\) e \(\vec B\) saindo do mesmo ponto, o vetor que vai da ponta de \(\vec B\) até a ponta de \(\vec A\) é \(\vec A - \vec B\). Os três formam um triângulo de lados \(A\), \(B\) e \(|\vec A - \vec B|\), e o ângulo entre os lados \(A\) e \(B\) é \(\theta\). Pela lei dos cossenos:</p>
-<div class="eq" id="eq-cossenos"><div class="eq-f">\[|\vec A - \vec B|^2 = A^2 + B^2 - 2AB\cos\theta\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>A lei dos cossenos vale para qualquer triângulo. Com \(\theta = 90°\) ela vira o teorema de Pitágoras; o termo \(-2AB\cos\theta\) corrige o caso em que o ângulo não é reto.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 3</span> Calcular o mesmo comprimento pelas componentes</h3><p>O vetor \(\vec A - \vec B\) tem componentes \((A_x - B_x,\ A_y - B_y,\ A_z - B_z)\). Como os eixos são perpendiculares, o quadrado do seu comprimento é a soma dos quadrados das componentes:</p>
+<div class="eq" id="eq-cossenos"><div class="eq-f">\[|\vec A - \vec B|^2 = A^2 + B^2 - 2AB\cos\theta\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>A lei dos cossenos vale para qualquer triângulo. Com \(\theta = 90°\) ela vira o teorema de Pitágoras; o termo \(-2AB\cos\theta\) corrige o caso em que o ângulo não é reto.</p></details></section><figure class="fig" id="fig-triangulo" data-fig="triangulo"><p class="caixa-t">Figura 2 · O triângulo de A, B e A − B</p><div class="fig-area"></div><figcaption><p>Os vetores \(\vec A\) (azul) e \(\vec B\) (vermelho) saem do mesmo ponto; a seta verde vai da ponta de \(\vec B\) à ponta de \(\vec A\) e é \(\vec A - \vec B\), porque \(\vec B + (\vec A - \vec B) = \vec A\). Gire \(\vec B\): a leitura calcula \(|\vec A - \vec B|^2\) pelos <strong>dois caminhos</strong> desta derivação (lei dos cossenos, <a class="ref-eq" href="#eq-cossenos">(2)</a>, e componentes, <a class="ref-eq" href="#eq-pitagoras">(3)</a>) e mostra que os números coincidem para qualquer ângulo.</p></figcaption></figure><section class="passo"><h3><span class="passo-n">Passo 3</span> Calcular o mesmo comprimento pelas componentes</h3><p>O vetor \(\vec A - \vec B\) tem componentes \((A_x - B_x,\ A_y - B_y,\ A_z - B_z)\). Como os eixos são perpendiculares, o quadrado do seu comprimento é a soma dos quadrados das componentes:</p>
 <div class="eq" id="eq-pitagoras"><div class="eq-f">\[\begin{aligned}|\vec A - \vec B|^2 = {}&(A_x - B_x)^2 + (A_y - B_y)^2\\ &+ (A_z - B_z)^2\end{aligned}\]</div><span class="eq-n">(3)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>É o teorema de Pitágoras aplicado duas vezes: primeiro no plano \(xy\), depois entre essa diagonal e o eixo \(z\). Ele só vale porque a base é ortonormal (hipótese).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Expandir os quadrados</h3><p>Usando \((a - b)^2 = a^2 - 2ab + b^2\) em cada termo de <a class="ref-eq" href="#eq-pitagoras">(3)</a>:</p>
 <div class="eq"><div class="eq-f">\[\begin{aligned}|\vec A - \vec B|^2 = {}&\left(A_x^2 + A_y^2 + A_z^2\right)\\ &+ \left(B_x^2 + B_y^2 + B_z^2\right)\\ &- 2\left(A_xB_x + A_yB_y + A_zB_z\right)\end{aligned}\]</div></div>
 <p>O primeiro parêntese é \(A^2\) e o segundo é \(B^2\) (Pitágoras de novo, agora para \(\vec A\) e para \(\vec B\) sozinhos):</p>
@@ -67,6 +67,6 @@
 <footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
 <script src="../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../assets/vendor/katex/auto-render.min.js"></script>
-<script src="../../assets/js/derivacao.js?v=100"></script>
+<script src="../../assets/js/derivacao.js?v=103"></script>
 </body>
 </html>

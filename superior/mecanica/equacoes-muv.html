@@ -6,7 +6,7 @@
 <title>Equações do MUV por integração · Física · Ensino superior</title>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="../../assets/css/superior.css?v=100">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=103">
 </head>
 <body class="deriv" style="--cor:#ff4f3a;--tinta:#fff">
 <!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/mecanica/equacoes-muv.md: edite a fonte, não este arquivo. -->
@@ -36,7 +36,12 @@
 <p>O lado esquerdo vale \(x - x_0\). O lado direito se separa em duas integrais:</p>
 <div class="eq"><div class="eq-f">\[\int_0^{t} v_0\,dt' + \int_0^{t} a\,t'\,dt' = v_0\,t + a\,\frac{t^2}{2}\]</div></div>
 <p>Portanto:</p>
-<div class="eq" id="eq-x-t"><div class="eq-f">\[x = x_0 + v_0\,t + \frac{1}{2}a\,t^2\]</div><span class="eq-n">(4)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>\(v_0\) é constante, então sua integral é \(v_0 t\). Para \(a\,t'\) usamos a regra da potência, \(\int t'\,dt' = t'^2/2\), e avaliamos de \(0\) a \(t\).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Um resultado extra: a velocidade média</h3><p>Isolando \(a\,t = v - v_0\) em <a class="ref-eq" href="#eq-v-t">(3)</a> e substituindo em <a class="ref-eq" href="#eq-x-t">(4)</a>:</p>
+<div class="eq" id="eq-x-t"><div class="eq-f">\[x = x_0 + v_0\,t + \frac{1}{2}a\,t^2\]</div><span class="eq-n">(4)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>\(v_0\) é constante, então sua integral é \(v_0 t\). Para \(a\,t'\) usamos a regra da potência, \(\int t'\,dt' = t'^2/2\), e avaliamos de \(0\) a \(t\).</p></details></section><figure class="fig" id="fig-muv-area" data-fig="muv-area"><p class="caixa-t">Figura 1 · A integral como área sob o gráfico v × t</p><div class="fig-area"></div><figcaption><p>A integral de <a class="ref-eq" href="#eq-x-t">(4)</a> é a área entre a reta \(v(t) = v_0 + at\) e o eixo do tempo, de \(0\) até \(t\). Ela se divide em duas partes:</p>
+<ul>
+<li>o <strong>retângulo</strong> azul, de base \(t\) e altura \(v_0\): área \(v_0\,t\);</li>
+<li>o <strong>triângulo</strong> laranja, de base \(t\) e altura \(a\,t\): área \(\tfrac12\,t\,(a\,t) = \tfrac12 a\,t^2\).</li>
+</ul>
+<p>Mude \(v_0\), \(a\) e \(t\). Com \(a < 0\) o triângulo fica abaixo de \(v_0\) e <strong>diminui</strong> a área; se a reta cruzar o eixo, a parte abaixo dele conta como deslocamento negativo (o corpo volta).</p></figcaption></figure><section class="passo"><h3><span class="passo-n">Passo 4</span> Um resultado extra: a velocidade média</h3><p>Isolando \(a\,t = v - v_0\) em <a class="ref-eq" href="#eq-v-t">(3)</a> e substituindo em <a class="ref-eq" href="#eq-x-t">(4)</a>:</p>
 <div class="eq" id="eq-vm"><div class="eq-f">\[x - x_0 = v_0\,t + \frac{1}{2}(v - v_0)\,t = \frac{v_0 + v}{2}\,t\]</div><span class="eq-n">(5)</span></div>
 <p>No MUV, a velocidade média num intervalo é a <strong>média aritmética</strong> das velocidades inicial e final.</p><details class="porque"><summary>Por que este passo vale?</summary><p>Só reorganizamos <a class="ref-eq" href="#eq-x-t">(4)</a>. Esse resultado vale porque \(v(t)\) é linear no tempo; num movimento com aceleração variável, ele em geral não vale.</p></details></section><aside class="caixa confere"><p class="caixa-t">Conferências</p><ul>
 <li><strong>Unidades:</strong> em <a class="ref-eq" href="#eq-x-t">(4)</a>, cada termo tem unidade de comprimento: \([v_0 t] = (\text{m/s})(\text{s}) = \text{m}\) e \([a t^2] = (\text{m/s}^2)(\text{s}^2) = \text{m}\).</li>
@@ -52,6 +57,6 @@
 <footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
 <script src="../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../assets/vendor/katex/auto-render.min.js"></script>
-<script src="../../assets/js/derivacao.js?v=100"></script>
+<script src="../../assets/js/derivacao.js?v=103"></script>
 </body>
 </html>

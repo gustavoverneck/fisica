@@ -33,6 +33,15 @@ $$F_t = -\,m g\,\text{sen}\,\theta$$ {#forca-t}
 Por quê: o ângulo entre o peso e a direção do fio é $\theta$, então a componente perpendicular ao fio (tangente ao arco) vale $mg\,\text{sen}\,\theta$. O sinal negativo diz que ela é **restauradora**: se $\theta > 0$, a força puxa para $\theta$ menor.
 :::
 
+:::figura pendulo-forcas As forças no pêndulo
+O peso $m\vec g$ (preto) se divide em duas componentes, que fecham um retângulo com ele (linhas pontilhadas):
+
+- **ao longo do fio** (azul tracejada): $mg\cos\theta$, equilibrada pela tração $\vec T$ (rosa) quando a massa está parada;
+- **ao longo do arco** (verde): $mg\,\text{sen}\,\theta$, que muda a velocidade sobre o arco.
+
+A faixa amarela é o arco $s = L\theta$ de @arco. Leve o pêndulo para o outro lado: a seta verde troca de sentido e continua apontando para o ponto mais baixo. É o sinal negativo de @forca-t.
+:::
+
 :::passo Aplicar a segunda lei de Newton ao longo do arco
 $F_t = m\,a_t$ com @forca-t e @acel-t:
 
@@ -57,6 +66,10 @@ Para $\theta$ pequeno (em radianos), o termo cúbico é desprezível frente a $\
 $$\ddot\theta + \frac{g}{L}\,\theta = 0$$ {#pendulo-linear}
 
 Por quê: o erro relativo de trocar $\text{sen}\,\theta$ por $\theta$ é cerca de $\theta^2/6$. A $10°$ ($0{,}175$ rad), $\text{sen}\,\theta/\theta \approx 0{,}995$: erro de meio por cento na força.
+:::
+
+:::figura seno-angulo Quando sen θ ≈ θ vale
+As curvas de $\theta$ (azul, em radianos) e de $\text{sen}\,\theta$ (vermelha) quase se encostam perto de zero e se afastam para ângulos maiores; a faixa amarela é o erro da aproximação até a amplitude escolhida. A leitura mostra também quanto o período real (calculado sem aproximação) é maior que $2\pi\sqrt{L/g}$.
 :::
 
 :::passo Reconhecer o oscilador harmônico

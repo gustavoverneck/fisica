@@ -50,6 +50,15 @@ $$x = x_0 + v_0\,t + \frac{1}{2}a\,t^2$$ {#x-t}
 Por quê: $v_0$ é constante, então sua integral é $v_0 t$. Para $a\,t'$ usamos a regra da potência, $\int t'\,dt' = t'^2/2$, e avaliamos de $0$ a $t$.
 :::
 
+:::figura muv-area A integral como área sob o gráfico v × t
+A integral de @x-t é a área entre a reta $v(t) = v_0 + at$ e o eixo do tempo, de $0$ até $t$. Ela se divide em duas partes:
+
+- o **retângulo** azul, de base $t$ e altura $v_0$: área $v_0\,t$;
+- o **triângulo** laranja, de base $t$ e altura $a\,t$: área $\tfrac12\,t\,(a\,t) = \tfrac12 a\,t^2$.
+
+Mude $v_0$, $a$ e $t$. Com $a < 0$ o triângulo fica abaixo de $v_0$ e **diminui** a área; se a reta cruzar o eixo, a parte abaixo dele conta como deslocamento negativo (o corpo volta).
+:::
+
 :::passo Um resultado extra: a velocidade média
 Isolando $a\,t = v - v_0$ em @v-t e substituindo em @x-t:
 

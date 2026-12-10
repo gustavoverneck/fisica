@@ -45,6 +45,10 @@ $$|\vec A - \vec B|^2 = A^2 + B^2 - 2AB\cos\theta$$ {#cossenos}
 Por quê: a lei dos cossenos vale para qualquer triângulo. Com $\theta = 90°$ ela vira o teorema de Pitágoras; o termo $-2AB\cos\theta$ corrige o caso em que o ângulo não é reto.
 :::
 
+:::figura triangulo O triângulo de A, B e A − B
+Os vetores $\vec A$ (azul) e $\vec B$ (vermelho) saem do mesmo ponto; a seta verde vai da ponta de $\vec B$ à ponta de $\vec A$ e é $\vec A - \vec B$, porque $\vec B + (\vec A - \vec B) = \vec A$. Gire $\vec B$: a leitura calcula $|\vec A - \vec B|^2$ pelos **dois caminhos** desta derivação (lei dos cossenos, @cossenos, e componentes, @pitagoras) e mostra que os números coincidem para qualquer ângulo.
+:::
+
 :::passo Calcular o mesmo comprimento pelas componentes
 O vetor $\vec A - \vec B$ tem componentes $(A_x - B_x,\ A_y - B_y,\ A_z - B_z)$. Como os eixos são perpendiculares, o quadrado do seu comprimento é a soma dos quadrados das componentes:
 

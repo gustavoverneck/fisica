@@ -6,7 +6,7 @@
 <title>Análise dimensional: pêndulo e onda na corda · Física · Ensino superior</title>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="../../assets/css/superior.css?v=100">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=103">
 </head>
 <body class="deriv" style="--cor:#ffcc00;--tinta:#111">
 <!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/matematica/analise-dimensional.md: edite a fonte, não este arquivo. -->
@@ -63,7 +63,7 @@
 <p>Para os dois lados serem iguais, o expoente de cada dimensão tem de coincidir:</p>
 <div class="eq" id="eq-sistema"><div class="eq-f">\[\begin{aligned}\mathsf M&:\quad c = 0\\ \mathsf L&:\quad a + b = 0\\ \mathsf T&:\quad -2b = 1\end{aligned}\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>\(\mathsf M\), \(\mathsf L\) e \(\mathsf T\) são independentes (não dá para escrever uma em termos das outras), então a igualdade de potências exige a igualdade de cada expoente separadamente.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Resolver o sistema</h3><p>De <a class="ref-eq" href="#eq-sistema">(2)</a>: \(b = -\tfrac12\), então \(a = \tfrac12\), e \(c = 0\). Levando de volta a <a class="ref-eq" href="#eq-ansatz">(1)</a>:</p>
 <div class="eq" id="eq-pendulo"><div class="eq-f">\[T_p = C\,L^{1/2}\,g^{-1/2} = C\sqrt{\frac{L}{g}}\]</div><span class="eq-n">(3)</span></div>
-<p><strong>A massa não aparece</strong>: não existe outra grandeza com \(\mathsf M\) para cancelar o quilograma.</p><details class="porque"><summary>Por que este passo vale?</summary><p>É a solução única do sistema linear <a class="ref-eq" href="#eq-sistema">(2)</a> (três equações, três incógnitas). A resolução da equação de movimento, na derivação do pêndulo simples, confirma o resultado e dá \(C = 2\pi\) para ângulos pequenos.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 5</span> Velocidade de uma onda numa corda</h3><p>A velocidade \(v\) de um pulso numa corda pode depender da tração \(F\) (uma força) e da densidade linear \(\mu\). Escrevendo \(v = C\,F^a\,\mu^b\):</p>
+<p><strong>A massa não aparece</strong>: não existe outra grandeza com \(\mathsf M\) para cancelar o quilograma.</p><details class="porque"><summary>Por que este passo vale?</summary><p>É a solução única do sistema linear <a class="ref-eq" href="#eq-sistema">(2)</a> (três equações, três incógnitas). A resolução da equação de movimento, na derivação do pêndulo simples, confirma o resultado e dá \(C = 2\pi\) para ângulos pequenos.</p></details></section><figure class="fig" id="fig-dois-pendulos" data-fig="dois-pendulos"><p class="caixa-t">Figura 1 · O que <a class="ref-eq" href="#eq-pendulo">(3)</a> prevê sem conhecer C</p><div class="fig-area"></div><figcaption><p>O pêndulo azul tem fio 4 vezes mais comprido que o vermelho. Como \(T_p \propto \sqrt{L}\), o período do azul deve ser \(\sqrt4 = 2\) vezes maior, seja qual for o valor de \(C\). Solte os dois: o vermelho faz duas idas e voltas enquanto o azul faz uma.</p></figcaption></figure><section class="passo"><h3><span class="passo-n">Passo 5</span> Velocidade de uma onda numa corda</h3><p>A velocidade \(v\) de um pulso numa corda pode depender da tração \(F\) (uma força) e da densidade linear \(\mu\). Escrevendo \(v = C\,F^a\,\mu^b\):</p>
 <div class="eq"><div class="eq-f">\[\mathsf L\,\mathsf T^{-1} = \left(\mathsf M\,\mathsf L\,\mathsf T^{-2}\right)^a\left(\mathsf M\,\mathsf L^{-1}\right)^b = \mathsf M^{a+b}\,\mathsf L^{a-b}\,\mathsf T^{-2a}\]</div></div>
 <p>Igualando expoentes: \(\mathsf M\): \(a + b = 0\); \(\mathsf L\): \(a - b = 1\); \(\mathsf T\): \(-2a = -1\). Logo \(a = \tfrac12\) e \(b = -\tfrac12\):</p>
 <div class="eq" id="eq-corda"><div class="eq-f">\[v = C\sqrt{\frac{F}{\mu}}\]</div><span class="eq-n">(4)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>O mesmo procedimento do pêndulo. A equação de onda, deduzida da segunda lei de Newton num pedaço da corda, mostra que aqui \(C = 1\).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 6</span> O limite do método: grandezas sem dimensão</h3><p>No pêndulo, a amplitude \(\theta_0\) é um ângulo, adimensional. Qualquer função dela pode multiplicar <a class="ref-eq" href="#eq-pendulo">(3)</a> sem estragar as dimensões:</p>
@@ -81,6 +81,6 @@
 <footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
 <script src="../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../assets/vendor/katex/auto-render.min.js"></script>
-<script src="../../assets/js/derivacao.js?v=100"></script>
+<script src="../../assets/js/derivacao.js?v=103"></script>
 </body>
 </html>

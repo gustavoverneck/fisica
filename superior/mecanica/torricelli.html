@@ -6,7 +6,7 @@
 <title>Equação de Torricelli · Física · Ensino superior</title>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="../../assets/css/superior.css?v=100">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=103">
 </head>
 <body class="deriv" style="--cor:#ff4f3a;--tinta:#fff">
 <!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/mecanica/torricelli.md: edite a fonte, não este arquivo. -->
@@ -31,7 +31,8 @@
 <p>Multiplicando tudo por \(2a\):</p>
 <div class="eq"><div class="eq-f">\[\begin{aligned}2a\,\Delta x &= 2v_0(v - v_0) + (v - v_0)^2\\ &= 2v_0v - 2v_0^2 + v^2 - 2v_0v + v_0^2\end{aligned}\]</div></div>
 <p>Os termos \(2v_0v\) se cancelam e sobra:</p>
-<div class="eq" id="eq-torricelli"><div class="eq-f">\[v^2 = v_0^2 + 2a\,\Delta x\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>É só álgebra. Ao elevar \((v - v_0)/a\) ao quadrado, um fator \(a\) do denominador cancela com o \(a\) que multiplica, por isso multiplicar por \(2a\) limpa todas as frações.</p></details></section><h2>Derivação 2: regra da cadeia</h2><section class="passo"><h3><span class="passo-n">Passo 3</span> Escrever a aceleração como derivada em relação à posição</h3><p>Pela regra da cadeia, se \(v\) depende de \(x\) e \(x\) depende de \(t\):</p>
+<div class="eq" id="eq-torricelli"><div class="eq-f">\[v^2 = v_0^2 + 2a\,\Delta x\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>É só álgebra. Ao elevar \((v - v_0)/a\) ao quadrado, um fator \(a\) do denominador cancela com o \(a\) que multiplica, por isso multiplicar por \(2a\) limpa todas as frações.</p></details></section><figure class="fig" id="fig-frenagem" data-fig="frenagem"><p class="caixa-t">Figura 1 · Torricelli numa frenagem</p><div class="fig-area"></div><figcaption><p>Em <a class="ref-eq" href="#eq-torricelli">(2)</a>, \(v^2\) é uma função <strong>linear</strong> de \(\Delta x\): o gráfico de \(v^2\) contra \(\Delta x\) é uma reta que começa em \(v_0^2\) e tem inclinação \(2a\) (negativa numa frenagem). O carro para onde a reta cruza o eixo, em \(\Delta x = v_0^2/(2|a|)\).</p>
+<p>A reta tracejada mostra o mesmo freio com o <strong>dobro</strong> da velocidade inicial: ela começa 4 vezes mais alto e cruza o eixo 4 vezes mais longe.</p></figcaption></figure><h2>Derivação 2: regra da cadeia</h2><section class="passo"><h3><span class="passo-n">Passo 3</span> Escrever a aceleração como derivada em relação à posição</h3><p>Pela regra da cadeia, se \(v\) depende de \(x\) e \(x\) depende de \(t\):</p>
 <div class="eq" id="eq-cadeia"><div class="eq-f">\[a = \frac{dv}{dt} = \frac{dv}{dx}\,\frac{dx}{dt} = v\,\frac{dv}{dx}\]</div><span class="eq-n">(3)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>A regra da cadeia diz que \(\frac{d}{dt}f(x(t)) = f'(x)\,\frac{dx}{dt}\), e \(\frac{dx}{dt}\) é a própria velocidade.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Separar as variáveis e integrar</h3><p>De <a class="ref-eq" href="#eq-cadeia">(3)</a>, \(a\,dx = v\,dv\). Integrando de \((x_0, v_0)\) até \((x, v)\):</p>
 <div class="eq"><div class="eq-f">\[\int_{x_0}^{x} a\,dx' = \int_{v_0}^{v} v'\,dv'\]</div></div>
 <div class="eq"><div class="eq-f">\[a\,(x - x_0) = \frac{v^2}{2} - \frac{v_0^2}{2}\]</div></div>
@@ -50,6 +51,6 @@
 <footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
 <script src="../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../assets/vendor/katex/auto-render.min.js"></script>
-<script src="../../assets/js/derivacao.js?v=100"></script>
+<script src="../../assets/js/derivacao.js?v=103"></script>
 </body>
 </html>

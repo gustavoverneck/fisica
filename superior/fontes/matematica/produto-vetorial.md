@@ -23,6 +23,15 @@ $$|\vec A\times\vec B| = A\,B\,\text{sen}\,\theta$$ {#modulo}
 Por quê: é uma definição. O módulo é a área do paralelogramo formado por $\vec A$ e $\vec B$ (base $A$, altura $B\,\text{sen}\,\theta$). Por isso o produto é nulo para vetores paralelos e máximo para perpendiculares.
 :::
 
+:::figura paralelogramo Área do paralelogramo e regra da mão direita
+O paralelogramo roxo tem base $A$ e altura $B\,\text{sen}\,\theta$ (linha tracejada, perpendicular à base), então sua área é $A\,B\,\text{sen}\,\theta$: é o **módulo** de $\vec A\times\vec B$. A seta curva mostra o giro de $\vec A$ para $\vec B$ pelo menor ângulo:
+
+- giro **anti-horário** (como está na tela): com a mão direita, os dedos seguem o giro e o polegar aponta para **fora da tela** ($\odot$, sentido $+\hat k$);
+- giro **horário**: o polegar aponta para **dentro da tela** ($\otimes$, sentido $-\hat k$).
+
+Arraste a ponta de $\vec B$ para baixo de $\vec A$ e veja o sentido se inverter: é a propriedade $\vec B\times\vec A = -\vec A\times\vec B$ do passo 2. Com $\vec B$ paralelo a $\vec A$, a altura e a área vão a zero.
+:::
+
 :::passo Duas propriedades que saem da definição
 **Anticomutativo:** trocar a ordem inverte o giro da mão direita, então o sentido se inverte e o módulo fica igual:
 
@@ -44,6 +53,10 @@ $$\hat\imath\times\hat\jmath = \hat k \qquad \hat\jmath\times\hat k = \hat\imath
 - Na ordem contrária, por @anti: $\hat\jmath\times\hat\imath = -\hat k$, $\hat k\times\hat\jmath = -\hat\imath$, $\hat\imath\times\hat k = -\hat\jmath$.
 
 Por quê: $\text{sen}\,90° = 1$, então cada produto de dois versores diferentes tem módulo 1 e é perpendicular aos dois, ou seja, é o terceiro versor ($\pm$). O sinal sai da regra da mão direita e da hipótese de base dextrógira.
+:::
+
+:::figura ciclo-versores O ciclo dos versores
+Para lembrar @ciclicos sem decorar: escreva $\hat\imath$, $\hat\jmath$ e $\hat k$ num círculo, nessa ordem. Multiplicar dois versores **seguindo a seta** dá o terceiro com sinal $+$; **contra a seta**, com sinal $-$. Um versor com ele mesmo dá zero.
 :::
 
 :::passo Abrir os parênteses

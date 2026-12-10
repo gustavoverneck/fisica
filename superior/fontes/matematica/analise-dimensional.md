@@ -58,6 +58,10 @@ $$T_p = C\,L^{1/2}\,g^{-1/2} = C\sqrt{\frac{L}{g}}$$ {#pendulo}
 Por quê: é a solução única do sistema linear @sistema (três equações, três incógnitas). A resolução da equação de movimento, na derivação do pêndulo simples, confirma o resultado e dá $C = 2\pi$ para ângulos pequenos.
 :::
 
+:::figura dois-pendulos O que @pendulo prevê sem conhecer C
+O pêndulo azul tem fio 4 vezes mais comprido que o vermelho. Como $T_p \propto \sqrt{L}$, o período do azul deve ser $\sqrt4 = 2$ vezes maior, seja qual for o valor de $C$. Solte os dois: o vermelho faz duas idas e voltas enquanto o azul faz uma.
+:::
+
 :::passo Velocidade de uma onda numa corda
 A velocidade $v$ de um pulso numa corda pode depender da tração $F$ (uma força) e da densidade linear $\mu$. Escrevendo $v = C\,F^a\,\mu^b$:
 

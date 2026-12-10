@@ -35,6 +35,12 @@ $$v^2 = v_0^2 + 2a\,\Delta x$$ {#torricelli}
 Por quê: é só álgebra. Ao elevar $(v - v_0)/a$ ao quadrado, um fator $a$ do denominador cancela com o $a$ que multiplica, por isso multiplicar por $2a$ limpa todas as frações.
 :::
 
+:::figura frenagem Torricelli numa frenagem
+Em @torricelli, $v^2$ é uma função **linear** de $\Delta x$: o gráfico de $v^2$ contra $\Delta x$ é uma reta que começa em $v_0^2$ e tem inclinação $2a$ (negativa numa frenagem). O carro para onde a reta cruza o eixo, em $\Delta x = v_0^2/(2|a|)$.
+
+A reta tracejada mostra o mesmo freio com o **dobro** da velocidade inicial: ela começa 4 vezes mais alto e cruza o eixo 4 vezes mais longe.
+:::
+
 ## Derivação 2: regra da cadeia
 
 :::passo Escrever a aceleração como derivada em relação à posição
