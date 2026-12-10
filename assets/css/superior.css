@@ -141,6 +141,8 @@ a.ref-eq{font-weight:700;text-decoration:none;border-bottom:2px solid #2d5bff}
   .area-b .area-c{font-size:.7em}
   .passo{padding:.6em .8em .7em}
   .eq{gap:.4em}
+  .eq-f .katex-display>.katex{font-size:1.02em}
+  .eq-n{font-size:.85em}
 }
 @media (prefers-reduced-motion:reduce){.eq.pisca{animation:none}}
 .item .pre-l{font-size:.72em;color:#6b6458;line-height:1.3}

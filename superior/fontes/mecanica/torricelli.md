@@ -26,7 +26,7 @@ $$\Delta x = v_0\,\frac{v - v_0}{a} + \frac{1}{2}a\left(\frac{v - v_0}{a}\right)
 
 Multiplicando tudo por $2a$:
 
-$$2a\,\Delta x = 2v_0(v - v_0) + (v - v_0)^2 = 2v_0v - 2v_0^2 + v^2 - 2v_0v + v_0^2$$
+$$\begin{aligned}2a\,\Delta x &= 2v_0(v - v_0) + (v - v_0)^2\\ &= 2v_0v - 2v_0^2 + v^2 - 2v_0v + v_0^2\end{aligned}$$
 
 Os termos $2v_0v$ se cancelam e sobra:
 
@@ -48,7 +48,9 @@ Por quê: a regra da cadeia diz que $\frac{d}{dt}f(x(t)) = f'(x)\,\frac{dx}{dt}$
 :::passo Separar as variáveis e integrar
 De @cadeia, $a\,dx = v\,dv$. Integrando de $(x_0, v_0)$ até $(x, v)$:
 
-$$\int_{x_0}^{x} a\,dx' = \int_{v_0}^{v} v'\,dv' \quad\Rightarrow\quad a\,(x - x_0) = \frac{v^2}{2} - \frac{v_0^2}{2}$$
+$$\int_{x_0}^{x} a\,dx' = \int_{v_0}^{v} v'\,dv'$$
+
+$$a\,(x - x_0) = \frac{v^2}{2} - \frac{v_0^2}{2}$$
 
 que é @torricelli multiplicada por $1/2$.
 

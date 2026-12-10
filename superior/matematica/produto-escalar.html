@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produto escalar em componentes · Física · Ensino superior</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=97">
+</head>
+<body class="deriv" style="--cor:#ffcc00;--tinta:#111">
+<!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/matematica/produto-escalar.md: edite a fonte, não este arquivo. -->
+<header class="topo"><div class="wrap">
+ <p class="trilha"><a href="../../superior/index.html#matematica">Ensino superior</a> › <a href="../../superior/index.html#matematica">Matemática para a física</a> › Vetores e análise dimensional</p>
+ <h1>Produto escalar em componentes</h1>
+ <p class="meta"><span class="nivel n1">Básico</span></p>
+</div></header>
+<main class="wrap texto">
+ <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\[\begin{gathered}\vec A\cdot\vec B = AB\cos\theta \\ \vec A\cdot\vec B = A_xB_x + A_yB_y + A_zB_z\end{gathered}\]</div></div></section>
+ 
+ <article class="derivacao">
+<p>O produto escalar tem duas formas: uma <strong>geométrica</strong>, com o ângulo entre os vetores, e uma <strong>em componentes</strong>, que só usa os números de cada vetor. Vamos mostrar que as duas dão sempre o mesmo resultado, usando apenas a lei dos cossenos e o teorema de Pitágoras.</p>
+<h2>Hipóteses</h2>
+<ul>
+<li>Dois vetores \(\vec A\) e \(\vec B\) no espaço, com componentes cartesianas \(\vec A = (A_x, A_y, A_z)\) e \(\vec B = (B_x, B_y, B_z)\).</li>
+<li>Os eixos \(x\), \(y\) e \(z\) são perpendiculares entre si (base ortonormal \(\hat\imath\), \(\hat\jmath\), \(\hat k\)).</li>
+<li>\(\theta\) é o ângulo entre \(\vec A\) e \(\vec B\) quando os dois saem do mesmo ponto, com \(0 \le \theta \le 180°\).</li>
+</ul>
+<h2>Derivação</h2><section class="passo"><h3><span class="passo-n">Passo 1</span> Ponto de partida: a definição geométrica</h3><p>O produto escalar é definido como o produto dos módulos pelo cosseno do ângulo entre os vetores:</p>
+<div class="eq" id="eq-definicao"><div class="eq-f">\[\vec A\cdot\vec B = A\,B\cos\theta\]</div><span class="eq-n">(1)</span></div>
+<p>O resultado é um <strong>número</strong> (um escalar), não um vetor.</p><details class="porque"><summary>Por que este passo vale?</summary><p>É uma definição. Ela foi escolhida porque mede "quanto um vetor está na direção do outro": \(B\cos\theta\) é a projeção de \(\vec B\) sobre a direção de \(\vec A\). Vale \(AB\) se os vetores são paralelos, zero se são perpendiculares e \(-AB\) se são opostos.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 2</span> Montar um triângulo com os dois vetores</h3><p>Colocando \(\vec A\) e \(\vec B\) saindo do mesmo ponto, o vetor que vai da ponta de \(\vec B\) até a ponta de \(\vec A\) é \(\vec A - \vec B\). Os três formam um triângulo de lados \(A\), \(B\) e \(|\vec A - \vec B|\), e o ângulo entre os lados \(A\) e \(B\) é \(\theta\). Pela lei dos cossenos:</p>
+<div class="eq" id="eq-cossenos"><div class="eq-f">\[|\vec A - \vec B|^2 = A^2 + B^2 - 2AB\cos\theta\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>A lei dos cossenos vale para qualquer triângulo. Com \(\theta = 90°\) ela vira o teorema de Pitágoras; o termo \(-2AB\cos\theta\) corrige o caso em que o ângulo não é reto.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 3</span> Calcular o mesmo comprimento pelas componentes</h3><p>O vetor \(\vec A - \vec B\) tem componentes \((A_x - B_x,\ A_y - B_y,\ A_z - B_z)\). Como os eixos são perpendiculares, o quadrado do seu comprimento é a soma dos quadrados das componentes:</p>
+<div class="eq" id="eq-pitagoras"><div class="eq-f">\[\begin{aligned}|\vec A - \vec B|^2 = {}&(A_x - B_x)^2 + (A_y - B_y)^2\\ &+ (A_z - B_z)^2\end{aligned}\]</div><span class="eq-n">(3)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>É o teorema de Pitágoras aplicado duas vezes: primeiro no plano \(xy\), depois entre essa diagonal e o eixo \(z\). Ele só vale porque a base é ortonormal (hipótese).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Expandir os quadrados</h3><p>Usando \((a - b)^2 = a^2 - 2ab + b^2\) em cada termo de <a class="ref-eq" href="#eq-pitagoras">(3)</a>:</p>
+<div class="eq"><div class="eq-f">\[\begin{aligned}|\vec A - \vec B|^2 = {}&\left(A_x^2 + A_y^2 + A_z^2\right)\\ &+ \left(B_x^2 + B_y^2 + B_z^2\right)\\ &- 2\left(A_xB_x + A_yB_y + A_zB_z\right)\end{aligned}\]</div></div>
+<p>O primeiro parêntese é \(A^2\) e o segundo é \(B^2\) (Pitágoras de novo, agora para \(\vec A\) e para \(\vec B\) sozinhos):</p>
+<div class="eq" id="eq-expandido"><div class="eq-f">\[\begin{aligned}|\vec A - \vec B|^2 = {}&A^2 + B^2\\ &- 2\left(A_xB_x + A_yB_y + A_zB_z\right)\end{aligned}\]</div><span class="eq-n">(4)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>Só reagrupamos os nove termos da expansão em três grupos: os quadrados de \(\vec A\), os de \(\vec B\) e os produtos cruzados.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 5</span> Comparar as duas expressões</h3><p><a class="ref-eq" href="#eq-cossenos">(2)</a> e <a class="ref-eq" href="#eq-expandido">(4)</a> calculam o mesmo comprimento, então são iguais. Os termos \(A^2 + B^2\) aparecem dos dois lados e se cancelam:</p>
+<div class="eq"><div class="eq-f">\[-2AB\cos\theta = -2\left(A_xB_x + A_yB_y + A_zB_z\right)\]</div></div>
+<p>Dividindo por \(-2\) e usando <a class="ref-eq" href="#eq-definicao">(1)</a>:</p>
+<div class="eq" id="eq-resultado"><div class="eq-f">\[\begin{aligned}\vec A\cdot\vec B &= A\,B\cos\theta\\ &= A_xB_x + A_yB_y + A_zB_z\end{aligned}\]</div><span class="eq-n">(5)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>Duas expressões para a mesma grandeza geométrica precisam dar o mesmo número. Nenhuma hipótese nova entrou: a forma em componentes é uma consequência da definição geométrica, e não outra definição.</p></details></section><h2>Consequências imediatas</h2>
+<ul>
+<li><strong>Ângulo entre dois vetores</strong> a partir das componentes:</li>
+</ul>
+<div class="eq" id="eq-angulo"><div class="eq-f">\[\cos\theta = \frac{A_xB_x + A_yB_y + A_zB_z}{A\,B}\]</div><span class="eq-n">(6)</span></div>
+<ul>
+<li><strong>Teste de perpendicularidade:</strong> \(\vec A \perp \vec B\) se, e somente se, \(A_xB_x + A_yB_y + A_zB_z = 0\) (com \(\vec A\) e \(\vec B\) não nulos).</li>
+<li><strong>Produtos dos versores:</strong> \(\hat\imath\cdot\hat\imath = \hat\jmath\cdot\hat\jmath = \hat k\cdot\hat k = 1\) e \(\hat\imath\cdot\hat\jmath = \hat\jmath\cdot\hat k = \hat k\cdot\hat\imath = 0\).</li>
+<li><strong>Módulo de um vetor:</strong> \(\vec A\cdot\vec A = A^2\), então \(A = \sqrt{\vec A\cdot\vec A}\).</li>
+</ul><aside class="caixa confere"><p class="caixa-t">Conferências</p><ul>
+<li><strong>Vetores iguais:</strong> com \(\vec B = \vec A\), <a class="ref-eq" href="#eq-resultado">(5)</a> dá \(A_x^2 + A_y^2 + A_z^2 = A^2\), e <a class="ref-eq" href="#eq-definicao">(1)</a> dá \(A\cdot A\cos 0 = A^2\). Coincidem.</li>
+<li><strong>Número:</strong> \(\vec A = (3, 4, 0)\) e \(\vec B = (4, 3, 0)\). Componentes: \(12 + 12 = 24\). Módulos: \(5\) e \(5\). Por <a class="ref-eq" href="#eq-angulo">(6)</a>, \(\cos\theta = 24/25 = 0{,}96\), então \(\theta \approx 16{,}3°\). Conferindo pela geometria: \(\vec A\) faz \(53{,}1°\) com o eixo \(x\) e \(\vec B\) faz \(36{,}9°\); a diferença é \(16{,}3°\).</li>
+<li><strong>Sinal:</strong> o produto é negativo quando \(\theta > 90°\), porque o cosseno é negativo nesse intervalo.</li>
+<li>A álgebra de <a class="ref-eq" href="#eq-pitagoras">(3)</a> a <a class="ref-eq" href="#eq-expandido">(4)</a> foi conferida com sympy.</li>
+</ul></aside><aside class="caixa nota"><p class="caixa-t">Onde o produto escalar aparece na física</p><p>Trabalho de uma força (\(W = \vec F\cdot\vec d\)), potência (\(P = \vec F\cdot\vec v\)), fluxo de um campo por uma superfície (\(\vec E\cdot d\vec A\)) e a lei de Malus na polarização. Em todos, só a parte de um vetor <strong>na direção</strong> do outro importa.</p></aside>
+ </article>
+ <section class="usam"><h2>Onde este resultado é usado</h2><ul><li><a href="../../superior/matematica/produto-vetorial.html">Produto vetorial em componentes</a></li><li class="breve">Gradiente e derivada direcional <small>em breve</small></li><li class="breve">Teorema trabalho–energia cinética <small>em breve</small></li></ul></section>
+ <nav class="vizinhos"><span></span><a class="prox" href="../../superior/matematica/produto-vetorial.html">Produto vetorial em componentes →</a></nav>
+</main>
+<footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/derivacao.js?v=97"></script>
+</body>
+</html>

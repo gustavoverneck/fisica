@@ -102,7 +102,8 @@ def corpo(fonte, prefixo=''):
             m = re.search(r'^Por qu[eê]:[ \t]*(.*)', conteudo, flags=re.S | re.M)
             porque = ''
             if m:
-                conteudo, just = conteudo[:m.start()], m.group(1)
+                conteudo, just = conteudo[:m.start()], m.group(1).strip()
+                just = just[:1].upper() + just[1:]
                 porque = f'<details class="porque"><summary>Por que este passo vale?</summary>{md(just, eqs, prefixo)}</details>'
             partes.append(f'<section class="passo"><h3><span class="passo-n">Passo {passo}</span> {html.escape(titulo)}</h3>'
                           f'{md(conteudo, eqs, prefixo)}{porque}</section>')
@@ -110,6 +111,13 @@ def corpo(fonte, prefixo=''):
             rot = {'nota': 'Observação', 'confere': 'Conferência'}[tipo]
             partes.append(f'<aside class="caixa {tipo}"><p class="caixa-t">{html.escape(titulo or rot)}</p>{md(conteudo, eqs, prefixo)}</aside>')
     return refs(''.join(partes), eqs, prefixo)
+
+
+def em_linhas(tex):
+    """Resultado com várias equações separadas por \\qquad: no site, uma por linha (cabe no celular)."""
+    if '\\qquad' not in tex:
+        return tex
+    return '\\begin{gathered}' + tex.replace('\\qquad', '\\\\') + '\\end{gathered}'
 
 
 def katex_inline(s):
@@ -159,7 +167,7 @@ def pagina(it, itens, v):
  <p class="meta"><span class="nivel n{it["nivel"]}">{NIVEIS[it["nivel"]]}</span></p>
 </div></header>
 <main class="wrap texto">
- <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\\[{it["resultado"]}\\]</div></div>{em}</section>
+ <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\\[{em_linhas(it["resultado"])}\\]</div></div>{em}</section>
  {f'<section class="pre"><p class="caixa-t">Antes, convém ler</p><ul>{pre}</ul></section>' if pre else ''}
  <article class="derivacao">
 {corpo(fonte)}
@@ -198,7 +206,7 @@ def livro(areas, itens, v):
                 sumario.append(f'<li><a href="#d-{it["id"]}">{s}. {html.escape(it["titulo"])}</a></li>')
                 cap_html.append(
                     f'<section class="secao" id="d-{it["id"]}"><h3 class="sec-t">{s}. {html.escape(it["titulo"])}</h3>'
-                    f'<section class="resultado"><div class="eq"><div class="eq-f">\\[{it["resultado"]}\\]</div></div></section>'
+                    f'<section class="resultado"><div class="eq"><div class="eq-f">\\[{em_linhas(it["resultado"])}\\]</div></div></section>'
                     + corpo(fonte, prefixo=f'{s}.').replace('id="eq-', f'id="eq-{it["id"]}-').replace('href="#eq-', f'href="#eq-{it["id"]}-')
                     + '</section>')
             sumario.append('</ul></li>')

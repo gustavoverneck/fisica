@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produto vetorial em componentes · Física · Ensino superior</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=97">
+</head>
+<body class="deriv" style="--cor:#ffcc00;--tinta:#111">
+<!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/matematica/produto-vetorial.md: edite a fonte, não este arquivo. -->
+<header class="topo"><div class="wrap">
+ <p class="trilha"><a href="../../superior/index.html#matematica">Ensino superior</a> › <a href="../../superior/index.html#matematica">Matemática para a física</a> › Vetores e análise dimensional</p>
+ <h1>Produto vetorial em componentes</h1>
+ <p class="meta"><span class="nivel n1">Básico</span></p>
+</div></header>
+<main class="wrap texto">
+ <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\[\vec A\times\vec B = \begin{vmatrix}\hat\imath&\hat\jmath&\hat k\\A_x&A_y&A_z\\B_x&B_y&B_z\end{vmatrix}\]</div></div></section>
+ <section class="pre"><p class="caixa-t">Antes, convém ler</p><ul><li><a href="../../superior/matematica/produto-escalar.html">Produto escalar em componentes</a></li></ul></section>
+ <article class="derivacao">
+<p>O produto vetorial de dois vetores é outro <strong>vetor</strong>, perpendicular aos dois. Partindo da definição geométrica, vamos chegar à fórmula em componentes (e ao determinante usado como regra prática), calculando os nove produtos entre os versores um por um.</p>
+<h2>Hipóteses</h2>
+<ul>
+<li>Dois vetores \(\vec A = A_x\hat\imath + A_y\hat\jmath + A_z\hat k\) e \(\vec B = B_x\hat\imath + B_y\hat\jmath + B_z\hat k\).</li>
+<li>Base ortonormal <strong>dextrógira</strong> (de mão direita): girando \(\hat\imath\) para \(\hat\jmath\) com os dedos da mão direita, o polegar aponta para \(\hat k\).</li>
+<li>\(\theta\) é o ângulo entre \(\vec A\) e \(\vec B\), com \(0 \le \theta \le 180°\).</li>
+</ul>
+<h2>Derivação</h2><section class="passo"><h3><span class="passo-n">Passo 1</span> Ponto de partida: a definição geométrica</h3><p>O produto vetorial \(\vec A\times\vec B\) é o vetor com:</p>
+<div class="eq" id="eq-modulo"><div class="eq-f">\[|\vec A\times\vec B| = A\,B\,\text{sen}\,\theta\]</div><span class="eq-n">(1)</span></div>
+<ul>
+<li><strong>direção</strong> perpendicular ao plano formado por \(\vec A\) e \(\vec B\);</li>
+<li><strong>sentido</strong> dado pela regra da mão direita: dedos de \(\vec A\) para \(\vec B\), polegar aponta \(\vec A\times\vec B\).</li>
+</ul><details class="porque"><summary>Por que este passo vale?</summary><p>É uma definição. O módulo é a área do paralelogramo formado por \(\vec A\) e \(\vec B\) (base \(A\), altura \(B\,\text{sen}\,\theta\)). Por isso o produto é nulo para vetores paralelos e máximo para perpendiculares.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 2</span> Duas propriedades que saem da definição</h3><p><strong>Anticomutativo:</strong> trocar a ordem inverte o giro da mão direita, então o sentido se inverte e o módulo fica igual:</p>
+<div class="eq" id="eq-anti"><div class="eq-f">\[\vec B\times\vec A = -\,\vec A\times\vec B\]</div><span class="eq-n">(2)</span></div>
+<p><strong>Distributivo:</strong> \(\vec A\times(\vec B + \vec C) = \vec A\times\vec B + \vec A\times\vec C\), e o mesmo pelo outro lado.</p><details class="porque"><summary>Por que este passo vale?</summary><p>A primeira é imediata da regra da mão direita. A segunda tem uma prova geométrica (projetar \(\vec B\) e \(\vec C\) no plano perpendicular a \(\vec A\) e girar \(90°\)); aqui ela é aceita como propriedade, porque é o que permite abrir os parênteses no passo 4.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 3</span> Os nove produtos entre versores</h3><p>Aplicando <a class="ref-eq" href="#eq-modulo">(1)</a> e a regra da mão direita aos versores, que têm módulo 1 e fazem \(90°\) entre si:</p>
+<ul>
+<li>Versor com ele mesmo: \(\theta = 0\), então \(\hat\imath\times\hat\imath = \hat\jmath\times\hat\jmath = \hat k\times\hat k = \vec 0\).</li>
+<li>Em ordem cíclica (\(\hat\imath \to \hat\jmath \to \hat k \to \hat\imath\)):</li>
+</ul>
+<div class="eq" id="eq-ciclicos"><div class="eq-f">\[\hat\imath\times\hat\jmath = \hat k \qquad \hat\jmath\times\hat k = \hat\imath \qquad \hat k\times\hat\imath = \hat\jmath\]</div><span class="eq-n">(3)</span></div>
+<ul>
+<li>Na ordem contrária, por <a class="ref-eq" href="#eq-anti">(2)</a>: \(\hat\jmath\times\hat\imath = -\hat k\), \(\hat k\times\hat\jmath = -\hat\imath\), \(\hat\imath\times\hat k = -\hat\jmath\).</li>
+</ul><details class="porque"><summary>Por que este passo vale?</summary><p>\(\text{sen}\,90° = 1\), então cada produto de dois versores diferentes tem módulo 1 e é perpendicular aos dois, ou seja, é o terceiro versor (\(\pm\)). O sinal sai da regra da mão direita e da hipótese de base dextrógira.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Abrir os parênteses</h3><p>Pela distributividade, \(\vec A\times\vec B\) é a soma de nove termos, um para cada par de componentes:</p>
+<div class="eq"><div class="eq-f">\[\vec A\times\vec B = \sum_{i,\,j} A_iB_j\,(\hat e_i\times\hat e_j)\]</div></div>
+<p>Escrevendo cada um com <a class="ref-eq" href="#eq-ciclicos">(3)</a>:</p>
+<table>
+<thead>
+<tr>
+<th>Termo</th>
+<th>Produto dos versores</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(A_xB_x\)</td>
+<td>\(\hat\imath\times\hat\imath\)</td>
+<td>\(\vec 0\)</td>
+</tr>
+<tr>
+<td>\(A_xB_y\)</td>
+<td>\(\hat\imath\times\hat\jmath\)</td>
+<td>\(+A_xB_y\,\hat k\)</td>
+</tr>
+<tr>
+<td>\(A_xB_z\)</td>
+<td>\(\hat\imath\times\hat k\)</td>
+<td>\(-A_xB_z\,\hat\jmath\)</td>
+</tr>
+<tr>
+<td>\(A_yB_x\)</td>
+<td>\(\hat\jmath\times\hat\imath\)</td>
+<td>\(-A_yB_x\,\hat k\)</td>
+</tr>
+<tr>
+<td>\(A_yB_y\)</td>
+<td>\(\hat\jmath\times\hat\jmath\)</td>
+<td>\(\vec 0\)</td>
+</tr>
+<tr>
+<td>\(A_yB_z\)</td>
+<td>\(\hat\jmath\times\hat k\)</td>
+<td>\(+A_yB_z\,\hat\imath\)</td>
+</tr>
+<tr>
+<td>\(A_zB_x\)</td>
+<td>\(\hat k\times\hat\imath\)</td>
+<td>\(+A_zB_x\,\hat\jmath\)</td>
+</tr>
+<tr>
+<td>\(A_zB_y\)</td>
+<td>\(\hat k\times\hat\jmath\)</td>
+<td>\(-A_zB_y\,\hat\imath\)</td>
+</tr>
+<tr>
+<td>\(A_zB_z\)</td>
+<td>\(\hat k\times\hat k\)</td>
+<td>\(\vec 0\)</td>
+</tr>
+</tbody>
+</table><details class="porque"><summary>Por que este passo vale?</summary><p>Os escalares \(A_i\) e \(B_j\) saem do produto vetorial (multiplicar um vetor por um número só muda seu módulo), e cada par de versores foi calculado no passo anterior.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 5</span> Juntar por versor</h3><p>Agrupando os termos da tabela que multiplicam o mesmo versor:</p>
+<div class="eq" id="eq-componentes"><div class="eq-f">\[\begin{aligned}\vec A\times\vec B = {}&(A_yB_z - A_zB_y)\,\hat\imath\\ &+ (A_zB_x - A_xB_z)\,\hat\jmath\\ &+ (A_xB_y - A_yB_x)\,\hat k\end{aligned}\]</div><span class="eq-n">(4)</span></div>
+<p>Essa expressão é exatamente o desenvolvimento do determinante</p>
+<div class="eq" id="eq-determinante"><div class="eq-f">\[\vec A\times\vec B = \begin{vmatrix}\hat\imath&\hat\jmath&\hat k\\A_x&A_y&A_z\\B_x&B_y&B_z\end{vmatrix}\]</div><span class="eq-n">(5)</span></div>
+<p>pela primeira linha.</p><details class="porque"><summary>Por que este passo vale?</summary><p>O determinante é só uma forma de lembrar <a class="ref-eq" href="#eq-componentes">(4)</a>; ele não é um "determinante de verdade" (a primeira linha tem vetores, não números), mas a regra de expansão produz os mesmos seis termos.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 6</span> Conferir que o resultado respeita a definição</h3><p>Duas checagens, com a álgebra feita termo a termo:</p>
+<ul>
+<li><strong>Perpendicular aos dois:</strong> \((\vec A\times\vec B)\cdot\vec A = A_x(A_yB_z - A_zB_y) + A_y(A_zB_x - A_xB_z) + A_z(A_xB_y - A_yB_x) = 0\), pois os seis termos se cancelam aos pares. O mesmo vale com \(\vec B\).</li>
+<li><strong>Módulo certo:</strong> expandindo, chega-se à identidade de Lagrange</li>
+</ul>
+<div class="eq" id="eq-lagrange"><div class="eq-f">\[\begin{aligned}|\vec A\times\vec B|^2 &= A^2B^2 - (\vec A\cdot\vec B)^2\\ &= A^2B^2(1 - \cos^2\theta)\\ &= A^2B^2\,\text{sen}^2\,\theta\end{aligned}\]</div><span class="eq-n">(6)</span></div>
+<p>que é o quadrado de <a class="ref-eq" href="#eq-modulo">(1)</a>.</p><details class="porque"><summary>Por que este passo vale?</summary><p>A fórmula em componentes foi obtida a partir da definição, então precisa reproduzi-la. Na segunda linha usamos o produto escalar, \(\vec A\cdot\vec B = AB\cos\theta\), e \(\text{sen}^2\theta + \cos^2\theta = 1\).</p></details></section><aside class="caixa confere"><p class="caixa-t">Conferências</p><ul>
+<li><strong>Número:</strong> \(\vec A = (2, 1, 0)\) e \(\vec B = (1, 3, 0)\). Por <a class="ref-eq" href="#eq-componentes">(4)</a>, \(\vec A\times\vec B = (0, 0, 2\cdot3 - 1\cdot1) = 5\,\hat k\), perpendicular ao plano \(xy\), como esperado. Módulos: \(\sqrt5\) e \(\sqrt{10}\), então \(\text{sen}\,\theta = 5/\sqrt{50} \approx 0{,}707\) e \(\theta = 45°\). Pelo produto escalar, \(\cos\theta = (2 + 3)/\sqrt{50} \approx 0{,}707\): também \(45°\).</li>
+<li><strong>Paralelos:</strong> com \(\vec B = k\vec A\), todos os parênteses de <a class="ref-eq" href="#eq-componentes">(4)</a> se anulam.</li>
+<li>A anulação dos produtos com \(\vec A\) e \(\vec B\) e a identidade <a class="ref-eq" href="#eq-lagrange">(6)</a> foram conferidas com sympy.</li>
+</ul></aside><aside class="caixa nota"><p class="caixa-t">Onde o produto vetorial aparece na física</p><p>Torque (\(\vec\tau = \vec r\times\vec F\)), momento angular (\(\vec L = \vec r\times\vec p\)), força magnética sobre uma carga (\(\vec F = q\,\vec v\times\vec B\)) e sobre um fio, a lei de Biot–Savart e o vetor de Poynting. Em todos, o efeito é perpendicular às duas grandezas que o produzem.</p></aside>
+ </article>
+ <section class="usam"><h2>Onde este resultado é usado</h2><ul><li class="breve">Rotacional e teorema de Stokes <small>em breve</small></li><li class="breve">Torque e momento angular <small>em breve</small></li><li class="breve">Forças em referenciais girantes (Coriolis e centrífuga) <small>em breve</small></li><li class="breve">Força de Lorentz e movimento ciclotrônico <small>em breve</small></li><li class="breve">Biot–Savart: fio retilíneo e centro da espira <small>em breve</small></li></ul></section>
+ <nav class="vizinhos"><a class="ant" href="../../superior/matematica/produto-escalar.html">← Produto escalar em componentes</a><a class="prox" href="../../superior/matematica/analise-dimensional.html">Análise dimensional: pêndulo e onda na corda →</a></nav>
+</main>
+<footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/derivacao.js?v=97"></script>
+</body>
+</html>

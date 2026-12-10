@@ -4,7 +4,7 @@ Teste das páginas do ensino superior (página central, derivações e livro).
 
 Confere, no computador (1280 px) e no celular (390 px):
   - fórmulas sem erro do KaTeX;
-  - nenhuma rolagem horizontal da página (fórmula longa rola dentro da própria caixa);
+  - nenhuma rolagem horizontal da página, e nenhuma fórmula mais larga que o celular;
   - links internos apontando para arquivos que existem;
   - nenhum pedido para fora do site (tudo local).
 
@@ -41,6 +41,9 @@ def main():
                 if externos: p.add('pedido externo: ' + externos[0])
                 n = pg.evaluate("document.querySelectorAll('.katex-error').length")
                 if n: p.add(f'{n} fórmula(s) com erro do KaTeX')
+                if nome == 'celular' and arq.name != 'livro.html':
+                    for d in pg.evaluate("[...document.querySelectorAll('.eq-f')].filter(e=>e.scrollWidth>e.clientWidth+2).map(e=>(e.closest('.eq')||{}).id||e.textContent.slice(0,30))"):
+                        p.add('fórmula mais larga que o celular (quebre em linhas): ' + d)
                 larg = pg.evaluate('document.documentElement.scrollWidth')
                 if larg > w + 1: p.add(f'rolagem horizontal no {nome} ({larg} px)')
                 for href in pg.eval_on_selector_all('a[href]', 'e=>e.map(a=>a.href)'):

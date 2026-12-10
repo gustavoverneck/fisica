@@ -68,7 +68,8 @@ Regras:
 3. **Aproximações com o tamanho do erro** (por exemplo, $\text{sen}\,\theta \approx \theta$ com erro relativo de cerca de $\theta^2/6$).
 4. **Conferir com o computador:** rode a álgebra (sympy) e os números antes de publicar, como nas aulas. Resultados numéricos não triviais (integrais elípticas, constantes) também são calculados.
 5. **Notação** consistente no site inteiro: vetores com seta, derivada temporal com ponto, $\text{sen}$ em português, vírgula decimal nos números ($9{,}81$), unidades do SI.
-6. **Equações que cabem no celular:** quebre igualdades longas em duas equações (a fórmula rola dentro da caixa, mas fica pior de ler). Teste em 390 px.
+6. **Equações que cabem no celular:** quebre igualdades longas em linhas com `\begin{aligned} ... \end{aligned}` (alinhando no `=`), ou em duas equações. O teste reprova fórmula mais larga que 390 px. No catálogo, separe resultados diferentes com `\qquad`: na página e no cartão, cada um vai para uma linha.
+9. **Justificativa:** escreva "Por quê:" seguido do texto; o montador põe a primeira letra em maiúscula dentro do "Por que este passo vale?".
 7. **Direitos autorais:** as derivações são clássicas, mas o texto, a ordem dos passos e os exemplos são escritos com palavras próprias; não copie livros-texto. Fatos históricos seguem a regra 7 do AGENTS.md.
 8. Mais de um caminho para o mesmo resultado é bem-vindo quando ensina algo (ver `torricelli.md`: eliminar o tempo, regra da cadeia e energia).
 
@@ -81,7 +82,7 @@ python3 ferramentas/testar_superior.py --fotos /tmp/sup
 python3 ferramentas/atualizar_versao.py         # se mudou CSS, JS ou o catálogo
 ```
 
-Só publique com "RESULTADO: tudo certo". O teste reprova erro do KaTeX, rolagem horizontal da página, link quebrado e qualquer pedido para fora do site.
+Só publique com "RESULTADO: tudo certo". O teste reprova erro do KaTeX, rolagem horizontal da página, fórmula mais larga que o celular, link quebrado e qualquer pedido para fora do site.
 
 ## Rumo ao livro
 

@@ -6,7 +6,7 @@
 <title>Equações do MUV por integração · Física · Ensino superior</title>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="../../assets/css/superior.css?v=96">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=97">
 </head>
 <body class="deriv" style="--cor:#ff4f3a;--tinta:#fff">
 <!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/mecanica/equacoes-muv.md: edite a fonte, não este arquivo. -->
@@ -16,7 +16,7 @@
  <p class="meta"><span class="nivel n1">Básico</span></p>
 </div></header>
 <main class="wrap texto">
- <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\[v = v_0 + at \qquad x = x_0 + v_0t + \tfrac{1}{2}at^2\]</div></div><p class="ponte-em">No ensino médio: <a href="../../aulas/1-serie/aceleracao-muv.html">abrir a aula</a> com a versão sem cálculo.</p></section>
+ <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\[\begin{gathered}v = v_0 + at \\ x = x_0 + v_0t + \tfrac{1}{2}at^2\end{gathered}\]</div></div><p class="ponte-em">No ensino médio: <a href="../../aulas/1-serie/aceleracao-muv.html">abrir a aula</a> com a versão sem cálculo.</p></section>
  <section class="pre"><p class="caixa-t">Antes, convém ler</p><ul><li class="breve">Integral como acúmulo e teorema fundamental <small>em breve</small></li></ul></section>
  <article class="derivacao">
 <p>No ensino médio, as equações do movimento uniformemente variado aparecem prontas, ou saem da área do gráfico \(v \times t\). Aqui elas são <strong>deduzidas</strong> a partir de duas definições e de uma hipótese, usando derivada e integral.</p>
@@ -28,17 +28,17 @@
 </ul>
 <h2>Derivação</h2><section class="passo"><h3><span class="passo-n">Passo 1</span> Ponto de partida: as definições</h3><p>A velocidade é a taxa de variação da posição, e a aceleração é a taxa de variação da velocidade:</p>
 <div class="eq" id="eq-def-v"><div class="eq-f">\[v(t) = \frac{dx}{dt}\]</div><span class="eq-n">(1)</span></div>
-<div class="eq" id="eq-def-a"><div class="eq-f">\[a(t) = \frac{dv}{dt}\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>são definições. A derivada é o limite da razão \(\Delta x/\Delta t\) quando o intervalo de tempo tende a zero, isto é, a velocidade média num intervalo cada vez menor (velocidade instantânea).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 2</span> Integrar a aceleração para obter a velocidade</h3><p>Integramos <a class="ref-eq" href="#eq-def-a">(2)</a> dos dois lados, de \(0\) até um instante \(t\) qualquer. Para não confundir o limite de integração com a variável, chamamos a variável de integração de \(t'\):</p>
+<div class="eq" id="eq-def-a"><div class="eq-f">\[a(t) = \frac{dv}{dt}\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>São definições. A derivada é o limite da razão \(\Delta x/\Delta t\) quando o intervalo de tempo tende a zero, isto é, a velocidade média num intervalo cada vez menor (velocidade instantânea).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 2</span> Integrar a aceleração para obter a velocidade</h3><p>Integramos <a class="ref-eq" href="#eq-def-a">(2)</a> dos dois lados, de \(0\) até um instante \(t\) qualquer. Para não confundir o limite de integração com a variável, chamamos a variável de integração de \(t'\):</p>
 <div class="eq"><div class="eq-f">\[\int_0^{t} \frac{dv}{dt'}\,dt' = \int_0^{t} a\,dt'\]</div></div>
 <p>Do lado esquerdo, o teorema fundamental do cálculo dá \(v(t) - v(0) = v - v_0\). Do lado direito, como \(a\) é constante, ele sai da integral: \(a\int_0^t dt' = a\,t\). Então:</p>
-<div class="eq" id="eq-v-t"><div class="eq-f">\[v = v_0 + a\,t\]</div><span class="eq-n">(3)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>o teorema fundamental do cálculo diz que integrar a derivada de uma função entre dois instantes dá a variação da função entre esses instantes, \(\int_a^b f'(t)\,dt = f(b) - f(a)\). A hipótese de aceleração constante é usada exatamente aqui, ao tirar \(a\) da integral.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 3</span> Integrar a velocidade para obter a posição</h3><p>Agora fazemos o mesmo com <a class="ref-eq" href="#eq-def-v">(1)</a>, usando a velocidade que acabamos de encontrar em <a class="ref-eq" href="#eq-v-t">(3)</a>:</p>
+<div class="eq" id="eq-v-t"><div class="eq-f">\[v = v_0 + a\,t\]</div><span class="eq-n">(3)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>O teorema fundamental do cálculo diz que integrar a derivada de uma função entre dois instantes dá a variação da função entre esses instantes, \(\int_a^b f'(t)\,dt = f(b) - f(a)\). A hipótese de aceleração constante é usada exatamente aqui, ao tirar \(a\) da integral.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 3</span> Integrar a velocidade para obter a posição</h3><p>Agora fazemos o mesmo com <a class="ref-eq" href="#eq-def-v">(1)</a>, usando a velocidade que acabamos de encontrar em <a class="ref-eq" href="#eq-v-t">(3)</a>:</p>
 <div class="eq"><div class="eq-f">\[\int_0^{t} \frac{dx}{dt'}\,dt' = \int_0^{t} \left(v_0 + a\,t'\right)dt'\]</div></div>
 <p>O lado esquerdo vale \(x - x_0\). O lado direito se separa em duas integrais:</p>
 <div class="eq"><div class="eq-f">\[\int_0^{t} v_0\,dt' + \int_0^{t} a\,t'\,dt' = v_0\,t + a\,\frac{t^2}{2}\]</div></div>
 <p>Portanto:</p>
 <div class="eq" id="eq-x-t"><div class="eq-f">\[x = x_0 + v_0\,t + \frac{1}{2}a\,t^2\]</div><span class="eq-n">(4)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>\(v_0\) é constante, então sua integral é \(v_0 t\). Para \(a\,t'\) usamos a regra da potência, \(\int t'\,dt' = t'^2/2\), e avaliamos de \(0\) a \(t\).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Um resultado extra: a velocidade média</h3><p>Isolando \(a\,t = v - v_0\) em <a class="ref-eq" href="#eq-v-t">(3)</a> e substituindo em <a class="ref-eq" href="#eq-x-t">(4)</a>:</p>
 <div class="eq" id="eq-vm"><div class="eq-f">\[x - x_0 = v_0\,t + \frac{1}{2}(v - v_0)\,t = \frac{v_0 + v}{2}\,t\]</div><span class="eq-n">(5)</span></div>
-<p>No MUV, a velocidade média num intervalo é a <strong>média aritmética</strong> das velocidades inicial e final.</p><details class="porque"><summary>Por que este passo vale?</summary><p>só reorganizamos <a class="ref-eq" href="#eq-x-t">(4)</a>. Esse resultado vale porque \(v(t)\) é linear no tempo; num movimento com aceleração variável, ele em geral não vale.</p></details></section><aside class="caixa confere"><p class="caixa-t">Conferências</p><ul>
+<p>No MUV, a velocidade média num intervalo é a <strong>média aritmética</strong> das velocidades inicial e final.</p><details class="porque"><summary>Por que este passo vale?</summary><p>Só reorganizamos <a class="ref-eq" href="#eq-x-t">(4)</a>. Esse resultado vale porque \(v(t)\) é linear no tempo; num movimento com aceleração variável, ele em geral não vale.</p></details></section><aside class="caixa confere"><p class="caixa-t">Conferências</p><ul>
 <li><strong>Unidades:</strong> em <a class="ref-eq" href="#eq-x-t">(4)</a>, cada termo tem unidade de comprimento: \([v_0 t] = (\text{m/s})(\text{s}) = \text{m}\) e \([a t^2] = (\text{m/s}^2)(\text{s}^2) = \text{m}\).</li>
 <li><strong>Caso particular:</strong> com \(a = 0\), <a class="ref-eq" href="#eq-v-t">(3)</a> dá \(v = v_0\) e <a class="ref-eq" href="#eq-x-t">(4)</a> dá \(x = x_0 + v_0 t\), a função do movimento uniforme.</li>
 <li><strong>Derivando de volta:</strong> \(\dfrac{d}{dt}\left(x_0 + v_0 t + \tfrac{1}{2}a t^2\right) = v_0 + a t\) e \(\dfrac{d}{dt}(v_0 + a t) = a\). Recuperamos as definições.</li>
@@ -52,6 +52,6 @@
 <footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
 <script src="../../assets/vendor/katex/katex.min.js"></script>
 <script src="../../assets/vendor/katex/auto-render.min.js"></script>
-<script src="../../assets/js/derivacao.js?v=96"></script>
+<script src="../../assets/js/derivacao.js?v=97"></script>
 </body>
 </html>

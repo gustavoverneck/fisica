@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Análise dimensional: pêndulo e onda na corda · Física · Ensino superior</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/css/superior.css?v=97">
+</head>
+<body class="deriv" style="--cor:#ffcc00;--tinta:#111">
+<!-- Página gerada por ferramentas/montar_superior.py a partir de superior/fontes/matematica/analise-dimensional.md: edite a fonte, não este arquivo. -->
+<header class="topo"><div class="wrap">
+ <p class="trilha"><a href="../../superior/index.html#matematica">Ensino superior</a> › <a href="../../superior/index.html#matematica">Matemática para a física</a> › Vetores e análise dimensional</p>
+ <h1>Análise dimensional: pêndulo e onda na corda</h1>
+ <p class="meta"><span class="nivel n1">Básico</span></p>
+</div></header>
+<main class="wrap texto">
+ <section class="resultado"><p class="caixa-t">Onde vamos chegar</p><div class="eq"><div class="eq-f">\[\begin{gathered}T = C\sqrt{L/g} \\ v = C\sqrt{F/\mu}\end{gathered}\]</div></div></section>
+ 
+ <article class="derivacao">
+<p>Toda equação física correta tem as <strong>mesmas unidades</strong> dos dois lados. Essa exigência, por si só, já descobre a forma de muitas leis sem resolver nenhuma equação. Vamos usá-la para encontrar o período do pêndulo e a velocidade de uma onda numa corda, e ver também até onde ela <strong>não</strong> chega.</p>
+<h2>Hipóteses</h2>
+<ul>
+<li>As grandezas da mecânica podem ser escritas a partir de três dimensões fundamentais: massa \(\mathsf M\), comprimento \(\mathsf L\) e tempo \(\mathsf T\).</li>
+<li>Uma lei física não depende das unidades escolhidas (metro ou pé, segundo ou hora).</li>
+<li>Sabemos, por experiência ou intuição física, <strong>de quais grandezas</strong> o resultado pode depender.</li>
+</ul>
+<h2>Derivação</h2><section class="passo"><h3><span class="passo-n">Passo 1</span> Ponto de partida: dimensões e homogeneidade</h3><p>A dimensão de uma grandeza \(Q\), escrita \([Q]\), diz como ela é feita de \(\mathsf M\), \(\mathsf L\) e \(\mathsf T\):</p>
+<table>
+<thead>
+<tr>
+<th>Grandeza</th>
+<th>Dimensão</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>velocidade</td>
+<td>\(\mathsf L\,\mathsf T^{-1}\)</td>
+</tr>
+<tr>
+<td>aceleração (\(g\))</td>
+<td>\(\mathsf L\,\mathsf T^{-2}\)</td>
+</tr>
+<tr>
+<td>força</td>
+<td>\(\mathsf M\,\mathsf L\,\mathsf T^{-2}\)</td>
+</tr>
+<tr>
+<td>densidade linear (\(\mu\), kg/m)</td>
+<td>\(\mathsf M\,\mathsf L^{-1}\)</td>
+</tr>
+<tr>
+<td>ângulo (rad)</td>
+<td>adimensional</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Princípio da homogeneidade:</strong> só se podem igualar ou somar grandezas de mesma dimensão.</p><details class="porque"><summary>Por que este passo vale?</summary><p>Se os dois lados de uma igualdade tivessem dimensões diferentes, trocar de unidade (de metro para centímetro, por exemplo) mudaria um lado e não o outro, e a igualdade deixaria de valer. Isso contraria a hipótese de que a lei não depende das unidades.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 2</span> Pêndulo: escrever a forma mais geral possível</h3><p>O período \(T_p\) de um pêndulo pode depender do comprimento \(L\), da gravidade \(g\) e da massa \(m\). Supomos um produto de potências, com uma constante sem dimensão \(C\):</p>
+<div class="eq" id="eq-ansatz"><div class="eq-f">\[T_p = C\,L^a\,g^b\,m^c\]</div><span class="eq-n">(1)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>Qualquer combinação dessas grandezas que tenha dimensão de tempo pode ser escrita assim. A constante \(C\) é um número puro, e a análise dimensional não consegue determiná-la.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 3</span> Igualar as dimensões</h3><p>Substituindo as dimensões em <a class="ref-eq" href="#eq-ansatz">(1)</a>:</p>
+<div class="eq"><div class="eq-f">\[\mathsf T^1 = \mathsf L^a\,\left(\mathsf L\,\mathsf T^{-2}\right)^b\,\mathsf M^c = \mathsf L^{a+b}\,\mathsf T^{-2b}\,\mathsf M^c\]</div></div>
+<p>Para os dois lados serem iguais, o expoente de cada dimensão tem de coincidir:</p>
+<div class="eq" id="eq-sistema"><div class="eq-f">\[\begin{aligned}\mathsf M&:\quad c = 0\\ \mathsf L&:\quad a + b = 0\\ \mathsf T&:\quad -2b = 1\end{aligned}\]</div><span class="eq-n">(2)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>\(\mathsf M\), \(\mathsf L\) e \(\mathsf T\) são independentes (não dá para escrever uma em termos das outras), então a igualdade de potências exige a igualdade de cada expoente separadamente.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 4</span> Resolver o sistema</h3><p>De <a class="ref-eq" href="#eq-sistema">(2)</a>: \(b = -\tfrac12\), então \(a = \tfrac12\), e \(c = 0\). Levando de volta a <a class="ref-eq" href="#eq-ansatz">(1)</a>:</p>
+<div class="eq" id="eq-pendulo"><div class="eq-f">\[T_p = C\,L^{1/2}\,g^{-1/2} = C\sqrt{\frac{L}{g}}\]</div><span class="eq-n">(3)</span></div>
+<p><strong>A massa não aparece</strong>: não existe outra grandeza com \(\mathsf M\) para cancelar o quilograma.</p><details class="porque"><summary>Por que este passo vale?</summary><p>É a solução única do sistema linear <a class="ref-eq" href="#eq-sistema">(2)</a> (três equações, três incógnitas). A resolução da equação de movimento, na derivação do pêndulo simples, confirma o resultado e dá \(C = 2\pi\) para ângulos pequenos.</p></details></section><section class="passo"><h3><span class="passo-n">Passo 5</span> Velocidade de uma onda numa corda</h3><p>A velocidade \(v\) de um pulso numa corda pode depender da tração \(F\) (uma força) e da densidade linear \(\mu\). Escrevendo \(v = C\,F^a\,\mu^b\):</p>
+<div class="eq"><div class="eq-f">\[\mathsf L\,\mathsf T^{-1} = \left(\mathsf M\,\mathsf L\,\mathsf T^{-2}\right)^a\left(\mathsf M\,\mathsf L^{-1}\right)^b = \mathsf M^{a+b}\,\mathsf L^{a-b}\,\mathsf T^{-2a}\]</div></div>
+<p>Igualando expoentes: \(\mathsf M\): \(a + b = 0\); \(\mathsf L\): \(a - b = 1\); \(\mathsf T\): \(-2a = -1\). Logo \(a = \tfrac12\) e \(b = -\tfrac12\):</p>
+<div class="eq" id="eq-corda"><div class="eq-f">\[v = C\sqrt{\frac{F}{\mu}}\]</div><span class="eq-n">(4)</span></div><details class="porque"><summary>Por que este passo vale?</summary><p>O mesmo procedimento do pêndulo. A equação de onda, deduzida da segunda lei de Newton num pedaço da corda, mostra que aqui \(C = 1\).</p></details></section><section class="passo"><h3><span class="passo-n">Passo 6</span> O limite do método: grandezas sem dimensão</h3><p>No pêndulo, a amplitude \(\theta_0\) é um ângulo, adimensional. Qualquer função dela pode multiplicar <a class="ref-eq" href="#eq-pendulo">(3)</a> sem estragar as dimensões:</p>
+<div class="eq" id="eq-limite"><div class="eq-f">\[T_p = \sqrt{\frac{L}{g}}\;f(\theta_0)\]</div><span class="eq-n">(5)</span></div>
+<p>A análise dimensional <strong>não</strong> consegue dizer se o período depende da amplitude. Só a equação de movimento mostra que \(f(\theta_0) \to 2\pi\) quando \(\theta_0 \to 0\) e que cresce para amplitudes maiores.</p><details class="porque"><summary>Por que este passo vale?</summary><p>Um número puro elevado a qualquer potência continua sem dimensão, então não entra no sistema de expoentes. Essa é a ideia do teorema \(\Pi\) de Buckingham: a análise dimensional determina a resposta a menos de uma função das combinações adimensionais do problema.</p></details></section><aside class="caixa confere"><p class="caixa-t">Conferências</p><ul>
+<li><strong>Número:</strong> com \(C = 2\pi\), \(L = 1{,}00\) m e \(g = 9{,}81\) m/s², <a class="ref-eq" href="#eq-pendulo">(3)</a> dá \(T_p \approx 2{,}01\) s, o valor medido para pêndulos de 1 m.</li>
+<li><strong>Escala:</strong> <a class="ref-eq" href="#eq-pendulo">(3)</a> prevê que quadruplicar o comprimento dobra o período, sem precisar conhecer \(C\).</li>
+<li><strong>Unidades da corda:</strong> \(\sqrt{\text{N}/(\text{kg/m})} = \sqrt{(\text{kg·m/s}^2)(\text{m/kg})} = \sqrt{\text{m}^2/\text{s}^2} = \text{m/s}\).</li>
+<li>Os sistemas de expoentes dos dois exemplos foram resolvidos com sympy.</li>
+</ul></aside><aside class="caixa nota"><p class="caixa-t">Para conferir qualquer conta</p><p>Antes de usar uma fórmula, confira as dimensões de cada termo. Uma soma como \(x_0 + v_0t + \tfrac12at^2\) só faz sentido porque os três termos são comprimentos. Se aparecer, por exemplo, \(v + at^2\), há um erro de álgebra em algum lugar.</p></aside>
+ </article>
+ 
+ <nav class="vizinhos"><a class="ant" href="../../superior/matematica/produto-vetorial.html">← Produto vetorial em componentes</a><span></span></nav>
+</main>
+<footer><div class="wrap"><p>Derivação escrita para o site de Física do Prof. Gustavo Verneck. Fórmulas com KaTeX; funciona sem internet.</p></div></footer>
+<script src="../../assets/vendor/katex/katex.min.js"></script>
+<script src="../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../assets/js/derivacao.js?v=97"></script>
+</body>
+</html>

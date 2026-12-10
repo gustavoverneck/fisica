@@ -49,7 +49,8 @@
     }).join('') : '<p class="vazio">Nenhuma derivação com esses filtros.</p>';
     $('atalhos').innerHTML = grupos.length > 1 ? grupos.map((g, k) => `<a href="#cap-${k}">${esc(g.c.titulo)}</a>`).join('') : '';
     document.querySelectorAll('.f[data-tex]').forEach(el => {
-      if (window.katex) katex.render(el.dataset.tex, el, {displayMode: true, throwOnError: false});
+      const t = el.dataset.tex.includes('\\qquad') ? '\\begin{gathered}' + el.dataset.tex.split('\\qquad').join('\\\\') + '\\end{gathered}' : el.dataset.tex;
+      if (window.katex) katex.render(t, el, {displayMode: true, throwOnError: false});
       else el.textContent = el.dataset.tex;
     });
     if (!est.q) try { history.replaceState(null, '', '#' + est.area); } catch(e) {}

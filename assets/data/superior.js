@@ -33,9 +33,9 @@ window.SUPERIOR = [
   descricao: "As ferramentas usadas em todas as outras áreas: vetores, cálculo, equações diferenciais e cálculo vetorial.",
   capitulos: [
   { titulo: "Vetores e análise dimensional", itens: [
-    d("produto-escalar", "Produto escalar em componentes", R`\vec A\cdot\vec B = AB\cos\theta = A_xB_x + A_yB_y + A_zB_z`, 1),
-    d("produto-vetorial", "Produto vetorial em componentes", R`\vec A\times\vec B = \begin{vmatrix}\hat\imath&\hat\jmath&\hat k\\A_x&A_y&A_z\\B_x&B_y&B_z\end{vmatrix}`, 1, ["produto-escalar"]),
-    d("analise-dimensional", "Análise dimensional e o período do pêndulo", R`T = C\sqrt{L/g}`, 1),
+    d("produto-escalar", "Produto escalar em componentes", R`\vec A\cdot\vec B = AB\cos\theta \qquad \vec A\cdot\vec B = A_xB_x + A_yB_y + A_zB_z`, 1, [], P("matematica", "produto-escalar")),
+    d("produto-vetorial", "Produto vetorial em componentes", R`\vec A\times\vec B = \begin{vmatrix}\hat\imath&\hat\jmath&\hat k\\A_x&A_y&A_z\\B_x&B_y&B_z\end{vmatrix}`, 1, ["produto-escalar"], P("matematica", "produto-vetorial")),
+    d("analise-dimensional", "Análise dimensional: pêndulo e onda na corda", R`T = C\sqrt{L/g} \qquad v = C\sqrt{F/\mu}`, 1, [], P("matematica", "analise-dimensional")),
   ]},
   { titulo: "Cálculo", itens: [
     d("derivada-taxa", "Derivada como taxa de variação instantânea", R`f'(x) = \lim_{\Delta x\to 0}\frac{f(x+\Delta x)-f(x)}{\Delta x}`, 1),
