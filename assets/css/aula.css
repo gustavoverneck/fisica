@@ -233,7 +233,8 @@ canvas.ruler{height:clamp(170px,38vh,340px);min-height:100%}
 
 /* ===== ILUSTRAÇÕES ===== */
 .illus{display:block;width:100%;height:auto}
-.illus text{font-family:var(--font-body);font-weight:700;fill:#111}
+.illus text{font-family:var(--font-body);font-weight:700}
+.illus text:not([fill]){fill:#111}
 .illus .t-big{font-family:var(--font-title);text-transform:uppercase}
 .fig{margin:0}
 .fig figcaption{font-size:.7em;color:var(--muted);margin-top:.3em}

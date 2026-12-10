@@ -318,7 +318,10 @@ VIS['potencia-energia-eletrica'] = {
  'Conceito: energia e kWh': (svg('0 0 300 120', 'Medidor de energia girando: 1 000 W ligados por 1 hora gastam 1 kWh',
     painel(2, 2, 296, 116) + '<rect x="24" y="22" width="110" height="78" rx="10" fill="#fff" stroke="#111" stroke-width="3"/>'
     + '<rect x="36" y="34" width="86" height="24" fill="#111"/>' + txt(79, 52, '0 0 4 7 kWh', '#ffd23f', 13, anc='middle')
-    + anim('<rect x="54" y="74" width="50" height="6" fill="#ff4f3a"/>', 'an-gira-r')
+    + '<circle cx="79" cy="80" r="15" fill="#fff" stroke="#111" stroke-width="2.5"/>'
+    + anim('<circle cx="79" cy="80" r="13" fill="#e8e1cf"/><path d="M79 80V67" stroke="#111" stroke-width="1.5"/><path d="M79 80L90.3 86.5M79 80L67.7 86.5" stroke="#111" stroke-width="1.5"/>'
+           '<path d="M79 80L79 67A13 13 0 0 1 88.2 70.8Z" fill="#ff4f3a"/><circle cx="79" cy="80" r="2.5" fill="#111"/>', 'an-gira')
+    + txt(112, 84, 'disco', tam=10, anc='middle')
     + txt(214, 48, '1 000 W × 1 h', tam=14, anc='middle') + txt(214, 76, '= 1 kWh', VM, 18, anc='middle')), 'm'),
 
  'Conceito: eficiência': svg('0 0 320 250', 'Etiqueta de eficiência com faixas de A a E e comparação de consumo: LED gasta bem menos que a incandescente',

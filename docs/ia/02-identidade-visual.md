@@ -112,3 +112,7 @@ Cada área de `superior/` tem uma cor própria, definida no catálogo (`assets/d
 | Relatividade | roxo `#7c4dff` | branco |
 | Física quântica e moderna | magenta `#d6338a` | branco |
 | Astrofísica e cosmologia | azul-escuro `#1b2a6b` | branco |
+
+## Cor do texto nas ilustrações
+
+Nas ilustrações (`svg.illus`), o texto sem `fill` sai preto; o texto com `fill` usa a cor indicada (por exemplo branco sobre fundo escuro, amarelo no visor de um medidor). Escolha cores de texto com contraste em relação ao fundo onde ficam.
