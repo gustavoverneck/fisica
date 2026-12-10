@@ -70,6 +70,13 @@
     const alvo = document.querySelector(l.getAttribute('href')); if (alvo) alvo.scrollIntoView({block: 'start'}); });
   $('filtro').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.n === 'pub') est.pub = !est.pub; else est.nivel = +b.dataset.n; render(); });
+  /* O cartão inteiro de uma derivação publicada abre a página (exceto ao clicar noutro link, como "Ensino médio") */
+  $('caps').addEventListener('click', e => {
+    if (e.target.closest('a') || (getSelection && String(getSelection()))) return;
+    const c = e.target.closest('.item.pub'); if (!c) return;
+    const l = c.querySelector('a.t'); if (!l) return;
+    if (e.ctrlKey || e.metaKey) window.open(l.href, '_blank'); else location.href = l.href;
+  });
   $('busca').addEventListener('input', e => { est.q = e.target.value.trim(); render(); });
   const h = location.hash.slice(1); if (A.some(a => a.id === h)) est.area = h;
   render();

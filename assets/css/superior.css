@@ -59,7 +59,11 @@ header.hero{background:#2d5bff;color:#fff;border-bottom:4px solid #111;padding:c
 .item{border:2px solid #111;border-radius:10px;padding:.6em .8em .7em;background:#fffdf6;display:flex;flex-direction:column;gap:.35em;min-width:0}
 .item.pub{background:#fff;box-shadow:3px 3px 0 #111}
 .item .t{font-weight:800;line-height:1.25;text-decoration:none}
-.item.pub .t:hover{text-decoration:underline}
+.item.pub{cursor:pointer;transition:transform .12s,box-shadow .12s}
+.item.pub:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--cor,#111)}
+.item.pub:hover .t{text-decoration:underline}
+.item.pub:focus-within{outline:3px solid #ff4f3a;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.item.pub{transition:none}.item.pub:hover{transform:none}}
 .item .f{overflow-x:auto;overflow-y:hidden;font-size:.9em;padding:.1em 0;color:#222}
 .item .f .katex-display{margin:.2em 0}
 .item .tags{display:flex;gap:.35em;flex-wrap:wrap;align-items:center;font-size:.72em;font-weight:800;margin-top:auto}
