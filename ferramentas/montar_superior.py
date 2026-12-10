@@ -21,6 +21,8 @@ Sintaxe extra da fonte (o resto é Markdown comum, fórmulas em $...$ e $$...$$)
   Por quê: texto             dentro de um passo, vira a justificativa que abre e fecha
   :::nota Título             caixa de observação (fecha com :::)
   :::confere Título          caixa de conferência: unidades, casos-limite, números
+  :::figura nome Título      figura (interativa) desenhada por assets/js/derivacao.js (FIGURAS[nome]);
+                             o texto do bloco é a legenda
 """
 import json, pathlib, re, subprocess, sys, html
 import markdown
@@ -89,8 +91,8 @@ def refs(h, eqs, prefixo=''):
 def corpo(fonte, prefixo=''):
     """Converte a fonte inteira; devolve o HTML do corpo."""
     txt = re.sub(r'^---\n.*?\n---\n', '', fonte, flags=re.S)
-    eqs, partes, passo = {}, [], 0
-    blocos = re.split(r'^:::(passo|nota|confere)[ \t]*([^\n]*)\n(.*?)^:::[ \t]*$', txt, flags=re.S | re.M)
+    eqs, partes, passo, figs = {}, [], 0, 0
+    blocos = re.split(r'^:::(passo|nota|confere|figura)[ \t]*([^\n]*)\n(.*?)^:::[ \t]*$', txt, flags=re.S | re.M)
     i = 0
     while i < len(blocos):
         partes.append(md(blocos[i], eqs, prefixo)); i += 1
@@ -107,6 +109,11 @@ def corpo(fonte, prefixo=''):
                 porque = f'<details class="porque"><summary>Por que este passo vale?</summary>{md(just, eqs, prefixo)}</details>'
             partes.append(f'<section class="passo"><h3><span class="passo-n">Passo {passo}</span> {html.escape(titulo)}</h3>'
                           f'{md(conteudo, eqs, prefixo)}{porque}</section>')
+        elif tipo == 'figura':
+            nome, _, titulo_fig = titulo.partition(' ')
+            figs += 1
+            partes.append(f'<figure class="fig" id="fig-{nome}" data-fig="{html.escape(nome)}"><p class="caixa-t">Figura {prefixo}{figs} · {html.escape(titulo_fig.strip())}</p>'
+                          f'<div class="fig-area"></div><figcaption>{md(conteudo, eqs, prefixo)}</figcaption></figure>')
         else:
             rot = {'nota': 'Observação', 'confere': 'Conferência'}[tipo]
             partes.append(f'<aside class="caixa {tipo}"><p class="caixa-t">{html.escape(titulo or rot)}</p>{md(conteudo, eqs, prefixo)}</aside>')

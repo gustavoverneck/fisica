@@ -71,6 +71,7 @@ Regras:
 6. **Equações que cabem no celular:** quebre igualdades longas em linhas com `\begin{aligned} ... \end{aligned}` (alinhando no `=`), ou em duas equações. O teste reprova fórmula mais larga que 390 px. No catálogo, separe resultados diferentes com `\qquad`: na página e no cartão, cada um vai para uma linha.
 9. **Justificativa:** escreva "Por quê:" seguido do texto; o montador põe a primeira letra em maiúscula dentro do "Por que este passo vale?".
 7. **Direitos autorais:** as derivações são clássicas, mas o texto, a ordem dos passos e os exemplos são escritos com palavras próprias; não copie livros-texto. Fatos históricos seguem a regra 7 do AGENTS.md.
+10. **Figuras:** toda ideia geométrica (projeção, área, ângulo) ganha uma figura. Na fonte, escreva um bloco `:::figura <nome> Título` com a legenda dentro; o desenho é a função `FIGURAS.<nome>` em `assets/js/derivacao.js` (SVG, com arrastar, controle deslizante e teclado; leituras com números de largura fixa). O estado inicial da figura é o que sai no livro em PDF. Exemplo: `projecao`, em `produto-escalar.md`.
 8. Mais de um caminho para o mesmo resultado é bem-vindo quando ensina algo (ver `torricelli.md`: eliminar o tempo, regra da cadeia e energia).
 
 ## Publicar

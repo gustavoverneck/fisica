@@ -19,7 +19,22 @@ $$\vec A\cdot\vec B = A\,B\cos\theta$$ {#definicao}
 
 O resultado é um **número** (um escalar), não um vetor.
 
-Por quê: é uma definição. Ela foi escolhida porque mede "quanto um vetor está na direção do outro": $B\cos\theta$ é a projeção de $\vec B$ sobre a direção de $\vec A$. Vale $AB$ se os vetores são paralelos, zero se são perpendiculares e $-AB$ se são opostos.
+Por quê: é uma definição, escolhida porque tem um significado geométrico simples, mostrado na figura a seguir: $B\cos\theta$ é a **projeção** de $\vec B$ sobre a direção de $\vec A$. Por isso o produto mede "quanto um vetor está na direção do outro".
+:::
+
+:::figura projecao A projeção de B sobre a direção de A
+Imagine uma luz caindo perpendicularmente à reta de $\vec A$: a **sombra** de $\vec B$ sobre essa reta é a projeção. No triângulo retângulo formado por $\vec B$, pela linha tracejada e pela sombra, $\vec B$ é a hipotenusa e a sombra é o cateto vizinho ao ângulo $\theta$, então a sombra mede $B\cos\theta$. Multiplicando pelo comprimento de $\vec A$:
+
+$$\vec A\cdot\vec B = A\,(B\cos\theta)$$
+
+Arraste a ponta de $\vec B$ (ou use o controle) e observe:
+
+- **$\theta < 90°$:** a sombra cai no mesmo sentido de $\vec A$ e o produto é **positivo**;
+- **$\theta = 90°$:** a sombra some e o produto é **zero**, qualquer que seja o tamanho dos vetores;
+- **$\theta > 90°$:** a sombra cai para trás e o produto é **negativo**;
+- **$\theta = 0°$ e $\theta = 180°$:** a sombra é o próprio $\vec B$, e o produto vale $+AB$ ou $-AB$.
+
+A conta é simétrica: projetar $\vec A$ sobre a direção de $\vec B$ dá $B\,(A\cos\theta)$, o mesmo número.
 :::
 
 :::passo Montar um triângulo com os dois vetores
