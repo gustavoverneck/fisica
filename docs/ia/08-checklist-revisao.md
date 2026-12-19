@@ -38,3 +38,4 @@ Antes de dar uma aula por pronta, confira cada item.
 - [ ] Todo conceito tem figura, animação em passos ou simulação; nenhum slide ficou só com texto quando um desenho ajudaria.
 - [ ] A aula usa os mecanismos interativos disponíveis: previsão da turma, perguntas com retorno, fragmentos e exemplos resolvidos em passos.
 - [ ] Figuras com rótulos legíveis no projetor, título acessível e as cores fixas do site.
+- [ ] Passou pela seção "Padrões pedidos pelo professor" do AGENTS.md (definições visuais, desenho nos exemplos, motivação, materiais completos, cabeçalho geral, `?v=`).

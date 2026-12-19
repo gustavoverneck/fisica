@@ -24,6 +24,33 @@ Site de aulas de Física do ensino médio do **professor Gustavo**, da **EEEFM J
 8. **Física correta:** confira toda conta (rode o cálculo, não faça de cabeça), use unidades em todas as grandezas e vírgula decimal (`3,0 × 10^8`).
 9. **Sempre visual e interativa (pedido do professor):** toda aula tem ilustrações, animações e mecanismos que melhorem o aprendizado. Cada conceito ganha pelo menos uma representação visual (figura SVG com setas e rótulos, animação em passos ou simulação), e a aula usa os recursos interativos disponíveis (previsão, perguntas com retorno, fragmentos, exemplos resolvidos em passos). Slide só com texto é exceção, quando nenhum desenho ajudaria. Toda figura segue as regras de cópia, de acessibilidade e de conteúdo correto.
 
+## Padrões pedidos pelo professor
+
+Condensam os pedidos feitos ao longo do projeto. Valem para tudo o que for criado ou alterado.
+
+**Visual e animações**
+- Toda definição tem uma demonstração visual, não só uma frase: a projeção de um vetor, as partículas de uma reação, a área sob um gráfico. Use setas, marcações (ângulos, tracejados, rótulos) e, quando ajudar, controles para o aluno mexer.
+- Todo exemplo resolvido começa com um desenho da situação.
+- As animações precisam parecer naturais e coerentes com o fenômeno (um disco de medidor gira mais rápido com mais potência, por exemplo). Nada de pulos, piscadas ou números tremendo: leituras com largura fixa, atualizadas só quando mudam.
+- Textos coloridos dentro dos SVG devem aparecer com a própria cor; o CSS geral não pode sobrescrever o `fill` deles.
+
+**Conteúdo**
+- Todo tema mostra para que serve: aplicação, motivação ou problema real. Se a motivação não estiver clara, não publique; proponha ao professor primeiro.
+- Confira a aplicabilidade dos exemplos: a situação precisa ser real e o modelo precisa valer nela.
+- Nada de placeholders. Guia ou roteiro do professor, quadro e listas saem completos. O quadro para o caderno precisa bastar para estudar sem os slides: definições, fórmulas, desenho, exemplo resolvido, erros comuns e aplicações. Quando o tema permitir, inclua uma atividade experimental investigativa.
+- Quando o pedido for "todos", faça o escopo inteiro e confira item por item antes de dizer que acabou.
+
+**Materiais impressos**
+- O cabeçalho das listas é geral, para qualquer escola e professor: Escola, Professor(a), Disciplina, Turma, Aluno(a), Data e Nota, em branco. Não traz nome de escola nem de professor, nem "Nº". Os códigos de habilidade não aparecem na lista; ficam no material do professor.
+- O título da atividade cabe em uma linha.
+
+**Site e navegação**
+- O site público mostra só o nome do professor, sem o nome da escola, e sem etiquetas desnecessárias no topo.
+- As escolhas são fáceis: cartões em grade, uma cor por tema ou área e o cartão inteiro clicável, não só o botão.
+- O que ainda está em construção não ganha link público.
+- Todo link para arquivo comum ou PDF leva `?v=N`. Depois de regerar materiais ou mudar CSS e JS, rode `ferramentas/atualizar_versao.py`, para o aluno não ver uma versão antiga guardada no navegador.
+- Depois de mudar algo visual, confira nas capturas de tela (projetor e celular) antes de publicar.
+
 ## Estrutura
 
 ```
