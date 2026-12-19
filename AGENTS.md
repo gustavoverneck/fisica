@@ -22,6 +22,7 @@ Site de aulas de Física do ensino médio do **professor Gustavo**, da **EEEFM J
 6. **Nada de dados de alunos:** nenhum nome, nota ou informação pessoal em lugar nenhum do repositório.
 7. **Fatos conferidos:** datas, números e nomes históricos devem ser verificados em fonte confiável antes de publicar. Em dúvida, escreva de forma mais geral ou deixe de fora.
 8. **Física correta:** confira toda conta (rode o cálculo, não faça de cabeça), use unidades em todas as grandezas e vírgula decimal (`3,0 × 10^8`).
+9. **Sempre visual e interativa (pedido do professor):** toda aula tem ilustrações, animações e mecanismos que melhorem o aprendizado. Cada conceito ganha pelo menos uma representação visual (figura SVG com setas e rótulos, animação em passos ou simulação), e a aula usa os recursos interativos disponíveis (previsão, perguntas com retorno, fragmentos, exemplos resolvidos em passos). Slide só com texto é exceção, quando nenhum desenho ajudaria. Toda figura segue as regras de cópia, de acessibilidade e de conteúdo correto.
 
 ## Estrutura
 

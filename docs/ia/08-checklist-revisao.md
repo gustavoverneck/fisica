@@ -32,3 +32,9 @@ Antes de dar uma aula por pronta, confira cada item.
 - [ ] Nenhum recurso da internet (fontes, scripts, imagens).
 - [ ] Materiais gerados com `ferramentas/gerar_materiais.py` e conferidos no PDF.
 - [ ] `conteudos.js` atualizado; versões `?v=` aumentadas se arquivos comuns mudaram.
+
+## Visual e interatividade (regra 9 do AGENTS.md)
+
+- [ ] Todo conceito tem figura, animação em passos ou simulação; nenhum slide ficou só com texto quando um desenho ajudaria.
+- [ ] A aula usa os mecanismos interativos disponíveis: previsão da turma, perguntas com retorno, fragmentos e exemplos resolvidos em passos.
+- [ ] Figuras com rótulos legíveis no projetor, título acessível e as cores fixas do site.
